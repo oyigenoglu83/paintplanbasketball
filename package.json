@@ -1,0 +1,26 @@
+{
+  "name": "paintplan-basketball",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4173",
+    "build:css": "tailwindcss -i ./src/styles/main.css -o ./vendor/tailwind.min.css --minify",
+    "build:vendor": "node -e \"const fs=require('fs');fs.mkdirSync('vendor',{recursive:true});fs.copyFileSync('node_modules/lucide/dist/umd/lucide.min.js','vendor/lucide.min.js');\"",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && npm run build:vendor && npm run build:css && vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "lucide": "^0.460.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6"
+  }
+}

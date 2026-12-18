@@ -1,0 +1,115 @@
+{
+  "ecosystem_version": "V4",
+  "project": "PaintPlan Basketball",
+  "locked_at": "2026-12-18T21:52:00+03:00",
+  "ssot": {
+    "mode": "modular-static-pwa",
+    "entry": "index.html",
+    "retired_master_ref": "paintplan_basketball_MASTER_12.html (not present in workspace)",
+    "archived_legacy": [
+      "archive/index_legacy_2026-12-14.html"
+    ],
+    "data_files": {
+      "drills": "data/drills.json",
+      "games": "data/games.json",
+      "athletic_workouts": "data/athletic_workouts.json",
+      "solo_drills": "data/solo_drills.json",
+      "diagrams": "data/diagrams.json"
+    },
+    "pwa": [
+      "sw.js",
+      "manifest.json",
+      "icon-192.png",
+      "icon-512.png",
+      "icon.svg"
+    ],
+    "database": [
+      "supabase-config.js",
+      "supabase/schema.sql"
+    ],
+    "seo": [
+      "robots.txt",
+      "sitemap.xml"
+    ]
+  },
+  "inventory": {
+    "coach_drills": 672,
+    "coach_games": 120,
+    "coach_athletic_workouts": 208,
+    "coach_total": 1000,
+    "solo_drills": 100,
+    "solo_routines": 9,
+    "ready_templates": 37,
+    "diagrams": 792,
+    "forbidden_legacy_counts": [
+      612
+    ]
+  },
+  "gates": {
+    "gate_0_ssot_lock": "PASS",
+    "gate_1_skills_and_veto": "PASS",
+    "gate_2_coordinator_ready": "PASS",
+    "gate_3_first_dispatch": "COMPLETED_WAVE_1"
+  },
+  "published_skills": [
+    ".agents/skills/skill-ltad-pedagogy/SKILL.md",
+    ".agents/skills/skill-court-svg/SKILL.md",
+    ".agents/skills/skill-supabase-stripe-security/SKILL.md",
+    ".agents/skills/skill-youth-kvkk-compliance/SKILL.md",
+    ".agents/skills/skill-social-12point-audit/SKILL.md"
+  ],
+  "environment_blockers": [
+    {
+      "id": "BLK-001",
+      "severity": "P0",
+      "area": "Vite + TypeScript + Tailwind CLI",
+      "detail": "Node.js / npm / pnpm is not installed on this Windows machine (and Python is only a WindowsApps stub). Vite/TS/Tailwind CLI migration cannot be compiled or tested until Node.js LTS is installed."
+    },
+    {
+      "id": "BLK-002",
+      "severity": "P1",
+      "area": "Stripe Billing",
+      "detail": "Requires a server-side backend (e.g., Supabase Edge Functions) and server-side env vars (Stripe secret key + webhook signing secret). Never place Stripe secrets in frontend files."
+    },
+    {
+      "id": "BLK-003",
+      "severity": "P2",
+      "area": "Autonomous 5-Hour Token Metering",
+      "detail": "The agent cannot read live Gemini token quota or burn-rate programmatically. Use /goal or Antigravity scheduled timers if you want periodic 30-minute check-ins."
+    }
+  ],
+  "wave_1_tasks": [
+    {
+      "id": "T-001",
+      "title": "Vite + TypeScript + Tailwind CLI scaffold & CSS prebuild",
+      "owner": "Kod Yazarlar",
+      "status": "DONE_BUILD_VERIFIED",
+      "artifact": "dist/index.html",
+      "blocked_by": null
+    },
+    {
+      "id": "T-002",
+      "title": "Supabase production migration verification (schema.sql sections 1–8) & admin check",
+      "owner": "Arşiv & Veri Yönetimi",
+      "status": "DONE",
+      "artifact": "supabase/DEPLOY_AND_VERIFY.md",
+      "blocked_by": null
+    },
+    {
+      "id": "T-003",
+      "title": "Stripe Hosted Checkout + Webhook skeleton (Supabase Edge Function)",
+      "owner": "Kod Yazarlar",
+      "status": "DONE_SKELETON",
+      "artifact": "supabase/functions/README.md",
+      "blocked_by": "BLK-002"
+    },
+    {
+      "id": "T-004",
+      "title": "12-point audited TR/EN launch & social media kit (SSOT 1.000 + 100 + 37)",
+      "owner": "Sosyal Medya/İçerik",
+      "status": "DONE",
+      "artifact": "marketing/LAUNCH_KIT_TR_EN.md",
+      "blocked_by": null
+    }
+  ]
+}

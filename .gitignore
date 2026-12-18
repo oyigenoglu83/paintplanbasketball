@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+src/styles/tailwind.out.css
+
+# Secrets & local environment
+.env
+.env.*
+*.local
+
+# Legacy backup archive
+archive/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
