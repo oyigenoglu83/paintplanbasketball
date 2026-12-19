@@ -6428,11 +6428,16 @@
       } else {
         const sbReady = typeof isSupabaseReady === 'function' && isSupabaseReady();
         const authMode = state.authFormMode === 'signup' ? 'signup' : 'signin';
+        const submitLabel = sbReady
+          ? (authMode === 'signup' ? (isTr ? 'Hesap Oluştur' : 'Create Account') : (isTr ? 'Giriş Yap' : 'Sign In'))
+          : (isTr ? 'Giriş Yap & Profili Aç' : 'Sign In & Activate Profile');
         body.innerHTML = `
           <div class="flex items-center justify-between gap-2">
             <p class="text-xs text-slate-600">${isTr? 'Programlarını kaydetmek için onayları işaretle ve tek tıkla giriş yap.': 'Accept the required consents below and sign in with one click.'}</p>
             <span class="shrink-0 text-[10px] font-extrabold px-2 py-0.5 rounded-full ${sbReady ? 'bg-emerald-100 text-emerald-800 border border-emerald-200' : 'bg-slate-200 text-slate-700'}">${sbReady ? (isTr ? '☁️ Bulut Aktif' : '☁️ Cloud Ready') : (isTr ? '💾 Yerel Mod' : '💾 Local Mode')}</span>
           </div>
+
+          <div id="acc-auth-feedback" role="alert" aria-live="assertive" class="hidden rounded-xl border p-3 text-xs font-semibold leading-relaxed"></div>
 
           <div id="acc-legal-box" class="rounded-xl bg-slate-50 border border-slate-200 p-3 space-y-2 text-xs text-slate-700 transition">
             <div class="font-extrabold text-[11px] uppercase tracking-wide text-slate-700">${isTr? '1. Zorunlu Yasal Onaylar': '1. Required Legal Consents'}</div>
@@ -6510,8 +6515,8 @@
                   <input id="acc-password" name="password" autocomplete="${authMode === 'signup' ? 'new-password' : 'current-password'}" required minlength="6" type="password" placeholder="${isTr ? 'En az 6 karakter' : 'At least 6 characters'}" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
                 </div>
               ` : ''}
-              <button type="submit" aria-label="${isTr? 'Giriş Yap ve Profili Aç': 'Sign In and Activate Profile'}" class="w-full min-h-[44px] py-2.5 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-orange-700">
-                ${sbReady ? (authMode === 'signup' ? (isTr ? 'Hesap Oluştur' : 'Create Account') : (isTr ? 'Giriş Yap' : 'Sign In')) : (isTr? 'Giriş Yap & Profili Aç': 'Sign In & Activate Profile')}
+              <button type="submit" aria-label="${submitLabel}" class="w-full min-h-[44px] py-2.5 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-orange-700">
+                ${submitLabel}
               </button>
             </form>
           </div>
@@ -11747,8 +11752,26 @@
       }
       const authModeBtn = e.target.closest('[data-auth-mode]');
       if (authModeBtn) {
+        const draft = {
+          email: document.getElementById('acc-email')?.value || '',
+          name: document.getElementById('acc-name')?.value || '',
+          club: document.getElementById('acc-club')?.value || '',
+          all: Boolean(document.getElementById('acc-consent-all')?.checked),
+          kvkk: Boolean(document.getElementById('acc-consent-kvkk')?.checked),
+          terms: Boolean(document.getElementById('acc-consent-terms')?.checked),
+          waiver: Boolean(document.getElementById('acc-consent-waiver')?.checked),
+        };
         state.authFormMode = authModeBtn.getAttribute('data-auth-mode') === 'signup' ? 'signup' : 'signin';
         renderAccountModal();
+        const setVal = (id, v) => { const el = document.getElementById(id); if (el && v) el.value = v; };
+        const setChk = (id, v) => { const el = document.getElementById(id); if (el) el.checked = v; };
+        setVal('acc-email', draft.email);
+        setVal('acc-name', draft.name);
+        setVal('acc-club', draft.club);
+        setChk('acc-consent-kvkk', draft.kvkk);
+        setChk('acc-consent-terms', draft.terms);
+        setChk('acc-consent-waiver', draft.waiver);
+        setChk('acc-consent-all', draft.all || (draft.kvkk && draft.terms && draft.waiver));
         return;
       }
 
@@ -11770,7 +11793,9 @@
             box.classList.add('ring-2', 'ring-orange-500', 'bg-orange-50');
             box.scrollIntoView({ behavior: 'smooth', block: 'center' });
           }
-          showToast(state.lang === 'tr'? 'Google ile girişten önce 3 zorunlu yasal onay kutusunu işaretleyin.': 'Please check all 3 required legal consents before continuing with Google.');
+          const msg = state.lang === 'tr'? 'Google ile girişten önce 3 zorunlu yasal onay kutusunu işaretleyin.': 'Please check all 3 required legal consents before continuing with Google.';
+          setAuthFeedback('warning', msg);
+          showToast(msg);
           return;
         }
         const consentsObj = {
@@ -11809,16 +11834,17 @@
         const emailInput = document.getElementById('acc-email');
         const emailVal = (emailInput?.value || '').trim();
         if (!emailVal || !emailVal.includes('@')) {
-          showToast(state.lang === 'tr'
+          const msg = state.lang === 'tr'
             ? 'Şifre sıfırlama bağlantısı için önce e-posta adresini yaz.'
-            : 'Enter your email address first to receive a password reset link.');
+            : 'Enter your email address first to receive a password reset link.';
+          setAuthFeedback('warning', msg);
           emailInput?.focus();
           return;
         }
         if (typeof isSupabaseReady === 'function' && isSupabaseReady()) {
           supabaseResetPassword(emailVal);
         } else {
-          showToast(state.lang === 'tr'
+          setAuthFeedback('info', state.lang === 'tr'
             ? 'Yerel modda şifre gerekmez; doğrudan e-posta ile giriş yapabilirsin.'
             : 'No password needed in local mode; sign in directly with your email.');
         }
@@ -11901,7 +11927,9 @@
               box.classList.add('ring-2', 'ring-orange-500', 'bg-orange-50');
               box.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
-            showToast(state.lang === 'tr'? 'Lütfen devam etmek için tüm zorunlu yasal onay kutularını işaretleyin.': 'Please check all required legal consent boxes to continue.');
+            const msg = state.lang === 'tr'? 'Lütfen devam etmek için tüm zorunlu yasal onay kutularını işaretleyin.': 'Please check all required legal consent boxes to continue.';
+            setAuthFeedback('warning', msg);
+            showToast(msg);
             return;
           }
         }
@@ -12705,31 +12733,89 @@
       if (!document.getElementById('modal-account')?.classList.contains('hidden')) renderAccountModal();
     }
 
+    function setAuthFeedback(type, message) {
+      const box = document.getElementById('acc-auth-feedback');
+      if (!box) return;
+      if (!message) {
+        box.classList.add('hidden');
+        box.textContent = '';
+        return;
+      }
+      const palette = {
+        error: 'bg-rose-50 border-rose-200 text-rose-800',
+        warning: 'bg-amber-50 border-amber-300 text-amber-900',
+        success: 'bg-emerald-50 border-emerald-200 text-emerald-900',
+        info: 'bg-sky-50 border-sky-200 text-sky-900'
+      };
+      const icon = type === 'error' ? '⚠️ ' : (type === 'warning' ? '⚠️ ' : (type === 'success' ? '✅ ' : 'ℹ️ '));
+      box.className = `rounded-xl border p-3 text-xs font-semibold leading-relaxed ${palette[type] || palette.info}`;
+      box.textContent = icon + message;
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function localizeAuthError(rawMsg) {
+      const isTr = state.lang === 'tr';
+      const msg = String(rawMsg || '').trim();
+      const lower = msg.toLowerCase();
+      if (lower.includes('email not confirmed')) {
+        return isTr
+          ? 'E-posta adresin henüz doğrulanmamış. Gelen kutundaki (veya spam klasöründeki) doğrulama bağlantısına tıklayıp tekrar giriş yap.'
+          : 'Your email is not confirmed yet. Click the verification link in your inbox (or spam folder) and sign in again.';
+      }
+      if (lower.includes('invalid login credentials')) {
+        return isTr
+          ? 'E-posta veya şifre hatalı. Bilgilerini kontrol et veya "Şifremi Unuttum" bağlantısını kullan.'
+          : 'Incorrect email or password. Please check your details or use "Forgot Password?".';
+      }
+      if (lower.includes('already registered') || lower.includes('already been registered')) {
+        return isTr
+          ? 'Bu e-posta adresi zaten kayıtlı. "Giriş Yap" sekmesinden oturum açabilirsin.'
+          : 'This email is already registered. Switch to "Sign In" to log in.';
+      }
+      if (lower.includes('for security purposes') || lower.includes('rate limit') || lower.includes('too many requests')) {
+        return isTr
+          ? 'Güvenlik nedeniyle art arda çok fazla deneme yapıldı. Lütfen 30 saniye bekleyip tekrar dene.'
+          : 'Too many attempts for security reasons. Please wait 30 seconds and try again.';
+      }
+      if (lower.includes('password') && lower.includes('6')) {
+        return isTr ? 'Şifre en az 6 karakter olmalıdır.' : 'Password must be at least 6 characters.';
+      }
+      if (lower.includes('invalid email') || lower.includes('unable to validate email')) {
+        return isTr ? 'Lütfen geçerli bir e-posta adresi girin.' : 'Please enter a valid email address.';
+      }
+      return msg || (isTr ? 'Giriş işlemi sırasında bir hata oluştu. Lütfen tekrar dene.' : 'An authentication error occurred. Please try again.');
+    }
+
     async function supabaseSignInOAuth(provider, consentsObj) {
       if (!_sbClient) return;
+      setAuthFeedback('', '');
       try { sessionStorage.setItem(PENDING_CONSENTS_KEY, JSON.stringify(consentsObj)); } catch (e) {}
       const redirectTo = window.location.origin + window.location.pathname;
       const { error } = await _sbClient.auth.signInWithOAuth({ provider, options: { redirectTo } });
-      if (error) showToast(error.message || 'OAuth error');
+      if (error) setAuthFeedback('error', localizeAuthError(error.message));
     }
 
     async function supabaseResetPassword(email) {
       if (!_sbClient) return;
+      setAuthFeedback('', '');
       const redirectTo = window.location.origin + window.location.pathname;
       const { error } = await _sbClient.auth.resetPasswordForEmail(email, { redirectTo });
       if (error) {
-        showToast(error.message || (state.lang === 'tr' ? 'Şifre sıfırlama bağlantısı gönderilemedi.' : 'Could not send password reset link.'));
+        setAuthFeedback('error', localizeAuthError(error.message));
         return;
       }
-      showToast(state.lang === 'tr'
-        ? `✉️ ${email} adresine şifre sıfırlama bağlantısı gönderildi. Gelen kutunu kontrol et!`
-        : `✉️ Password reset link sent to ${email}. Check your inbox!`);
+      const okMsg = state.lang === 'tr'
+        ? `${email} adresine şifre sıfırlama bağlantısı gönderildi. Gelen kutunu (ve spam klasörünü) kontrol et!`
+        : `Password reset link sent to ${email}. Check your inbox (and spam folder)!`;
+      setAuthFeedback('success', okMsg);
+      showToast('✉️ ' + okMsg);
     }
 
     async function supabaseEmailAuth({ mode, email, password, name, club, legalConsents }) {
       if (!_sbClient) return;
+      setAuthFeedback('', '');
       if (!email || !password || password.length < 6) {
-        showToast(state.lang === 'tr' ? 'Geçerli e-posta ve en az 6 karakterli şifre girin.' : 'Enter a valid email and a password of at least 6 characters.');
+        setAuthFeedback('warning', state.lang === 'tr' ? 'Geçerli e-posta ve en az 6 karakterli şifre girin.' : 'Enter a valid email and a password of at least 6 characters.');
         return;
       }
       if (mode === 'signup') {
@@ -12739,18 +12825,20 @@
           password,
           options: { emailRedirectTo: redirectTo, data: { full_name: name, club, legal_consents: legalConsents } }
         });
-        if (error) { showToast(error.message || 'Sign-up error'); return; }
+        if (error) { setAuthFeedback('error', localizeAuthError(error.message)); return; }
         if (data?.session) {
           closeDialogAndRestoreFocus('modal-account');
           showToast(t('toast_signed_in'));
         } else {
-          showToast(state.lang === 'tr'
-            ? `✉️ ${email} adresine doğrulama e-postası gönderildi!`
-            : `✉️ Confirmation email sent to ${email}!`);
+          const confirmMsg = state.lang === 'tr'
+            ? `Hesabın oluşturuldu! ${email} adresine doğrulama bağlantısı gönderildi. Gelen kutundaki (ve spam klasöründeki) linke tıklayıp giriş yapabilirsin.`
+            : `Account created! We sent a verification link to ${email}. Click the link in your inbox (or spam folder) to sign in.`;
+          setAuthFeedback('success', confirmMsg);
+          showToast('✉️ ' + confirmMsg);
         }
       } else {
         const { error } = await _sbClient.auth.signInWithPassword({ email, password });
-        if (error) { showToast(error.message || 'Sign-in error'); return; }
+        if (error) { setAuthFeedback('error', localizeAuthError(error.message)); return; }
         closeDialogAndRestoreFocus('modal-account');
         showToast(t('toast_signed_in'));
       }

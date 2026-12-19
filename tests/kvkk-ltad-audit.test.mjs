@@ -87,6 +87,8 @@ test('Simplified Auth UI exposes only Google + Email/Password + Forgot Password 
   assert.ok(html.includes('id="btn-oauth-google"'), 'Google sign-in button must exist');
   assert.ok(html.includes('id="form-coach-login"'), 'Email/password form must exist');
   assert.ok(html.includes('id="btn-forgot-password"'), 'Forgot password button must exist');
+  assert.ok(html.includes('id="acc-auth-feedback"'), 'Inline auth feedback banner must exist');
+  assert.ok(html.includes('function localizeAuthError('), 'Localized auth error mapper must exist');
   assert.equal(html.includes('id="btn-oauth-facebook"'), false, 'Facebook button must be removed');
   assert.equal(html.includes('id="btn-oauth-apple"'), false, 'Apple button must be removed');
   assert.equal(html.includes('id="btn-magic-link-toggle"'), false, 'Magic Link toggle must be removed');
