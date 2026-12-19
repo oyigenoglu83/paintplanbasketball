@@ -99,3 +99,60 @@ test('All 672 drills include explicit rotation guidance, cone explanation, and c
     }
   }
 });
+
+test('All 1,100 activities (Drills, Games, Athletic, Solo) meet diagram geometry and rotation clarity standards', () => {
+  const drills = readJson('data/drills.json');
+  const games = readJson('data/games.json');
+  const athletic = readJson('data/athletic_workouts.json');
+  const solo = readJson('data/solo_drills.json');
+  const diagrams = readJson('data/diagrams.json');
+
+  // 1. All 792 shared diagrams stay within court bounds and have zero <12px entity overlaps
+  for (const [id, diag] of Object.entries(diagrams)) {
+    const ents = [];
+    for (const grp of ['players', 'defenders', 'cones', 'coach']) {
+      for (const pt of diag[grp] || []) {
+        assert.ok(pt.x >= 10 && pt.x <= 310 && pt.y >= 10 && pt.y <= 230, `Diagram ${id} OOB point (${pt.x},${pt.y})`);
+        ents.push(pt);
+      }
+    }
+    for (let i = 0; i < ents.length; i++) {
+      for (let j = i + 1; j < ents.length; j++) {
+        assert.ok(Math.hypot(ents[i].x - ents[j].x, ents[i].y - ents[j].y) >= 12, `Diagram ${id} overlapping entities`);
+      }
+    }
+  }
+
+  // 2. fw-8c includes player 2
+  assert.ok(diagrams['fw-8c'].players.some((p) => String(p.l) === '2'), 'fw-8c diagram must include player 2');
+
+  // 3. All 120 games include round/role rotation
+  const gameRotRx = /rotasyon|roller değiş|sonraki tur|yeni ebe|sıranın sonuna|yeni tur|yer değiş|tur bitim|arkasına geç|kuyruğa|köpekbalığı olur/i;
+  for (const g of games) {
+    assert.ok(gameRotRx.test(`${g.setup?.tr} ${g.rules?.tr}`), `Game ${g.id} missing round/role rotation`);
+  }
+
+  // 4. All 208 athletic workouts include dosage/rest and return/rotation
+  const athRestRx = /dinlen|toparlan|soluklan|mola/i;
+  const athRotRx = /sıranın sonuna|arkasına dön|başlangıç çizgi|istasyona geç|yer değiş|rotasyon|sonraki sporcu|sonraki dalga|yürüyerek dön|tur tamamlan/i;
+  for (const w of athletic) {
+    assert.ok(w.setup?.tr?.length >= 55, `Athletic ${w.id} setup too short`);
+    assert.ok(athRestRx.test(w.rules?.tr || ''), `Athletic ${w.id} missing rest/recovery guidance`);
+    assert.ok(athRotRx.test(w.rules?.tr || ''), `Athletic ${w.id} missing return/rotation guidance`);
+  }
+
+  // 5. All 100 solo drills have valid diagrams (no none-equip ghost cones, arrows >= 18px) and reset/hand-switch guidance
+  const soloResetRx = /dinlen|nefeslen|mola|set arası|başa dön|sıfırla/i;
+  for (const s of solo) {
+    assert.ok(s.setup?.tr?.length >= 55, `Solo ${s.id} setup too short`);
+    assert.ok(soloResetRx.test(s.rules?.tr || ''), `Solo ${s.id} missing set rest/reset guidance`);
+    if (s.equipType === 'none') {
+      assert.equal((s.diagram?.cones || []).length, 0, `Solo ${s.id} (equipType:none) must not draw cones`);
+    }
+    for (const act of s.diagram?.actions || []) {
+      assert.ok(Math.hypot(act.x2 - act.x1, act.y2 - act.y1) >= 18, `Solo ${s.id} has too-short arrow`);
+    }
+  }
+
+  assert.equal(drills.length + games.length + athletic.length + solo.length, 1100);
+});
