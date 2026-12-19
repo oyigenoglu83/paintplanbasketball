@@ -49,7 +49,9 @@
     "gate_0_ssot_lock": "PASS",
     "gate_1_skills_and_veto": "PASS",
     "gate_2_coordinator_ready": "PASS",
-    "gate_3_first_dispatch": "COMPLETED_WAVE_1"
+    "gate_3_first_dispatch": "COMPLETED_WAVE_1",
+    "faz_2_checkpoint": "PASS",
+    "faz_3_wave_2": "COMPLETED_WAVE_2"
   },
   "published_skills": [
     ".agents/skills/skill-ltad-pedagogy/SKILL.md",
@@ -62,18 +64,21 @@
     {
       "id": "BLK-001",
       "severity": "P0",
+      "status": "RESOLVED",
       "area": "Vite + TypeScript + Tailwind CLI",
-      "detail": "Node.js / npm / pnpm is not installed on this Windows machine (and Python is only a WindowsApps stub). Vite/TS/Tailwind CLI migration cannot be compiled or tested until Node.js LTS is installed."
+      "detail": "Resolved: Node.js v26.15.1 and npm 11.21.3 are installed at C:\\Program Files\\nodejs. TypeScript typecheck, Tailwind CSS prebuild, and Vite 6.4.6 production build pass cleanly."
     },
     {
       "id": "BLK-002",
       "severity": "P1",
+      "status": "OPEN",
       "area": "Stripe Billing",
       "detail": "Requires a server-side backend (e.g., Supabase Edge Functions) and server-side env vars (Stripe secret key + webhook signing secret). Never place Stripe secrets in frontend files."
     },
     {
       "id": "BLK-003",
       "severity": "P2",
+      "status": "OPEN",
       "area": "Autonomous 5-Hour Token Metering",
       "detail": "The agent cannot read live Gemini token quota or burn-rate programmatically. Use /goal or Antigravity scheduled timers if you want periodic 30-minute check-ins."
     }
@@ -109,6 +114,32 @@
       "owner": "Sosyal Medya/İçerik",
       "status": "DONE",
       "artifact": "marketing/LAUNCH_KIT_TR_EN.md",
+      "blocked_by": null
+    }
+  ],
+  "wave_2_tasks": [
+    {
+      "id": "T-005",
+      "title": "P0/P1/P2 court-first audit fixes (RLS security_invoker, mobile/timer/CSV, i18n/a11y, SW v7)",
+      "owner": "Kod Yazarlar & QA",
+      "status": "DONE",
+      "artifact": "commits 7f3e8d3, 830cb00",
+      "blocked_by": null
+    },
+    {
+      "id": "T-006",
+      "title": "Core TypeScript modularization (src/types, src/data/loader, src/utils/formatters)",
+      "owner": "Kod Yazarlar",
+      "status": "DONE",
+      "artifact": "src/types/paintplan.ts",
+      "blocked_by": null
+    },
+    {
+      "id": "T-007",
+      "title": "Automated test suite (SSOT data, PWA/security/RLS/i18n, TypeScript unit tests)",
+      "owner": "QA & Test",
+      "status": "DONE",
+      "artifact": "tests/",
       "blocked_by": null
     }
   ]

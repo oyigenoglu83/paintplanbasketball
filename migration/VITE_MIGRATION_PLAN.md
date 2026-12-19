@@ -1,7 +1,7 @@
 # Vite + TypeScript + Tailwind CLI Geçiş Planı (`T-001`)
 
-> **Durum:** `PREPPED_BLOCKED_BY_NODE` (`BLK-001`)
-> Bu Windows makinede **Node.js / npm / pnpm** yüklü olmadığı için Vite derlemesi şu an çalıştırılamıyor. Çalışan canlı statik sürümü (`index.html`) bozmamak için iskelet dosyaları **`migration/vite-scaffold/`** altında hazırlandı; kök dizine dokunulmadı.
+> **Durum:** `BUILD_VERIFIED_WAVE_2_IN_PROGRESS` (`BLK-001` çözüldü)
+> Node.js v26.15.1 + npm 11.21.3 ile `npm run typecheck`, `npm run build:css` (`vendor/tailwind.min.css`), `npm run build:vendor` (`vendor/lucide.min.js`) ve `vite build` (`dist/index.html`) doğrulandı. Dalga 2 kapsamında `src/` altına tipli çekirdek modüller (`src/types/paintplan.ts`, `src/data/loader.ts`, `src/utils/formatters.ts`) ve otomatik testler (`tests/`) eklenmektedir.
 
 ## Ön Koşul (1 Kez Kurulum)
 1. [Node.js LTS](https://nodejs.org/) sürümünü kurun (v20+ veya v22+).
