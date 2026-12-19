@@ -393,7 +393,8 @@ grant execute on function public.submit_drill_report(text, text, text, text, tex
 -- To grant admin access to your own account, run in Supabase SQL Editor:
 --   update public.profiles set is_admin = true where email = 'YOUR_EMAIL';
 
-create or replace view public.v_drill_monitoring_summary as
+create or replace view public.v_drill_monitoring_summary
+with (security_invoker = true) as
 with r as (
   select item_id, item_type,
          round(avg(rating)::numeric, 2) as avg_rating,
@@ -421,10 +422,14 @@ select
 from r
 full outer join rep on r.item_id = rep.item_id and r.item_type = rep.item_type;
 
-create or replace view public.v_drill_reports_queue as
+create or replace view public.v_drill_reports_queue
+with (security_invoker = true) as
 select id, item_id, item_type, item_title, reason, details, status, created_at, updated_at
 from public.drill_reports
 order by case status when 'open' then 0 when 'reviewed' then 1 else 2 end, created_at desc;
+
+revoke all on public.v_drill_monitoring_summary from anon, authenticated;
+revoke all on public.v_drill_reports_queue from anon, authenticated;
 
 create or replace function public.get_monitoring_overview()
 returns jsonb

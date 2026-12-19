@@ -38,6 +38,7 @@
   <style>
     [hidden] { display: none!important; }
     .hidden { display: none; }
+    @media (max-width: 419px) { #pp-brand-wordmark { display: none; } }
     @media (min-width: 1024px) { #desktop-nav.hidden { display: flex; } }
     .min-h-\[44px\] { min-height: 44px; }
     .min-w-\[44px\] { min-width: 44px; }
@@ -378,7 +379,10 @@
         min-height: 44px;
       }
 
-      #modal-drill > div {
+      #modal-drill > div,
+      #modal-drill-issue > div,
+      #modal-monitoring > div,
+      #modal-legal > div {
         padding-bottom: env(safe-area-inset-bottom, 0px);
       }
     }
@@ -477,9 +481,9 @@
 
   <!-- Top App Bar -->
   <header class="no-print pp-header sticky top-0 z-30 bg-slate-900 text-white border-b border-slate-800 shadow-sm">
-    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+    <div class="max-w-7xl mx-auto px-2 sm:px-6 h-16 flex items-center justify-between gap-1 sm:gap-2">
       <!-- Brand (Taktik P Monogramı v1) -->
-      <button id="btn-brand-home" type="button" aria-label="PaintPlan Basketball — Ana Sayfa" title="Ana Sayfa" class="flex items-center gap-1.5 sm:gap-2.5 shrink-0 min-h-[44px] text-left rounded-xl cursor-pointer transition hover:opacity-90 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+      <button id="btn-brand-home" type="button" aria-label="PaintPlan Basketball — Ana Sayfa" title="Ana Sayfa" class="flex items-center justify-center sm:justify-start gap-1.5 sm:gap-2.5 shrink-0 min-w-[44px] min-h-[44px] text-left rounded-xl cursor-pointer transition hover:opacity-90 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
         <div id="pp-brand-emblem" class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-slate-950 border border-slate-700/80 ring-1 ring-orange-500/25 flex items-center justify-center shadow-md shrink-0">
           <svg viewBox="0 0 64 64" class="w-5 h-5 sm:w-7 sm:h-7" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <g fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -502,7 +506,7 @@
         </div>
         <div class="shrink-0">
           <div class="flex items-center gap-1.5">
-            <span lang="en" class="font-extrabold tracking-wide text-sm sm:text-base xl:text-lg leading-none whitespace-nowrap">PAINTPLAN</span>
+            <span id="pp-brand-wordmark" lang="en" class="font-extrabold tracking-wide text-sm sm:text-base xl:text-lg leading-none whitespace-nowrap">PAINTPLAN</span>
             <span class="hidden 2xl:inline-block text-[10px] font-extrabold uppercase tracking-[0.16em] px-1.5 py-0.5 rounded bg-orange-700/20 text-orange-300 border border-orange-500/35">Basketball</span>
           </div>
           <p id="brand-subtitle" class="hidden 2xl:block text-[11px] text-slate-400 truncate mt-0.5">6–16 Yaş Antrenör Eğitim &amp; Planlama</p>
@@ -571,7 +575,7 @@
   <div id="pp-data-status" class="no-print hidden" role="status" aria-live="polite">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 h-8 flex items-center justify-center gap-2 text-xs font-semibold">
       <span id="pp-data-status-msg">Antrenman kütüphanesi yükleniyor...</span>
-      <button id="btn-pp-data-retry" type="button" class="hidden px-2 py-0.5 rounded bg-slate-900 text-white text-[11px] font-bold hover:bg-slate-800 transition">Tekrar Dene</button>
+      <button id="btn-pp-data-retry" type="button" class="hidden min-h-[44px] px-3 py-1 rounded-lg bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition">Tekrar Dene</button>
     </div>
   </div>
 
@@ -690,7 +694,7 @@
                   🏀 1.000 Özgün Çalışma • 6–16 Yaş Müfredatı
                 </span>
               </div>
-              <h2 id="hub-hero-title" class="text-sm sm:text-2xl font-extrabold tracking-tight text-white leading-tight sm:leading-snug truncate sm:whitespace-normal">
+              <h2 id="hub-hero-title" class="text-base sm:text-2xl font-extrabold tracking-tight text-white leading-tight sm:leading-snug">
                 Antrenmanını 2 Dakikada Planla, Sahada Anında Uygula
               </h2>
               <p id="hub-hero-sub" class="hidden sm:block text-xs sm:text-sm text-white/95 leading-relaxed">
@@ -699,20 +703,20 @@
             </div>
 
             <div class="flex flex-col gap-2 shrink-0 w-full lg:w-auto">
-              <div class="flex items-center gap-1.5 sm:flex-wrap sm:gap-2 p-1.5 rounded-2xl bg-slate-950/25 backdrop-blur-sm border border-white/25 shadow-sm">
-                <select id="hub-quick-age" aria-label="Hızlı Plan Yaş Grubu / Quick Plan Age Group" class="min-h-[44px] w-[108px] sm:w-auto px-2.5 sm:px-3 py-2 rounded-xl bg-white border border-white/80 text-slate-900 text-xs font-extrabold shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+              <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 p-1.5 rounded-2xl bg-slate-950/25 backdrop-blur-sm border border-white/25 shadow-sm">
+                <select id="hub-quick-age" aria-label="Hızlı Plan Yaş Grubu / Quick Plan Age Group" class="min-h-[44px] flex-1 min-w-[120px] sm:flex-initial sm:w-auto px-2.5 sm:px-3 py-2 rounded-xl bg-white border border-white/80 text-slate-900 text-xs font-extrabold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
                   <option value="6-8">U8 (6–8 Yaş)</option>
                   <option value="8-10">U10 (8–10 Yaş)</option>
                   <option value="10-12" selected>U12 (10–12 Yaş)</option>
                   <option value="12-14">U14 (12–14 Yaş)</option>
                   <option value="14-16">U16 (14–16 Yaş)</option>
                 </select>
-                <select id="hub-quick-dur" aria-label="Hızlı Plan Süresi / Quick Plan Duration" class="min-h-[44px] w-[72px] sm:w-auto px-2 sm:px-3 py-2 rounded-xl bg-white border border-white/80 text-slate-900 text-xs font-extrabold shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                <select id="hub-quick-dur" aria-label="Hızlı Plan Süresi / Quick Plan Duration" class="min-h-[44px] w-[84px] sm:w-auto px-2 sm:px-3 py-2 rounded-xl bg-white border border-white/80 text-slate-900 text-xs font-extrabold shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
                   <option value="60" selected>60 dk</option>
                   <option value="75">75 dk</option>
                   <option value="90">90 dk</option>
                 </select>
-                <button id="btn-hub-quick-plan" type="button" class="flex-1 sm:flex-initial min-w-0 whitespace-nowrap min-h-[44px] px-3 sm:px-4 py-2.5 rounded-xl bg-slate-950 hover:bg-slate-900 text-white text-xs sm:text-sm font-extrabold shadow-sm flex items-center justify-center gap-1.5 sm:gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                <button id="btn-hub-quick-plan" type="button" class="w-full sm:w-auto min-w-0 whitespace-nowrap min-h-[44px] px-3 sm:px-4 py-2.5 rounded-xl bg-slate-950 hover:bg-slate-900 text-white text-xs sm:text-sm font-extrabold shadow-sm flex items-center justify-center gap-1.5 sm:gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
                   <span aria-hidden="true">⚡</span>
                   <span id="lbl-hub-quick-plan">Hızlı Plan Kur</span>
                 </button>
@@ -1727,7 +1731,7 @@
   </footer>
 
   <!-- Mobile Bottom Navigation (Solo Mode - 3 Clean Buttons) -->
-  <nav id="solo-mobile-nav" aria-label="Bireysel Mobil Navigasyon" class="no-print hidden lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-teal-200 shadow-lg">
+  <nav id="solo-mobile-nav" aria-label="Bireysel Mobil Navigasyon" class="no-print pp-mobile-nav hidden lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-teal-200 shadow-lg">
     <div class="grid grid-cols-3 h-16">
       <button type="button" id="btn-solo-mob-routines" class="min-h-[44px] flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold text-teal-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-teal-500">
         <span aria-hidden="true" class="text-base">⚡</span>
@@ -3867,7 +3871,7 @@
                 <div class="flex flex-wrap items-center gap-1.5 mt-2.5">
                   <span class="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[10px] font-bold">${d.age} ${state.lang === 'tr'? 'Yaş': 'Yrs'}</span>
                   <span class="px-2 py-0.5 rounded-md bg-orange-50 text-orange-700 text-[10px] font-bold">${d.duration} ${t('unit_min')}</span>
-                  <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-semibold">${d.players}</span>
+                  <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-semibold">${escHTML(d.players)}</span>
                 </div>
               </div>
               ${typeof renderCardRatingAndReportRow === 'function' ? renderCardRatingAndReportRow(d) : ''}
@@ -4093,7 +4097,7 @@
       },
       {
         id: 'tpl-school-6-10',
-        team: 'Spor Okulu (6-10 Yaş)', period: 'daily',
+        team: 'Spor Okulu (6-8 Yaş)', period: 'daily',
         trTitle: 'Spor Okulu Cumartesi: Eğlenceli Hareket, Pas & Oyun Şenliği (55 dk)',
         enTitle: 'Sports School Saturday: Fun Movement, Passing & Game Fest (55 min)',
         trNotes: 'Sıra beklemeden herkesin topla aktif olduğu yüksek eğlenceli hafta sonu akışı',
@@ -5487,7 +5491,7 @@
                 <button type="button" data-cal-nav="-1" aria-label="${isTr ? 'Önceki Ay' : 'Previous Month'}" class="min-w-[44px] min-h-[44px] rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-sm font-extrabold text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">◀</button>
                 <div class="flex items-center gap-2">
                   <span class="font-extrabold text-sm sm:text-base text-slate-900">${monthTitle}</span>
-                  <button type="button" data-cal-nav="today" class="min-h-[36px] px-2.5 py-1 rounded-lg bg-orange-100 hover:bg-orange-200 text-orange-900 text-[11px] font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Bugün' : 'Today'}</button>
+                  <button type="button" data-cal-nav="today" class="min-h-[44px] min-w-[44px] px-3 py-1.5 rounded-lg bg-orange-100 hover:bg-orange-200 text-orange-900 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Bugün' : 'Today'}</button>
                 </div>
                 <button type="button" data-cal-nav="1" aria-label="${isTr ? 'Sonraki Ay' : 'Next Month'}" class="min-w-[44px] min-h-[44px] rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-sm font-extrabold text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">▶</button>
               </div>
@@ -5574,7 +5578,7 @@
         const weekTabs = maxWeek > 1 ? `
           <div class="flex items-center gap-1 overflow-x-auto no-scrollbar pt-1">
             ${Array.from({ length: maxWeek }, (_, i) => i + 1).map(w => `
-              <button type="button" class="plan-card-week-btn shrink-0 min-h-[38px] px-2.5 py-1 rounded-lg text-[11px] font-extrabold border transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 ${
+              <button type="button" class="plan-card-week-btn shrink-0 min-h-[44px] px-3 py-1.5 rounded-lg text-[11px] font-extrabold border transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 ${
                 w === selWeek ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-700 border-slate-200 hover:bg-indigo-50'
               }" data-plan-id="${plan.id}" data-week="${w}">${PP_MESOCYCLE_WEEKS[w - 1][state.lang]}</button>
             `).join('')}
@@ -6400,7 +6404,7 @@
             ${typeof renderCloudSyncStatusRow === 'function' ? renderCloudSyncStatusRow(isTr) : ''}
             <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-slate-200/80 text-[11px]">
               <span class="text-emerald-700 font-bold">✅ ${state.account.legalConsents? (isTr? `KVKK, Şartlar &amp; Sorumluluk Reddi onaylı (${state.account.legalConsents.acceptedAt.slice(0, 10)})`: `Legal consents recorded (${state.account.legalConsents.acceptedAt.slice(0, 10)})`): (isTr? 'Yasal metinler erişime açık': 'Legal policies available')}</span>
-              <button type="button" class="open-legal-doc-btn text-orange-700 hover:underline font-extrabold" data-legal-tab="kvkk">${isTr? 'Sözleşmeleri Gör': 'View Policies'}</button>
+              <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 inline-flex items-center text-orange-700 hover:underline font-extrabold rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="kvkk">${isTr? 'Sözleşmeleri Gör': 'View Policies'}</button>
             </div>
           </div>
           <div id="linked-accounts-panel" class="rounded-xl bg-slate-50 border border-slate-200 p-3">
@@ -9810,6 +9814,7 @@
           sessions.push({ date: dateISO, weekday: wd, week: w, theme: themeLabel, items });
         });
       }
+      state.labEditingPlanId = null;
       state.labPeriod = period;
       state.labSessions = sessions;
       state.labActiveSessionIdx = 0;
@@ -10120,7 +10125,8 @@
       const isPeekingWhileRunning = state.liveRunning && state.liveRunningIdx!== null && state.liveRunningIdx!== state.liveIdx;
       const stepSecLeft = getLiveStepSecLeft(state.liveIdx);
       const totalSec = itemRef.duration * 60;
-      const displaySec = (state.liveWaterBreak && isViewingRunningStep)? state.liveWaterSecLeft: stepSecLeft;
+      const isWaterVisibleHere = Boolean(state.liveWaterBreak && (state.liveRunningIdx === null || state.liveRunningIdx === state.liveIdx));
+      const displaySec = isWaterVisibleHere? state.liveWaterSecLeft: stepSecLeft;
       state.liveSecLeft = stepSecLeft;
       document.getElementById('btn-live-toggle').textContent = isViewingRunningStep
 ? (state.lang === 'tr'? '⏸ Duraklat': '⏸ Pause')
@@ -10236,14 +10242,14 @@
 ? `${d.ages.join(', ')} Yaş • 👤 1 Kişi${d.reps? ' • 🎯 ' + escHTML(d.reps.tr): ''}${d.ballSize? ' • 🏀 ' + escHTML(d.ballSize.tr): ''}`
 : `Ages ${d.ages.join(', ')} • 👤 1 Player${d.reps? ' • 🎯 ' + escHTML(d.reps.en): ''}${d.ballSize? ' • 🏀 ' + escHTML(d.ballSize.en): ''}`)
 : (state.lang === 'tr'
-? `${d.ages.join(', ')} Yaş • 👥 ${d.players}${d.equip && d.equip.tr? ' • 🎒 ' + escHTML(d.equip.tr): ''}`
-: `Ages ${d.ages.join(', ')} • 👥 ${d.players}${d.equip && d.equip.en? ' • 🎒 ' + escHTML(d.equip.en): ''}`)
+? `${d.ages.join(', ')} Yaş • 👥 ${escHTML(d.players)}${d.equip && d.equip.tr? ' • 🎒 ' + escHTML(d.equip.tr): ''}`
+: `Ages ${d.ages.join(', ')} • 👥 ${escHTML(d.players)}${d.equip && d.equip.en? ' • 🎒 ' + escHTML(d.equip.en): ''}`)
               }</div>
               <h3 class="text-sm sm:text-xl font-extrabold text-white mt-0.5 leading-tight line-clamp-2">${escHTML(d.title[state.lang])}</h3>
             </div>
             <div class="text-right shrink-0">
-              <div id="live-clock-readout" role="timer" class="text-2xl sm:text-4xl font-extrabold tracking-tight font-mono tabular-nums leading-none ${(state.liveWaterBreak && isViewingRunningStep)? 'text-sky-300': (displaySec <= 15? 'text-rose-400': (isPeekingWhileRunning? 'text-slate-200': 'text-emerald-400'))}">${fmtMMSS(displaySec)}</div>
-              <div class="text-[10px] sm:text-[11px] mt-0.5 ${(state.liveWaterBreak && isViewingRunningStep)? 'text-sky-300 font-bold': 'text-slate-400'}">${(state.liveWaterBreak && isViewingRunningStep)? (state.lang === 'tr'? `💧 Su Molası (${fmtMMSS(stepSecLeft)})`: `💧 Water Break (${fmtMMSS(stepSecLeft)})`): (isPeekingWhileRunning? (state.lang === 'tr'? `Önizleme • ${itemRef.duration} ${t('unit_min')}`: `Preview • ${itemRef.duration} ${t('unit_min')}`): `${itemRef.duration} ${t('unit_min')}`)}</div>
+              <div id="live-clock-readout" role="timer" class="text-2xl sm:text-4xl font-extrabold tracking-tight font-mono tabular-nums leading-none ${isWaterVisibleHere? 'text-sky-300': (displaySec <= 15? 'text-rose-400': (isPeekingWhileRunning? 'text-slate-200': 'text-emerald-400'))}">${fmtMMSS(displaySec)}</div>
+              <div class="text-[10px] sm:text-[11px] mt-0.5 ${isWaterVisibleHere? 'text-sky-300 font-bold': 'text-slate-400'}">${isWaterVisibleHere? (state.lang === 'tr'? `💧 Su Molası (${fmtMMSS(stepSecLeft)})`: `💧 Water Break (${fmtMMSS(stepSecLeft)})`): (isPeekingWhileRunning? (state.lang === 'tr'? `Önizleme • ${itemRef.duration} ${t('unit_min')}`: `Preview • ${itemRef.duration} ${t('unit_min')}`): `${itemRef.duration} ${t('unit_min')}`)}</div>
             </div>
           </div>
           <div class="h-1.5 sm:h-2 rounded-full bg-slate-900 overflow-hidden" role="progressbar" aria-label="${state.lang === 'tr' ? 'Çalışma ilerlemesi' : 'Drill progress'}" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100">
@@ -10427,6 +10433,10 @@
           picked.push({ drillId: d.id, duration: 10 });
         }
       });
+      state.labEditingPlanId = null;
+      state.labSessions = [];
+      state.labActiveSessionIdx = 0;
+      state.labPeriod = 'daily';
       state.labItems = picked;
       const ageLabel = state.ageFilter!== 'all'? state.ageFilter: '8-16';
       const rosterLabel = state.rosterCount > 0? ` (${state.rosterCount} ${state.lang === 'tr'? 'Oyuncu': 'Players'})`: '';
@@ -10439,12 +10449,23 @@
       showToast(state.lang === 'tr'? '⚡ Seçili filtreden 60 dakikalık antrenman kuruldu!': '⚡ Built 60-minute session from active filters!');
     });
     document.getElementById('btn-live-minus1').addEventListener('click', () => {
+      if (state.liveWaterBreak) {
+        state.liveWaterSecLeft = Math.max(5, Number(state.liveWaterSecLeft || 20) - 10);
+        renderLiveModal();
+        return;
+      }
       const nextVal = Math.max(10, getLiveStepSecLeft(state.liveIdx) - 60);
       state.liveStepSecs[state.liveIdx] = nextVal;
       state.liveSecLeft = nextVal;
       renderLiveModal();
     });
     document.getElementById('btn-live-plus30').addEventListener('click', () => {
+      if (state.liveWaterBreak) {
+        state.liveWaterSecLeft = Number(state.liveWaterSecLeft || 20) + 30;
+        renderLiveModal();
+        showToast(state.lang === 'tr'? '⏱ Su molasına +30 sn eklendi!': '⏱ Added +30s to water break!');
+        return;
+      }
       const nextVal = getLiveStepSecLeft(state.liveIdx) + 30;
       state.liveStepSecs[state.liveIdx] = nextVal;
       state.liveSecLeft = nextVal;
@@ -10626,6 +10647,11 @@
       }, { passive: true });
     })();
     document.getElementById('btn-live-plus1').addEventListener('click', () => {
+      if (state.liveWaterBreak) {
+        state.liveWaterSecLeft = Number(state.liveWaterSecLeft || 20) + 60;
+        renderLiveModal();
+        return;
+      }
       const nextVal = getLiveStepSecLeft(state.liveIdx) + 60;
       state.liveStepSecs[state.liveIdx] = nextVal;
       state.liveSecLeft = nextVal;
@@ -10671,35 +10697,36 @@
         if (elapsed <= 0) return;
         liveLastTickAt += elapsed * 1000;
         const curSec = state.liveWaterBreak? state.liveWaterSecLeft: getLiveStepSecLeft(rIdx);
-        if (curSec > 0) {
-          const nextSec = Math.max(0, curSec - elapsed);
-          if (state.liveWaterBreak) {
-            state.liveWaterSecLeft = nextSec;
-          } else {
-            state.liveStepSecs[rIdx] = nextSec;
+        const nextSec = Math.max(0, curSec - elapsed);
+        if (state.liveWaterBreak) {
+          state.liveWaterSecLeft = nextSec;
+        } else {
+          state.liveStepSecs[rIdx] = nextSec;
+        }
+        document.querySelectorAll('.live-pill-running-time').forEach(el => {
+          el.textContent = `● ${fmtMMSS(nextSec)}`;
+        });
+        if (state.liveIdx === rIdx) {
+          if (!state.liveWaterBreak) state.liveSecLeft = nextSec;
+          const clk = document.getElementById('live-clock-readout');
+          if (clk) {
+            clk.textContent = fmtMMSS(nextSec);
+            clk.classList.remove('text-emerald-400', 'text-rose-400', 'text-sky-300', 'text-slate-200');
+            clk.classList.add(state.liveWaterBreak? 'text-sky-300': (nextSec <= 15? 'text-rose-400': 'text-emerald-400'));
           }
+          const itemRef = state.labItems[rIdx];
+          const bar = document.getElementById('live-bar-fill');
+          if (bar && itemRef) {
+            const tot = state.liveWaterBreak? 20: (itemRef.duration * 60);
+            bar.style.width = `${Math.min(100, ((tot - nextSec) / tot) * 100).toFixed(1)}%`;
+          }
+        } else {
+          const bgClk = document.getElementById('live-bg-clock-readout');
+          if (bgClk) bgClk.textContent = fmtMMSS(nextSec);
+        }
+        if (nextSec > 0) {
           if (nextSec === 10 || (nextSec <= 5 && nextSec >= 1)) {
             playCountdownTick();
-          }
-          const pillClock = document.querySelector('.live-pill-running-time');
-          if (pillClock) pillClock.textContent = `● ${fmtMMSS(nextSec)}`;
-          if (state.liveIdx === rIdx) {
-            if (!state.liveWaterBreak) state.liveSecLeft = nextSec;
-            const clk = document.getElementById('live-clock-readout');
-            if (clk) {
-              clk.textContent = fmtMMSS(nextSec);
-              clk.classList.remove('text-emerald-400', 'text-rose-400', 'text-sky-300', 'text-slate-200');
-              clk.classList.add(state.liveWaterBreak? 'text-sky-300': (nextSec <= 15? 'text-rose-400': 'text-emerald-400'));
-            }
-            const itemRef = state.labItems[rIdx];
-            const bar = document.getElementById('live-bar-fill');
-            if (bar && itemRef) {
-              const tot = state.liveWaterBreak? 20: (itemRef.duration * 60);
-              bar.style.width = `${Math.min(100, ((tot - nextSec) / tot) * 100).toFixed(1)}%`;
-            }
-          } else {
-            const bgClk = document.getElementById('live-bg-clock-readout');
-            if (bgClk) bgClk.textContent = fmtMMSS(nextSec);
           }
         } else {
           playWhistle();
@@ -10857,6 +10884,12 @@
     });
 
     document.getElementById('btn-load-template').addEventListener('click', () => {
+      state.labEditingPlanId = null;
+      state.labSessions = [];
+      state.labActiveSessionIdx = 0;
+      state.labPeriod = 'daily';
+      const pSel = document.getElementById('lab-period-select');
+      if (pSel) pSel.value = 'daily';
       state.labItems = [
         { drillId: 'gm-5', duration: 8 },
         { drillId: 'fw-10', duration: 10 },
@@ -10935,18 +10968,21 @@
         try {
           const data = JSON.parse(String(ev.target.result || '{}'));
           if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Invalid backup');
-          const mergeById = (incoming, existing) => {
+          const mergeById = (incoming, existing, validator) => {
             const map = new Map(existing.map(x => [x.id, x]));
-            incoming.forEach(x => { if (x && x.id) map.set(x.id, x); });
+            incoming.forEach(x => { if (x && typeof x === 'object' && x.id && (!validator || validator(x))) map.set(x.id, x); });
             return Array.from(map.values());
           };
-          if (Array.isArray(data.savedPlans)) state.savedPlans = mergeById(data.savedPlans, state.savedPlans);
-          if (Array.isArray(data.athletes)) state.athletes = mergeById(data.athletes, state.athletes);
+          const validPlan = p => typeof p.title === 'string' && typeof p.team === 'string' && (Array.isArray(p.items) || Array.isArray(p.sessions));
+          const validAthlete = a => typeof a.name === 'string' && typeof a.team === 'string';
+          const validCustom = d => d.title && typeof d.title === 'object' && (typeof d.title.tr === 'string' || typeof d.title.en === 'string');
+          if (Array.isArray(data.savedPlans)) state.savedPlans = mergeById(data.savedPlans, state.savedPlans, validPlan);
+          if (Array.isArray(data.athletes)) state.athletes = mergeById(data.athletes, state.athletes, validAthlete);
           if (Array.isArray(data.customDrills)) {
-            state.customDrills = mergeById(data.customDrills, state.customDrills);
+            state.customDrills = mergeById(data.customDrills, state.customDrills, validCustom);
             _customDrillRev += 1;
           }
-          if (Array.isArray(data.favorites)) state.favorites = [...new Set([...state.favorites,...data.favorites])];
+          if (Array.isArray(data.favorites)) state.favorites = [...new Set([...state.favorites, ...data.favorites.filter(f => typeof f === 'string' && f.trim())])];
           persistState();
           renderAll();
           showToast(state.lang === 'tr'? 'Yedek başarıyla yüklendi!': 'Backup imported successfully!');
@@ -11265,6 +11301,10 @@
         const d2a = pickFrom(DRILLS.filter(d => d.cat === c2));
         const ssg = pickFrom(DRILLS.filter(d => d.cat === 'ssg'));
         const chosen = [wu, mob, d1a, d1b, d2a, ssg].filter(Boolean);
+        state.labEditingPlanId = null;
+        state.labSessions = [];
+        state.labActiveSessionIdx = 0;
+        state.labPeriod = 'daily';
         state.labItems = chosen.map(x => ({ drillId: x.id, duration: x.duration, customNote: '' }));
         document.getElementById('lab-plan-title').value = state.lang === 'tr'
 ? `Kör Nokta Gelişim İdmanı: ${getCat(c1).tr} & ${getCat(c2).tr}`
@@ -12500,7 +12540,7 @@
       return `
         <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
           <span class="font-bold ${cls}">${label}</span>
-          <button id="btn-cloud-sync-now" type="button" class="text-slate-700 hover:text-slate-950 font-extrabold underline">${isTr ? 'Şimdi Senkronize Et' : 'Sync Now'}</button>
+          <button id="btn-cloud-sync-now" type="button" class="min-h-[44px] px-2 inline-flex items-center text-slate-700 hover:text-slate-950 font-extrabold underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Şimdi Senkronize Et' : 'Sync Now'}</button>
         </div>
       `;
     }
@@ -13507,14 +13547,21 @@
 
     function exportMonitoringCsv() {
       const d = _monitoringData || buildLocalMonitoringSnapshot();
-      const rows = _monitoringTab === 'reports' ? (d.reports || []) : (d.summary || []);
-      const escCsv = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+      const allReports = Array.isArray(d.reports) ? d.reports : [];
+      const rows = _monitoringTab === 'reports'
+        ? (_monitoringStatusFilter === 'all' ? allReports : allReports.filter(r => (r.status || 'open') === _monitoringStatusFilter))
+        : (Array.isArray(d.summary) ? d.summary : []);
+      const escCsv = (v) => {
+        const s = String(v ?? '');
+        const safe = /^[=+\-@\t\r]/.test(s) ? "'" + s : s;
+        return `"${safe.replace(/"/g, '""')}"`;
+      };
       let csv = '';
       if (_monitoringTab === 'reports') {
-        csv = 'id,item_id,item_type,item_title,reason,details,status,created_at\n' +
+        csv = '\uFEFFid,item_id,item_type,item_title,reason,details,status,created_at\n' +
           rows.map(r => [r.id || r.localId, r.item_id, r.item_type, r.item_title, r.reason, r.details, r.status, r.created_at].map(escCsv).join(',')).join('\n');
       } else {
-        csv = 'item_id,item_type,avg_rating,vote_count,open_reports,total_reports\n' +
+        csv = '\uFEFFitem_id,item_type,avg_rating,vote_count,open_reports,total_reports\n' +
           rows.map(s => [s.item_id, s.item_type, s.avg_rating, s.vote_count, s.open_reports, s.total_reports].map(escCsv).join(',')).join('\n');
       }
       const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });

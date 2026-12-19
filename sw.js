@@ -1,4 +1,4 @@
-const CACHE_NAME = 'paintplan-v5';
+const CACHE_NAME = 'paintplan-v6';
 
 const CORE_ASSETS = [
   './',
@@ -59,6 +59,23 @@ self.addEventListener('fetch', (event) => {
   if (url.hostname.endsWith('.supabase.co')) return;
   // Only handle http(s)
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
+
+  // Network-first for HTML page navigations so deploys update immediately while staying offline-safe
+  const isHtmlNav = req.mode === 'navigate' || (url.origin === self.location.origin && (url.pathname === '/' || url.pathname.endsWith('/index.html')));
+  if (isHtmlNav) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.status === 200) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match('./index.html'))
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(req, { ignoreSearch: url.origin === self.location.origin }).then((cached) => {
