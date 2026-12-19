@@ -8649,7 +8649,26 @@
 
     // Initial render deferred until bootstrapAppData() completes
 
-    function switchTab(tab) {
+    let _ppHandlingPopstate = false;
+    let _ppIgnoreNextPopstate = false;
+    let _ppHistoryModalDepth = 0;
+
+    function ensureInitialHistoryState() {
+      try {
+        if (window.history && typeof window.history.replaceState === 'function' && !window.history.state?.ppNav) {
+          window.history.replaceState({ ppNav: true, kind: 'tab', tab: state.activeTab || 'drills' }, '');
+        }
+      } catch (e) {}
+    }
+
+    function switchTab(tab, opts = {}) {
+      const prevTab = state.activeTab || 'drills';
+      if (!opts.fromPopstate && !_ppHandlingPopstate && tab && tab !== prevTab) {
+        try {
+          ensureInitialHistoryState();
+          window.history.pushState({ ppNav: true, kind: 'tab', tab }, '');
+        } catch (e) {}
+      }
       state.activeTab = tab;
       updateNavBadges();
       renderActiveTabView(tab);
@@ -8855,6 +8874,13 @@
         state.modalStack.push({ id: modalId, triggerEl });
         state.lastFocusedEl = triggerEl || state.lastFocusedEl;
         modal.classList.remove('hidden');
+        if (!_ppHandlingPopstate) {
+          try {
+            ensureInitialHistoryState();
+            window.history.pushState({ ppNav: true, kind: 'modal', modalId, tab: state.activeTab || 'drills' }, '');
+            _ppHistoryModalDepth += 1;
+          } catch (e) {}
+        }
       }
       const focusables = getFocusableInModal(modal);
       const target = (focusSelector && modal.querySelector(focusSelector))
@@ -8868,7 +8894,7 @@
         }
       }
     }
-    function closeDialogAndRestoreFocus(modalId) {
+    function closeDialogAndRestoreFocus(modalId, opts = {}) {
       const modal = document.getElementById(modalId);
       if (!modal || modal.classList.contains('hidden')) return;
       modal.classList.add('hidden');
@@ -8879,6 +8905,16 @@
           popped = state.modalStack.splice(i, 1)[0];
           break;
         }
+      }
+      if (!opts.fromPopstate && !_ppHandlingPopstate && _ppHistoryModalDepth > 0) {
+        try {
+          const hs = window.history && window.history.state;
+          if (hs && hs.ppNav && hs.kind === 'modal' && hs.modalId === modalId) {
+            _ppHistoryModalDepth = Math.max(0, _ppHistoryModalDepth - 1);
+            _ppIgnoreNextPopstate = true;
+            window.history.back();
+          }
+        } catch (e) {}
       }
       const restoreTarget = (popped && popped.triggerEl) || (!getTopOpenModalId()? state.lastFocusedEl: null);
       if (!getTopOpenModalId()) state.lastFocusedEl = null;
@@ -13749,6 +13785,39 @@
     document.getElementById('btn-close-monitoring')?.addEventListener('click', () => closeDialogAndRestoreFocus('modal-monitoring'));
     document.getElementById('btn-monitoring-refresh')?.addEventListener('click', () => refreshMonitoringData());
     document.getElementById('btn-monitoring-csv')?.addEventListener('click', () => exportMonitoringCsv());
+
+    ensureInitialHistoryState();
+    window.addEventListener('popstate', (e) => {
+      if (_ppIgnoreNextPopstate) {
+        _ppIgnoreNextPopstate = false;
+        return;
+      }
+      _ppHandlingPopstate = true;
+      try {
+        const topModalId = getTopOpenModalId();
+        if (topModalId) {
+          _ppHistoryModalDepth = Math.max(0, _ppHistoryModalDepth - 1);
+          if (topModalId === 'modal-live') {
+            if (typeof resetLiveSessionState === 'function') resetLiveSessionState();
+            if (typeof releaseCourtWakeLock === 'function') releaseCourtWakeLock();
+            closeDialogAndRestoreFocus('modal-live', { fromPopstate: true });
+            if (state.soloLiveBackup) {
+              state.labItems = state.soloLiveBackup;
+              state.soloLiveBackup = null;
+            }
+          } else {
+            closeDialogAndRestoreFocus(topModalId, { fromPopstate: true });
+          }
+          return;
+        }
+        const targetTab = e.state && e.state.ppNav && e.state.tab;
+        if (targetTab && targetTab !== state.activeTab) {
+          switchTab(targetTab, { fromPopstate: true });
+        }
+      } finally {
+        _ppHandlingPopstate = false;
+      }
+    });
 
     bootstrapAppData();
   </script>
