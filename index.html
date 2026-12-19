@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=21" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=22" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1845,6 +1845,11 @@
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="waiver">Sorumluluk Reddi</button>
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="privacy">Gizlilik &amp; Veri İşleme</button>
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="copyright">Telif, DMCA &amp; İçerik Sahipliği</button>
+        <a id="link-legal-contact" href="mailto:info@paintplanbasketbol.com" class="min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-orange-50 border border-orange-200 hover:border-orange-400 hover:bg-orange-100 font-extrabold text-[11px] text-orange-900 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+          <span aria-hidden="true">✉️</span>
+          <span id="lbl-legal-contact">İletişim:</span>
+          <span>info@paintplanbasketbol.com</span>
+        </a>
       </div>
     </div>
   </footer>
@@ -3435,6 +3440,7 @@
 ? { 'all': 'Tüm Yaş Kategorileri', '6-8': '6–8 Yaş (Minikler)', '8-10': '8–10 Yaş (U10)', '10-12': '10–12 Yaş (U12)', '12-14': '12–14 Yaş (U14)', '14-16': '14–16 Yaş (U16)' }
 : { 'all': 'All Age Groups', '6-8': 'Ages 6–8 (Mini)', '8-10': 'Ages 8–10 (U10)', '10-12': 'Ages 10–12 (U12)', '12-14': 'Ages 12–14 (U14)', '14-16': 'Ages 14–16 (U16)' });
       const secondaryTextMap = {
+        'lbl-legal-contact': isTrStatic? 'İletişim:': 'Contact:',
         'lbl-legal-footer-title': isTrStatic? 'Yasal Merkez & Uyumluluk': 'Legal Center & Compliance',
         'lbl-legal-footer-sub': isTrStatic
 ? '6–16 yaş gençlik basketbolu eğitim ve antrenman planlama platformu. Tüm yasal politikalara her an tek tıkla ulaşabilirsiniz.'
