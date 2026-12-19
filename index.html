@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=24" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=25" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -951,7 +951,7 @@
             </div>
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 shrink-0">
               <div class="flex items-center gap-2 w-full sm:w-auto">
-                <div class="relative flex-1 sm:w-60">
+                <div class="relative flex-1 sm:w-64 lg:w-72">
                   <i data-lucide="search" class="w-4 h-4 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
                   <input id="drill-search" aria-label="Çalışma, beceri veya kazanım ara" type="text" class="w-full min-h-[44px] pl-9 pr-3 py-2 rounded-xl border-2 border-white bg-white text-slate-900 placeholder-slate-500 text-sm font-medium shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-950 transition" placeholder="Drill, beceri veya kazanım ara..." />
                 </div>
@@ -1786,9 +1786,9 @@
 
       <!-- Clean Solo Filters: Environment Always Visible + Collapsible Age/Focus/Equip Drawer -->
       <div class="bg-white rounded-2xl border border-slate-200 p-2.5 sm:p-4 shadow-sm space-y-2">
-        <div class="flex items-center justify-between gap-2">
-          <div id="solo-env-chips" class="flex flex-nowrap overflow-x-auto sm:flex-wrap items-center gap-1.5 min-w-0 pb-0.5 sm:pb-0" role="group" aria-label="Çalışma Ortamı"></div>
-          <span id="solo-count-label" aria-live="polite" class="shrink-0 text-xs font-extrabold text-teal-800 bg-teal-50 border border-teal-200 px-2 py-1 rounded-lg whitespace-nowrap">100 çalışma</span>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div id="solo-env-chips" class="flex flex-wrap items-center gap-1.5 min-w-0" role="group" aria-label="Çalışma Ortamı"></div>
+          <span id="solo-count-label" aria-live="polite" class="self-start sm:self-auto shrink-0 text-xs font-extrabold text-teal-800 bg-teal-50 border border-teal-200 px-2.5 py-1 rounded-lg whitespace-nowrap">100 çalışma</span>
         </div>
         <details id="solo-more-filters-drawer" class="rounded-xl bg-slate-50/80 border border-slate-200 px-3 py-1">
           <summary class="cursor-pointer min-h-[44px] flex items-center justify-between gap-2 text-xs font-extrabold text-slate-700 select-none rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500">
@@ -3425,8 +3425,8 @@
 ? { '6-8': 'U8 (6–8 Yaş)', '8-10': 'U10 (8–10 Yaş)', '10-12': 'U12 (10–12 Yaş)', '12-14': 'U14 (12–14 Yaş)', '14-16': 'U16 (14–16 Yaş)' }
 : { '6-8': 'U8 (Ages 6–8)', '8-10': 'U10 (Ages 8–10)', '10-12': 'U12 (Ages 10–12)', '12-14': 'U14 (Ages 12–14)', '14-16': 'U16 (Ages 14–16)' });
       syncOpts('hub-quick-dur', isTrStatic
-? { '60': '60 dk', '75': '75 dk', '90': '90 dk' }
-: { '60': '60 min', '75': '75 min', '90': '90 min' });
+? { '45': '45 dk', '60': '60 dk', '75': '75 dk', '90': '90 dk' }
+: { '45': '45 min', '60': '60 min', '75': '75 min', '90': '90 min' });
       syncOpts('lab-target-mins', isTrStatic
 ? { '45': '45 dk', '60': '60 dk', '75': '75 dk', '90': '90 dk' }
 : { '45': '45 min', '60': '60 min', '75': '75 min', '90': '90 min' });
@@ -3980,6 +3980,20 @@
         passing: '🤝', shooting: '🎯', cutting: '🔀', offense: '📈',
         defense: '🛡️', rebounding: '💪', transition: '🚀', ssg: '🏆'
       };
+      const shortCatLabels = {
+        warmup: { tr: 'Isınma', en: 'Warm-Up' },
+        athletic: { tr: 'Atletik', en: 'Athletic' },
+        footwork: { tr: 'Ayak & Denge', en: 'Footwork' },
+        ballhandling: { tr: 'Top Kontrol', en: 'Ball Handling' },
+        passing: { tr: 'Pas & Yakala', en: 'Passing' },
+        shooting: { tr: 'Şut & Bitiriş', en: 'Shooting' },
+        cutting: { tr: 'Kat & Perde', en: 'Cuts & Screens' },
+        offense: { tr: 'Hücum', en: 'Offense' },
+        defense: { tr: 'Savunma', en: 'Defense' },
+        rebounding: { tr: 'Ribaunt', en: 'Rebounding' },
+        transition: { tr: 'Geçiş Oyunu', en: 'Transition' },
+        ssg: { tr: 'Küçük Oyun', en: 'Small-Sided' }
+      };
       const allDrills = DRILLS.concat(state.customDrills || []);
       const counts = {};
       allDrills.forEach(d => {
@@ -3991,13 +4005,14 @@
         catGrid.innerHTML = CATEGORIES.map(c => {
           const isAct = state.catFilter === c.id;
           const cnt = counts[c.id] || 0;
+          const shortLbl = (shortCatLabels[c.id] && shortCatLabels[c.id][state.lang]) || c[state.lang];
           return `
-            <button type="button" data-mbh-cat="${c.id}" aria-pressed="${isAct ? 'true' : 'false'}" style="border-left-color:${c.color}" class="min-h-[46px] rounded-xl border border-l-4 px-2.5 py-1.5 flex items-center justify-between gap-1.5 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
+            <button type="button" data-mbh-cat="${c.id}" aria-pressed="${isAct ? 'true' : 'false'}" title="${escHTML(c[state.lang])}" style="border-left-color:${c.color}" class="min-h-[46px] rounded-xl border border-l-4 px-2.5 py-1.5 flex items-center justify-between gap-1.5 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
               isAct ? 'bg-orange-50 border-orange-400 shadow-sm' : 'bg-white border-slate-200 shadow-sm'
             }">
               <span class="flex items-center gap-1.5 min-w-0">
                 <span aria-hidden="true" class="text-sm shrink-0">${catIcons[c.id] || '🏀'}</span>
-                <span class="text-[11px] font-extrabold text-slate-900 truncate">${c[state.lang]}</span>
+                <span class="text-[11px] font-extrabold text-slate-900 truncate">${escHTML(shortLbl)}</span>
               </span>
               <span class="px-1.5 py-0.5 rounded-md bg-slate-100 text-[10px] font-extrabold text-slate-600 tabular-nums shrink-0">${cnt}</span>
             </button>
@@ -4065,11 +4080,18 @@
 
       if (!list.length) {
         if (loadMoreWrap) loadMoreWrap.classList.add('hidden');
+        const isU8Empty = state.ageFilter === '6-8';
         grid.innerHTML = `
           <div class="col-span-full pp-empty-state">
             <div class="w-11 h-11 mx-auto mb-2.5 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center text-lg">🏀</div>
             <p class="font-bold text-slate-800 text-sm">${state.lang === 'tr'? 'Bu filtrelere uygun çalışma bulunamadı': 'No drills match these filters'}</p>
-            <p class="text-xs text-slate-500 mt-1">${state.lang === 'tr'? 'Arama terimini değiştir veya yukarıdaki "Filtreleri Sıfırla" düğmesini kullan.': 'Adjust your search query or use the "Clear Filters" button above.'}</p>
+            <p class="text-xs text-slate-500 mt-1">${isU8Empty
+              ? (state.lang === 'tr'? '6–8 Yaş (U8) çalışmaları Oyun Atölyesi ve Bireysel Solo bölümünde yer alır. Filtreleri sıfırlayabilir veya Oyun Atölyesi\'ne geçebilirsiniz.': 'Ages 6–8 (U8) activities live in Game Lab and Solo Training. Reset filters or jump straight to Game Lab.')
+              : (state.lang === 'tr'? 'Arama terimini değiştir veya aşağıdaki düğmeyle tüm filtreleri sıfırla.': 'Adjust your search query or reset all filters below.')}</p>
+            <div class="mt-3 flex flex-wrap items-center justify-center gap-2">
+              <button type="button" class="btn-reset-all-filters-inline min-h-[44px] px-4 py-2 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-extrabold shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">✕ ${state.lang === 'tr'? 'Filtreleri Sıfırla': 'Clear Filters'}</button>
+              ${isU8Empty ? `<button type="button" class="btn-empty-open-u8-games min-h-[44px] px-4 py-2 rounded-xl bg-violet-700 hover:bg-violet-800 text-white text-xs font-extrabold shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500">🎮 ${state.lang === 'tr'? 'U8 Oyun Atölyesine Git →': 'Open U8 Game Lab →'}</button>` : ''}
+            </div>
           </div>
         `;
         return;
@@ -5464,7 +5486,7 @@
                 <div class="no-print flex items-center justify-end gap-1.5 shrink-0">
                   <div class="flex items-center bg-slate-50 border border-slate-200 rounded-xl overflow-hidden">
                     <button type="button" aria-label="${state.lang === 'tr'? 'Süreyi Azalt': 'Decrease Duration'}" class="lab-dur-btn min-w-[44px] min-h-[44px] px-2.5 py-2 text-sm font-extrabold text-slate-800 hover:bg-slate-200/70 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-idx="${idx}" data-delta="-2">−</button>
-                    <span class="px-2 py-1 text-xs font-extrabold text-slate-800 tabular-nums">${it.duration} ${t('unit_min')}</span>
+                    <span class="px-2 py-1 text-xs font-extrabold text-slate-800 tabular-nums whitespace-nowrap">${it.duration} ${t('unit_min')}</span>
                     <button type="button" aria-label="${state.lang === 'tr'? 'Süreyi Artır': 'Increase Duration'}" class="lab-dur-btn min-w-[44px] min-h-[44px] px-2.5 py-2 text-sm font-extrabold text-slate-800 hover:bg-slate-200/70 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-idx="${idx}" data-delta="2">+</button>
                   </div>
                   <button type="button" ${idx === 0? 'disabled': ''} aria-label="${state.lang === 'tr'? 'Yukarı Taşı': 'Move Up'}" class="lab-move-btn min-w-[44px] min-h-[44px] w-11 h-11 rounded-xl bg-slate-50 border border-slate-200 hover:bg-slate-100 disabled:opacity-30 disabled:cursor-not-allowed text-slate-800 flex items-center justify-center text-sm font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-idx="${idx}" data-dir="-1" title="${state.lang === 'tr'? 'Yukarı Taşı': 'Move Up'}">↑</button>
@@ -6104,7 +6126,7 @@
       const isDark = mode === true || mode === 'dark';
       const isPrint = mode === 'print';
       const parts = txt
-.split(/(?<!(?:^|[\s('"“‘])(?:No|Dr|Sn|Dk|vb|örn|ör|vs)\.)(?<!(?:^|[\s('"“‘])\d{1,2}\.)(?<=[.!?;])\s+/iu)
+.split(/(?<!(?:^|[\s('"“‘])(?:No|Dr|Sn|Dk|vb|örn|ör|vs)\.)(?<!(?:^|[\s('"“‘])\d{1,2}\.)(?<=[.!?])\s+/iu)
 .map(s => s.trim())
 .filter(Boolean);
       if (isPrint) {
@@ -6576,7 +6598,9 @@
             </div>
             <details id="modal-drill-ops-drawer" class="rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-1.5">
               <summary class="cursor-pointer min-h-[44px] flex items-center justify-between gap-2 text-xs font-extrabold text-slate-700 select-none rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-                <span>⚙️ ${state.lang === 'tr'? 'Kazanımlar, Zorluk & Saha Operasyonu': 'Outcomes, Progression & Court Ops'}</span>
+                <span>⚙️ ${isSolo
+                  ? (state.lang === 'tr'? 'Kazanımlar & Zorluk Seviyesi': 'Outcomes & Progression')
+                  : (state.lang === 'tr'? 'Kazanımlar, Zorluk & Saha Operasyonu': 'Outcomes, Progression & Court Ops')}</span>
                 <span class="text-[11px] text-slate-400" aria-hidden="true">▾</span>
               </summary>
               <div class="pt-2 pb-2 space-y-2.5 border-t border-slate-200">
@@ -6588,7 +6612,14 @@
                   <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-1.5">${t('lbl_progression')}</h4>
                   ${formatProgressionHTML(d.prog[state.lang], 'light')}
                 </div>
-                ${buildCourtOpsGuide(d, state.lang === 'tr')}
+                ${isSolo
+                  ? `<div class="rounded-xl bg-teal-50 border border-teal-200 p-3 text-xs text-teal-950 space-y-1">
+                      <h4 class="font-extrabold uppercase tracking-wider text-teal-900">🛡️ ${state.lang === 'tr'? 'Bireysel Çalışma Güvenlik & Tempo İpucu': 'Solo Training Safety & Tempo Tip'}</h4>
+                      <p class="leading-relaxed">${state.lang === 'tr'
+                        ? 'Kaymaz zemin ve çevrede kırılabilir eşya olmadığından emin ol. Önce yavaş tempoda temiz form yakala, sonra kronometreyi başlatıp her sette sol-sağ el dengesini koru.'
+                        : 'Use a non-slip surface clear of fragile objects. Lock in clean form slowly first, then start the timer and balance left/right hand reps on every set.'}</p>
+                    </div>`
+                  : buildCourtOpsGuide(d, state.lang === 'tr')}
               </div>
             </details>
             ${(() => {
@@ -6637,13 +6668,21 @@
         if (lbl) lbl.textContent = state.lang === 'tr'? 'Sil': 'Delete';
       }
       const soloLbl = document.getElementById('lbl-modal-solo-live');
-      if (soloLbl) soloLbl.textContent = state.lang === 'tr'? 'Sahada Başlat': 'Run Live Now';
+      if (soloLbl) soloLbl.textContent = isSolo
+        ? (state.lang === 'tr'? 'Bireysel Başlat': 'Start Solo Now')
+        : (state.lang === 'tr'? 'Sahada Başlat': 'Run Live Now');
       const btn = document.getElementById('btn-modal-toggle-lab');
-      btn.className = `min-h-[48px] px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
-        inLab? 'bg-emerald-700 hover:bg-emerald-800 text-white': (isGame? 'bg-violet-700 hover:bg-violet-800 text-white': 'bg-orange-700 hover:bg-orange-800 text-white')
-      }`;
-      btn.textContent = inLab? `✓ ${t('btn_in_lab')}`: `+ ${t('btn_add_lab')}`;
-      btn.setAttribute('aria-label', inLab? t('btn_in_lab'): t('btn_add_lab'));
+      if (isSolo) {
+        btn.hidden = true;
+        btn.classList.add('hidden');
+      } else {
+        btn.hidden = false;
+        btn.className = `min-h-[48px] px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
+          inLab? 'bg-emerald-700 hover:bg-emerald-800 text-white': (isGame? 'bg-violet-700 hover:bg-violet-800 text-white': 'bg-orange-700 hover:bg-orange-800 text-white')
+        }`;
+        btn.textContent = inLab? `✓ ${t('btn_in_lab')}`: `+ ${t('btn_add_lab')}`;
+        btn.setAttribute('aria-label', inLab? t('btn_in_lab'): t('btn_add_lab'));
+      }
 
       const favBtn = document.getElementById('btn-modal-toggle-fav');
       if (favBtn) {
@@ -8460,7 +8499,7 @@
       if (envBar) {
         envBar.innerHTML = envOpts.map(o => {
           const active = state.soloEnvFilter === o.id;
-          return `<button type="button" data-solo-env="${o.id}" aria-pressed="${active? 'true': 'false'}" class="solo-env-chip min-h-[44px] px-3 py-1.5 rounded-xl text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 ${active? 'bg-teal-700 text-white shadow-sm': 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">${o[lang]}</button>`;
+          return `<button type="button" data-solo-env="${o.id}" aria-pressed="${active? 'true': 'false'}" class="solo-env-chip min-h-[44px] px-3 py-1.5 rounded-xl text-xs font-extrabold whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 ${active? 'bg-teal-700 text-white shadow-sm': 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">${o[lang]}</button>`;
         }).join('');
       }
       if (ageBar) {
@@ -8833,7 +8872,12 @@
         renderDrillsGrid();
         return;
       }
-      if (e.target.closest('#btn-reset-all-filters')) {
+      if (e.target.closest('.btn-empty-open-u8-games')) {
+        state.gameAgeFilter = '6-8';
+        setActiveTab('games');
+        return;
+      }
+      if (e.target.closest('#btn-reset-all-filters, .btn-reset-all-filters-inline')) {
         state.ageFilter = 'all';
         state.catFilter = 'all';
         state.courtFilter = 'all';
@@ -10454,7 +10498,10 @@
       const d = itemRef? getItemById(itemRef.drillId): null;
       if (!d) return;
       document.getElementById('live-progress-label').textContent = `${state.liveIdx + 1} / ${state.labItems.length}`;
-      document.getElementById('live-session-title').textContent = document.getElementById('lab-plan-title').value.trim() || t('lab_title');
+      const isSoloLive = d.kind === 'solo';
+      document.getElementById('live-session-title').textContent = isSoloLive
+        ? (state.lang === 'tr' ? `🏃 Bireysel • ${d.ages.join(', ')} Yaş` : `🏃 Solo • Ages ${d.ages.join(', ')}`)
+        : (document.getElementById('lab-plan-title').value.trim() || t('lab_title'));
       const liveSoundBtn = document.getElementById('btn-live-sound');
       if (liveSoundBtn) {
         liveSoundBtn.textContent = state.liveSound ? '🔊' : '🔇';
@@ -10580,7 +10627,7 @@
         <div class="bg-slate-800/85 rounded-2xl p-2.5 sm:p-4 border border-slate-700 space-y-1.5">
           <div class="flex items-center justify-between gap-2.5">
             <div class="min-w-0">
-              <div class="text-[10px] sm:text-[11px] font-bold ${d.kind === 'solo'? 'text-teal-300': 'text-orange-400'} uppercase truncate">${
+              <div class="text-[10px] sm:text-[11px] font-bold ${d.kind === 'solo'? 'text-teal-300': 'text-orange-400'} uppercase leading-snug">${
                 d.kind === 'solo'
 ? (state.lang === 'tr'
 ? `${d.ages.join(', ')} Yaş • 👤 1 Kişi${d.reps? ' • 🎯 ' + escHTML(d.reps.tr): ''}${d.ballSize? ' • 🏀 ' + escHTML(d.ballSize.tr): ''}`
