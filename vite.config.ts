@@ -19,6 +19,7 @@ function copyPaintPlanStaticAssets(): Plugin {
         'icon-512.png',
         'robots.txt',
         'sitemap.xml',
+        'privacy.html',
       ];
       for (const file of files) {
         const src = path.join(root, file);
