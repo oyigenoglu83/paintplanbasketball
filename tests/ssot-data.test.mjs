@@ -78,3 +78,24 @@ test('Forbidden legacy count (612) does not appear in active app or launch copy'
     );
   }
 });
+
+test('All 672 drills include explicit rotation guidance, cone explanation, and clear shot finish', () => {
+  const drills = readJson('data/drills.json');
+  const diagrams = readJson('data/diagrams.json');
+  const rotationRx = /rotasyon|sıraya|sıra değiş|yer değiş|kuyruğa|arkasına geç|sıranın sonuna|dönüşümlü|tekrar eder|roller değiş|bir sonraki|takip edip|ribaudunu alıp|ribaundunu alıp|arkasına katıl|yerine geç/i;
+  const coneRx = /huni|koni|engel|işaret/i;
+  const finishRx = /turnike|şut|bitiriş|pota altı|floater|jump.?shot|çember|bırakır|bitirir|atış/i;
+
+  for (const d of drills) {
+    const diag = diagrams[d.diagramId || d.id] || {};
+    const actions = Array.isArray(diag.actions) ? diag.actions : [];
+    const txt = `${d.setup?.tr || ''} ${d.rules?.tr || ''}`;
+    assert.ok(rotationRx.test(txt), `Drill ${d.id} missing rotation guidance`);
+    if (Array.isArray(diag.cones) && diag.cones.length > 0) {
+      assert.ok(coneRx.test(txt), `Drill ${d.id} has cones in diagram without cone explanation`);
+    }
+    if (actions.some((a) => a.type === 'shot')) {
+      assert.ok(finishRx.test(txt), `Drill ${d.id} has shot arrow without clear finish description`);
+    }
+  }
+});
