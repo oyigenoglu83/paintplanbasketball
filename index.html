@@ -37,9 +37,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     [hidden] { display: none!important; }
-    .hidden { display: none; }
     @media (max-width: 419px) { #pp-brand-wordmark { display: none; } }
-    @media (min-width: 1024px) { #desktop-nav.hidden { display: flex; } }
     .min-h-\[44px\] { min-height: 44px; }
     .min-w-\[44px\] { min-width: 44px; }
     .text-white { color: var(--pp-white); }
@@ -2237,7 +2235,7 @@
   </div>
 
   <!-- Toast Notification -->
-  <div id="toast" role="status" aria-live="polite" class="no-print fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-4 py-2.5 rounded-xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2 border border-slate-700">
+  <div id="toast" role="status" aria-live="polite" class="no-print pointer-events-none fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-4 py-2.5 rounded-xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2 border border-slate-700">
     <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
     <span id="toast-msg"></span>
   </div>
@@ -3231,6 +3229,11 @@
     function showToast(msg) {
       const el = document.getElementById('toast');
       document.getElementById('toast-msg').textContent = msg;
+      const liveOpen = !document.getElementById('modal-live')?.classList.contains('hidden');
+      el.classList.toggle('top-4', liveOpen);
+      el.classList.toggle('bottom-auto', liveOpen);
+      el.classList.toggle('bottom-20', !liveOpen);
+      el.classList.toggle('lg:bottom-6', !liveOpen);
       el.classList.remove('hidden');
       if (toastTimer) clearTimeout(toastTimer);
       toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
@@ -5349,8 +5352,8 @@
               </div>
               <p class="text-xs sm:text-sm font-bold text-white">
                 ${state.lang === 'tr'
-? `En az çalışılan 2 alan: <span class="text-amber-300">${low1? low1.tr: ''}</span> ve <span class="text-amber-300">${low2? low2.tr: ''}</span> (${totalLoggedMins} dk toplam kayıtlı yük)`
-: `2 least-practiced areas: <span class="text-amber-300">${low1? low1.en: ''}</span> & <span class="text-amber-300">${low2? low2.en: ''}</span> (${totalLoggedMins} min logged)`}
+? `En az çalışılan 2 alan: <span class="text-amber-300">${low1? low1.tr: ''}</span> ve <span class="text-amber-300">${low2? low2.tr: ''}</span> (${totalLoggedMins} dk ${state.savedPlans.length === 0 ? 'aktif atölye taslağı' : 'toplam kayıtlı yük'})`
+: `2 least-practiced areas: <span class="text-amber-300">${low1? low1.en: ''}</span> & <span class="text-amber-300">${low2? low2.en: ''}</span> (${totalLoggedMins} min ${state.savedPlans.length === 0 ? 'in active lab draft' : 'logged'})`}
               </p>
               <div class="flex flex-wrap items-center gap-1.5 pt-0.5 text-[11px] text-slate-300">
                 ${ranked.slice(0, 4).map(r => `

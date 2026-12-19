@@ -92,4 +92,9 @@ test('Simplified Auth UI exposes only Google + Email/Password + Forgot Password 
   assert.equal(html.includes('id="btn-oauth-facebook"'), false, 'Facebook button must be removed');
   assert.equal(html.includes('id="btn-oauth-apple"'), false, 'Apple button must be removed');
   assert.equal(html.includes('id="btn-magic-link-toggle"'), false, 'Magic Link toggle must be removed');
+  assert.equal(
+    /^\s*\.hidden\s*\{\s*display:\s*none;\s*\}/m.test(html),
+    false,
+    'Inline .hidden override must not break responsive sm:block / lg:flex classes',
+  );
 });
