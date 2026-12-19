@@ -593,10 +593,104 @@
   <main id="main-content" tabindex="-1" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 pt-2.5 sm:pt-4 pb-24 lg:pb-10 focus:outline-none">
     <!-- TAB 1: DRILLS LIBRARY (48 AGE-DISTINCT DRILLS) -->
     <section id="view-drills" class="space-y-2.5 sm:space-y-4">
-      <!-- PaintPlan Clean Coach Entry Hub (Replaces 3D Rotating Court) -->
+      <!-- PaintPlan Clean Coach Entry Hub -->
       <div id="paintplan-entry-hub" class="no-print space-y-2.5 sm:space-y-4">
-        <!-- Refined Coach Command Hero (Vibrant Court Orange-to-Crimson on Full Basketball Court) -->
-        <div id="hub-hero-card" class="pp-hero-banner relative overflow-hidden rounded-2xl bg-gradient-to-br from-orange-700 via-amber-700 to-red-800 border border-orange-400/35 text-white p-3.5 sm:p-6">
+        <!-- Mobile Bento "Kutu Kutu" Home Hub (< 1024px) -->
+        <div id="mobile-bento-home" class="lg:hidden space-y-3">
+          <!-- Top Search -->
+          <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input id="mbh-search" type="search" aria-label="Dril, oyun, atletik veya beceri ara" placeholder="Dril, oyun, atletik veya beceri ara..." class="w-full min-h-[44px] pl-10 pr-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-medium text-slate-900 placeholder-slate-500 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" />
+          </div>
+
+          <!-- 1. Age Group Boxes (U8-U16) -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
+              <span id="mbh-lbl-age">1. Yaş Grubunu Seç</span>
+              <span id="mbh-age-status" class="text-indigo-700 normal-case">Tümü (6–16 Yaş)</span>
+            </div>
+            <div id="mbh-age-grid" class="grid grid-cols-5 gap-1.5">
+              <button type="button" data-mbh-age="6-8" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U8</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">6–8</span></button>
+              <button type="button" data-mbh-age="8-10" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U10</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">8–10</span></button>
+              <button type="button" data-mbh-age="10-12" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U12</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">10–12</span></button>
+              <button type="button" data-mbh-age="12-14" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U14</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">12–14</span></button>
+              <button type="button" data-mbh-age="14-16" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U16</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">14–16</span></button>
+            </div>
+          </div>
+
+          <!-- 2. Main 4 Module Boxes (2x2 Bento) -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
+              <span id="mbh-lbl-modules">2. Ne Çalışmak İstiyorsun?</span>
+              <span id="mbh-total-badge" class="normal-case text-slate-500">1.100 Çalışma</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-mbh-action="drills" class="min-h-[92px] rounded-2xl bg-gradient-to-br from-orange-600 to-orange-700 text-white p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">🏀</span><span id="mbh-cnt-drills" class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-extrabold tabular-nums">672</span></div>
+                <div class="mt-2"><div id="mbh-mod-drills" class="text-xs font-black leading-tight">Basketbol Drilleri</div><div id="mbh-mod-drills-sub" class="text-[10px] text-orange-100 font-semibold mt-0.5">Diyagramlı 12 kategori</div></div>
+              </button>
+              <button type="button" data-mbh-action="games" class="min-h-[92px] rounded-2xl bg-gradient-to-br from-violet-600 to-purple-800 text-white p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500">
+                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">🎮</span><span id="mbh-cnt-games" class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-extrabold tabular-nums">120</span></div>
+                <div class="mt-2"><div id="mbh-mod-games" class="text-xs font-black leading-tight">Oyun Atölyesi</div><div id="mbh-mod-games-sub" class="text-[10px] text-violet-100 font-semibold mt-0.5">6–12 Yaş spor okulu</div></div>
+              </button>
+              <button type="button" data-mbh-action="athletic" class="min-h-[92px] rounded-2xl bg-gradient-to-br from-emerald-600 to-emerald-800 text-white p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
+                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">⚡</span><span id="mbh-cnt-ath" class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-extrabold tabular-nums">208</span></div>
+                <div class="mt-2"><div id="mbh-mod-ath" class="text-xs font-black leading-tight">Atletik Performans</div><div id="mbh-mod-ath-sub" class="text-[10px] text-emerald-100 font-semibold mt-0.5">Çeviklik &amp; koruma</div></div>
+              </button>
+              <button type="button" data-mbh-action="solo" class="min-h-[92px] rounded-2xl bg-gradient-to-br from-teal-600 to-teal-800 text-white p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500">
+                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">🏠</span><span id="mbh-cnt-solo" class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-extrabold tabular-nums">100</span></div>
+                <div class="mt-2"><div id="mbh-mod-solo" class="text-xs font-black leading-tight">Bireysel / Solo</div><div id="mbh-mod-solo-sub" class="text-[10px] text-teal-100 font-semibold mt-0.5">Evde &amp; parkta</div></div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3-Column Coach Workspace Row (Atölye | Programlarım [Center] | Müfredat) -->
+          <div class="grid grid-cols-3 gap-1.5">
+            <button type="button" data-mbh-action="lab" class="min-h-[68px] rounded-xl bg-white border border-slate-200 hover:border-orange-300 p-2 text-center flex flex-col items-center justify-center gap-1 shadow-sm active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+              <span class="w-8 h-8 rounded-lg bg-orange-50 text-base flex items-center justify-center" aria-hidden="true">📋</span>
+              <span id="mbh-tool-lab" class="text-[11px] font-extrabold text-slate-900 leading-tight">Antrenman Atölyesi</span>
+            </button>
+            <button type="button" data-mbh-action="plans" class="min-h-[68px] rounded-xl bg-amber-50/90 border border-amber-300 hover:border-amber-400 p-2 text-center flex flex-col items-center justify-center gap-1 shadow-sm active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500">
+              <span class="w-8 h-8 rounded-lg bg-amber-500 text-white text-base flex items-center justify-center shadow-sm" aria-hidden="true">📁</span>
+              <span id="mbh-tool-plans" class="text-[11px] font-extrabold text-slate-900 leading-tight">Programlarım</span>
+            </button>
+            <button type="button" data-mbh-action="curriculum" class="min-h-[68px] rounded-xl bg-white border border-slate-200 hover:border-indigo-300 p-2 text-center flex flex-col items-center justify-center gap-1 shadow-sm active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500">
+              <span class="w-8 h-8 rounded-lg bg-indigo-50 text-base flex items-center justify-center" aria-hidden="true">🎓</span>
+              <span id="mbh-tool-curr" class="text-[11px] font-extrabold text-slate-900 leading-tight">Müfredat</span>
+            </button>
+          </div>
+
+          <!-- Compact 2-Minute Auto Plan Box -->
+          <div class="rounded-2xl bg-slate-900 text-white p-3 border border-orange-500/35 shadow-sm space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <strong id="mbh-qp-title" class="text-xs font-extrabold text-orange-300">⚡ 2 Dakikada Otomatik Plan</strong>
+              <span id="mbh-qp-age-lbl" class="text-[10px] font-bold text-slate-300">Seçili: U12 (10–12)</span>
+            </div>
+            <div class="grid grid-cols-[1fr_auto] gap-2">
+              <select id="mbh-qp-dur" aria-label="Hızlı plan süresi" class="min-h-[44px] rounded-xl border border-slate-700 bg-slate-800 text-white px-2.5 text-xs font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+                <option value="45">45 dk Antrenman</option>
+                <option value="60" selected>60 dk Antrenman</option>
+                <option value="75">75 dk Antrenman</option>
+                <option value="90">90 dk Antrenman</option>
+              </select>
+              <button id="btn-mbh-quick-plan" type="button" class="min-h-[44px] px-4 rounded-xl bg-orange-600 hover:bg-orange-500 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                Oluştur →
+              </button>
+            </div>
+          </div>
+
+          <!-- 3. 12 Colored Skill Category Boxes -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
+              <span id="mbh-lbl-cats">3. Beceri Kategorileri</span>
+              <span id="mbh-lbl-cats-cnt" class="normal-case text-slate-500">12 Kategori</span>
+            </div>
+            <div id="mbh-cat-grid" class="grid grid-cols-2 gap-1.5"></div>
+          </div>
+        </div>
+
+        <!-- Refined Coach Command Hero (Desktop lg+ preserved) -->
+        <div id="hub-hero-card" class="hidden lg:block pp-hero-banner relative overflow-hidden rounded-2xl bg-gradient-to-br from-orange-700 via-amber-700 to-red-800 border border-orange-400/35 text-white p-3.5 sm:p-6">
           <!-- Full Basketball Court Background (Hardwood + Painted Keys + Mid-Court Monogram) -->
           <svg class="pp-hero-court pointer-events-none select-none absolute inset-0 w-full h-full" viewBox="0 0 960 180" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <defs>
@@ -722,8 +816,8 @@
           </div>
         </div>
 
-        <!-- Collapsible 6+1 Section Launchpad Drawer -->
-        <details id="hub-modules-drawer" class="rounded-2xl bg-gradient-to-r from-orange-50/90 via-white to-amber-50/75 border border-orange-200/85 px-3.5 py-1 shadow-sm">
+        <!-- Collapsible 6+1 Section Launchpad Drawer (Desktop lg+ preserved) -->
+        <details id="hub-modules-drawer" class="hidden lg:block rounded-2xl bg-gradient-to-r from-orange-50/90 via-white to-amber-50/75 border border-orange-200/85 px-3.5 py-1 shadow-sm">
           <summary class="cursor-pointer min-h-[44px] flex items-center justify-between gap-2 text-xs font-extrabold text-slate-700 select-none rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
             <span id="lbl-hub-modules-drawer">🧭 Tüm Bölümler &amp; Bireysel / Solo Mod (7 Kısayol)</span>
             <span class="text-[11px] text-slate-500" aria-hidden="true">▾</span>
@@ -3800,6 +3894,89 @@
         freeBtn.className = state.freeOnly
 ? 'min-h-[44px] px-3 py-2 rounded-xl border border-emerald-700 bg-emerald-700 text-xs font-extrabold text-white shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600'
 : 'min-h-[44px] px-3 py-2 rounded-xl border border-sky-300/90 bg-white hover:bg-emerald-50 hover:border-emerald-400 hover:text-emerald-950 text-xs font-bold text-sky-950 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600';
+      }
+
+      if (typeof renderMobileBentoHome === 'function') renderMobileBentoHome();
+    }
+
+    function renderMobileBentoHome() {
+      const root = document.getElementById('mobile-bento-home');
+      if (!root) return;
+      const isTr = state.lang === 'tr';
+      const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      setTxt('mbh-lbl-age', isTr ? '1. Yaş Grubunu Seç' : '1. Choose Age Group');
+      setTxt('mbh-lbl-modules', isTr ? '2. Ne Çalışmak İstiyorsun?' : '2. What Do You Want to Train?');
+      setTxt('mbh-total-badge', isTr ? `${(getAllItems().length + SOLO_DRILLS.length).toLocaleString('tr-TR')} Çalışma` : `${(getAllItems().length + SOLO_DRILLS.length).toLocaleString('en-US')} Modules`);
+      setTxt('mbh-cnt-drills', String(DRILLS.length));
+      setTxt('mbh-cnt-games', String(GAMES.length));
+      setTxt('mbh-cnt-ath', String(ATHLETIC_WORKOUTS.length));
+      setTxt('mbh-cnt-solo', String(SOLO_DRILLS.length));
+      setTxt('mbh-mod-drills', isTr ? 'Basketbol Drilleri' : 'Basketball Drills');
+      setTxt('mbh-mod-drills-sub', isTr ? 'Diyagramlı 12 kategori' : '12 diagrammed categories');
+      setTxt('mbh-mod-games', isTr ? 'Oyun Atölyesi' : 'Game Lab');
+      setTxt('mbh-mod-games-sub', isTr ? '6–12 Yaş spor okulu' : 'Ages 6–12 fun games');
+      setTxt('mbh-mod-ath', isTr ? 'Atletik Performans' : 'Athletic Perf.');
+      setTxt('mbh-mod-ath-sub', isTr ? 'Çeviklik & koruma' : 'Agility & injury prev.');
+      setTxt('mbh-mod-solo', isTr ? 'Bireysel / Solo' : 'Solo Training');
+      setTxt('mbh-mod-solo-sub', isTr ? 'Evde & parkta' : 'Home & 1-hoop park');
+      setTxt('mbh-tool-lab', isTr ? 'Antrenman Atölyesi' : 'Practice Lab');
+      setTxt('mbh-tool-plans', isTr ? (state.savedPlans.length ? `Programlarım (${state.savedPlans.length})` : 'Programlarım') : (state.savedPlans.length ? `My Plans (${state.savedPlans.length})` : 'My Plans'));
+      setTxt('mbh-tool-curr', isTr ? 'Müfredat' : 'Curriculum');
+      setTxt('mbh-qp-title', isTr ? '⚡ 2 Dakikada Otomatik Plan' : '⚡ 2-Minute Auto Plan');
+      setTxt('mbh-lbl-cats', isTr ? '3. Beceri Kategorileri' : '3. Skill Categories');
+      setTxt('mbh-lbl-cats-cnt', isTr ? '12 Kategori' : '12 Categories');
+      const mbhSearch = document.getElementById('mbh-search');
+      if (mbhSearch) {
+        mbhSearch.placeholder = isTr ? 'Dril, oyun, atletik veya beceri ara...' : 'Search drills, games, athletic or skills...';
+        if (mbhSearch.value !== (state.search || '')) mbhSearch.value = state.search || '';
+      }
+      const mbhGo = document.getElementById('btn-mbh-quick-plan');
+      if (mbhGo) mbhGo.textContent = isTr ? 'Oluştur →' : 'Build →';
+
+      const ageMap = { '6-8': 'U8 (6–8)', '8-10': 'U10 (8–10)', '10-12': 'U12 (10–12)', '12-14': 'U14 (12–14)', '14-16': 'U16 (14–16)' };
+      const activeAge = state.ageFilter && state.ageFilter !== 'all' ? state.ageFilter : 'all';
+      setTxt('mbh-age-status', activeAge === 'all' ? (isTr ? 'Tümü (6–16 Yaş)' : 'All (Ages 6–16)') : (ageMap[activeAge] || activeAge));
+      const qpAge = activeAge === 'all' ? '10-12' : activeAge;
+      setTxt('mbh-qp-age-lbl', (isTr ? 'Seçili: ' : 'Selected: ') + (ageMap[qpAge] || 'U12 (10–12)'));
+
+      root.querySelectorAll('.mbh-age-btn').forEach(btn => {
+        const isAct = btn.getAttribute('data-mbh-age') === activeAge;
+        btn.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+        btn.className = isAct
+          ? 'mbh-age-btn min-h-[50px] rounded-xl border border-indigo-700 bg-indigo-700 text-white flex flex-col items-center justify-center p-1 shadow-md transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600'
+          : 'mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600';
+        const sub = btn.querySelector('span');
+        if (sub) sub.className = isAct ? 'text-[9px] font-bold text-indigo-100 mt-0.5' : 'text-[9px] font-bold text-indigo-600 mt-0.5';
+      });
+
+      const catIcons = {
+        warmup: '🔥', athletic: '⚡', footwork: '👟', ballhandling: '⛹️',
+        passing: '🤝', shooting: '🎯', cutting: '🔀', offense: '📈',
+        defense: '🛡️', rebounding: '💪', transition: '🚀', ssg: '🏆'
+      };
+      const allDrills = DRILLS.concat(state.customDrills || []);
+      const counts = {};
+      allDrills.forEach(d => {
+        if (activeAge !== 'all' && !(d.ages || []).includes(activeAge)) return;
+        counts[d.cat] = (counts[d.cat] || 0) + 1;
+      });
+      const catGrid = document.getElementById('mbh-cat-grid');
+      if (catGrid) {
+        catGrid.innerHTML = CATEGORIES.map(c => {
+          const isAct = state.catFilter === c.id;
+          const cnt = counts[c.id] || 0;
+          return `
+            <button type="button" data-mbh-cat="${c.id}" aria-pressed="${isAct ? 'true' : 'false'}" style="border-left-color:${c.color}" class="min-h-[46px] rounded-xl border border-l-4 px-2.5 py-1.5 flex items-center justify-between gap-1.5 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
+              isAct ? 'bg-orange-50 border-orange-400 shadow-sm' : 'bg-white border-slate-200 shadow-sm'
+            }">
+              <span class="flex items-center gap-1.5 min-w-0">
+                <span aria-hidden="true" class="text-sm shrink-0">${catIcons[c.id] || '🏀'}</span>
+                <span class="text-[11px] font-extrabold text-slate-900 truncate">${c[state.lang]}</span>
+              </span>
+              <span class="px-1.5 py-0.5 rounded-md bg-slate-100 text-[10px] font-extrabold text-slate-600 tabular-nums shrink-0">${cnt}</span>
+            </button>
+          `;
+        }).join('');
       }
     }
 
@@ -10963,6 +11140,62 @@
       renderDrillsGrid();
       renderGamesView();
       renderAthleticView();
+    });
+
+    document.getElementById('mobile-bento-home')?.addEventListener('click', (e) => {
+      const ageBtn = e.target.closest('[data-mbh-age]');
+      if (ageBtn) {
+        const picked = ageBtn.getAttribute('data-mbh-age');
+        state.ageFilter = state.ageFilter === picked ? 'all' : picked;
+        state.drillVisibleLimit = 24;
+        renderFilters();
+        renderDrillsGrid();
+        return;
+      }
+      const actBtn = e.target.closest('[data-mbh-action]');
+      if (actBtn) {
+        const act = actBtn.getAttribute('data-mbh-action');
+        if (act === 'drills') {
+          document.getElementById('drills-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else if (act === 'solo') {
+          if (typeof setAppMode === 'function') setAppMode('solo');
+        } else if (act) {
+          switchTab(act);
+        }
+        return;
+      }
+      const catBtn = e.target.closest('[data-mbh-cat]');
+      if (catBtn) {
+        const cid = catBtn.getAttribute('data-mbh-cat');
+        state.catFilter = state.catFilter === cid ? 'all' : cid;
+        state.drillVisibleLimit = 24;
+        renderFilters();
+        renderDrillsGrid();
+        document.getElementById('drills-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      if (e.target.closest('#btn-mbh-quick-plan')) {
+        const hubAge = document.getElementById('hub-quick-age');
+        const hubDur = document.getElementById('hub-quick-dur');
+        const mbhDur = document.getElementById('mbh-qp-dur');
+        if (hubAge) hubAge.value = (state.ageFilter && state.ageFilter !== 'all') ? state.ageFilter : '10-12';
+        if (hubDur && mbhDur) hubDur.value = mbhDur.value;
+        document.getElementById('btn-hub-quick-plan')?.click();
+      }
+    });
+
+    document.getElementById('mbh-search')?.addEventListener('input', (e) => {
+      const val = e.target.value;
+      const mainSearch = document.getElementById('drill-search');
+      if (mainSearch && mainSearch.value !== val) mainSearch.value = val;
+      state.search = val.trim();
+      state.drillVisibleLimit = 24;
+      renderDrillsGrid();
+    });
+    document.getElementById('mbh-search')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        document.getElementById('drills-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     });
 
     document.getElementById('btn-lab-toggle-diagrams')?.addEventListener('click', () => {
