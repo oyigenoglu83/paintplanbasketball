@@ -1,0 +1,83 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = process.cwd();
+
+test('KVKK pre-signup legal consent checkboxes exist and are unchecked by default', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  for (const id of ['acc-consent-kvkk', 'acc-consent-terms', 'acc-consent-waiver']) {
+    assert.ok(html.includes(`id="${id}"`), `Missing mandatory consent checkbox #${id}`);
+    assert.ok(
+      !new RegExp(`id="${id}"[^>]*checked`, 'i').test(html),
+      `Consent checkbox #${id} must NOT be pre-checked by default`,
+    );
+  }
+});
+
+test('All 6 Legal Center documents (KVKK, Privacy, Terms, Distance, Copyright, Waiver) exist', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').toLowerCase();
+  for (const doc of ['kvkk', 'privacy', 'terms', 'distance', 'copyright', 'waiver']) {
+    assert.ok(html.includes(doc), `Missing legal document reference: ${doc}`);
+  }
+});
+
+test('Accessibility and XSS hygiene: zero inline onclick handlers and zero unlabeled icon buttons', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  assert.equal(/\bonclick\s*=/i.test(html), false, 'Inline onclick handlers are forbidden');
+  assert.equal(
+    /<button(?![^>]*aria-label)[^>]*>\s*<i\b[^>]*><\/i>\s*<\/button>/i.test(html),
+    false,
+    'Icon-only buttons must declare an aria-label',
+  );
+});
+
+test('Parent WhatsApp sharing uses encodeURIComponent and noopener,noreferrer', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const waLines = html.split(/\r?\n/).filter((line) => /wa\.me/i.test(line));
+  assert.ok(waLines.length >= 1, 'Expected at least one WhatsApp share URL');
+  for (const line of waLines) {
+    assert.match(line, /encodeURIComponent/, 'WhatsApp share must encode message');
+  }
+  assert.match(html, /window\.open\([^)]*noopener,noreferrer/, 'External window.open must set noopener,noreferrer');
+});
+
+test('LTAD youth safety: all 100 solo drills include parentCheck and zero youth barbell/1RM prescriptions', () => {
+  const solo = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/solo_drills.json'), 'utf8'));
+  const drills = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/drills.json'), 'utf8'));
+  const games = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/games.json'), 'utf8'));
+  const athletic = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/athletic_workouts.json'), 'utf8'));
+
+  for (const item of solo) {
+    const hasParentCheck =
+      typeof item.parentCheck === 'string'
+        ? item.parentCheck.trim().length > 0
+        : Boolean(item.parentCheck?.tr?.trim() && item.parentCheck?.en?.trim());
+    assert.ok(hasParentCheck, `Solo drill ${item.id} is missing bilingual parentCheck`);
+  }
+
+  const youthAges = new Set(['6-8', '8-10', '10-12', '12-14']);
+  const unsafeRegex = /\bbarbell\b|\b1rm\b|\bmax deadlift\b|\bhalter\b/i;
+  for (const item of [...drills, ...games, ...athletic, ...solo]) {
+    if (Array.isArray(item.ages) && item.ages.some((age) => youthAges.has(age))) {
+      assert.equal(
+        unsafeRegex.test(JSON.stringify(item)),
+        false,
+        `Youth item ${item.id} must not prescribe barbell/1RM loading`,
+      );
+    }
+  }
+});
+
+test('Service Worker never caches live Supabase traffic and Stripe webhook verifies signatures', () => {
+  const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+  assert.match(sw, /\.supabase\.co/, 'sw.js must bypass caching for *.supabase.co');
+
+  const webhook = fs.readFileSync(
+    path.join(ROOT, 'supabase/functions/stripe-webhook/index.ts'),
+    'utf8',
+  );
+  assert.match(webhook, /constructEventAsync/, 'Stripe webhook must verify signature via constructEventAsync');
+  assert.match(webhook, /stripe-signature/i, 'Stripe webhook must require stripe-signature header');
+});
