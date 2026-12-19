@@ -37,7 +37,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     [hidden] { display: none!important; }
-    @media (max-width: 419px) { #pp-brand-wordmark { display: none; } }
     .min-h-\[44px\] { min-height: 44px; }
     .min-w-\[44px\] { min-width: 44px; }
     .text-white { color: var(--pp-white); }
@@ -502,10 +501,10 @@
     </g>
           </svg>
         </div>
-        <div class="shrink-0">
-          <div class="flex items-center gap-1.5">
-            <span id="pp-brand-wordmark" lang="en" class="font-extrabold tracking-wide text-sm sm:text-base xl:text-lg leading-none whitespace-nowrap">PAINTPLAN</span>
-            <span class="hidden 2xl:inline-block text-[10px] font-extrabold uppercase tracking-[0.16em] px-1.5 py-0.5 rounded bg-orange-700/20 text-orange-300 border border-orange-500/35">Basketball</span>
+        <div class="min-w-0">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:gap-1.5">
+            <span id="pp-brand-wordmark" lang="en" class="font-extrabold tracking-wide text-[13px] sm:text-base xl:text-lg leading-none whitespace-nowrap">PAINTPLAN</span>
+            <span lang="en" class="inline-block text-[9px] sm:text-[10px] font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-orange-300 sm:px-1.5 sm:py-0.5 sm:rounded sm:bg-orange-700/20 sm:border sm:border-orange-500/35 leading-tight mt-0.5 sm:mt-0 whitespace-nowrap">Basketball</span>
           </div>
           <p id="brand-subtitle" class="hidden 2xl:block text-[11px] text-slate-400 truncate mt-0.5">6–16 Yaş Antrenör Eğitim &amp; Planlama</p>
         </div>
@@ -5351,25 +5350,25 @@
           const isOpen = state.quickPreviewId === d.id;
           const qSvgVariant = d.kind === 'athletic' ? 'ath' : 'card';
           return `
-            <div class="lab-quick-card rounded-xl border transition overflow-hidden ${isOpen? 'border-orange-300 bg-orange-50/40 shadow-sm': 'border-slate-200 hover:border-orange-300 bg-slate-50/60'}" data-quick-id="${d.id}">
-              <div class="p-2 flex items-center justify-between gap-2">
-                <button type="button" class="lab-quick-preview-btn flex-1 min-w-0 min-h-[44px] text-left px-1 py-0.5 rounded-lg flex items-center justify-between gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}" aria-expanded="${isOpen? 'true': 'false'}">
-                  <div class="w-16 h-12 rounded-lg overflow-hidden border border-slate-200 bg-white shrink-0 pointer-events-none">
-                    ${renderCourtSVG(d, qSvgVariant)}
+            <div class="lab-quick-card rounded-xl border transition overflow-hidden ${isOpen? 'border-orange-300 bg-orange-50/40 shadow-sm': 'border-slate-200 hover:border-orange-300 bg-white shadow-sm'}" data-quick-id="${d.id}">
+              <div class="p-2.5 pb-2 flex items-start justify-between gap-2">
+                <button type="button" class="lab-quick-preview-btn flex-1 min-w-0 min-h-[44px] text-left rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}" aria-expanded="${isOpen? 'true': 'false'}">
+                  <div class="flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full shrink-0" style="background:${color}"></span>
+                    <span class="text-[10px] font-bold text-slate-600 truncate">${label} • ${ageTag} • ${d.duration} ${t('unit_min')}</span>
                   </div>
-                  <div class="min-w-0 flex-1">
-                    <div class="flex items-center gap-1.5">
-                      <span class="w-2 h-2 rounded-full shrink-0" style="background:${color}"></span>
-                      <span class="text-[10px] font-bold text-slate-600 truncate">${label} • ${ageTag} • ${d.duration} ${t('unit_min')}</span>
-                    </div>
-                    <div class="text-xs font-bold text-slate-900 truncate mt-0.5">${escHTML(d.title[state.lang])}</div>
-                  </div>
-                  <span class="lab-quick-chevron shrink-0 text-slate-500 text-xs transition-transform duration-150 ${isOpen? 'rotate-180 text-orange-700': ''}" aria-hidden="true">▾</span>
+                  <div class="text-xs sm:text-[13px] font-extrabold text-slate-900 leading-snug mt-0.5">${escHTML(d.title[state.lang])}</div>
                 </button>
-                <button type="button" class="drill-toggle-lab shrink-0 min-h-[44px] min-w-[44px] px-2.5 py-1.5 rounded-lg text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
+                <button type="button" class="drill-toggle-lab shrink-0 min-h-[44px] min-w-[44px] px-2.5 py-1.5 rounded-lg text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
                   inLab? 'bg-emerald-100 text-emerald-700': 'bg-slate-900 text-white hover:bg-orange-700'
                 }" data-id="${d.id}" aria-pressed="${inLab? 'true': 'false'}" aria-label="${escHTML(d.title[state.lang])} — ${inLab? t('btn_in_lab'): t('btn_add_lab')}">
                   ${inLab? '✓': '+'}
+                </button>
+              </div>
+              <div class="px-2.5 pb-2.5">
+                <button type="button" class="lab-quick-preview-btn group relative block w-full rounded-xl overflow-hidden border border-slate-200 bg-slate-50 hover:border-orange-400 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}" aria-expanded="${isOpen? 'true': 'false'}" aria-label="${escHTML(d.title[state.lang])} — ${isTrLab ? 'Önizleme' : 'Preview'}">
+                  ${renderCourtSVG(d, qSvgVariant)}
+                  <span class="lab-quick-chevron absolute bottom-1.5 right-1.5 px-2 py-0.5 rounded-md bg-slate-900/80 text-white text-[10px] font-bold inline-flex items-center gap-1">${isOpen ? (isTrLab ? 'Kapat ▴' : 'Hide ▴') : (isTrLab ? 'Detay ▾' : 'Details ▾')}</span>
                 </button>
               </div>
               <div class="lab-quick-preview-panel ${isOpen? '': 'hidden'} px-2.5 pb-2.5 pt-2 border-t border-slate-200/80 bg-white">${isOpen? buildQuickPreviewHTML(d): ''}</div>
