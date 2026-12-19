@@ -27,7 +27,7 @@ test('Service Worker sw.js CORE_ASSETS all exist on disk', () => {
 
   for (const asset of assets) {
     if (asset === './') continue;
-    const rel = asset.replace(/^\.\//, '');
+    const rel = asset.replace(/^\.\//, '').split('?')[0];
     assert.ok(fs.existsSync(path.join(ROOT, rel)), `Precached asset missing on disk: ${rel}`);
   }
 });
