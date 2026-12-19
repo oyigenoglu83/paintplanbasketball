@@ -100,4 +100,5 @@ test('Simplified Auth UI exposes only Google + Email/Password + Forgot Password 
   assert.ok(html.includes('const FREE_LAUNCH_MODE = true;'), 'FREE_LAUNCH_MODE must be enabled for launch');
   assert.ok(html.includes('id="btn-pro-modal" type="button" hidden'), 'Header PRO button must be hidden in FREE_LAUNCH_MODE');
   assert.ok(html.includes('id="btn-free-only" type="button" hidden'), 'Free-only filter button must be hidden in FREE_LAUNCH_MODE');
+  assert.ok(html.includes('state.account?.isAdmin ? `<button id="btn-account-open-monitoring"'), 'Monitoring panel button must be admin-only');
 });

@@ -6479,10 +6479,10 @@
             </div>
             ${providerRows}
           </div>
-          <button id="btn-account-open-monitoring" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-900 font-extrabold text-sm flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+          ${state.account?.isAdmin ? `<button id="btn-account-open-monitoring" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-900 font-extrabold text-sm flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
             <span aria-hidden="true">📊</span>
             <span>${escHTML(t('mon_open_btn'))}</span>
-          </button>
+          </button>` : ''}
           ${!FREE_LAUNCH_MODE ? `<button id="btn-account-open-billing" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 font-extrabold text-sm flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
             <span aria-hidden="true">👑</span>
             <span>${isTr? 'Abonelik & Faturaları Yönet': 'Manage Subscription & Invoices'}</span>
@@ -6586,10 +6586,6 @@
               </button>
             </form>
           </div>
-          <button id="btn-account-open-monitoring" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-900 font-extrabold text-xs flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-            <span aria-hidden="true">📊</span>
-            <span>${escHTML(t('mon_open_btn'))}</span>
-          </button>
         `;
       }
     }
@@ -13305,6 +13301,7 @@
         return;
       }
       if (e.target.closest('#btn-account-open-monitoring')) {
+        if (!state.account?.isAdmin) return;
         closeDialogAndRestoreFocus('modal-account');
         openMonitoringModal();
         return;
