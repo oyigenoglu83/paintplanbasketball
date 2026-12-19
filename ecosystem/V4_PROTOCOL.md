@@ -27,15 +27,15 @@ Ajanlar arası tüm geçişlerde yalnızca aşağıdaki 5 zarf kullanılır:
 - `[AUDIT_VERDICT]` — `PASS` / `REJECT` (aynı görev 2 kez `REJECT` alırsa üretim durur, Katman 0A müdahale eder).
 - `[TOPOLOGY_CHANGE]` — `SPAWN_AGENT` / `DECOMMISSION_AGENT` kararı.
 
-## 4. 300 Dakikalık Döngü Fazları
-| Faz | Zaman | Amaç |
-|---|---|---|
-| Faz 0 | T+00:00–00:10 | Başlatma & SSOT doğrulama (Gate-0) |
-| Faz 1 | T+00:10–01:30 | Dalga 1 paralel görevler (`T-001`..`T-004`) |
-| Faz 2 | T+01:30–01:45 | Ara Checkpoint (`TIME_TICK`) |
-| Faz 3 | T+01:45–03:30 | Dalga 2 bağımlı entegrasyonlar |
-| Faz 4 | T+03:30–04:30 | Çift Kilitli QA + Hukuk Denetimi |
-| Faz 5 | T+04:30–04:55 | Konsolidasyon, arşiv, `SKILL.md` güncelleme |
-| Faz 6 | T+04:55–05:00 | `GRACEFUL_DRAIN` ve yeni devir |
+## 4. 300 Dakikalık Döngü Fazları (V4 Durumu)
+| Faz | Zaman | Amaç | Durum |
+|---|---|---|---|
+| Faz 0 | T+00:00–00:10 | Başlatma & SSOT doğrulama (Gate-0) | **PASS** |
+| Faz 1 | T+00:10–01:30 | Dalga 1 paralel görevler (`T-001`..`T-004`) | **COMPLETED_WAVE_1** |
+| Faz 2 | T+01:30–01:45 | Ara Checkpoint (`TIME_TICK`, `BLK-001` kapatma) | **PASS** |
+| Faz 3 | T+01:45–03:30 | Dalga 2 bağımlı entegrasyonlar (`T-005`..`T-007`: `src/` TS modülleri & `tests/`) | **COMPLETED_WAVE_2** |
+| Faz 4 | T+03:30–04:30 | Çift Kilitli QA + Hukuk Denetimi (`T-008`: `ecosystem/FAZ4_AUDIT_REPORT.md`) | **PASS** |
+| Faz 5 | T+04:30–04:55 | Konsolidasyon, dokümantasyon & `README.md` güncelleme (`T-009`) | **PASS** |
+| Faz 6 | T+04:55–05:00 | `GRACEFUL_DRAIN` ve yeni devir (`ecosystem/HANDOFF_V4.md`) | **COMPLETED** |
 
 > **Ortam Notu:** Antigravity gizli Gemini token kotasını/burn-rate değerini doğrudan okuyamaz. 30 dakikalık nabız için isteğe bağlı zamanlayıcı (`/schedule`) veya uzun soluklu görevler için `/goal` kullanılabilir.
