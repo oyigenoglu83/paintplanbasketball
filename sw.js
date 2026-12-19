@@ -1,4 +1,4 @@
-const CACHE_NAME = 'paintplan-v15';
+const CACHE_NAME = 'paintplan-v16';
 
 const CORE_ASSETS = [
   './',
