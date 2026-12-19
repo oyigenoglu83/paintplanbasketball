@@ -6345,24 +6345,18 @@
       openDialogWithFocus('modal-drill');
     }
 
-    // --- FAZ 1: SOSYAL & TEK TIKLA GİRİŞ ALTYAPISI (OAuth 2.0 / PKCE Hazır Katman) ---
+    // --- FAZ 1: SOSYAL & TEK TIKLA GİRİŞ ALTYAPISI (Google OAuth 2.0 / PKCE + E-posta) ---
     const PAINTPLAN_AUTH_CONFIG = {
-      mode: 'local_preview', // Canlı ortamda 'oauth_pkce' olarak ayarlanır (Supabase / Firebase Auth uyumlu)
+      mode: 'local_preview', // Canlı ortamda 'oauth_pkce' olarak ayarlanır (Supabase Auth uyumlu)
       pkceEnabled: true,
       redirectUri: typeof window!== 'undefined'? (window.location.origin + '/auth/callback'): '/auth/callback',
       providers: {
-        google: { id: 'google', labelTr: 'Google', labelEn: 'Google', scopes: 'openid email profile', clientId: '' },
-        facebook: { id: 'facebook', labelTr: 'Facebook', labelEn: 'Facebook', scopes: 'public_profile,email', appId: '' },
-        apple: { id: 'apple', labelTr: 'Apple', labelEn: 'Apple', scopes: 'name email', serviceId: '' },
-        magic_link: { id: 'magic_link', labelTr: 'Sihirli Bağlantı', labelEn: 'Magic Link' }
+        google: { id: 'google', labelTr: 'Google', labelEn: 'Google', scopes: 'openid email profile', clientId: '' }
       }
     };
 
     function getProviderBadgeLabel(providerId, isTr) {
       if (providerId === 'google') return 'Google';
-      if (providerId === 'facebook') return 'Facebook';
-      if (providerId === 'apple') return 'Apple';
-      if (providerId === 'magic_link') return isTr? 'E-posta Sihirli Bağlantı': 'Email Magic Link';
       return isTr? 'E-posta Profili': 'Email Profile';
     }
 
@@ -6372,11 +6366,11 @@
       if (state.account) {
         const activeProvider = state.account.authProvider || 'email';
         const linked = Array.isArray(state.account.linkedProviders)
-? state.account.linkedProviders
-: (['google', 'facebook', 'apple'].includes(activeProvider)? [activeProvider]: []);
-        const providerRows = ['google', 'facebook', 'apple'].map(pid => {
+          ? state.account.linkedProviders.filter(pid => pid === 'google')
+          : (activeProvider === 'google' ? ['google'] : []);
+        const providerRows = ['google'].map(pid => {
           const isLinked = linked.includes(pid);
-          const pName = pid === 'google'? 'Google': (pid === 'facebook'? 'Facebook': 'Apple');
+          const pName = 'Google';
           return `
             <div class="flex items-center justify-between gap-2 py-2 border-b last:border-b-0 border-slate-200/80">
               <div class="flex items-center gap-2 min-w-0">
@@ -6474,49 +6468,25 @@
             </details>
           </div>
 
-          <div class="space-y-2" aria-label="${isTr? 'Sosyal hesap ile giriş seçenekleri': 'Social sign-in options'}">
+          <div class="space-y-3" aria-label="${isTr? 'Giriş seçenekleri': 'Sign-in options'}">
             <button id="btn-oauth-google" type="button" data-oauth-provider="google" class="social-auth-btn w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-900 font-bold text-sm flex items-center justify-center gap-2.5 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
               <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.58-5.17 3.58-8.83z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95H1.28v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.29 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.28a12 12 0 0 0 0 10.8l4.01-3.1z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.6l4.01 3.1c.94-2.84 3.59-4.95 6.71-4.95z"/></svg>
               <span>${isTr? 'Google ile Devam Et': 'Continue with Google'}</span>
             </button>
 
-            <button id="btn-oauth-facebook" type="button" data-oauth-provider="facebook" class="social-auth-btn w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-[#1666D3] hover:bg-[#1255B2] text-white font-bold text-sm flex items-center justify-center gap-2.5 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#1666D3]">
-              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.96h-1.52c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.08 24 18.09 24 12.07z"/></svg>
-              <span>${isTr? 'Facebook ile Devam Et': 'Continue with Facebook'}</span>
-            </button>
-
-            <button id="btn-oauth-apple" type="button" data-oauth-provider="apple" class="social-auth-btn w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm flex items-center justify-center gap-2.5 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-              <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M16.37 1.64c0 1.14-.42 2.2-1.11 3.01-.74.86-1.95 1.52-3.15 1.43-.14-1.1.38-2.26 1.07-3.04.74-.85 2.02-1.47 3.19-1.4zM20.53 17.2c-.57 1.32-.85 1.91-1.59 3.07-1.03 1.62-2.49 3.63-4.29 3.65-1.6.02-2.01-1.05-4.18-1.03-2.17.01-2.62 1.05-4.22 1.03-1.8-.02-3.18-1.84-4.21-3.46-2.88-4.53-3.18-9.84-1.4-12.64 1.26-1.98 3.25-3.14 5.12-3.14 1.91 0 3.11 1.06 4.69 1.06 1.53 0 2.46-1.06 4.67-1.06 1.67 0 3.44.91 4.7 2.49-4.13 2.26-3.46 8.15.71 10.03z"/></svg>
-              <span>${isTr? 'Apple ile Devam Et': 'Continue with Apple'}</span>
-            </button>
-
-            <button id="btn-magic-link-toggle" type="button" aria-expanded="false" aria-controls="magic-link-panel" class="social-auth-btn w-full min-h-[44px] px-4 py-2 rounded-xl border border-orange-200 bg-orange-50 hover:bg-orange-100 text-orange-900 font-bold text-xs flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-              <span>✨</span>
-              <span>${isTr? 'Şifresiz E-posta Sihirli Bağlantı ile Gir': 'Sign In with Passwordless Magic Link'}</span>
-            </button>
-
-            <div id="magic-link-panel" class="hidden rounded-xl border border-orange-200 bg-orange-50/60 p-3 space-y-2">
-              <label for="magic-link-email" class="block text-xs font-bold text-slate-800">${isTr? 'Sihirli Bağlantı Gönderilecek E-posta': 'Email for Magic Sign-In Link'}</label>
-              <div class="flex gap-2">
-                <input id="magic-link-email" type="email" name="magic_email" autocomplete="email" spellcheck="false" placeholder="coach@paintplanbasketball.com" class="flex-1 min-w-0 min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
-                <button id="btn-send-magic-link" type="button" class="px-3.5 py-2 min-h-[44px] rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-xs shrink-0 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-orange-700">
-                  ${isTr? 'Bağlantı Gönder': 'Send Link'}
-                </button>
-              </div>
-              <p class="text-[11px] text-slate-600">${isTr? 'Yerel önizleme modunda onay kutuları işaretliyse profil anında etkinleştirilir; canlı sunucuda tek kullanımlık e-posta bağlantısı gönderilir.': 'In local preview mode, profile activates once legal consents are checked; in production, a single-use email link is sent.'}</p>
+            <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+              <span class="h-px flex-1 bg-slate-200"></span>
+              <span>${isTr? 'veya': 'or'}</span>
+              <span class="h-px flex-1 bg-slate-200"></span>
             </div>
           </div>
 
-          <details id="acc-manual-drawer" class="rounded-xl border border-slate-200 bg-slate-50/70" ${sbReady ? 'open' : ''}>
-            <summary class="list-none cursor-pointer min-h-[44px] px-3.5 py-2.5 text-xs font-extrabold text-slate-700 hover:text-slate-900 flex items-center justify-between gap-2 select-none rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-              <span>${sbReady ? (isTr? 'E-posta & Şifre ile Giriş / Kayıt': 'Sign In / Sign Up with Email & Password') : (isTr? 'E-posta ve Ad ile Manuel Profil Oluştur': 'Create Manual Profile with Email & Name')}</span>
-              <span aria-hidden="true">▾</span>
-            </summary>
-            <form id="form-coach-login" class="p-3.5 pt-2 space-y-3 border-t border-slate-200">
+          <div id="acc-email-card" class="rounded-xl border border-slate-200 bg-slate-50/70">
+            <form id="form-coach-login" class="p-3.5 space-y-3">
               ${sbReady ? `
                 <div class="grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-200/80">
-                  <button type="button" data-auth-mode="signin" class="min-h-[44px] rounded-lg text-xs font-extrabold transition ${authMode === 'signin' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${isTr ? 'Giriş Yap' : 'Sign In'}</button>
-                  <button type="button" data-auth-mode="signup" class="min-h-[44px] rounded-lg text-xs font-extrabold transition ${authMode === 'signup' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${isTr ? 'Kayıt Ol' : 'Sign Up'}</button>
+                  <button type="button" data-auth-mode="signin" class="min-h-[44px] rounded-lg text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${authMode === 'signin' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${isTr ? 'Giriş Yap' : 'Sign In'}</button>
+                  <button type="button" data-auth-mode="signup" class="min-h-[44px] rounded-lg text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${authMode === 'signup' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${isTr ? 'Kayıt Ol' : 'Sign Up'}</button>
                 </div>
               ` : ''}
               <div class="${sbReady && authMode === 'signin' ? 'hidden' : ''}">
@@ -6528,12 +6498,15 @@
                 <input id="acc-club" name="organization" autocomplete="organization" ${sbReady && authMode === 'signin' ? '' : 'required'} type="text" placeholder="${isTr? 'Örn. PaintPlan Spor Okulu': 'e.g. PaintPlan Academy'}" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
               </div>
               <div>
-                <label for="acc-email" class="block text-xs font-bold text-slate-700 mb-1">E-posta</label>
+                <label for="acc-email" class="block text-xs font-bold text-slate-700 mb-1">${isTr ? 'E-posta' : 'Email'}</label>
                 <input id="acc-email" name="email" autocomplete="email" spellcheck="false" required type="email" placeholder="coach@paintplanbasketball.com" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
               </div>
               ${sbReady ? `
                 <div>
-                  <label for="acc-password" class="block text-xs font-bold text-slate-700 mb-1">${isTr ? 'Şifre' : 'Password'}</label>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <label for="acc-password" class="block text-xs font-bold text-slate-700">${isTr ? 'Şifre' : 'Password'}</label>
+                    ${authMode === 'signin' ? `<button id="btn-forgot-password" type="button" class="min-h-[44px] px-2 -my-2 inline-flex items-center text-[11px] font-bold text-orange-700 hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Şifremi Unuttum' : 'Forgot Password?'}</button>` : ''}
+                  </div>
                   <input id="acc-password" name="password" autocomplete="${authMode === 'signup' ? 'new-password' : 'current-password'}" required minlength="6" type="password" placeholder="${isTr ? 'En az 6 karakter' : 'At least 6 characters'}" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
                 </div>
               ` : ''}
@@ -6541,7 +6514,7 @@
                 ${sbReady ? (authMode === 'signup' ? (isTr ? 'Hesap Oluştur' : 'Create Account') : (isTr ? 'Giriş Yap' : 'Sign In')) : (isTr? 'Giriş Yap & Profili Aç': 'Sign In & Activate Profile')}
               </button>
             </form>
-          </details>
+          </div>
           <button id="btn-account-open-monitoring" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-900 font-extrabold text-xs flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
             <span aria-hidden="true">📊</span>
             <span>${escHTML(t('mon_open_btn'))}</span>
@@ -11787,16 +11760,17 @@
       const oauthBtn = e.target.closest('[data-oauth-provider]');
       if (oauthBtn) {
         const provider = oauthBtn.getAttribute('data-oauth-provider');
+        if (provider !== 'google') return;
         const cKvkk = document.getElementById('acc-consent-kvkk')?.checked;
         const cTerms = document.getElementById('acc-consent-terms')?.checked;
         const cWaiver = document.getElementById('acc-consent-waiver')?.checked;
-        if (!cKvkk ||!cTerms ||!cWaiver) {
+        if (!cKvkk || !cTerms || !cWaiver) {
           const box = document.getElementById('acc-legal-box');
           if (box) {
             box.classList.add('ring-2', 'ring-orange-500', 'bg-orange-50');
             box.scrollIntoView({ behavior: 'smooth', block: 'center' });
           }
-          showToast(state.lang === 'tr'? 'Sosyal girişten önce 3 zorunlu yasal onay kutusunu işaretleyin.': 'Please check all 3 required legal consents before social sign-in.');
+          showToast(state.lang === 'tr'? 'Google ile girişten önce 3 zorunlu yasal onay kutusunu işaretleyin.': 'Please check all 3 required legal consents before continuing with Google.');
           return;
         }
         const consentsObj = {
@@ -11804,111 +11778,74 @@
           kvkk: true,
           termsAndSales: true,
           waiver: true,
-          socialAuthScope: provider,
+          socialAuthScope: 'google',
           acceptedAt: new Date().toISOString()
         };
         if (typeof isSupabaseReady === 'function' && isSupabaseReady()) {
-          supabaseSignInOAuth(provider, consentsObj);
+          supabaseSignInOAuth('google', consentsObj);
           return;
         }
-        const pLabel = provider === 'google'? 'Google': (provider === 'facebook'? 'Facebook': 'Apple');
-        const defaultEmail = provider === 'google'? 'coach.google@paintplanbasketball.com': (provider === 'facebook'? 'coach.fb@paintplanbasketball.com': 'coach.apple@paintplanbasketball.com');
-        const nameVal = document.getElementById('acc-name')?.value?.trim() || `Coach (${pLabel})`;
+        const defaultEmail = 'coach.google@paintplanbasketball.com';
+        const nameVal = document.getElementById('acc-name')?.value?.trim() || 'Coach (Google)';
         const clubVal = document.getElementById('acc-club')?.value?.trim() || 'PaintPlan Academy';
         const emailVal = document.getElementById('acc-email')?.value?.trim() || defaultEmail;
         state.account = {
-          name: nameVal === 'Coach'? `Coach (${pLabel})`: nameVal,
+          name: nameVal === 'Coach'? 'Coach (Google)': nameVal,
           club: clubVal,
           email: emailVal === 'coach@paintplanbasketball.com'? defaultEmail: emailVal,
-          authProvider: provider,
-          linkedProviders: [provider],
+          authProvider: 'google',
+          linkedProviders: ['google'],
           legalConsents: consentsObj
         };
         persistState();
-        showToast(state.lang === 'tr'? `✅ ${pLabel} ile giriş yapıldı! (OAuth 2.0 hazır mod)`: `✅ Signed in with ${pLabel}! (OAuth 2.0 ready mode)`);
+        showToast(state.lang === 'tr'? '✅ Google ile giriş yapıldı!': '✅ Signed in with Google!');
         renderAccountModal();
         renderAll();
         closeDialogAndRestoreFocus('modal-account');
         return;
       }
 
-      const magicToggleBtn = e.target.closest('#btn-magic-link-toggle');
-      if (magicToggleBtn) {
-        const panel = document.getElementById('magic-link-panel');
-        if (panel) {
-          const isNowHidden = panel.classList.toggle('hidden');
-          magicToggleBtn.setAttribute('aria-expanded', String(!isNowHidden));
-        }
-        return;
-      }
-
-      if (e.target.closest('#btn-send-magic-link')) {
-        const emailInput = document.getElementById('magic-link-email');
+      if (e.target.closest('#btn-forgot-password')) {
+        const emailInput = document.getElementById('acc-email');
         const emailVal = (emailInput?.value || '').trim();
-        if (!emailVal ||!emailVal.includes('@')) {
-          showToast(state.lang === 'tr'? 'Lütfen geçerli bir e-posta adresi girin.': 'Please enter a valid email address.');
+        if (!emailVal || !emailVal.includes('@')) {
+          showToast(state.lang === 'tr'
+            ? 'Şifre sıfırlama bağlantısı için önce e-posta adresini yaz.'
+            : 'Enter your email address first to receive a password reset link.');
+          emailInput?.focus();
           return;
         }
-        const cKvkk = document.getElementById('acc-consent-kvkk')?.checked;
-        const cTerms = document.getElementById('acc-consent-terms')?.checked;
-        const cWaiver = document.getElementById('acc-consent-waiver')?.checked;
-        if (!cKvkk ||!cTerms ||!cWaiver) {
-          const box = document.getElementById('acc-legal-box');
-          if (box) {
-            box.classList.add('ring-2', 'ring-orange-500', 'bg-orange-50');
-            box.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          }
-          showToast(state.lang === 'tr'? 'Sihirli bağlantı için 3 zorunlu yasal onay kutusunu işaretleyin.': 'Check all 3 required legal consents for Magic Link sign-in.');
-          return;
-        }
-        const magicConsents = {
-          version: 'v1.1',
-          kvkk: true,
-          termsAndSales: true,
-          waiver: true,
-          socialAuthScope: 'magic_link',
-          acceptedAt: new Date().toISOString()
-        };
         if (typeof isSupabaseReady === 'function' && isSupabaseReady()) {
-          supabaseSendMagicLink(emailVal, document.getElementById('acc-club')?.value?.trim() || 'PaintPlan Academy', magicConsents);
-          return;
+          supabaseResetPassword(emailVal);
+        } else {
+          showToast(state.lang === 'tr'
+            ? 'Yerel modda şifre gerekmez; doğrudan e-posta ile giriş yapabilirsin.'
+            : 'No password needed in local mode; sign in directly with your email.');
         }
-        state.account = {
-          name: emailVal.split('@')[0].replace(/[._-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase()) || 'Coach',
-          club: document.getElementById('acc-club')?.value?.trim() || 'PaintPlan Academy',
-          email: emailVal,
-          authProvider: 'magic_link',
-          linkedProviders: [],
-          legalConsents: magicConsents
-        };
-        persistState();
-        showToast(state.lang === 'tr'? `✨ ${emailVal} için sihirli bağlantı doğrulandı!`: `✨ Magic Link verified for ${emailVal}!`);
-        renderAccountModal();
-        renderAll();
         return;
       }
 
       const linkBtn = e.target.closest('[data-link-provider]');
       if (linkBtn && state.account) {
         const pid = linkBtn.getAttribute('data-link-provider');
-        const pName = pid === 'google'? 'Google': (pid === 'facebook'? 'Facebook': 'Apple');
-        const linked = Array.isArray(state.account.linkedProviders)? [...state.account.linkedProviders]: [];
-        const idx = linked.indexOf(pid);
+        if (pid !== 'google') return;
+        const linked = Array.isArray(state.account.linkedProviders)? state.account.linkedProviders.filter(p => p === 'google'): [];
+        const idx = linked.indexOf('google');
         if (idx >= 0) {
-          const hasEmailFallback =!state.account.authProvider || state.account.authProvider === 'email' || state.account.authProvider === 'magic_link';
-          if (linked.length === 1 &&!hasEmailFallback) {
-            showToast(state.lang === 'tr'? 'Son aktif giriş yöntemini kaldırmadan önce başka bir hesap bağlayın.': 'Connect another provider before disconnecting your only sign-in method.');
+          const hasEmailFallback = !state.account.authProvider || state.account.authProvider === 'email';
+          if (!hasEmailFallback) {
+            showToast(state.lang === 'tr'? 'Tek aktif giriş yöntemi Google olduğu için bağlantı kaldırılamaz.': 'Cannot disconnect Google because it is your only active sign-in method.');
             return;
           }
           linked.splice(idx, 1);
           state.account.linkedProviders = linked;
           persistState();
-          showToast(state.lang === 'tr'? `${pName} bağlantısı kaldırıldı.`: `${pName} disconnected.`);
+          showToast(state.lang === 'tr'? 'Google bağlantısı kaldırıldı.': 'Google disconnected.');
         } else {
-          linked.push(pid);
+          linked.push('google');
           state.account.linkedProviders = linked;
           persistState();
-          showToast(state.lang === 'tr'? `✅ ${pName} hesabınız başarıyla bağlandı!`: `✅ ${pName} account linked!`);
+          showToast(state.lang === 'tr'? '✅ Google hesabınız başarıyla bağlandı!': '✅ Google account linked!');
         }
         renderAccountModal();
         return;
@@ -12776,21 +12713,17 @@
       if (error) showToast(error.message || 'OAuth error');
     }
 
-    async function supabaseSendMagicLink(email, club, consentsObj) {
+    async function supabaseResetPassword(email) {
       if (!_sbClient) return;
-      try { sessionStorage.setItem(PENDING_CONSENTS_KEY, JSON.stringify(consentsObj)); } catch (e) {}
       const redirectTo = window.location.origin + window.location.pathname;
-      const { error } = await _sbClient.auth.signInWithOtp({
-        email,
-        options: { emailRedirectTo: redirectTo, data: { club, legal_consents: consentsObj } }
-      });
+      const { error } = await _sbClient.auth.resetPasswordForEmail(email, { redirectTo });
       if (error) {
-        showToast(error.message || 'Magic link error');
+        showToast(error.message || (state.lang === 'tr' ? 'Şifre sıfırlama bağlantısı gönderilemedi.' : 'Could not send password reset link.'));
         return;
       }
       showToast(state.lang === 'tr'
-        ? `✉️ ${email} adresine giriş bağlantısı gönderildi. Gelen kutunu kontrol et!`
-        : `✉️ Sign-in link sent to ${email}. Check your inbox!`);
+        ? `✉️ ${email} adresine şifre sıfırlama bağlantısı gönderildi. Gelen kutunu kontrol et!`
+        : `✉️ Password reset link sent to ${email}. Check your inbox!`);
     }
 
     async function supabaseEmailAuth({ mode, email, password, name, club, legalConsents }) {
