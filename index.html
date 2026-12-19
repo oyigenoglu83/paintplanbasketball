@@ -844,9 +844,9 @@
           <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
             <div class="min-w-0 space-y-1.5">
               <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-extrabold">
-                <span id="hero-stat-drills" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white text-orange-800 shadow-sm tabular-nums">🏀 672 Drill</span>
-                <span id="hero-stat-total" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-slate-950/80 text-white border border-white/20 shadow-sm tabular-nums">1.000 Çalışma</span>
-                <span id="hero-stat-ltad" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-100 border border-emerald-300/40 shadow-sm">8–16 Yaş · LTAD</span>
+                <span id="hero-stat-drills" title="672 Dril · 120 Oyun · 208 Atletik" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white text-orange-800 shadow-sm tabular-nums">🏀 1.000 Antrenör Çalışması</span>
+                <span id="hero-stat-total" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-slate-950/80 text-white border border-white/20 shadow-sm tabular-nums">⚡ +100 Solo</span>
+                <span id="hero-stat-ltad" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-100 border border-emerald-300/40 shadow-sm">6–16 Yaş · LTAD</span>
               </div>
               <h1 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight leading-tight drop-shadow-sm" data-i18n="drills_title">Basketbol Drill Kütüphanesi</h1>
               <p class="text-xs sm:text-sm text-orange-50 font-medium max-w-xl leading-snug" data-i18n="drills_subtitle">Yaşını ve becerini seç, diyagramlı çalışmanı saniyeler içinde bul.</p>
@@ -3552,11 +3552,19 @@
           : 'Pick an age stage and skill—find diagrammed drills in seconds.';
       }
       const statDrills = document.getElementById('hero-stat-drills');
-      if (statDrills) statDrills.textContent = state.lang === 'tr' ? `🏀 ${DRILLS.length} Drill` : `🏀 ${DRILLS.length} Drills`;
+      if (statDrills) {
+        const totalCoach = getAllItems().length;
+        statDrills.textContent = state.lang === 'tr'
+          ? `🏀 ${totalCoach.toLocaleString('tr-TR')} Antrenör Çalışması`
+          : `🏀 ${totalCoach.toLocaleString('en-US')} Coach Modules`;
+        statDrills.title = state.lang === 'tr'
+          ? `${DRILLS.length} Dril · ${GAMES.length} Oyun · ${ATHLETIC_WORKOUTS.length} Atletik`
+          : `${DRILLS.length} Drills · ${GAMES.length} Games · ${ATHLETIC_WORKOUTS.length} Athletic`;
+      }
       const statTotal = document.getElementById('hero-stat-total');
-      if (statTotal) statTotal.textContent = state.lang === 'tr' ? `${getAllItems().length.toLocaleString('tr-TR')} Çalışma` : `${getAllItems().length.toLocaleString('en-US')} Modules`;
+      if (statTotal) statTotal.textContent = `⚡ +${SOLO_DRILLS.length} Solo`;
       const statLtad = document.getElementById('hero-stat-ltad');
-      if (statLtad) statLtad.textContent = state.lang === 'tr' ? '8–16 Yaş · LTAD' : 'Ages 8–16 · LTAD';
+      if (statLtad) statLtad.textContent = state.lang === 'tr' ? '6–16 Yaş · LTAD' : 'Ages 6–16 · LTAD';
       const gSearch = document.getElementById('game-search');
       if (gSearch) gSearch.placeholder = state.lang === 'tr'? 'Oyun veya kazanım ara...': 'Search games or outcomes...';
       const aSearch = document.getElementById('ath-search');
