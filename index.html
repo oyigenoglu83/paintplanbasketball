@@ -555,8 +555,8 @@
         <button id="btn-lang-toggle" type="button" title="Language" aria-label="Dil Değiştir / Switch Language" class="min-w-[44px] min-h-[44px] px-2 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-orange-300 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
           EN
         </button>
-        <!-- Pro Button -->
-        <button id="btn-pro-modal" type="button" aria-label="PaintPlan PRO" class="min-w-[44px] min-h-[44px] px-2 sm:px-2.5 py-1.5 rounded-lg bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 text-xs font-extrabold transition flex items-center justify-center gap-1 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+        <!-- Pro Button (hidden during FREE_LAUNCH_MODE) -->
+        <button id="btn-pro-modal" type="button" hidden aria-label="PaintPlan PRO" class="min-w-[44px] min-h-[44px] px-2 sm:px-2.5 py-1.5 rounded-lg bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 text-xs font-extrabold transition flex items-center justify-center gap-1 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
           <i data-lucide="crown" class="w-3.5 h-3.5"></i>
           <span id="pro-badge-label" class="hidden sm:inline">PRO</span>
         </button>
@@ -904,7 +904,7 @@
               <option value="10">👥 Bugün 10 Oyuncu Var</option>
               <option value="12">👥 Bugün 12+ Oyuncu Var</option>
             </select>
-            <button id="btn-free-only" type="button" aria-pressed="false" class="min-h-[44px] px-3 py-2 rounded-xl border border-sky-300 bg-white hover:bg-emerald-50 hover:border-emerald-400 hover:text-emerald-950 text-xs font-bold text-sky-950 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600">
+            <button id="btn-free-only" type="button" hidden aria-pressed="false" class="min-h-[44px] px-3 py-2 rounded-xl border border-sky-300 bg-white hover:bg-emerald-50 hover:border-emerald-400 hover:text-emerald-950 text-xs font-bold text-sky-950 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600">
               🔓 Sadece Açık
             </button>
             <div class="flex items-center gap-1 bg-sky-100/90 border border-sky-200/90 p-1 rounded-xl shrink-0" id="court-area-filter-bar"></div>
@@ -3256,6 +3256,15 @@
     // =========================================================================
     // 9. RENDER FUNCTIONS
     // =========================================================================
+    // Launch feature flag: set to false to re-enable Pro locks & billing UI later
+    const FREE_LAUNCH_MODE = true;
+    function hasFullAccess() {
+      return FREE_LAUNCH_MODE || Boolean(state.isPro);
+    }
+    function isItemLocked(item) {
+      return !FREE_LAUNCH_MODE && Boolean(item && item.pro && !state.isPro);
+    }
+
     function applyStaticI18n() {
       document.documentElement.lang = state.lang;
       const lmcHeader = document.getElementById('lbl-mode-coach');
@@ -3796,7 +3805,7 @@
       const pool = [...DRILLS,...(state.customDrills || [])];
       return pool.filter(d => {
         if (state.favOnly &&!state.favorites.includes(d.id)) return false;
-        if (state.freeOnly && d.pro &&!state.isPro) return false;
+        if (!FREE_LAUNCH_MODE && state.freeOnly && d.pro && !state.isPro) return false;
         if (state.rosterCount > 0 && parseMinPlayers(d.players) > state.rosterCount) return false;
         if (state.ageFilter!== 'all' && d.age!== state.ageFilter) return false;
         if (state.courtFilter!== 'all' && d.court!== state.courtFilter) return false;
@@ -3908,7 +3917,7 @@
       grid.innerHTML = visibleList.map(d => {
         const cat = getCat(d.cat);
         const inLab = state.labItems.some(item => item.drillId === d.id);
-        const locked = d.pro &&!state.isPro;
+        const locked = isItemLocked(d);
         return `
           <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col cursor-pointer">
             <div class="relative p-3 pb-0 cursor-pointer drill-open-trigger" data-id="${d.id}">
@@ -3920,7 +3929,7 @@
                   ${cat.order}. ${cat[state.lang]}
                 </span>
               </div>
-              ${d.pro? `
+              ${!FREE_LAUNCH_MODE && d.pro? `
                 <span class="absolute top-5 right-5 px-2 py-0.5 rounded-md text-[10px] font-extrabold ${state.isPro? 'bg-emerald-500 text-white': 'bg-amber-400 text-slate-950'} shadow-sm">
                   ${locked? '🔒 PRO': 'PRO ✓'}
                 </span>
@@ -4998,9 +5007,9 @@
         return !m || Number(m[1]) <= rosterCount;
       };
       const pickFromPool = (pool) => {
-        const freshCompat = pool.filter(d => !usedIds.has(d.id) && isCompatible(d) && (!d.pro || state.isPro));
+        const freshCompat = pool.filter(d => !usedIds.has(d.id) && isCompatible(d) && (!d.pro || hasFullAccess()));
         if (freshCompat.length) return freshCompat[Math.floor(Math.random() * freshCompat.length)];
-        const freshAny = pool.filter(d => !usedIds.has(d.id) && (!d.pro || state.isPro));
+        const freshAny = pool.filter(d => !usedIds.has(d.id) && (!d.pro || hasFullAccess()));
         if (freshAny.length) return freshAny[Math.floor(Math.random() * freshAny.length)];
         const freshAll = pool.filter(d => !usedIds.has(d.id));
         if (freshAll.length) return freshAll[Math.floor(Math.random() * freshAll.length)];
@@ -6210,7 +6219,7 @@
       const isGame = d.kind === 'game';
       const isSolo = d.kind === 'solo';
       const cat = getCat(d.cat);
-      const locked = d.pro &&!state.isPro;
+      const locked = isItemLocked(d);
       const inLab = state.labItems.some(x => x.drillId === d.id);
 
       document.getElementById('modal-drill-title').textContent = d.title[state.lang];
@@ -6220,7 +6229,7 @@
         </span>
         ${d.ages.map(a => `<span class="px-2 py-0.5 rounded-md bg-slate-200 text-slate-800 text-[10px] font-bold">${a} ${state.lang === 'tr'? 'Yaş': 'Yrs'}</span>`).join('')}
         ${isSolo && d.reps? `<span class="px-2 py-0.5 rounded-md bg-teal-100 text-teal-900 text-[10px] font-extrabold">🎯 ${escHTML(d.reps[state.lang])}</span>`: ''}
-        ${d.pro? `<span class="px-2 py-0.5 rounded-md bg-amber-400 text-slate-950 text-[10px] font-extrabold">PRO</span>`: ''}
+        ${!FREE_LAUNCH_MODE && d.pro? `<span class="px-2 py-0.5 rounded-md bg-amber-400 text-slate-950 text-[10px] font-extrabold">PRO</span>`: ''}
       `;
       const courtLbl = d.court === 'solo_room'? (state.lang === 'tr'? 'Ev / Potasız Alan': 'Home / No-Hoop Space'): (d.court === 'full'? t('full_court'): t('half_court'));
       document.getElementById('modal-drill-meta').textContent = `⏱ ${d.duration} ${t('unit_min')} • ${isSolo? '👤 1': '👥 ' + d.players} • ${courtLbl}${isSolo && d.ballSize? ' • 🏀 ' + d.ballSize[state.lang]: ''}`;
@@ -6456,7 +6465,7 @@
             </div>
           </div>
           <div class="text-xs text-slate-600 bg-slate-50 rounded-xl p-3 border border-slate-200 space-y-1.5">
-            <div>${isTr? `Kayıtlı Program Sayısı: <strong>${state.savedPlans.length}</strong> • Üyelik: <strong>${state.isPro? 'Pro Koç': 'Ücretsiz'}</strong>`: `Saved Plans: <strong>${state.savedPlans.length}</strong> • Tier: <strong>${state.isPro? 'Pro Coach': 'Free'}</strong>`}</div>
+            <div>${isTr? `Kayıtlı Program Sayısı: <strong>${state.savedPlans.length}</strong> • Erişim: <strong>${FREE_LAUNCH_MODE ? 'Tam Erişim (Ücretsiz)' : (state.isPro? 'Pro Koç': 'Ücretsiz')}</strong>`: `Saved Plans: <strong>${state.savedPlans.length}</strong> • Access: <strong>${FREE_LAUNCH_MODE ? 'Full Access (Free)' : (state.isPro? 'Pro Coach': 'Free')}</strong>`}</div>
             ${typeof renderCloudSyncStatusRow === 'function' ? renderCloudSyncStatusRow(isTr) : ''}
             <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-slate-200/80 text-[11px]">
               <span class="text-emerald-700 font-bold">✅ ${state.account.legalConsents? (isTr? `KVKK, Şartlar &amp; Sorumluluk Reddi onaylı (${state.account.legalConsents.acceptedAt.slice(0, 10)})`: `Legal consents recorded (${state.account.legalConsents.acceptedAt.slice(0, 10)})`): (isTr? 'Yasal metinler erişime açık': 'Legal policies available')}</span>
@@ -6474,10 +6483,10 @@
             <span aria-hidden="true">📊</span>
             <span>${escHTML(t('mon_open_btn'))}</span>
           </button>
-          <button id="btn-account-open-billing" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 font-extrabold text-sm flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+          ${!FREE_LAUNCH_MODE ? `<button id="btn-account-open-billing" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 font-extrabold text-sm flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
             <span aria-hidden="true">👑</span>
             <span>${isTr? 'Abonelik & Faturaları Yönet': 'Manage Subscription & Invoices'}</span>
-          </button>
+          </button>` : ''}
           <button id="btn-sign-out" type="button" class="w-full min-h-[44px] py-2.5 rounded-xl border border-rose-200 text-rose-700 hover:bg-rose-50 font-bold text-sm transition">
             ${isTr? 'Çıkış Yap': 'Sign Out'}
           </button>
@@ -7076,7 +7085,7 @@
       grid.innerHTML = visibleAth.map(w => {
         const pil = ATHLETIC_PILLARS.find(x => x.id === w.pillar) || ATHLETIC_PILLARS[0];
         const inLab = state.labItems.some(item => item.drillId === w.id);
-        const locked = w.pro &&!state.isPro;
+        const locked = isItemLocked(w);
         return `
           <article class="bg-white rounded-2xl border border-emerald-200/80 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col cursor-pointer">
             <div class="relative p-3 pb-0 cursor-pointer drill-open-trigger" data-id="${w.id}">
@@ -7088,7 +7097,7 @@
                   ⚡ ${pil[state.lang]}
                 </span>
               </div>
-              ${w.pro? `
+              ${!FREE_LAUNCH_MODE && w.pro? `
                 <span class="absolute top-5 right-5 px-2 py-0.5 rounded-md text-[10px] font-extrabold ${state.isPro? 'bg-emerald-500 text-white': 'bg-amber-400 text-slate-950'} shadow-sm">
                   ${locked? '🔒 PRO': 'PRO ✓'}
                 </span>
@@ -8937,7 +8946,7 @@
           x.kind === currItem.kind &&
           (currItem.kind === 'drill'? x.cat === currItem.cat: (currItem.kind === 'game'? x.focus === currItem.focus: x.pillar === currItem.pillar)) &&
           parseMinPlayers(x.players) <= (state.rosterCount || 99) &&
-          (!x.pro || state.isPro)
+          (!x.pro || hasFullAccess())
         );
         const pick = candidates.find(x => x.age === currItem.age) || candidates[0];
         if (pick) {
@@ -9569,7 +9578,7 @@
         const existingIds = new Set(state.labItems.map(i => i.drillId));
         const existingCats = new Set(state.labItems.map(i => getItemById(i.drillId)?.cat).filter(Boolean));
         const priorityCats = ['warmup', 'footwork', 'ballhandling', 'passing', 'shooting', 'cutting', 'offense', 'defense', 'rebounding', 'transition', 'athletic', 'ssg'];
-        const pool = DRILLS.filter(d => (!d.pro || state.isPro) && d.ages.includes(ageBand) &&!existingIds.has(d.id));
+        const pool = DRILLS.filter(d => (!d.pro || hasFullAccess()) && d.ages.includes(ageBand) &&!existingIds.has(d.id));
         let runningMin = currentMin;
         let addedCount = 0;
         const searchOrder = [...priorityCats.filter(c =>!existingCats.has(c)),...priorityCats];
@@ -10469,7 +10478,7 @@
     });
 
     document.getElementById('btn-build-from-filter').addEventListener('click', () => {
-      const pool = getFilteredDrills().filter(d =>!d.pro || state.isPro);
+      const pool = getFilteredDrills().filter(d => !d.pro || hasFullAccess());
       if (!pool.length) {
         showToast(state.lang === 'tr'? 'Seçili filtrede çalışma bulunamadı.': 'No drills match the current filter.');
         return;
@@ -10891,7 +10900,16 @@
         showToast(t('toast_need_drills'));
         return;
       }
-      const isGuestSave = !state.account;
+      if (!state.account) {
+        renderAccountModal();
+        openDialogWithFocus('modal-account');
+        const msg = state.lang === 'tr'
+          ? 'Programını kaydetmek ve tüm cihazlarından erişmek için ücretsiz giriş yap (Google veya E-posta). Hazırladığın antrenman akışı korundu.'
+          : 'Sign in for free (Google or Email) to save your practice plan and access it on any device. Your draft plan is safely preserved.';
+        setAuthFeedback('info', msg);
+        return;
+      }
+      const isGuestSave = false;
       const titleInput = document.getElementById('lab-plan-title').value.trim();
       const team = document.getElementById('lab-team-select').value;
       const period = document.getElementById('lab-period-select').value;
@@ -12344,7 +12362,7 @@
       }
 
       // Coach mode
-      const allowItem = d => d && (!d.pro || state.isPro);
+      const allowItem = d => d && (!d.pro || hasFullAccess());
       let basePool = [];
       if (state.activeTab === 'games') basePool = GAMES.filter(allowItem);
       else if (state.activeTab === 'athletic') basePool = ATHLETIC_WORKOUTS.filter(allowItem);
