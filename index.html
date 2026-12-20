@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=30" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=31" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -404,11 +404,17 @@
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
 .print-only { display: none; }
+    .pp-print-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 640px) {
+      .pp-print-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @page { size: A4; margin: 12mm; }
     @media print {
-      body { background: var(--pp-white)!important; background-image: none!important; }
-.no-print, main, header, nav { display: none!important; }
-.print-only { display: block!important; padding: 16px; }
-.print-card { break-inside: avoid; border: 1px solid var(--pp-border-strong)!important; box-shadow: none!important; }
+      body { background: var(--pp-white)!important; background-image: none!important; -webkit-print-color-adjust: exact!important; print-color-adjust: exact!important; }
+      .no-print, main, header, nav, footer, [role="dialog"] { display: none!important; }
+      .print-only { display: block!important; padding: 0!important; }
+      .pp-print-grid { display: grid!important; grid-template-columns: 1fr 1fr!important; gap: 12px!important; }
+      .print-card { break-inside: avoid; page-break-inside: avoid; border: 1px solid var(--pp-border-strong)!important; box-shadow: none!important; }
     }
 .pp-court-flipped svg { transform: rotate(180deg); transition: transform 0.3s ease; }
 .pp-court-flipped svg text { transform-box: fill-box; transform-origin: center; transform: rotate(180deg); }
@@ -1510,19 +1516,19 @@
 
             <!-- Unified Primary Output Bar (Single Compact Row Above Queue for Zero-Scroll Court Access) -->
             <div id="lab-output-bar" class="pb-1">
-              <div class="flex items-center gap-1.5 sm:gap-2">
-                <button id="btn-start-live" type="button" class="flex-1 min-w-0 min-h-[44px] py-2 px-2.5 sm:px-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
+              <div class="flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2">
+                <button id="btn-start-live" type="button" class="flex-1 min-w-[140px] min-h-[44px] py-2 px-2.5 sm:px-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
                   <i data-lucide="play-circle" class="w-4 h-4 shrink-0"></i>
                   <span class="truncate" data-i18n="btn_start_live">Canlı Antrenmanı Başlat</span>
                 </button>
-                <button id="btn-save-plan" type="button" class="flex-1 min-w-0 min-h-[44px] py-2 px-2.5 sm:px-3.5 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+                <button id="btn-save-plan" type="button" class="flex-1 min-w-[130px] min-h-[44px] py-2 px-2.5 sm:px-3.5 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
                   <i data-lucide="save" class="w-4 h-4 shrink-0"></i>
                   <span class="truncate" data-i18n="btn_save_plan">Hesabıma Kaydet</span>
                 </button>
-                <details id="lab-share-drawer" class="relative shrink-0 no-print">
-                  <summary id="btn-lab-share-summary" aria-label="Yazdır, Kopyala ve Veli Özeti" class="list-none cursor-pointer min-w-[44px] min-h-[44px] px-2.5 sm:px-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 font-extrabold text-xs flex items-center justify-center gap-1 select-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+                <details id="lab-share-drawer" class="relative w-full sm:w-auto shrink-0 no-print">
+                  <summary id="btn-lab-share-summary" aria-label="Yazdır, Kopyala ve Veli Özeti" class="list-none cursor-pointer w-full sm:w-auto min-w-[44px] min-h-[44px] px-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center gap-1.5 select-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
                     <i data-lucide="printer" class="w-4 h-4 text-slate-600 shrink-0"></i>
-                    <span id="lbl-lab-share-drawer" class="hidden sm:inline whitespace-nowrap">Yazdır &amp; Paylaş</span>
+                    <span id="lbl-lab-share-drawer" class="whitespace-nowrap">Yazdır &amp; Paylaş</span>
                     <span class="text-[10px] text-slate-500" aria-hidden="true">▾</span>
                   </summary>
                   <div class="absolute right-0 top-full mt-1.5 z-30 w-60 max-w-[calc(100vw-2rem)] p-2 rounded-2xl bg-white border border-slate-200 shadow-xl flex flex-col gap-1.5">
@@ -1659,11 +1665,11 @@
         </div>
 
         <!-- Period Sub-Tabs (Calendar + Daily / Weekly / Monthly) -->
-        <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar border-b border-slate-200 pb-3" id="plan-period-tabs">
-          <button type="button" data-period="calendar" aria-pressed="false" class="period-tab-btn shrink-0 min-h-[44px] px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" id="tab-plans-calendar">📅 Takvim</button>
-          <button type="button" data-period="daily" aria-pressed="true" class="period-tab-btn shrink-0 min-h-[44px] px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="tab_daily">Günlük</button>
-          <button type="button" data-period="weekly" aria-pressed="false" class="period-tab-btn shrink-0 min-h-[44px] px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="tab_weekly">Haftalık</button>
-          <button type="button" data-period="monthly" aria-pressed="false" class="period-tab-btn shrink-0 min-h-[44px] px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="tab_monthly">Aylık</button>
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 border-b border-slate-200 pb-3" id="plan-period-tabs">
+          <button type="button" data-period="calendar" aria-pressed="false" class="period-tab-btn shrink-0 min-h-[44px] px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" id="tab-plans-calendar">📅 Takvim</button>
+          <button type="button" data-period="daily" aria-pressed="true" class="period-tab-btn shrink-0 min-h-[44px] px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="tab_daily">Günlük</button>
+          <button type="button" data-period="weekly" aria-pressed="false" class="period-tab-btn shrink-0 min-h-[44px] px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="tab_weekly">Haftalık</button>
+          <button type="button" data-period="monthly" aria-pressed="false" class="period-tab-btn shrink-0 min-h-[44px] px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="tab_monthly">Aylık</button>
         </div>
 
         <!-- Monthly Skill Balance & Blind-Spot Radar -->
@@ -1931,6 +1937,10 @@
           <button id="btn-modal-delete-custom" type="button" class="hidden min-h-[44px] min-w-[44px] px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 font-extrabold text-xs transition flex items-center justify-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500">
             <span aria-hidden="true">🗑</span>
             <span id="lbl-modal-delete-custom">Sil</span>
+          </button>
+          <button id="btn-modal-print-drill" type="button" aria-label="Bu Çalışmayı Yazdır / Önizle" title="Bu Çalışmayı A4 Önizle ve Yazdır" class="min-h-[48px] min-w-[44px] px-3 py-2.5 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+            <span aria-hidden="true">🖨️</span>
+            <span id="lbl-modal-print-drill" class="hidden sm:inline">Yazdır</span>
           </button>
           <button id="btn-modal-solo-live" type="button" class="min-h-[48px] px-3.5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs sm:text-sm transition flex items-center justify-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" title="Mevcut antrenman planını bozmadan bu çalışmayı hemen Canlı Saha Kronometresi ile başlat">
             <span aria-hidden="true">⏱</span>
@@ -2200,6 +2210,35 @@
           Kütüphaneme Ekle &amp; Atölyeye Al
         </button>
       </form>
+    </div>
+  </div>
+
+  <!-- A4 Print & PDF Preview Modal -->
+  <div id="modal-print-preview" role="dialog" aria-modal="true" aria-labelledby="modal-print-preview-title" class="no-print fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-white w-full max-w-4xl max-h-[94vh] rounded-2xl shadow-2xl overflow-hidden flex flex-col">
+      <div class="px-4 sm:px-5 py-3.5 bg-slate-900 text-white flex items-center justify-between gap-3 shrink-0">
+        <div class="min-w-0">
+          <h3 id="modal-print-preview-title" class="text-sm sm:text-base font-extrabold truncate">🖨️ A4 Baskı &amp; PDF Önizleme</h3>
+          <p id="modal-print-preview-sub" class="text-[11px] text-slate-300 mt-0.5">Yazdırmadan veya PDF kaydetmeden önce kağıt çıktısını aşağıda kontrol edin.</p>
+        </div>
+        <button id="btn-close-print-preview" type="button" aria-label="Kapat / Close" class="min-w-[44px] min-h-[44px] w-11 h-11 rounded-xl bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-white font-bold shrink-0 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">✕</button>
+      </div>
+      <div class="flex-1 overflow-y-auto bg-slate-200/80 p-3 sm:p-6">
+        <div id="print-preview-canvas" class="bg-white rounded-xl border border-slate-300 shadow-lg p-4 sm:p-6 max-w-[840px] mx-auto text-slate-900"></div>
+      </div>
+      <div class="px-4 sm:px-5 py-3 bg-white border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 shrink-0">
+        <span id="lbl-print-preview-tip" class="text-[11px] font-semibold text-slate-600">💡 Yazıcı penceresinde "PDF olarak kaydet" seçerek paylaşabilirsin.</span>
+        <div class="flex flex-wrap items-center gap-2 ml-auto">
+          <button id="btn-print-preview-copy" type="button" class="min-h-[44px] px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-bold text-xs transition flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+            <span aria-hidden="true">📋</span>
+            <span id="lbl-print-preview-copy">Özeti Kopyala</span>
+          </button>
+          <button id="btn-print-preview-exec" type="button" class="min-h-[44px] px-4 py-2 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-extrabold text-xs sm:text-sm shadow-sm transition flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+            <span aria-hidden="true">🖨️</span>
+            <span id="lbl-print-preview-exec">Yazdır / PDF Kaydet</span>
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -5907,6 +5946,7 @@
               <div class="flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-200">
                 <button type="button" class="plan-live-btn min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">▶ ${isTr? 'Canlı Başlat': 'Start Live'}</button>
                 <button type="button" class="plan-load-btn min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">${t('btn_edit_in_lab')}</button>
+                <button type="button" class="plan-print-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0" title="${t('btn_print')}" aria-label="${t('btn_print')}">🖨</button>
                 <button type="button" class="plan-parent-wa-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl bg-green-50 border border-green-200 text-green-700 hover:bg-green-100 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0" title="${isTr? 'Veli WhatsApp Özeti': 'Parent WhatsApp Recap'}" aria-label="${isTr? 'Veli WhatsApp Özeti': 'Parent WhatsApp Recap'}">💬</button>
                 <button type="button" class="plan-dup-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" title="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}" aria-label="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}">⧉</button>
                 <button type="button" class="plan-delete-btn min-h-[44px] py-2 px-2.5 rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}">${t('btn_delete')}</button>
@@ -9526,7 +9566,7 @@
       const a = state.athletes.find(x => x.id === state.openReportAthleteId);
       if (!a) return;
       buildAthletePrintSheet(a);
-      window.print();
+      openPrintPreviewModal({ showCopy: false });
     });
 
     document.getElementById('modal-report').addEventListener('click', e => {
@@ -10081,7 +10121,7 @@
           ${notes? `<div style="font-size:12px; margin-bottom:8px;"><strong>${t('lbl_notes')}:</strong> ${escHTML(notes)}</div>`: ''}
           ${equips? `<div style="font-size:12px; margin-bottom:10px;"><strong>${t('lbl_equip_summary')}</strong> ${escHTML(equips)}</div>`: ''}
           ${buildDiagramLegendHTML(state.lang === 'tr', 'print')}
-          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px;">
+          <div class="pp-print-grid">
             ${itemsToPrint.map((it, idx) => {
               const d = getItemById(it.drillId);
               if (!d) return '';
@@ -10106,13 +10146,64 @@
       `;
     }
 
+    function openPrintPreviewModal(opts = {}) {
+      const isTr = state.lang === 'tr';
+      const sheet = document.getElementById('print-sheet-area');
+      const canvas = document.getElementById('print-preview-canvas');
+      if (sheet && canvas) {
+        canvas.innerHTML = sheet.innerHTML;
+      }
+      const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      setTxt('modal-print-preview-title', isTr ? '🖨️ A4 Baskı & PDF Önizleme' : '🖨️ A4 Print & PDF Preview');
+      setTxt('modal-print-preview-sub', isTr ? 'Yazdırmadan veya PDF kaydetmeden önce kağıt çıktısını aşağıda kontrol edin.' : 'Inspect the A4 layout below before printing or saving as PDF.');
+      setTxt('lbl-print-preview-tip', isTr ? '💡 Yazıcı penceresinde "PDF olarak kaydet" seçerek paylaşabilirsin.' : '💡 Choose "Save as PDF" in the print dialog to share.');
+      setTxt('lbl-print-preview-copy', isTr ? 'Özeti Kopyala' : 'Copy Summary');
+      setTxt('lbl-print-preview-exec', isTr ? 'Yazdır / PDF Kaydet' : 'Print / Save PDF');
+      const copyBtn = document.getElementById('btn-print-preview-copy');
+      if (copyBtn) {
+        const showCopy = opts.showCopy !== false;
+        copyBtn.hidden = !showCopy;
+        copyBtn.classList.toggle('hidden', !showCopy);
+      }
+      document.getElementById('lab-share-drawer')?.removeAttribute('open');
+      openDialogWithFocus('modal-print-preview');
+    }
+
+    document.getElementById('btn-close-print-preview')?.addEventListener('click', () => {
+      closeDialogAndRestoreFocus('modal-print-preview');
+    });
+    document.getElementById('modal-print-preview')?.addEventListener('click', (e) => {
+      if (e.target.id === 'modal-print-preview') closeDialogAndRestoreFocus('modal-print-preview');
+    });
+    document.getElementById('btn-print-preview-exec')?.addEventListener('click', () => {
+      window.print();
+    });
+    document.getElementById('btn-print-preview-copy')?.addEventListener('click', () => {
+      document.getElementById('btn-copy-summary')?.click();
+    });
+    document.getElementById('btn-modal-print-drill')?.addEventListener('click', () => {
+      if (!state.openItemId) return;
+      const d = getItemById(state.openItemId);
+      if (!d) return;
+      closeDialogAndRestoreFocus('modal-drill');
+      buildPrintSheet({
+        title: d.title[state.lang],
+        team: (d.ages || [d.age || '10-12']).join(', ') + (state.lang === 'tr' ? ' Yaş' : ' Yrs'),
+        date: todayISO,
+        notes: '',
+        items: [{ drillId: d.id, duration: Number(d.duration || 10) }]
+      });
+      openPrintPreviewModal({ showCopy: false });
+    });
+
     document.getElementById('btn-print-session').addEventListener('click', () => {
+      document.getElementById('lab-share-drawer')?.removeAttribute('open');
       if (!state.labItems.length) {
         showToast(t('toast_need_drills'));
         return;
       }
       buildPrintSheet();
-      window.print();
+      openPrintPreviewModal({ showCopy: true });
     });
 
     // Ready-Made Template Selector in Practice Lab
@@ -11933,7 +12024,7 @@
               notes: plan.notes || '',
               items: sess.items
             });
-            window.print();
+            openPrintPreviewModal({ showCopy: false });
           }
         }
         return;
