@@ -8942,5 +8942,177 @@
       "tr": "Kolaylaştır: 90/90 geçişinde ellerden arkada hafif destek al. Zorlaştır: Eller göğüste çapraz, desteksiz 90/90 geçişi yap.",
       "en": "Easier: Support lightly with hands behind the hips on 90/90 switches. Harder: Cross arms over chest."
     }
+  },
+  {
+    "id": "ap-saq-8o",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 8,
+    "players": "4–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Düşen Topu Yakala & Huni Önü Çift Ayak Fren",
+      "en": "Ball-Drop Reaction Chase & Two-Foot Cone Brake"
+    },
+    "equip": {
+      "tr": "Her eşe 1 basketbol topu (veya tenis topu), 2 huni",
+      "en": "1 basketball (or tennis ball) and 2 cones per pair"
+    },
+    "setup": {
+      "tr": "Eşler kuru ve boş sahada 3 metre arayla karşı karşıya durur; topu tutan eşin 1 metre önüne bir fren hunisi konur.",
+      "en": "Partners face each other 3m apart on a dry, clear court with a deceleration cone placed 1m in front of the ball-holder."
+    },
+    "rules": {
+      "tr": "Eşlerden biri topu omuz hizasında tutar ve uyarmadan serbest bırakır. Karşıdaki sporcu ilk hızlanmayla top ikinci kez sekmeden yakalar ve hemen huninin önünde kalçayı düşürerek kontrollü çift ayak duruşu (jump-stop) yapar. 3 set × 4–5 reaktif tekrar; tekrarlar arası 20–30 sn yürüyerek dönüş, setler arası 50–60 sn tam dinlenme. Dönüş & Rotasyon: Her tekrar sonrası eşler top tutucu ve koşucu rollerini anında değiştirir.",
+      "en": "One partner holds the ball at shoulder height and drops it without warning. The facing athlete accelerates to catch it before the second bounce and immediately brakes into a balanced two-foot jump-stop right at the cone. 3 sets × 4–5 reactive reps; 20–30s walk-back between reps, 50–60s full rest between sets. Return & Rotation: Partners swap dropper and chaser roles after every rep."
+    },
+    "outcomes": {
+      "tr": "Görsel reaksiyon hızı, ilk adım patlayıcılığı ve güvenli çift ayak frenleme okuryazarlığı.",
+      "en": "Visual reaction speed, first-step burst, and safe two-foot braking literacy."
+    },
+    "cues": {
+      "tr": "Ayak önlerinde hazır bekle, dururken görünmez sandalyeye oturur gibi kalçayı düşür, dizler ayak parmakları hizasında (içe çökme yok)!",
+      "en": "Stay light on the balls of your feet, drop hips like sitting into a chair on the stop, keep knees aligned over middle toes (zero knee valgus)!"
+    },
+    "prog": {
+      "tr": "Kolay: 2 metre mesafeden 2 sekme izniyle veya \"Başla!\" komutuyla yakala. Zor: 4 metreden tek sekmede yakala veya eşin sağa-sola adım atarak çapraz frenleme yaptırsın.",
+      "en": "Easier: Catch within 2 bounces from 2m or with a verbal \"Go!\" cue. Harder: Catch on 1 bounce from 4m or have your partner step left/right to force diagonal braking."
+    }
+  },
+  {
+    "id": "ap-plyo-10o",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 8,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Makas Duruştan Çift Ayak Sessiz İniş & 2 Saniye Kilit",
+      "en": "Split-Stance Quiet Bilateral Landing & 2-Second Stick"
+    },
+    "equip": {
+      "tr": "Saha çizgisi veya düz yer bandı (yüksek kutu/engel yok)",
+      "en": "Court line or flat floor tape (no boxes or high barriers)"
+    },
+    "setup": {
+      "tr": "Sporcular saha çizgisinin gerisinde 1.5 metre aralıklarla sığ makas (split) duruşta sıralanır; zemin kuru ve kaymaz olmalıdır.",
+      "en": "Athletes line up 1.5m apart behind a painted court line in a shallow split stance on a clean, non-slip floor."
+    },
+    "rules": {
+      "tr": "Sporcu çizginin üzerinden düşük yükseklikte yukarı sıçrarken ayaklarını havada paralel omuz genişliğine toplar, ayak önünden tam tabana sessizce inip bilek-diz-kalça üçlü bükülmesiyle tam 2 saniye hareketsiz donar. 3 set × 5–6 kontrollü tekrar (toplam 30–36 temas); tekrarlar arası 8–10 sn sıfırlama, setler arası 75 sn tam dinlenme; iniş kalitesi bozulursa set bitirilir. Dönüş & Rotasyon: Herkes kendi çizgi noktasında eşzamanlı çalışır, her tekrarda öndeki makas ayağı değiştirilir.",
+      "en": "From a shallow split stance, hop low over the court line while gathering feet symmetrically to shoulder width, landing softly forefoot-to-full-foot with triple flexion (ankles-knees-hips) and freezing motionless for 2 full seconds. 3 sets × 5–6 controlled reps (30–36 total foot contacts); 8–10s reset between reps, 75s full rest between sets; stop immediately if landing symmetry drops. Return & Rotation: Everyone works simultaneously on their own spot, alternating the front split foot each rep."
+    },
+    "outcomes": {
+      "tr": "Eksantrik kuvvet emilimi, simetrik diz hizası ve ACL/bilek koruyucu sessiz iniş mekaniği.",
+      "en": "Eccentric force absorption, symmetrical knee tracking, and ACL/ankle-protective quiet landing mechanics."
+    },
+    "cues": {
+      "tr": "Sessiz ninja ayakları! Dizler kesinlikle içe çökmeden ayak parmakları hizasında kalsın, göğüs dik, 2 saniye kıpırdamadan kilitle!",
+      "en": "Quiet ninja feet! Keep knees strictly aligned over toes (zero medial valgus), chest tall, and stick the 2-second freeze with zero extra steps!"
+    },
+    "prog": {
+      "tr": "Kolay: Sıçramadan yerden hızlı alçalma (snap-down) ile 2 saniye dengede don. Zor: 2 saniyelik kilit anında eşinden göğüs pası yakalayıp dengeni koru.",
+      "en": "Easier: Perform a no-jump snap-down from tall standing into a 2-second stick. Harder: Catch a partner chest pass while holding the 2-second landing without wobbling."
+    }
+  },
+  {
+    "id": "ap-str-12o",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 9,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Yan Plank Kalça Açma & Arka Bacak Köprü Yürüyüşü",
+      "en": "Side-Plank Clamshell & Hamstring Bridge Walkout Pair"
+    },
+    "equip": {
+      "tr": "Vücut ağırlığı (isteğe bağlı mat; ağır ağırlık yok)",
+      "en": "Bodyweight only (optional mat; zero heavy weights)"
+    },
+    "setup": {
+      "tr": "Sporcular yarı sahada 2 metre boşlukla yan yana yerleşir; iki temel kalça-core koruma hareketi süperset olarak uygulanır.",
+      "en": "Athletes space 2m apart on the half-court to perform this two-move bodyweight hip and posterior-chain stability pair."
+    },
+    "rules": {
+      "tr": "1) Dizler 90° bükülü önkol yan plankta kalçayı yukarıda sabit tutarak üst dizi kontrollü açıp kapat (her taraf 8–10 tekrar). 2) Sırtüstü çift bacak glute köprüde kalçayı yere düşürmeden topuklarla 4 küçük adımla ileri yürüyüp tekrar geri gel (4–5 tam gidiş-dönüş). 3 set, setler arası 50–60 sn dinlenme; bel çukurlaşırsa veya kalça düşerse set durdurulur. Dönüş & Rotasyon: Herkes kendi alanında eşzamanlı çalışır; bir taraf bitince hemen diğer tarafa geçilir.",
+      "en": "1) In a bent-knee forearm side plank, keep hips lifted and smoothly open/close the top knee (8–10 controlled reps per side). 2) In a supine bilateral glute bridge, keep hips off the floor while taking 4 tiny heel steps outward and walking back in (4–5 full walkouts). 3 sets with 50–60s rest between sets; stop the set if lower back arches or pelvis drops. Return & Rotation: Simultaneous personal-space work; switch sides cleanly with zero line waiting."
+    },
+    "outcomes": {
+      "tr": "Yan kalça (gluteus medius) ve arka bacak (hamstring) kuvveti, büyüme atağında diz stabilitesi.",
+      "en": "Lateral hip (gluteus medius) and eccentric hamstring stability protecting knees during growth spurts."
+    },
+    "cues": {
+      "tr": "Kaburgalar kalça hizasında düz, nefesini tutma; köprü yürüyüşünde iki kalça kemiği tavana bakan farlar gibi eşit yükseklikte kalsın!",
+      "en": "Keep ribs stacked over hips and exhale on effort; during walkouts keep both hip bones level like headlights facing the ceiling!"
+    },
+    "prog": {
+      "tr": "Kolay: Kalça yerde yan yatış istiridye açma + 15 saniye sabit çift bacak köprü tutuşu. Zor: Düz bacak yan plankta yavaş bacak kaldırma + 6 adımlık uzun köprü yürüyüşünde 2 sn bekleme.",
+      "en": "Easier: Floor-supported side-lying clamshells + 15s static glute bridge hold. Harder: Straight-leg side plank abduction + 6-step walkout with a 2s pause at full reach."
+    }
+  },
+  {
+    "id": "ap-mob-14o",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 8,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Üç Bölgeli Basketbol Mobilitesi: Kalça, Göğüs Kafesi & Ayak Bileği",
+      "en": "Three-Zone Basketball Mobility: Hip, Thoracic & Soleus Flow"
+    },
+    "equip": {
+      "tr": "Vücut ağırlığı ve boş salon duvarı (isteğe bağlı mat)",
+      "en": "Bodyweight and open gym wall (optional mat)"
+    },
+    "setup": {
+      "tr": "Antrenman sonrası soğuma veya hazırlık bloğunda sporcular duvar yakınına 1.5 metre arayla yerleşir.",
+      "en": "During cooldown or prep, athletes space 1.5m apart near an open gym wall."
+    },
+    "rules": {
+      "tr": "1) Sırtüstü 4-şekli kalça açma (her taraf 30 sn). 2) Yan yatışta üst dizi yere sabitleyip göğüs kafesini yavaş nefes verişle geriye açma (her taraf 5 yavaş rotasyon, son noktada 2 sn bekle). 3) Duvara dönük iki diz hafif bükülü şekilde topukları yerden kaldırmadan arka/ön dizi parmak ucuna doğru esneterek derin baldır-bilek açma (her bilek 30 sn). 2 kontrollü tur, geçişlerde 15–20 sn dinlenme ve rahat nefes; kesinlikle ağrılı zorlama veya yaylanma yok. Dönüş & Rotasyon: Herkes kendi alanında eşzamanlı akışı tamamlar.",
+      "en": "1) Supine Figure-4 glute opener (30s per side). 2) Side-lying thoracic opener: pin the top knee to the floor and rotate the upper shoulder blade back on slow exhales (5 smooth reps per side, 2s hold at end range). 3) Facing the wall with both knees slightly bent and heels glued flat, glide the knee gently over the toes to restore deep soleus/ankle dorsiflexion (30s per ankle). 2 controlled rounds with 15–20s rest and easy breathing between moves; zero ballistic bouncing or joint pain. Return & Rotation: Everyone completes the flow simultaneously in personal space."
+    },
+    "outcomes": {
+      "tr": "Kalça dış rotatorları, torasik omurga rotasyonu ve ayak bileği dorsifleksiyon hareket açıklığı.",
+      "en": "Hip external-rotator release, thoracic spine rotation, and deep ankle dorsiflexion range of motion."
+    },
+    "cues": {
+      "tr": "Dönüşü belden değil sırtın orta bölümünden yap, üst diz yerde sabit kalsın; bilek esnetmede topuk yere yapışık, keskin ağrı olursa hemen dur!",
+      "en": "Rotate from the mid-back—never force the lower back—while keeping the top knee anchored; keep heels glued flat and stop immediately on any sharp pinch!"
+    },
+    "prog": {
+      "tr": "Kolay: Oturarak 4-şekli esneme ve alt bileği tutmadan sadece üst omuz açma uygula. Zor: Torasik açılışta 3 saniye nefesli gevşeme döngüsü ve duvarda yavaş 5 saniyelik bilek salınımları ekle.",
+      "en": "Easier: Perform seated Figure-4 and thoracic rotations without holding the bottom ankle. Harder: Add a 3s exhale-relax cycle in the thoracic opener and slow 5s ankle dorsiflexion pulses."
+    }
   }
 ]

@@ -154,5 +154,6 @@ test('All 1,100 activities (Drills, Games, Athletic, Solo) meet diagram geometry
     }
   }
 
-  assert.equal(drills.length + games.length + athletic.length + solo.length, 1100);
+  const ssot = readJson('ecosystem/SSOT.json');
+  assert.equal(drills.length + games.length + athletic.length + solo.length, ssot.inventory.coach_total + ssot.inventory.solo_drills);
 });
