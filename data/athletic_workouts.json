@@ -155,8 +155,8 @@
       "en": "Player at top of key; coach under rim flashing visual direction signals."
     },
     "rules": {
-      "tr": "Antrenör sağ veya sol kolunu kaldırdığı an oyuncu ilgili kanat hunisine maksimum hızda fırlar, tek ayak frenleyip üst kapıdan ikinci patlayıcı çıkışı yapar. 4 set × 3 tekrar. Dozaj & Dinlenme: 3 set × 15–20 sn yüksek kalite; tekrarlar arası yürüyerek başlangıç çizgisine dönülür, setler arası 45 sn tam dinlenme verilir. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
-      "en": "React instantly to coach hand cue, sprint to wing cone, brake hard, and re-accelerate through the upper gate. 4 sets × 3 reps. Dosage & Rest: 3 sets × 15–20s high quality; walk back to the start line between reps with 45s full rest between sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
+      "tr": "Antrenör sağ veya sol kolunu kaldırdığı an oyuncu ilgili kanat hunisine maksimum hızda fırlar, tek ayak frenleyip üst kapıdan ikinci patlayıcı çıkışı yapar. 4 set × 3 tekrar. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar. Tam toparlanma için setler arası 60 sn dinlen.",
+      "en": "React instantly to coach hand cue, sprint to wing cone, brake hard, and re-accelerate through the upper gate. 4 sets × 3 reps. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears. Rest 60s between sets for full recovery."
     },
     "outcomes": {
       "tr": "Oyun içi görsel reaksiyon + yüksek hızlı frenleme gücü.",
@@ -323,8 +323,8 @@
       "en": "1 sturdy box (30–45cm) or 2 cones"
     },
     "setup": {
-      "tr": "Faul çizgisi önünde kasa veya yüksek sıçrama alanı. Sporcular başlangıç çizgisinde aralıklı dizilir ve koç işaretiyle sırayla çıkar.",
-      "en": "Set box or jump zone near the free-throw line. Athletes line up spaced on the baseline and start in waves on the coach’s cue."
+      "tr": "Faul çizgisi önünde kasa veya yüksek sıçrama alanı. Sporcular başlangıç çizgisinde aralıklı dizilir ve koç işaretiyle sırayla çıkar. Sağlam plyo kutusunu kaymaz zemine yerleştir (asla sallanan bank veya sandalye kullanma).",
+      "en": "Set box or jump zone near the free-throw line. Athletes line up spaced on the baseline and start in waves on the coach’s cue. Place a stable plyo box on a non-slip floor (never use an unstable bench or chair)."
     },
     "rules": {
       "tr": "Atletik duruştan kolları geriden savurarak kasa üzerine patlayıcı sıçra, yumuşak in ve adım atarak aşağı in (asla geriye atlama). 3 set × 6–8 tekrar, set arası 90 sn dinlenme. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
@@ -929,8 +929,8 @@
       "en": "Center ring surrounded by 4 diagonal compass cones at 1.2m."
     },
     "rules": {
-      "tr": "Oyuncu merkez halkadan sağ ayak üzerinde 45 derece çapraz huniye sıçrar, diz hizasını bozmadan 2 saniye tek ayak dengede kalır ve merkeze geri sıçrar. 4 pusula yönü sağ ayak, ardından sol ayakla tamamlanır. 2 set. Dozaj & Dinlenme: 3 set × 5–6 patlayıcı tekrar (yumuşak iniş); tekrarlar arası 10 sn reset, setler arası 60 sn tam toparlanma verilir. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
-      "en": "Hop on one leg from the center ring to a diagonal cone, stick a steady 2-second landing with clean knee-over-toe alignment, and hop back to center. Complete all 4 points on right leg, then left. 2 sets. Dosage & Rest: 3 sets × 5–6 explosive reps (soft landings); 10s reset between reps and 60s full recovery between sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
+      "tr": "Oyuncu merkez halkadan sağ ayak üzerinde 45 derece çapraz huniye sıçrar, diz hizasını bozmadan 2 saniye tek ayak dengede kalır ve merkeze geri sıçrar. 4 pusula yönü sağ ayak, ardından sol ayakla tamamlanır. 2 set. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar. Tam toparlanma için setler arası 60 sn dinlen.",
+      "en": "Hop on one leg from the center ring to a diagonal cone, stick a steady 2-second landing with clean knee-over-toe alignment, and hop back to center. Complete all 4 points on right leg, then left. 2 sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears. Rest 60s between sets for full recovery."
     },
     "outcomes": {
       "tr": "Tek bacak çok yönlü diz/ayak bileği stabilitesi ve çapraz iniş kontrolü.",
@@ -1015,8 +1015,8 @@
       "en": "Partners face each other 4m apart holding a deep split-squat lunge (back knee hovering 5cm off the floor)."
     },
     "rules": {
-      "tr": "Oyuncular 25 saniye boyunca alt vücutta derin split-squat izometrik tutuşunu hiç bozmadan gövdelerini dik tutar ve birbirlerine keskin baş üstü / göğüs pasları gönderir. Her sette öndeki bacak değişir (4 set). Dozaj & Dinlenme: 3 set × 8–10 kontrollü tekrar (veya 25–30 sn izometrik); setler arası 35–45 sn dinlenme uygulanır. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
-      "en": "Hold the isometric split-squat position for 25 seconds while snapping rapid overhead and chest passes back and forth without torso wobble. Alternate lead leg across 4 sets. Dosage & Rest: 3 sets × 8–10 controlled reps (or 25–30s isometric hold) with 35–45s rest between sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
+      "tr": "Oyuncular 25 saniye boyunca alt vücutta derin split-squat izometrik tutuşunu hiç bozmadan gövdelerini dik tutar ve birbirlerine keskin baş üstü / göğüs pasları gönderir. Her sette öndeki bacak değişir (4 set). Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar. Tam toparlanma için setler arası 60 sn dinlen.",
+      "en": "Hold the isometric split-squat position for 25 seconds while snapping rapid overhead and chest passes back and forth without torso wobble. Alternate lead leg across 4 sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears. Rest 60s between sets for full recovery."
     },
     "outcomes": {
       "tr": "Bacaklarda laktik yanma varken üst gövde pas gücünü ve kalça-diz stabilitesini koruma.",
@@ -3329,8 +3329,8 @@
       "en": "Rotational Overhead Ball Slam-Fake into Explosive Lateral Slide"
     },
     "equip": {
-      "tr": "Her oyuncuya 1 basketbol topu (veya hafif sağlık topu), 1 yan huni (3m)",
-      "en": "1 basketball (or light med-ball) and 1 lateral cone 3m away per player"
+      "tr": "Her oyuncuya 1 basketbol topu (veya hafif sağlık topu (maks. 2–3 kg)), 1 yan huni (3m)",
+      "en": "1 basketball (or light med-ball (2–3 kg max)) and 1 lateral cone 3m away per player"
     },
     "setup": {
       "tr": "Oyuncular ellerinde topla alçak atletik duruşta başlar; 3 metre yanlarında hedef hunisi ve karşıda koç (C) vardır.",
@@ -5272,8 +5272,8 @@
       "en": "Players (1, 2) stand in two lanes facing two staggered cones and the coach (C)."
     },
     "rules": {
-      "tr": "Oyuncular parmak ucuna yükselip aniden hızlı bir \"Snap-Down\" (hızlı çömelme) ile ilk huniye yatay sıçrar, inişin hemen ardından yer temas süresini kısaltarak ikinci huniye geçer ve orada iki el baş üstünde maksimum dikey ribaund sıçraması yapıp yumuşak iner (4 set × 3 tekrar). Dozaj & Dinlenme: 3 set × 5–6 patlayıcı tekrar (yumuşak iniş); tekrarlar arası 10 sn reset, setler arası 60 sn tam toparlanma verilir. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
-      "en": "Rise tall onto the toes, snap rapidly into an athletic load, broad-jump to the first cone, rebound immediately to the second cone, and launch straight up into a two-hand vertical rebound reach with a soft knee-aligned landing (4 sets of 3 reps). Dosage & Rest: 3 sets × 5–6 explosive reps (soft landings); 10s reset between reps and 60s full recovery between sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
+      "tr": "Oyuncular parmak ucuna yükselip aniden hızlı bir \"Snap-Down\" (hızlı çömelme) ile ilk huniye yatay sıçrar, inişin hemen ardından yer temas süresini kısaltarak ikinci huniye geçer ve orada iki el baş üstünde maksimum dikey ribaund sıçraması yapıp yumuşak iner (4 set × 3 tekrar). Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar. Tam toparlanma için setler arası 60 sn dinlen.",
+      "en": "Rise tall onto the toes, snap rapidly into an athletic load, broad-jump to the first cone, rebound immediately to the second cone, and launch straight up into a two-hand vertical rebound reach with a soft knee-aligned landing (4 sets of 3 reps). Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears. Rest 60s between sets for full recovery."
     },
     "outcomes": {
       "tr": "Gerilme-kısalma döngüsünü (SSC) ve ribaund için hızlı ikinci sıçrama yeteneğini güvenli mekanikle geliştirme.",
@@ -5315,16 +5315,16 @@
       "en": "Players (1, 2) line up at the start of two diagonal cone lanes facing the coach (C)."
     },
     "rules": {
-      "tr": "Oyuncu dış ayağından patlayarak çaprazdaki ilk huniye tek ayak \"Skater Bound\" sıçraması yapar, tek ayak üzerinde güçlü itişle ikinci çapraz huniye geçip orada çift ayak simetrik inişten anında dikey blok/smaç sıçramasına kalkar (her bacak 4 tekrar, 40sn dinlenme). Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
-      "en": "Explode off the outside leg into a diagonal skater bound to the first cone, push powerfully off that single leg to the second cone landing on two feet, and immediately fire straight up into a max vertical jump (4 reps per lead leg, 40s rest). Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
+      "tr": "Oyuncu dış ayağından patlayarak çaprazdaki ilk huniye tek ayak \"Skater Bound\" sıçraması yapar, tek ayak üzerinde güçlü itişle ikinci çapraz huniye geçip orada çift ayak simetrik inişten anında dikey blok/smaç sıçramasına kalkar (her bacak 4 tekrar, 75 sn dinlenme). Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
+      "en": "Explode off the outside leg into a diagonal skater bound to the first cone, push powerfully off that single leg to the second cone landing on two feet, and immediately fire straight up into a max vertical jump (4 reps per lead leg, 75s rest). Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
     },
     "outcomes": {
       "tr": "Tek bacak yatay-çapraz güç üretimini basketboldaki çift ayak dikey sıçrama yüksekliğine aktarma.",
       "en": "Transferring unilateral lateral-diagonal power directly into two-foot vertical jump height."
     },
     "cues": {
-      "tr": "Tek ayak sıçramada kollarını çapraz savur, ikinci hunide iki ayağınla parkeyi sert vurup tavana uzan!",
-      "en": "Drive your arms through the diagonal bound, punch both feet together at the second cone, and explode vertically!"
+      "tr": "Tek ayak sıçramada kollarını çapraz savur, ikinci hunide iki ayağınla parkeyi sert vurup tavana uzan! Her inişi dizler ayak parmakları hizasında sessizce em (diz içe çökmesi yok); antrenmanın başında dinç bacakla uygula.",
+      "en": "Drive your arms through the diagonal bound, punch both feet together at the second cone, and explode vertically! Absorb every landing quietly with knees tracked over toes (zero inward knee valgus); perform fresh at session start."
     },
     "prog": {
       "tr": "Kolay: İlk hunide tek ayak üzerinde 2 saniye durarak dengeyi sabitleme. Zor: Son dikey sıçramada panya kenarına veya hedef yüksekliğe dokunma hedefi.",
@@ -8110,8 +8110,8 @@
       "en": "Partners (1, 2) balance on one leg three meters apart while coach (C) watches ankle and hip alignment."
     },
     "rules": {
-      "tr": "1 ve 2 aynı bacak üzerinde durarak 10'ar göğüs pası alışverişi yapar; pası yakalayan serbest ayağıyla huniye hafifçe uzanıp merkezine döner (her iki bacakta 2 set). Dozaj & Dinlenme: 3 set × 5–6 patlayıcı tekrar (yumuşak iniş); tekrarlar arası 10 sn reset, setler arası 60 sn tam toparlanma verilir. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
-      "en": "Complete 10 crisp chest passes per leg; after each catch, reach the free foot gently toward the cone and return to center (2 sets per leg). Dosage & Rest: 3 sets × 5–6 explosive reps (soft landings); 10s reset between reps and 60s full recovery between sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
+      "tr": "1 ve 2 aynı bacak üzerinde durarak 10'ar göğüs pası alışverişi yapar; pası yakalayan serbest ayağıyla huniye hafifçe uzanıp merkezine döner (her iki bacakta 2 set). Dozaj & Dinlenme: Her bacak için 2–3 set × 6–10 kontrollü tekrar, set arası 30 sn dinlenme (patlayıcı yükseklik değil bilek dengesi odaklı). Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
+      "en": "Complete 10 crisp chest passes per leg; after each catch, reach the free foot gently toward the cone and return to center (2 sets per leg). Dosage & Rest: 2–3 sets × 6–10 controlled reps per leg with 30s rest between sets (focus on ankle stability, not explosive height). Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
     },
     "outcomes": {
       "tr": "Temas ve pas anında tek ayak propriosepsiyonunu, ayak bileği dayanıklılığını ve kalça kontrolünü güçlendirir.",
@@ -8454,8 +8454,8 @@
       "en": "Partners (1, 2) stand 2.5 meters apart at cone markers while coach (C) checks single-leg posture."
     },
     "rules": {
-      "tr": "1 ve 2 aynı ayak üzerinde durarak 6 yumuşak göğüs pası yapar, her yakalamada topu bel etrafında bir kez çevirip pası geri gönderir (her iki ayakta 2 set). Dozaj & Dinlenme: 3 set × 5–6 patlayıcı tekrar (yumuşak iniş); tekrarlar arası 10 sn reset, setler arası 60 sn tam toparlanma verilir. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
-      "en": "Complete 6 soft chest passes while standing on one foot, wrapping the ball once around the waist after every catch (2 sets per leg). Dosage & Rest: 3 sets × 5–6 explosive reps (soft landings); 10s reset between reps and 60s full recovery between sets. Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
+      "tr": "1 ve 2 aynı ayak üzerinde durarak 6 yumuşak göğüs pası yapar, her yakalamada topu bel etrafında bir kez çevirip pası geri gönderir (her iki ayakta 2 set). Dozaj & Dinlenme: Her bacak için 2–3 set × 6–10 kontrollü tekrar, set arası 30 sn dinlenme (patlayıcı yükseklik değil bilek dengesi odaklı). Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek başlangıç sırasının sonuna döner; önceki sporcu ilk huniyi geçince sıradaki başlar.",
+      "en": "Complete 6 soft chest passes while standing on one foot, wrapping the ball once around the waist after every catch (2 sets per leg). Dosage & Rest: 2–3 sets × 6–10 controlled reps per leg with 30s rest between sets (focus on ankle stability, not explosive height). Return & Rotation: After finishing, walk back along the outside lane to the back of the start line; the next athlete goes once the lane clears."
     },
     "outcomes": {
       "tr": "Ayak bileği denge refleksini, gövde merkez kontrolünü ve topla denge koordinasyonunu eğlenceli biçimde geliştirir.",

@@ -248,7 +248,7 @@
     },
     "rules": {
       "tr": "Herkes kendi topunu korurken diğer oyuncuların topunu kontrollü şekilde çizgi dışına çelmeye çalışır. Topu çıkan 5 saniye dışarıda 10 zayıf el vuruşu yapıp oyuna geri döner! Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Protect your own ball while poking others' balls out of bounds. If poked out, complete 10 quick weak-hand pounds outside and jump right back in! Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Protect your own ball while poking others' balls out of bounds. If poked out, complete 10 quick weak-hand pounds outside and jump right back in! Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baskı altında vücutla top koruma, kol kalkanı ve 360° çevre farkındalığı.",
@@ -1044,7 +1044,7 @@
     },
     "rules": {
       "tr": "Her oyuncu sırası geldiğinde kendi istediği mesafeyi seçer: yakın garantili 1 puan mı, orta 2 puan mı, yoksa cesur 3 puan mı? 2 dakika sonunda takımca tam 21 puana ulaşmaya çalışılır! Sahadaki huniler temas/sınır ve dönüş noktalarını gösterir (üstünden sıçranmaz, huni dışından veya dokunup dönerek uygulanır). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "On each turn, players choose their own shot distance: safe 1-pointer, balanced 2-pointer, or bold 3-pointer! Work together as a team to reach 21 points within 2 minutes. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "On each turn, players choose their own shot distance: safe 1-pointer, balanced 2-pointer, or clean mid-range / top-of-key bonus shot within BEEF range (Size 5/6 ball, 8–9 ft hoop if available)! Work together as a team to reach 21 points within 2 minutes. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
     },
     "outcomes": {
       "tr": "Risk ve karar verme eğlencesi, kendi şut menzilini tanıma ve takım stratejisi.",
@@ -2152,7 +2152,7 @@
     },
     "rules": {
       "tr": "Oyuncular kendi uydu hunilerinin etrafında alçak driplingle tam daire (\"yörünge\") çizer; Kontrol Kulesi koç (C) \"YÖRÜNGE DEĞİŞTİR!\" diye bağırdığında herkes topunu diğer eline geçirip en yakındaki farklı bir uydu hunisinin yörüngesine hızla bağlanır! Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Players dribble in a tight circular orbit around a satellite cone using their outside hand; when Mission Control coach (C) yells \"SWITCH ORBIT!\", everyone crosses over and sprints to enter orbit around a new cone. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Players dribble in a tight circular orbit around a satellite cone using their outside hand; when Mission Control coach (C) yells \"SWITCH ORBIT!\", everyone crosses over and sprints to enter orbit around a new cone. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Dairesel driplingde bilek açısı kontrolü, el değiştirme ve başı dik tutarak boş huni bulma.",
@@ -2330,7 +2330,7 @@
     },
     "rules": {
       "tr": "Oyuncular hunilerinin etrafında ve önünde alçak kontrol driplingi yaparken gözlerini hiç Radar Kulesi koçtan (C) ayırmaz; koç (C) parmaklarıyla bir sayı (1, 2, 3, 4 veya 5) gösterdiğinde, topuna hiç bakmadan sayıyı ilk yüksek sesle söyleyip 1 kez el değiştiren oyuncu Radar Puanı kazanır! Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "While dribbling continuously around their cone, players keep their eyes locked on the Radar Tower coach (C), who silently flashes 1 to 5 fingers; players must call out the number instantly and execute a crossover without looking down at the ball. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "While dribbling continuously around their cone, players keep their eyes locked on the Radar Tower coach (C), who silently flashes 1 to 5 fingers; players must call out the number instantly and execute a crossover without looking down at the ball. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Topa bakmadan dripling yapma (gözler yukarıda) ve görsel ipucu yakalama.",
@@ -2507,7 +2507,7 @@
     },
     "rules": {
       "tr": "Şövalyeler toplarını bir elleriyle sürerken boşta kalan kollarını göğüs önünde \"Koruma Kalkanı\" (guard arm) yaparak kule hunilerine ilerler; Ejderha koç (C) kükreyip (\"ATEŞ!\") elini kaldırdığında herkes yan dönüp kalkan kolunu öne uzatarak alçak koruma driplinginde 2 saniye durur! Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Knights dribble toward the tower cones with their free arm held up as a protective \"Knight's Shield\" (guard arm); whenever the Dragon coach (C) roars \"FIRE!\", players turn sideways in a low stance with their shield arm protecting the ball. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Knights dribble toward the tower cones with their free arm held up as a protective \"Knight's Shield\" (guard arm); whenever the Dragon coach (C) roars \"FIRE!\", players turn sideways in a low stance with their shield arm protecting the ball. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Serbest kolu (off-arm) top koruma kalkanı olarak kullanma ve yan duruşta kontrol driplingi.",
@@ -2686,7 +2686,7 @@
     },
     "rules": {
       "tr": "Oyuncular dripling yaparak Labirent Kapılarının arasından geçip Baş Muhafız koçun (C) koruduğu boyalı alana ulaşmaya çalışır; koç (C) elini sağa yatırdığında herkes sağ elle, sola yatırdığında sol elle, iki elini kaldırdığında ise bacak arasından veya alçak V-driplingle labirentten geçer! Sahadaki huniler temas/sınır ve dönüş noktalarını gösterir (üstünden sıçranmaz, huni dışından veya dokunup dönerek uygulanır). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Dribble through the labyrinth gates toward the baseline while obeying the Head Guardian coach's (C) visual signals—right arm raised = right-hand dribble, left arm raised = left-hand dribble, both arms raised = low crossover at the nearest gate. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Dribble through the labyrinth gates toward the baseline while obeying the Head Guardian coach's (C) visual signals—right arm raised = right-hand dribble, left arm raised = left-hand dribble, both arms raised = low crossover at the nearest gate. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Kalabalık içinde yön değiştirme, her iki eli kullanma ve görsel komut okuma.",
@@ -2864,7 +2864,7 @@
     },
     "rules": {
       "tr": "Tekneler kıyı hunilerine doğru driplingle ilerlerken Deniz Feneri koç (C) kendi etrafında yavaşça döner; Fenerin ışığı (koçun yüzü ve açık kolları) oyunculara döndüğü anda herkes alçak çift ayak stop ve koruma driplinginde kıpırdamadan durur, koç yan/arkasını döndüğünde tekrar ilerler! Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Dribble forward whenever the Lighthouse coach (C) faces away or sideways; the instant the Lighthouse turns its beam (arms open) toward the court, stick a balanced two-foot stop while keeping a low control dribble alive. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Dribble forward whenever the Lighthouse coach (C) faces away or sideways; the instant the Lighthouse turns its beam (arms open) toward the court, stick a balanced two-foot stop while keeping a low control dribble alive. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Ani dur-kalk (stop-and-go) dripling kontrolü ve görsel dikkat.",
@@ -3175,7 +3175,7 @@
     },
     "rules": {
       "tr": "Oyuncular tek driplingle kendi fener hunisine yaklaşıp çift ayak \"1-2\" ritmiyle durur ve yüksek kavisli \"Gökkuşağı Şutu\" gönderir; top panyaya veya çembere değdiğinde 1 Fener, deliksiz girdiğinde 3 Altın Fener puanı yazılır ve oyuncular saat yönünde fener değiştirir. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Each player takes one dribble up to their lantern cone, sticks a rhythmic 1-2 footwork stop, and launches a high-arc \"Rainbow Shot\" before rotating clockwise to the next lantern (rim/backboard touch = 1 Lantern, clean make = 3 Golden Lanterns). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Each player takes one dribble up to their lantern cone, sticks a rhythmic 1-2 footwork stop, and launches a high-arc \"Rainbow Shot\" before rotating clockwise to the next lantern (rim/backboard touch = 1 Lantern, clean make = 3 Golden Lanterns). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Driplingden şuta geçişte \"1-2\" ayak ritmini ve yüksek şut kavisini eğlenceli puanlamayla pekiştirme.",
@@ -3352,7 +3352,7 @@
     },
     "rules": {
       "tr": "Oyuncular kendi yıldız hunilerinden şut kullanıp ribaundunu kendisi alarak saat yönünde bir sonraki yıldıza geçer; panyadan giren şut 2 Yıldız, deliksiz giren şut 3 Yıldız kazandırır ve takım 2 dakikada 30 Yıldız toplayarak \"Takımyıldızı\"nı tamamlar. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Each player shoots from their Star Cone, chases their own rebound, and rotates clockwise to the next cone (bank make = 2 Stars, swish = 3 Stars) as the group works together to reach 30 Stars in 2 minutes. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Each player shoots from their Star Cone, chases their own rebound, and rotates clockwise to the next cone (bank make = 2 Stars, swish = 3 Stars) as the group works together to reach 30 Stars in 2 minutes. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Kendi ribaundunu takip etme, farklı şut açılarından denge kurma ve takım içi pozitif şut motivasyonu.",
@@ -3529,7 +3529,7 @@
     },
     "rules": {
       "tr": "Oyuncular tek driplingle kendi hunisine yaklaşıp çift ayak duruşla panyadaki küçük karenin üst köşesini hedefleyerek şut atar (panya isabeti = 2 Altın Puan, deliksiz isabet = 3 Altın Puan) ve ribaundunu alıp bir sonraki istasyona geçer. Takım 2 dakikada 25 Altın Puana ulaşmaya çalışır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Take one dribble to the cone, stick a balanced two-foot stop, aim for the top corner of the backboard square (bank make = 2 Golden Points, swish = 3 Golden Points), rebound your own ball, and rotate clockwise to reach 25 team points in 2 minutes. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Take one dribble to the cone, stick a balanced two-foot stop, aim for the top corner of the backboard square (bank make = 2 Golden Points, swish = 3 Golden Points), rebound your own ball, and rotate clockwise to reach 25 team points in 2 minutes. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Yakın mesafeden panya karesini kullanmayı, tek driplingden dengeli şut duruşunu ve takım içi iş birliğini pekiştirme.",
@@ -3573,7 +3573,7 @@
     },
     "rules": {
       "tr": "Oyuncular baş yukarıda driplingle ilerlerken koçun kaldırdığı parmak sayısını yüksek sesle söyleyip (şifreyi kırıp) köprü hunilerinin arasından geçer; hata yapan elenmez, topu belinden 1 tur çevirip hemen devam eder. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Players dribble heads-up, call out the coach's finger count aloud to 'unlock' the bridge cones, and dribble through; mistakes never eliminate—just circle the ball once around the waist and keep going. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Players dribble heads-up, call out the coach's finger count aloud to 'unlock' the bridge cones, and dribble through; mistakes never eliminate—just circle the ball once around the waist and keep going. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baş yukarıda dripling, görsel tarama ve eğlenceli karar hızı geliştirir.",
@@ -3705,7 +3705,7 @@
     },
     "rules": {
       "tr": "Her oyuncu kendi hunisinde dizlerini büküp yüksek 'gökkuşağı yayı' ile panya karesine şut atar (panya teması = 1 puan, panyadan isabet = 2 puan, deliksiz isabet = 3 puan); tüm takım 2 dakikada 25 puana ulaşmaya çalışır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Players bend their knees and shoot with a high 'rainbow arc' aiming for the backboard square (square hit = 1 pt, bank make = 2 pts, swish = 3 pts) to reach 25 team points in 2 minutes. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Players bend their knees and shoot with a high 'rainbow arc' aiming for the backboard square (square hit = 1 pt, bank make = 2 pts, swish = 3 pts) to reach 25 team points in 2 minutes. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Yüksek şut yayı, yumuşak bilek ve takım hâlinde hedefe odaklanma kazandırır.",
@@ -3749,7 +3749,7 @@
     },
     "rules": {
       "tr": "Koç bir ada adı söylediğinde tüm çocuklar baş yukarıda driplingle o huninin etrafında 1 tur dönüp 'ALTIN!' diye bağırır; her yeni adada dripling eli değişir ve kimse elenmeden toplam 5 altın toplar. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "When the coach names an island, kids dribble heads-up to circle that cone and shout 'GOLD!', switching dribble hands on each new island with zero elimination until collecting 5 golds. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "When the coach names an island, kids dribble heads-up to circle that cone and shout 'GOLD!', switching dribble hands on each new island with zero elimination until collecting 5 golds. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Eğlenceli oyun içinde sağ-sol el dengesi, yön değiştirme ve baş yukarıda alan taraması kazandırır.",
@@ -3881,7 +3881,7 @@
     },
     "rules": {
       "tr": "İki istasyon sırayla yakın panya şutu atar; her panya isabeti takımı merdivende 1 basamak yukarı taşır (1'den 10'a), kaçan şut basamak düşürmez, oyuncu hemen bir adım yaklaşıp ikinci şansını dener. Sahadaki huniler temas/sınır ve dönüş noktalarını gösterir (üstünden sıçranmaz, huni dışından veya dokunup dönerek uygulanır). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Stations alternate close bank shots—each make climbs 1 rung up the 10-rung team ladder; misses never drop a rung and players simply step closer for a confidence rep. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Stations alternate close bank shots—each make climbs 1 rung up the 10-rung team ladder; misses never drop a rung and players simply step closer for a confidence rep. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Panya kullanımını pekiştirir, hata korkusu olmadan takımca hedefe ulaşma motivasyonu yaratır.",
@@ -3925,7 +3925,7 @@
     },
     "rules": {
       "tr": "Çocuklar baş yukarıda driplingle meteor hunilerine çarpmadan uzayda süzülür; koç 'ROKET!' deyince hızlanır, 'YÖRÜNGE!' deyince en yakın huninin etrafında zayıf elle 1 tur döner (sıfır eleme). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Kids dribble heads-up weaving smoothly around meteors; on 'ROCKET!' they speed up, and on 'ORBIT!' they circle the nearest cone once with their weak hand (zero elimination). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Kids dribble heads-up weaving smoothly around meteors; on 'ROCKET!' they speed up, and on 'ORBIT!' they circle the nearest cone once with their weak hand (zero elimination). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baş yukarıda alan farkındalığı, hız kontrolü ve iki el dripling alışkanlığı kazandırır.",
@@ -4057,7 +4057,7 @@
     },
     "rules": {
       "tr": "Oyuncular sırayla panya karesine yüksek yaylı şut atar (panya isabeti = 2 puan, deliksiz = 3 puan); her isabetten sonra bir sonraki renkli huniye geçilir ve takım 2 dakikada 30 puana ulaşır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Players shoot high-arc bank shots (bank make = 2 pts, swish = 3 pts), rotating to the next colored cone after each make to hit 30 team points in 2 minutes. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Players shoot high-arc bank shots (bank make = 2 pts, swish = 3 pts), rotating to the next colored cone after each make to hit 30 team points in 2 minutes. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Panya şutu güvenini, yüksek şut yayını ve takımca skor üretme heyecanını artırır.",
@@ -4101,7 +4101,7 @@
     },
     "rules": {
       "tr": "Kaptan bir yön söylediğinde çocuklar baş yukarıda driplingle o altın hunisinin etrafından 1 tur dönüp 'HAZİNE!' diye bağırır; her yeni sandıkta dripling eli değişir ve kimse elenmeden 6 altın toplanır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Kids dribble heads-up to circle the called gold cone and shout 'TREASURE!', switching dribble hands at each new cone with zero elimination until collecting 6 golds. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Kids dribble heads-up to circle the called gold cone and shout 'TREASURE!', switching dribble hands at each new cone with zero elimination until collecting 6 golds. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baş yukarıda alan farkındalığı, iki el dripling dengesi ve eğlenceli yön değiştirme kazandırır.",
@@ -4233,7 +4233,7 @@
     },
     "rules": {
       "tr": "İki istasyon sırayla yakın panya şutu atar; her panya isabeti takıma 2 puan, deliksiz isabet 3 puan getirir ve takım 2 dakikada 24 puana ulaşır (kaçıran hemen bir adım yaklaşıp moral şutu atar). Sahadaki huniler temas/sınır ve dönüş noktalarını gösterir (üstünden sıçranmaz, huni dışından veya dokunup dönerek uygulanır). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Stations alternate bank shots (bank = 2 pts, swish = 3 pts) aiming for 24 team points in 2 minutes, with misses stepping closer for an instant confidence rep. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Stations alternate bank shots (bank = 2 pts, swish = 3 pts) aiming for 24 team points in 2 minutes, with misses stepping closer for an instant confidence rep. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Yüksek yüzdeli panya kullanımı, takım desteği ve özgüvenli şut ritmi kazandırır.",
@@ -4277,7 +4277,7 @@
     },
     "rules": {
       "tr": "Koç bir istasyon numarası söylediğinde çocuklar baş yukarıda driplingle o huninin etrafından 1 tur dönüp 'TESLİM!' diye bağırır; her yeni teslimatta el değişir ve kimse elenmeden 6 teslimat tamamlanır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Kids dribble heads-up to circle the called station cone and shout 'DELIVERED!', switching hands each delivery with zero elimination until finishing 6 deliveries. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Kids dribble heads-up to circle the called station cone and shout 'DELIVERED!', switching hands each delivery with zero elimination until finishing 6 deliveries. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baş yukarıda alan farkındalığı, iki el dripling dengesi ve eğlenceli yön değiştirme kazandırır.",
@@ -4409,7 +4409,7 @@
     },
     "rules": {
       "tr": "Oyuncular sırayla yüksek gökkuşağı yayıyla panya karesine şut atar (panya isabeti = 2 puan, deliksiz = 3 puan); her isabet sonrası saat yönünde sonraki istasyona geçilir ve takım 2 dakikada 32 puana ulaşır. Sahadaki huniler temas/sınır ve dönüş noktalarını gösterir (üstünden sıçranmaz, huni dışından veya dokunup dönerek uygulanır). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Players shoot high-arc bank shots (bank = 2 pts, swish = 3 pts), rotating clockwise after every make to reach 32 team points in 2 minutes. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Players shoot high-arc bank shots (bank = 2 pts, swish = 3 pts), rotating clockwise after every make to reach 32 team points in 2 minutes. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Panya şutu özgüvenini, yüksek şut yayını ve takımca kutlanan hedef başarısını pekiştirir.",
@@ -4453,7 +4453,7 @@
     },
     "rules": {
       "tr": "Koç bir gezegen adı söylediğinde çocuklar baş yukarıda driplingle o huninin etrafından 1 tur dönüp 'KARGO TESLİM!' diye bağırır; her yeni gezegende el değişir ve kimse elenmeden 6 görev tamamlanır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Kids dribble heads-up to circle the called planet cone and shout 'CARGO DELIVERED!', switching dribble hands at each new planet with zero elimination until finishing 6 missions. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Kids dribble heads-up to circle the called planet cone and shout 'CARGO DELIVERED!', switching dribble hands at each new planet with zero elimination until finishing 6 missions. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baş yukarıda alan farkındalığı, iki el dripling dengesi ve eğlenceli yön değiştirme kazandırır.",
@@ -4585,7 +4585,7 @@
     },
     "rules": {
       "tr": "İki istasyon sırayla yakın panya şutu atar; her panya isabeti takıma 2 puan, deliksiz isabet 3 puan getirir ve takım 2 dakikada 26 puana ulaşır (kaçıran hemen bir adım yaklaşıp moral şutu atar). Sahadaki huniler temas/sınır ve dönüş noktalarını gösterir (üstünden sıçranmaz, huni dışından veya dokunup dönerek uygulanır). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Stations alternate bank shots (bank = 2 pts, swish = 3 pts) aiming for 26 team points in 2 minutes, with misses stepping closer for an instant confidence rep. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Stations alternate bank shots (bank = 2 pts, swish = 3 pts) aiming for 26 team points in 2 minutes, with misses stepping closer for an instant confidence rep. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Yüksek yüzdeli panya kullanımı, takım desteği ve özgüvenli şut ritmi kazandırır.",
@@ -4629,7 +4629,7 @@
     },
     "rules": {
       "tr": "Koç '3-2-1 ATEŞLE!' dediğinde çocuklar baş yukarıda kendi rampasına driplingle gider, huninin yanında 2 saniye tek ayak 'roket dengesi' yaparken driplingi kesmeden sürdürür ve yeni rampaya geçer. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "On '3-2-1 BLAST OFF!', players dribble head-up to a cone pad, hold a two-second single-leg rocket balance while keeping the dribble alive, then fly to a new pad. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "On '3-2-1 BLAST OFF!', players dribble head-up to a cone pad, hold a two-second single-leg rocket balance while keeping the dribble alive, then fly to a new pad. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Dripling sırasında baş yukarıda tarama, tek ayak statik denge ve neşeli ritim kontrolü geliştirir.",
@@ -4807,7 +4807,7 @@
     },
     "rules": {
       "tr": "Koç 'YEŞİL' dediğinde çocuklar baş yukarıda hızlı dripling yapar, 'SARI' dediğinde alçak cep driplingine iner, 'KIRMIZI' dediğinde iki ayak duruş yapıp topu göğüste dondurur. Sahadaki huniler temas/sınır ve dönüş noktalarını gösterir (üstünden sıçranmaz, huni dışından veya dokunup dönerek uygulanır). Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "On 'GREEN' players dribble briskly head-up, on 'YELLOW' they drop into low pocket dribbles, and on 'RED' they freeze in a two-foot stop securing the ball. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "On 'GREEN' players dribble briskly head-up, on 'YELLOW' they drop into low pocket dribbles, and on 'RED' they freeze in a two-foot stop securing the ball. Court cones mark boundaries and turn points (do not jump over them; touch or sweep cleanly around the outside). Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Hız kontrolü, baş yukarıda dinleme-izleme dikkati ve eğlenceli iki ayak frenleme alışkanlığı kazandırır.",
@@ -4985,7 +4985,7 @@
     },
     "rules": {
       "tr": "Koç bir ada numarası söylediğinde çocuklar baş yukarıda driplingle o huninin etrafından 1 tur dönüp 'HAZİNE BİZDE!' diye bağırır; her yeni adada el değişir ve kimse elenmeden 6 ada görevi tamamlanır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Players dribble head-up to loop around the called cone and shout 'TREASURE FOUND!', switching hands at each new island across six non-elimination missions. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Players dribble head-up to loop around the called cone and shout 'TREASURE FOUND!', switching hands at each new island across six non-elimination missions. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baş yukarıda dripling farkındalığı, iki el arasında rahat geçiş ve neşeli yön değiştirme kazandırır.",
@@ -5163,7 +5163,7 @@
     },
     "rules": {
       "tr": "Koç bir gezegen söylediğinde çocuklar baş yukarıda driplingle o huniye ulaşıp 2 saniye alçak cep driplingi yapar, ardından el değiştirerek yeni gezegene uçar; kimse elenmeden 6 tur tamamlanır. Tur & Devam Akışı: Görevini tamamlayan oyuncu topu sıradaki arkadaşına aktarıp sıranın sonuna geçer; 45–60 sn’lik tur sonunda puanlar sayılır ve istasyonlar kaydırılarak yeni tura başlanır.",
-      "en": "Players dribble head-up to the called cone, hold a two-second low pocket dribble, then switch hands to fly to the next planet across six non-elimination rounds. Round & Continuation: After finishing, pass to the next teammate and join the back of the line; after each 45–60s round, tally points and rotate stations for a fresh round."
+      "en": "Players dribble head-up to the called cone, hold a two-second low pocket dribble, then switch hands to fly to the next planet across six non-elimination rounds. Round & Reset: Everyone stays active simultaneously with their own ball for the 45–60s round; on the whistle, freeze in triple-threat, tally points, and launch the next challenge."
     },
     "outcomes": {
       "tr": "Baş yukarıda alan kontrolünü, iki el dripling hakimiyetini ve neşeli tempo geçişlerini pekiştirir.",
