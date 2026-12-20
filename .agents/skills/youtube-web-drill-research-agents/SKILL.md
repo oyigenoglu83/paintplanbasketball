@@ -18,13 +18,13 @@ Bu akış başlatıldığında aşağıdaki 5 uzman ajanı paralel/aşama düzen
 
 1. **Ajan 1 — YouTube Ekipmanlı Basketbol Dril Analisti (`research`)**
    - **Kaynaklar:** `youtube.com` (`Basketball Immersion`, `Coach Mac Basketball`, `Jr. NBA`, `ShotMechanics`, `ILoveBasketballTV` — 6–14 yaş için pro-only/yüksek riskli hareketler filtrelenir).
-   - **Odak:** Gerçek saha uygulamalı, ekipmanlı (huni, çeviklik merdiveni, tenis topu, çift top, çember/panya) driller.
+   - **Odak:** Gerçek saha uygulamalı, ekipmanlı (huni, çeviklik merdiveni, tenis topu, çift top, çember/panya) üst düzey en az 5–6 farklı dril mekaniği çıkarır.
 2. **Ajan 2 — Tarayıcı Yazılı Basketbol Dril Analisti (`research`)**
    - **Kaynaklar:** `fiba.basketball`, `wabc.fiba.com`, `usab.com`, `jr.nba.com`, `breakthroughbasketball.com`, `basketballforcoaches.com`, `fastmodelsports.com`, `coachesclipboard.net`.
-   - **Odak:** Yazılı oyun/dril kütüphaneleri, adım adım rotasyonlar ve taktik diyagram yapıları.
+   - **Odak:** Yazılı oyun/dril kütüphaneleri, adım adım rotasyonlar ve karar vermeli taktik diyagram yapılarından en az 5–6 farklı dril mekaniği çıkarır.
 3. **Ajan 3 — Gençlik Atletik Performans Analisti (`research`)**
    - **Kaynaklar:** `nsca.com`, `kidshealth.org`, `stack.com` ve güvenli YouTube gençlik çeviklik/denge kanalları.
-   - **Odak:** 8–16 yaş LTAD uyumlu `saq`, `plyo`, `strength` (vücut ağırlığı / maks. 2–3 kg hafif sağlık topu; sıfır ağır halter/1RM) ve `mobility` hareketleri.
+   - **Odak:** 8–16 yaş LTAD uyumlu `saq`, `plyo`, `strength` (vücut ağırlığı / maks. 2–3 kg hafif sağlık topu; sıfır ağır halter/1RM) ve `mobility` sütunlarına dengeli dağılmış en az 10–12 özgün atletik performans istasyonu çıkarır.
 4. **Ajan 4 — Özgünleştirme, İntihal Kontrol & LTAD Pedagoji Editörü (`research` / ana orkestratör)**
    - **Sıfır İntihal Kuralı (ZORUNLU):**
      - Hiçbir kaynak başlığı, cümlesi veya metni kopyalanamaz.
@@ -37,9 +37,13 @@ Bu akış başlatıldığında aşağıdaki 5 uzman ajanı paralel/aşama düzen
      - Atletik sütunları: `saq`, `plyo`, `strength`, `mobility` (her plyo/iniş hareketinde diz-ayak parmağı hizası ve dinlenme süresi zorunlu).
      - Her yeni drilde açık `Rotasyon:` / `Rotation:`, ekipman/huni açıklaması ve şut oku varsa net bitiriş türü (`turnike` / `şut` / `layup` / `jump shot`) yer alır.
 5. **Ajan 5 — Entegrasyon, Doğrulama & Yayın Mühendisi (Ana Ajan)**
-   - Her çalışmada dengeli ve kaliteli yeni içerik ekler (örn. 4–8 yeni basketbol drili + 2–4 yeni atletik hareket + eşleşen `data/diagrams.json` kayıtları).
+   - **Minimum İçerik Kotası (ZORUNLU):** Her çalışmada **en az 10 yeni basketbol drili** (`data/drills.json` + eşleşen `data/diagrams.json` kayıtları) VE **en az 10 yeni gençlik atletik performans hareketi** (`data/athletic_workouts.json` + eşleşen `ATHLETIC_DIAGRAMS` kayıtları `index.html` içinde) eklenir. Yaş bantları (`8-10`, `10-12`, `12-14`, `14-16`) ile kategori/sütun (`saq`, `plyo`, `strength`, `mobility`) dağılımı dengeli tutulur (tam simetri için 12 + 12 de seçilebilir; ancak asla 10 + 10 altına düşülmez).
+   - **En Üst Seviye Kalite Kapısı (ZORUNLU — Sayı Artarken Kaliteden Ödün Yok):**
+     - Her dril ve atletik hareket gerçek saha/maç transferine sahip, bekleme sırası oluşturmayan (eşli/paralel/küçük grup akışlı) ve algısal/karar vermeli (görsel işaret, savunma okuması, huni kapısı, süre/dripling kısıtı) üst düzey tasarım olmalıdır.
+     - Katalogdaki mevcut kayıtlarla sıfır duplikasyon, sıfır yüzeysel/tekrarlayan şablon metin; her kayıt özgün TR + EN kurulum, adım adım kural, koçluk ipucu, kolay/zor seviye ve temiz geometrili diyagram (`[10..310, 10..230]` sınır, `>=12px` mesafe, `>=18px` ok) içerir.
+     - Tüm gençlik atletik hareketlerinde LTAD biyomekanik güvenliği (sıfır ağır halter/1RM, plyo/inişlerde zorunlu diz-ayak parmağı hizası ve net çalışma/dinlenme dozajı) eksiksiz uygulanır.
    - `ecosystem/SSOT.json` ve ilgili test/sayım kontrollerini güncel tutar (`tests/ssot-data.test.mjs` uyumlu).
-   - `sw.js` önbellek sürümünü artırır (`CACHE_NAME` ve `tailwind.min.css?v=XX`).
+   - `sw.js` ve `index.html` önbellek sürümünü artırır (`CACHE_NAME` ve `tailwind.min.css?v=XX`).
    - Zorunlu doğrulama kapısı: `npm run typecheck`, `npm test`, `npm run build` tamamı 0 hata ile geçmelidir.
    - Tüm testler geçtikten sonra gizli anahtar taraması yapıp `origin main` dalına push eder.
 
