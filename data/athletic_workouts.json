@@ -9286,5 +9286,177 @@
       "tr": "Kolay: 2 kg sağlık topu yerine standart basketbol topu kullan ve Dead Bug hareketini dizler bükülü uygula. Zor: Yanal hamlede 2 kg topu göğüste tut veya Dead Bug yerine dirsek plankta kalça sallamadan dönüşümlü kol uzatma yap.",
       "en": "Easier: Swap the 2 kg med-ball for a regular basketball and perform bent-knee Dead Bugs. Harder: Hold the 2 kg med-ball at chest height during lateral lunges or progress to forearm plank alternating reaches without hip sway."
     }
+  },
+  {
+    "id": "ap-saq-8q",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 9,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Merdiven Çıkışı Yuvarlanan Tenis Topu Takibi & Çift Ayak Huni Freni",
+      "en": "Agility Ladder Exit Tennis-Ball Chase & Two-Foot Cone Brake"
+    },
+    "equip": {
+      "tr": "2 düz çeviklik merdiveni (veya yer bandı), 4 huni (2 metrelik fren kapısı), istasyon başı 1 tenis topu",
+      "en": "2 flat agility ladders (or floor tape), 4 cones (2m braking gates), 1 tennis ball per lane"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki paralel şeritte kısa çeviklik merdivenlerinin 3 metre ilerisine 2’şer huniden oluşan birer fren kapısı kurulur; eşler kapı yanında tenis topuyla bekler.",
+      "en": "Set two parallel half-court lanes with flat agility ladders leading to a 2-cone braking gate 3m ahead; partners wait beside each gate holding 1 tennis ball."
+    },
+    "rules": {
+      "tr": "Sporcu parmak ucunda hafif dokunuşlarla merdivenden geçip gözlerini karşıdaki eşine odaklar. Son kareden çıktığı an eşi tenis topunu yere doğru hafifçe yuvarlar; sporcu hızlanıp topu ikinci sekmeden veya durmadan önce kapar ve hemen iki huni arasındaki kapıda kalçayı düşürüp dizleri ayak parmaklarıyla hizalayarak sessiz çift ayak fren duruşu yapar. Her sporcu 3 set × 4 kısa reaktif tekrar (5–8 sn çalışma) uygular; tekrarlar arasında 20–25 saniye yürüyerek toparlanma, setler arasında 50–60 saniye tam dinlenme verilir. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan çizgi dışından yürüyerek sıranın sonuna döner, topu yuvarlayan eş her set sonunda rol değiştirir.",
+      "en": "Athletes step lightly through the agility ladder on the balls of their feet while keeping eyes up on their partner. As the athlete clears the last rung, the partner gently rolls or bounces a tennis ball forward; the athlete accelerates to scoop it cleanly and immediately performs a quiet two-foot athletic brake inside the 2-cone gate with hips lowered and knees over toes. Complete 3 sets × 4 reactive reps (5–8s each) with 20–25s walk-back rest between reps and 50–60s full rest between sets. Return & Rotation: Walk outside the lane back to the queue tail, swapping ball-roller and runner roles every set."
+    },
+    "outcomes": {
+      "tr": "Ayak-göz-el koordinasyonu, görsel uyarana hızlı ilk adım ve üçlü bükülme (triple-flexion) fren kontrolü.",
+      "en": "Foot-eye-hand coordination, reactive first-step acceleration, and triple-flexion braking mechanics."
+    },
+    "cues": {
+      "tr": "\"Gözün yerde değil topun yönünde!\" — Hunilere girerken görünmez sandalyeye oturur gibi kalçayı düşür, dizler içe çökmeden sessizce frenle.",
+      "en": "\"Eyes forward on the ball, not the ladder!\" — Sit hips back into the cone gate and stick a silent stop with knees tracking over toes."
+    },
+    "prog": {
+      "tr": "Kolay: Tenis topunu merdiven çıkışından önce yuvarlamak yerine elde tutarak \"Koş!\" komutuyla yakalat. Zor: Topu kapı önünde yakaladıktan hemen sonra koçun gösterdiği sol veya sağ yöne 2 metrelik yan kayma ekle.",
+      "en": "Easier: Hold the ball stationary at the gate until the athlete enters on a verbal \"Go!\" cue. Harder: Add a 2m lateral defensive slide left or right immediately after sticking the two-foot gate brake."
+    }
+  },
+  {
+    "id": "ap-plyo-10q",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 9,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Alçak Basamak (20–30 cm) Sessiz Çift Ayak Sıçrama, 2 Sn Diz-Hizalı Kilit & Adımla İniş",
+      "en": "Low-Step (20–30 cm) Quiet Hop, 2-Second Knee-Aligned Stick & Step-Down"
+    },
+    "equip": {
+      "tr": "2–3 kaymaz alçak basamak/step tahtası (20–30 cm; yoksa yer çizgisi), 4 sınır hunisi",
+      "en": "2–3 non-slip low steps/boxes (20–30 cm; or floor line tape), 4 boundary cones"
+    },
+    "setup": {
+      "tr": "Kuru ve kaymaz parkede 3 metre aralıklı 2–3 istasyon kurulur; her istasyonda sadece 20–30 cm yüksekliğinde sağlam, kaymaz bir alçak basamak ve önünde başlangıç hunileri yer alır (kesinlikle yüksek kasa kullanılmaz).",
+      "en": "Set 2–3 parallel stations 3m apart on a dry, non-slip court, each with one stable 20–30 cm low step/box and starting marker cones (strictly no high boxes)."
+    },
+    "rules": {
+      "tr": "Sporcu basamak önünde çift ayak paralel omuz genişliğinde başlar, kol salınımıyla yukarı sıçrayarak 20–30 cm'lik basamak üstüne ayak önünden topuğa sessizce iner. İniş anında diz kapağı mutlaka 2.–3. ayak parmağı hizasında kalmalı (diz-ayak parmağı hizası tam, içe çökme sıfır), kalça hafif geriye oturmalı ve sporcu tam 2 saniye hareketsiz kilitlenmelidir. Güvenlik kuralı gereği basamaktan asla geriye veya aşağı sıçranmaz; sporcu birer ayak kontrollü adımlayarak yere iner. 3 set × 4–5 kaliteli tekrar (toplam 12–15 temas) uygulanır; tekrarlar arası 15 saniye sıfırlama, setler arasında 60–75 saniye tam dinlenme verilir ve diz hizası bozulursa set durdurulur. Dönüş & Rotasyon: Adımlayarak yere inen sporcu yan taraftan yürüyerek başlangıç hunisinin arkasındaki sıraya döner.",
+      "en": "Standing shoulder-width in front of the 20–30 cm step, the athlete swings the arms and hops upward onto the step, absorbing quietly forefoot-to-heel. On every landing, enforce strict knee-over-toe alignment (knees tracking over 2nd–3rd toes with zero inward valgus), sit back slightly into the hips, and stick motionless for 2 full seconds. Safety rule: never jump backward or down off the step—always step down one foot at a time under control. Perform 3 sets × 4–5 crisp reps (12–15 total contacts) with 15s reset between reps and 60–75s full rest between sets; stop immediately if knee alignment drops. Return & Rotation: After stepping down safely, walk back along the side to the tail of the starting cone line."
+    },
+    "outcomes": {
+      "tr": "Darbe yükünü azaltan yukarı iniş tekniği, büyüme plağı dostu adımla iniş ve ACL koruyucu diz-parmak ucu hizası.",
+      "en": "Reduced-impact upward landing mechanics, growth-plate-safe step-downs, and ACL-protective knee-over-toe tracking."
+    },
+    "cues": {
+      "tr": "\"Ninja gibi sessiz kon, 2 saniye don, merdivenden iner gibi adımla in!\" — Dizlerin ayak parmaklarının üstünde kalsın, ayakkabı bağcıklarını karşıya göster.",
+      "en": "\"Land like a ninja, freeze 2 seconds, step down one foot at a time!\" — Keep knees tracking over toes and chest tall."
+    },
+    "prog": {
+      "tr": "Kolay: Basamak yerine düz saha çizgisi üzerinde alçak çift ayak sıçrama ve 2 saniye kilit çalış. Zor: 2 saniyelik kilit sırasında koçun/partnerin attığı göğüs pasını dengeni bozmadan yakala.",
+      "en": "Easier: Perform the hop-and-stick over a flat court line before introducing the 20–30 cm step. Harder: Catch a soft chest pass while holding the 2-second stick on top of the step."
+    }
+  },
+  {
+    "id": "ap-str-12q",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 11,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Yarım Diz Bandlı Pallof Anti-Rotasyon & 2 kg Sağlık Topu Kalça-İtişli Yan Pas Çifti",
+      "en": "Half-Kneeling Banded Pallof Press & 2 kg Med-Ball Hip-Drive Rotational Pass Pair"
+    },
+    "equip": {
+      "tr": "2 hafif-orta direnç bandı (sağlam direğe bağlı), 2 adet 2 kg yumuşak sağlık topu (veya No.7 basketbol topu), 4 huni",
+      "en": "2 light-medium resistance bands (anchored safely), 2 soft 2 kg med-balls (or Size 7 basketballs), 4 cones"
+    },
+    "setup": {
+      "tr": "Yarı sahada birbirine yakın iki istasyon kurulur (A: Direğe/potaya göğüs hizasında bağlı direnç bandıyla yarım diz Pallof istasyonu; B: 3 metre arayla huniyle işaretlenmiş eşli 2 kg sağlık topu yan pas istasyonu). Ağır ekipman kesinlikle kullanılmaz.",
+      "en": "Set two adjacent half-court stations: Station A with a light-medium resistance band anchored at chest height for half-kneeling Pallof presses, and Station B marked by cones 3m apart for paired 2 kg med-ball rotational passes. Zero heavy weights."
+    },
+    "rules": {
+      "tr": "İstasyon A'da sporcu içteki dizi yerde yarım diz duruşuna geçip kalçasını sıkar, bandı göğüs ortasında tutup gövdesini döndürmeden kolları tam öne uzatır ve 2 saniye sabit tutar (her taraf 8 kontrollü tekrar). İstasyon B'de eşler yan dönük atletik duruşta arka ayağı ve kalçayı çevirerek 2 kg sağlık topunu kolla değil kalça-gövde zinciriyle eşine patlayıcı ama kontrollü paslar (her taraf 6 tekrar). Toplam 2–3 tur uygulanır; istasyon geçişinde 30 saniye, turlar arasında 60 saniye tam dinlenme verilir. Dönüş & Rotasyon: Her turun sonunda sporcular A ve B istasyonları arasında rotasyon yaparak yer değişir.",
+      "en": "At Station A, the athlete kneels on the inside knee with glutes braced, holds the band at sternum height, presses straight forward without letting the torso twist, and holds 2 seconds (8 controlled reps/side). At Station B, facing sideways 3m apart, partners drive off the back hip to snap a crisp 2 kg med-ball rotational pass without leaning the lower back (6 controlled reps/side). Complete 2–3 rounds with 30s transition rest between stations and 60s full recovery between rounds. Return & Rotation: At the end of each round, pairs rotate and swap A and B stations."
+    },
+    "outcomes": {
+      "tr": "Omurgayı bükmeden anti-rotasyon core dayanıklılığı ve şut/pas için kalça-gövde kuvvet aktarımı.",
+      "en": "Spine-safe anti-rotation core stability and ground-to-hip rotational power transfer for shooting and passing."
+    },
+    "cues": {
+      "tr": "\"Gövden taş gibi sabit, bandın seni çevirmesine izin verme!\" — Yan pasta omuzla değil arka kalçanı çevirerek güç üret, kaburgaları kalçanın üstünde tut.",
+      "en": "\"Torso locked like stone—resist the band's pull!\" — Generate the rotational pass from your back hip rather than muscling with your arms."
+    },
+    "prog": {
+      "tr": "Kolay: Pallof sırasında bandın gerginliğini azaltmak için direğe yarım adım yaklaş; yan pasta standart basketbol topu kullan. Zor: Pallof’u yarım diz yerine alçak atletik ayakta duruşta (split-stance) 3 saniye beklemeli uygula.",
+      "en": "Easier: Step slightly closer to the anchor to reduce band tension and use a regular basketball for passes. Harder: Perform the Pallof press from an athletic split-stance with a 3-second hold."
+    }
+  },
+  {
+    "id": "ap-mob-14q",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 11,
+    "players": "6–18",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Köpük Rulo Torasik Açma, Bandlı Ayak Bileği Sürüşü & Sopa Geçişli 90/90 Toparlanma Akışı",
+      "en": "Foam-Roller T-Spine Open, Banded Ankle Drive & Stick Pass-Through 90/90 Recovery"
+    },
+    "equip": {
+      "tr": "3–4 köpük rulo (foam roller), 3 orta direnç bandı (düşük direk/pota bağlantılı), 3–4 mobilite sopası (veya havlu)",
+      "en": "3–4 foam rollers, 3 medium resistance bands (anchored low), 3–4 mobility sticks (or towels)"
+    },
+    "setup": {
+      "tr": "Antrenman soğuma bloğunda yarı sahada 3 sakin toparlanma istasyonu kurulur: İstasyon A köpük rulo ile baldır/torasik açma; İstasyon B direğe alçaktan bağlı direnç bandıyla ayak bileği sürüşü; İstasyon C sopa geçişi ve yerde 90/90 kalça dönüşü.",
+      "en": "For post-practice recovery, set 3 calm half-court stations: Station A with foam rollers for calf/T-spine release; Station B with low-anchored resistance bands for ankle dorsiflexion drives; Station C with sticks/towels for shoulder pass-throughs and 90/90 hip switches."
+    },
+    "rules": {
+      "tr": "İstasyon A'da sporcu köpük ruloyu beline değil kürek kemiklerinin altına koyup eller baş arkasında 35 saniye nazik torasik açılım yapar (baldırda 30 sn). İstasyon B'de bandı ayak bileği ön kıvrımına geçirip topuk yere yapışıkken dizini ağrısız şekilde ayak parmaklarının üzerine doğru 10 yavaş tekrar sürer (son noktada 2 sn bekle). İstasyon C'de sopayı geniş tutup dirsek bükmeden 8 yavaş omuz geçişi ardından oturarak 6 akıcı 90/90 kalça dönüşü uygular. Toplam 2 tur yapılır; her istasyon arasında 20 saniye yavaş burun solunumu (4 sn al / 6 sn ver) dinlenme molası verilir. Dönüş & Rotasyon: Düdükle gruplar sırayla A -> B -> C istasyonuna yürüyerek geçer.",
+      "en": "At Station A, position the foam roller under the mid-back (never the lower lumbar) with hands behind the head for 35s gentle thoracic extensions plus 30s calf glides. At Station B, place the band low across the front ankle crease and drive the knee slowly over the toes for 10 pain-free reps/side with a 2s pause and heel flat. At Station C, perform 8 wide-grip stick pass-throughs followed by 6 smooth seated 90/90 hip switches. Complete 2 calm rounds with 20s 4s-inhale/6s-exhale breathing rest between stations. Return & Rotation: On the soft cue, groups walk cleanly A -> B -> C."
+    },
+    "outcomes": {
+      "tr": "Antrenman sonrası parasempatik toparlanma, ayak bileği dorsifleksiyon açısı ve omuz-torasik hareket açıklığı.",
+      "en": "Post-practice parasympathetic down-regulation, ankle dorsiflexion range, and thoracic-shoulder mobility."
+    },
+    "cues": {
+      "tr": "\"Keskin ağrı yok, uzun nefes ver!\" — Köpük ruloda belini değil orta sırtını aç; bilek sürüşünde topuğun yerden kalkmasın.",
+      "en": "\"Zero sharp pinching—exhale long and smooth!\" — Extend over the upper back, not the lower spine, and keep the heel glued down on ankle drives."
+    },
+    "prog": {
+      "tr": "Kolay: Sopa yerine havlu veya geniş kol dairesi kullan ve 90/90 kalça dönüşünde ellerle arkadan hafif destek al. Zor: 90/90 geçişlerini elleri yerden kaldırarak aktif kalça kontrolüyle uygula.",
+      "en": "Easier: Swap the stick for a towel or open arm arcs, and support behind with hands during 90/90 hip switches. Harder: Perform hands-free 90/90 transitions with upright torso control."
+    }
   }
 ]
