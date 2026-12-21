@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=36" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=37" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -610,29 +610,10 @@
             <input id="mbh-search" type="search" aria-label="Dril veya beceri ara" placeholder="Dril veya beceri ara..." style="padding-left:2.6rem" class="w-full min-h-[44px] pr-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-medium text-slate-900 placeholder-slate-500 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" />
           </div>
 
-          <!-- 1. Age Group Boxes (U8-U16) -->
+          <!-- 1. Main 4 Module Boxes (2x2 Mobile / 4-Col Desktop Bento, WCAG AA >= 4.5:1 Contrast) -->
           <div class="space-y-1.5">
             <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-700">
-              <span id="mbh-lbl-age">1. Yaş Grubunu Seç</span>
-              <span id="mbh-age-status" class="text-indigo-700 normal-case">Tümü (6–16 Yaş)</span>
-            </div>
-            <div id="mbh-age-grid" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;" class="grid grid-cols-5 gap-1.5">
-              <button type="button" data-mbh-age="6-8" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U8</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">6–8</span></button>
-              <button type="button" data-mbh-age="8-10" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U10</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">8–10</span></button>
-              <button type="button" data-mbh-age="10-12" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U12</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">10–12</span></button>
-              <button type="button" data-mbh-age="12-14" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U14</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">12–14</span></button>
-              <button type="button" data-mbh-age="14-16" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U16</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">14–16</span></button>
-            </div>
-            <div id="mbh-u8-banner" class="hidden rounded-xl bg-violet-50 border border-violet-200 px-3 py-2 flex items-center justify-between gap-2 text-xs">
-              <span id="mbh-u8-text" class="font-bold text-violet-950 leading-snug">U8 (6–8 Yaş) için 78 eğlenceli oyun Oyun Atölyesi'nde!</span>
-              <button type="button" data-mbh-action="games-u8" id="mbh-u8-cta" class="min-h-[44px] px-3 py-1.5 rounded-lg bg-violet-700 text-white text-[11px] font-extrabold shrink-0">Oyunlara Git →</button>
-            </div>
-          </div>
-
-          <!-- 2. Main 4 Module Boxes (2x2 Bento, WCAG AA >= 4.5:1 Contrast) -->
-          <div class="space-y-1.5">
-            <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-700">
-              <span id="mbh-lbl-modules">2. Ne Çalışmak İstiyorsun?</span>
+              <span id="mbh-lbl-modules">1. Ne Çalışmak İstiyorsun?</span>
               <span id="mbh-total-badge" class="normal-case text-slate-600">1.100 Çalışma</span>
             </div>
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 lg:gap-3">
@@ -653,6 +634,34 @@
                 <div class="mt-2"><div id="mbh-mod-solo" class="text-xs font-black leading-tight text-white">Bireysel / Solo</div><div id="mbh-mod-solo-sub" class="text-[10px] text-teal-50 font-semibold mt-0.5">Evde &amp; parkta</div></div>
               </button>
             </div>
+          </div>
+
+          <!-- 2. Age Group Boxes (U8-U16) -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-700">
+              <span id="mbh-lbl-age">2. Yaş Grubunu Seç</span>
+              <span id="mbh-age-status" class="text-indigo-700 normal-case">Tümü (6–16 Yaş)</span>
+            </div>
+            <div id="mbh-age-grid" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;" class="grid grid-cols-5 gap-1.5">
+              <button type="button" data-mbh-age="6-8" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U8</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">6–8</span></button>
+              <button type="button" data-mbh-age="8-10" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U10</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">8–10</span></button>
+              <button type="button" data-mbh-age="10-12" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U12</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">10–12</span></button>
+              <button type="button" data-mbh-age="12-14" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U14</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">12–14</span></button>
+              <button type="button" data-mbh-age="14-16" aria-pressed="false" class="mbh-age-btn min-h-[50px] rounded-xl border border-indigo-200 bg-white text-indigo-950 flex flex-col items-center justify-center p-1 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600"><strong class="text-xs font-black leading-none">U16</strong><span class="text-[9px] font-bold text-indigo-600 mt-0.5">14–16</span></button>
+            </div>
+            <div id="mbh-u8-banner" class="hidden rounded-xl bg-violet-50 border border-violet-200 px-3 py-2 flex items-center justify-between gap-2 text-xs">
+              <span id="mbh-u8-text" class="font-bold text-violet-950 leading-snug">U8 (6–8 Yaş) için 78 eğlenceli oyun Oyun Atölyesi'nde!</span>
+              <button type="button" data-mbh-action="games-u8" id="mbh-u8-cta" class="min-h-[44px] px-3 py-1.5 rounded-lg bg-violet-700 text-white text-[11px] font-extrabold shrink-0">Oyunlara Git →</button>
+            </div>
+          </div>
+
+          <!-- 3. 12 Colored Skill Category Boxes -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-700">
+              <span id="mbh-lbl-cats">3. Beceri Kategorileri</span>
+              <span id="mbh-lbl-cats-cnt" class="normal-case text-slate-600">12 Kategori</span>
+            </div>
+            <div id="mbh-cat-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-1.5 lg:gap-2"></div>
           </div>
 
           <!-- 3-Column Coach Workspace Row (Atölye | Programlarım [Center] | Müfredat) -->
@@ -688,15 +697,6 @@
                 Oluştur →
               </button>
             </div>
-          </div>
-
-          <!-- 3. 12 Colored Skill Category Boxes -->
-          <div class="space-y-1.5">
-            <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-700">
-              <span id="mbh-lbl-cats">3. Beceri Kategorileri</span>
-              <span id="mbh-lbl-cats-cnt" class="normal-case text-slate-600">12 Kategori</span>
-            </div>
-            <div id="mbh-cat-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-1.5 lg:gap-2"></div>
           </div>
         </div>
 
@@ -4010,8 +4010,8 @@
       if (!root) return;
       const isTr = state.lang === 'tr';
       const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-      setTxt('mbh-lbl-age', isTr ? '1. Yaş Grubunu Seç' : '1. Choose Age Group');
-      setTxt('mbh-lbl-modules', isTr ? '2. Ne Çalışmak İstiyorsun?' : '2. What Do You Want to Train?');
+      setTxt('mbh-lbl-modules', isTr ? '1. Ne Çalışmak İstiyorsun?' : '1. What Do You Want to Train?');
+      setTxt('mbh-lbl-age', isTr ? '2. Yaş Grubunu Seç' : '2. Choose Age Group');
       setTxt('mbh-total-badge', isTr ? `${(getAllItems().length + SOLO_DRILLS.length).toLocaleString('tr-TR')} Çalışma` : `${(getAllItems().length + SOLO_DRILLS.length).toLocaleString('en-US')} Modules`);
       setTxt('mbh-cnt-drills', String(DRILLS.length));
       setTxt('mbh-cnt-games', String(GAMES.length));
