@@ -50,6 +50,7 @@ test('Supabase schema.sql enables RLS on all 5 core tables and security_invoker 
     'coach_workspace',
     'drill_ratings',
     'drill_reports',
+    'site_analytics_events',
   ];
 
   for (const table of coreTables) {

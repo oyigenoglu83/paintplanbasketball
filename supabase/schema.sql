@@ -499,3 +499,196 @@ $$;
 grant execute on function public.is_admin_user() to authenticated;
 grant execute on function public.get_monitoring_overview() to authenticated;
 grant execute on function public.update_drill_report_status(uuid, text) to authenticated;
+
+-- 9. Founder-Only Privacy-First Analytics (KVKK-safe: zero IP, zero PII, admin-only reads)
+create table if not exists public.site_analytics_events (
+  id uuid primary key default gen_random_uuid(),
+  event_type text not null check (event_type in ('session_visit', 'drill_view', 'session_ping')),
+  session_hash text not null check (char_length(session_hash) between 16 and 128),
+  item_id text not null default '' check (char_length(item_id) <= 120),
+  item_type text not null default '' check (item_type in ('', 'drill', 'solo', 'game', 'athletic')),
+  item_title text not null default '' check (char_length(item_title) <= 180),
+  country_code text not null default '' check (char_length(country_code) <= 8),
+  country_name text not null default '' check (char_length(country_name) <= 80),
+  region text not null default '' check (char_length(region) <= 100),
+  city text not null default '' check (char_length(city) <= 100),
+  device_type text not null default 'desktop' check (device_type in ('mobile', 'tablet', 'desktop')),
+  lang text not null default 'tr' check (lang in ('tr', 'en')),
+  duration_sec integer not null default 0 check (duration_sec between 0 and 14400),
+  created_at timestamptz not null default now()
+);
+
+alter table public.site_analytics_events add column if not exists duration_sec integer not null default 0;
+
+create index if not exists idx_site_analytics_created_type
+  on public.site_analytics_events (created_at desc, event_type);
+
+create index if not exists idx_site_analytics_item
+  on public.site_analytics_events (event_type, item_id);
+
+alter table public.site_analytics_events enable row level security;
+
+drop policy if exists "site_analytics_admin_select_only" on public.site_analytics_events;
+create policy "site_analytics_admin_select_only"
+  on public.site_analytics_events for select
+  using (public.is_admin_user());
+
+drop policy if exists "site_analytics_no_direct_insert" on public.site_analytics_events;
+create policy "site_analytics_no_direct_insert"
+  on public.site_analytics_events for insert
+  with check (false);
+
+drop policy if exists "site_analytics_no_direct_update" on public.site_analytics_events;
+create policy "site_analytics_no_direct_update"
+  on public.site_analytics_events for update
+  using (false);
+
+drop policy if exists "site_analytics_no_direct_delete" on public.site_analytics_events;
+create policy "site_analytics_no_direct_delete"
+  on public.site_analytics_events for delete
+  using (false);
+
+-- Write-only anonymous event logger (stores only coarse city/region/country & drill clicks; never IP/PII)
+create or replace function public.log_site_analytics_event(
+  p_event_type text,
+  p_session_hash text,
+  p_item_id text default '',
+  p_item_type text default '',
+  p_item_title text default '',
+  p_country_code text default '',
+  p_country_name text default '',
+  p_region text default '',
+  p_city text default '',
+  p_device_type text default 'desktop',
+  p_lang text default 'tr',
+  p_duration_sec integer default 0
+)
+returns void
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if p_event_type not in ('session_visit', 'drill_view', 'session_ping') then
+    raise exception 'Invalid event_type';
+  end if;
+  if p_session_hash is null or char_length(p_session_hash) < 16 or char_length(p_session_hash) > 128 then
+    raise exception 'Invalid session_hash';
+  end if;
+
+  insert into public.site_analytics_events (
+    event_type, session_hash, item_id, item_type, item_title,
+    country_code, country_name, region, city, device_type, lang, duration_sec
+  ) values (
+    p_event_type,
+    p_session_hash,
+    left(coalesce(trim(p_item_id), ''), 120),
+    case when p_item_type in ('drill', 'solo', 'game', 'athletic') then p_item_type else '' end,
+    left(coalesce(trim(p_item_title), ''), 180),
+    upper(left(coalesce(trim(p_country_code), ''), 8)),
+    left(coalesce(trim(p_country_name), ''), 80),
+    left(coalesce(trim(p_region), ''), 100),
+    left(coalesce(trim(p_city), ''), 100),
+    case when p_device_type in ('mobile', 'tablet', 'desktop') then p_device_type else 'desktop' end,
+    case when p_lang in ('tr', 'en') then p_lang else 'tr' end,
+    greatest(0, least(coalesce(p_duration_sec, 0), 14400))
+  );
+end;
+$$;
+
+-- Strictly Founder/Admin-Only Analytics Reader
+create or replace function public.get_founder_analytics(p_days integer default 30)
+returns jsonb
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  v_since timestamptz;
+  v_result jsonb;
+begin
+  if not public.is_admin_user() then
+    raise exception 'Admin privileges required';
+  end if;
+
+  v_since := now() - make_interval(days => greatest(1, least(coalesce(p_days, 30), 3650)));
+
+  select jsonb_build_object(
+    'days', greatest(1, least(coalesce(p_days, 30), 3650)),
+    'totals', jsonb_build_object(
+      'total_visits', (select count(*) from public.site_analytics_events where event_type = 'session_visit' and created_at >= v_since),
+      'unique_visitors', (select count(distinct session_hash) from public.site_analytics_events where created_at >= v_since),
+      'total_drill_clicks', (select count(*) from public.site_analytics_events where event_type = 'drill_view' and created_at >= v_since),
+      'unique_countries', (select count(distinct nullif(country_name, '')) from public.site_analytics_events where event_type = 'session_visit' and created_at >= v_since),
+      'unique_cities', (select count(distinct nullif(city, '')) from public.site_analytics_events where event_type = 'session_visit' and created_at >= v_since),
+      'registered_users', (select count(*) from public.profiles),
+      'avg_duration_sec', coalesce((
+        select round(avg(sess_max))::integer
+        from (
+          select session_hash, max(duration_sec) as sess_max
+          from public.site_analytics_events
+          where duration_sec > 0 and created_at >= v_since
+          group by session_hash
+        ) dur
+      ), 0)
+    ),
+    'top_drills', coalesce((
+      select jsonb_agg(row_to_json(t))
+      from (
+        select item_id, item_type, max(item_title) as item_title, count(*)::bigint as clicks
+        from public.site_analytics_events
+        where event_type = 'drill_view' and item_id <> '' and created_at >= v_since
+        group by item_id, item_type
+        order by clicks desc, item_id asc
+        limit 25
+      ) t
+    ), '[]'::jsonb),
+    'countries', coalesce((
+      select jsonb_agg(row_to_json(c))
+      from (
+        select
+          coalesce(nullif(country_code, ''), '--') as country_code,
+          coalesce(nullif(country_name, ''), 'Bilinmiyor') as country_name,
+          count(*)::bigint as visits,
+          count(distinct session_hash)::bigint as unique_visitors
+        from public.site_analytics_events
+        where event_type = 'session_visit' and created_at >= v_since
+        group by 1, 2
+        order by visits desc
+        limit 25
+      ) c
+    ), '[]'::jsonb),
+    'cities', coalesce((
+      select jsonb_agg(row_to_json(ct))
+      from (
+        select
+          coalesce(nullif(country_name, ''), 'Bilinmiyor') as country_name,
+          coalesce(nullif(region, ''), '-') as region,
+          coalesce(nullif(city, ''), 'Bilinmiyor') as city,
+          count(*)::bigint as visits,
+          count(distinct session_hash)::bigint as unique_visitors
+        from public.site_analytics_events
+        where event_type = 'session_visit' and created_at >= v_since
+        group by 1, 2, 3
+        order by visits desc
+        limit 30
+      ) ct
+    ), '[]'::jsonb),
+    'devices', coalesce((
+      select jsonb_agg(row_to_json(dv))
+      from (
+        select device_type, count(*)::bigint as visits
+        from public.site_analytics_events
+        where event_type = 'session_visit' and created_at >= v_since
+        group by device_type
+        order by visits desc
+      ) dv
+    ), '[]'::jsonb)
+  ) into v_result;
+
+  return v_result;
+end;
+$$;
+
+grant execute on function public.log_site_analytics_event(text, text, text, text, text, text, text, text, text, text, text, integer) to anon, authenticated;
+grant execute on function public.get_founder_analytics(integer) to authenticated;

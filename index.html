@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=39" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=40" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -6592,6 +6592,7 @@
       const d = getItemById(itemId);
       if (!d) return;
       state.openItemId = itemId;
+      if (typeof trackSiteAnalytics === 'function') trackSiteAnalytics('drill_view', d);
       const isGame = d.kind === 'game';
       const isSolo = d.kind === 'solo';
       const cat = getCat(d.cat);
@@ -9021,6 +9022,10 @@
       if (!opts.fromPopstate && !_ppHandlingPopstate && tab && tab !== prevTab) {
         try {
           ensureInitialHistoryState();
+    setTimeout(() => { if (typeof trackSiteAnalytics === 'function') trackSiteAnalytics('session_visit'); }, 1500);
+    setInterval(() => { if (document.visibilityState === 'visible' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); }, 60000);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
+    window.addEventListener('pagehide', () => { if (typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
           window.history.pushState({ ppNav: true, kind: 'tab', tab }, '');
         } catch (e) {}
       }
@@ -9232,6 +9237,10 @@
         if (!_ppHandlingPopstate) {
           try {
             ensureInitialHistoryState();
+    setTimeout(() => { if (typeof trackSiteAnalytics === 'function') trackSiteAnalytics('session_visit'); }, 1500);
+    setInterval(() => { if (document.visibilityState === 'visible' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); }, 60000);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
+    window.addEventListener('pagehide', () => { if (typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
             window.history.pushState({ ppNav: true, kind: 'modal', modalId, tab: state.activeTab || 'drills' }, '');
             _ppHistoryModalDepth += 1;
           } catch (e) {}
@@ -13875,8 +13884,18 @@
       }
       const monTabBtn = e.target.closest('.pp-mon-tab-btn');
       if (monTabBtn) {
-        _monitoringTab = monTabBtn.getAttribute('data-mon-tab') === 'summary' ? 'summary' : 'reports';
+        const nextTab = monTabBtn.getAttribute('data-mon-tab');
+        _monitoringTab = (nextTab === 'summary' || nextTab === 'reports') ? nextTab : 'analytics';
         renderMonitoringBody();
+        return;
+      }
+      const monDaysBtn = e.target.closest('.pp-mon-days-btn');
+      if (monDaysBtn) {
+        const nextDays = Number(monDaysBtn.getAttribute('data-mon-days') || 30);
+        if (nextDays > 0 && nextDays !== _founderAnalyticsDays) {
+          _founderAnalyticsDays = nextDays;
+          refreshMonitoringData();
+        }
         return;
       }
       const monFilterBtn = e.target.closest('.pp-mon-filter-btn');
@@ -14071,14 +14090,122 @@
       };
     }
 
+    let _founderAnalyticsData = null;
+    let _founderAnalyticsError = '';
+    let _founderAnalyticsDays = 30;
+    let _geoCachePromise = null;
+    const _analyticsSessionStartMs = Date.now();
+    let _lastDurationPingSec = 0;
+
+    function getAnonSessionHash() {
+      try {
+        let h = sessionStorage.getItem('pp_anon_sess_v1');
+        if (!h || h.length < 16) {
+          const rnd = (window.crypto && crypto.getRandomValues)
+            ? Array.from(crypto.getRandomValues(new Uint8Array(12)), b => b.toString(16).padStart(2, '0')).join('')
+            : (Math.random().toString(36).slice(2) + Date.now().toString(36) + Math.random().toString(36).slice(2));
+          h = 's_' + rnd.slice(0, 28);
+          sessionStorage.setItem('pp_anon_sess_v1', h);
+        }
+        return h;
+      } catch (_) {
+        return 's_' + Math.random().toString(36).slice(2).padEnd(20, '0');
+      }
+    }
+
+    function detectDeviceCategory() {
+      const w = window.innerWidth || 1024;
+      if (w < 640) return 'mobile';
+      if (w < 1024) return 'tablet';
+      return 'desktop';
+    }
+
+    async function getCoarseGeoOnce() {
+      try {
+        const cached = sessionStorage.getItem('pp_geo_v1');
+        if (cached) return JSON.parse(cached);
+      } catch (_) {}
+      if (!_geoCachePromise) {
+        _geoCachePromise = fetch('https://get.geojs.io/v1/ip/geo.json', { mode: 'cors' })
+          .then(r => (r.ok ? r.json() : null))
+          .then(j => {
+            const clean = {
+              country_code: String(j?.country_code || '').slice(0, 8),
+              country_name: String(j?.country || '').slice(0, 80),
+              region: String(j?.region || '').slice(0, 100),
+              city: String(j?.city || '').slice(0, 100)
+            };
+            try { sessionStorage.setItem('pp_geo_v1', JSON.stringify(clean)); } catch (_) {}
+            return clean;
+          })
+          .catch(() => ({ country_code: '', country_name: '', region: '', city: '' }));
+      }
+      return _geoCachePromise;
+    }
+
+    async function trackSiteAnalytics(eventType, item, durationSec = 0) {
+      if (!navigator.onLine || !isSupabaseReady()) return;
+      try {
+        if (eventType === 'session_visit') {
+          try {
+            if (sessionStorage.getItem('pp_visit_logged_v1')) return;
+            sessionStorage.setItem('pp_visit_logged_v1', '1');
+          } catch (_) {}
+        }
+        const geo = await getCoarseGeoOnce();
+        const itemType = item ? (item.kind === 'solo' ? 'solo' : (item.kind === 'game' ? 'game' : (item.kind === 'athletic' ? 'athletic' : 'drill'))) : '';
+        const itemTitle = item ? (item.title?.tr || item.title?.en || item.id || '') : '';
+        await _sbClient.rpc('log_site_analytics_event', {
+          p_event_type: eventType,
+          p_session_hash: getAnonSessionHash(),
+          p_item_id: item ? String(item.id || '') : '',
+          p_item_type: itemType,
+          p_item_title: String(itemTitle).slice(0, 180),
+          p_country_code: geo.country_code || '',
+          p_country_name: geo.country_name || '',
+          p_region: geo.region || '',
+          p_city: geo.city || '',
+          p_device_type: detectDeviceCategory(),
+          p_lang: state.lang === 'en' ? 'en' : 'tr',
+          p_duration_sec: Math.max(0, Math.min(14400, Math.round(Number(durationSec || 0))))
+        });
+      } catch (_) {}
+    }
+
+    function sendSessionDurationPing() {
+      const elapsedSec = Math.round((Date.now() - _analyticsSessionStartMs) / 1000);
+      if (elapsedSec < 5 || elapsedSec - _lastDurationPingSec < 15) return;
+      _lastDurationPingSec = elapsedSec;
+      trackSiteAnalytics('session_ping', null, elapsedSec);
+    }
+
+    function formatAvgDuration(totalSec, isTr) {
+      const s = Math.max(0, Math.round(Number(totalSec || 0)));
+      if (s < 60) return isTr ? `${s} sn` : `${s}s`;
+      const m = Math.floor(s / 60);
+      const rem = s % 60;
+      return isTr ? `${m} dk ${rem} sn` : `${m}m ${rem}s`;
+    }
+
     async function refreshMonitoringData() {
+      if (!state.account?.isAdmin) return;
       await syncAndLoadRatings();
       await flushPendingReports();
+      _founderAnalyticsError = '';
       if (navigator.onLine && isSupabaseReady() && state.account?.isAdmin) {
         try {
-          const { data, error } = await _sbClient.rpc('get_monitoring_overview');
-          if (!error && data) {
-            _monitoringData = { ...data, isAdmin: true };
+          const [monRes, anaRes] = await Promise.all([
+            _sbClient.rpc('get_monitoring_overview'),
+            _sbClient.rpc('get_founder_analytics', { p_days: _founderAnalyticsDays })
+          ]);
+          if (!anaRes.error && anaRes.data) {
+            _founderAnalyticsData = anaRes.data;
+          } else if (anaRes.error) {
+            _founderAnalyticsData = null;
+            _founderAnalyticsError = anaRes.error.message || 'SQL_PENDING';
+          }
+          if (!monRes.error && monRes.data) {
+            _monitoringData = { ...monRes.data, isAdmin: true };
             renderMonitoringBody();
             return;
           }
@@ -14091,7 +14218,9 @@
     }
 
     function openMonitoringModal() {
-      document.getElementById('modal-monitoring-title').textContent = t('mon_title');
+      if (!state.account?.isAdmin) return;
+      _monitoringTab = 'analytics';
+      document.getElementById('modal-monitoring-title').textContent = state.lang === 'tr' ? '📊 Kurucu Analitik & Yönetim Paneli' : '📊 Founder Analytics & Admin Panel';
       document.getElementById('btn-monitoring-refresh').textContent = t('mon_refresh');
       openDialogWithFocus('modal-monitoring');
       _monitoringData = buildLocalMonitoringSnapshot();
@@ -14173,41 +14302,181 @@
         </div>
       ` : `<p class="text-xs text-slate-500 py-4 text-center">${escHTML(t('mon_no_ratings'))}</p>`;
 
+      const isTrMon = state.lang === 'tr';
+      const ana = _founderAnalyticsData || {};
+      const anaTotals = ana.totals || {};
+      const topDrills = Array.isArray(ana.top_drills) ? ana.top_drills : [];
+      const countries = Array.isArray(ana.countries) ? ana.countries : [];
+      const cities = Array.isArray(ana.cities) ? ana.cities : [];
+      const devices = Array.isArray(ana.devices) ? ana.devices : [];
+      const maxClicks = Math.max(1, ...topDrills.map(x => Number(x.clicks || 0)));
+      const maxCountry = Math.max(1, ...countries.map(x => Number(x.visits || 0)));
+      const maxCity = Math.max(1, ...cities.map(x => Number(x.visits || 0)));
+
+      const analyticsHtml = _founderAnalyticsError ? `
+        <div class="rounded-xl bg-amber-50 border border-amber-300 p-4 space-y-2 text-xs text-amber-950">
+          <div class="font-extrabold">⚙️ ${isTrMon ? 'Kurucu Analitik SQL Kurulumu Bekleniyor' : 'Founder Analytics SQL Setup Required'}</div>
+          <p>${isTrMon
+            ? 'Sadece sizin hesabınızın görebileceği ziyaret, ülke/şehir ve en çok tıklanan dril raporlarını aktif etmek için supabase/schema.sql dosyasındaki 9. bölümü Supabase SQL Editor içinde bir kez çalıştırmanız yeterlidir.'
+            : 'Run Section 9 of supabase/schema.sql once in your Supabase SQL Editor to activate admin-only visit, country/city, and top-drill analytics.'}</p>
+          <div class="text-[11px] font-mono bg-white/80 border border-amber-200 rounded-lg px-2.5 py-1.5 text-slate-700">${escHTML(_founderAnalyticsError)}</div>
+        </div>
+      ` : `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1.5">
+            ${[
+              { d: 7, tr: 'Son 7 Gün', en: 'Last 7 Days' },
+              { d: 30, tr: 'Son 30 Gün', en: 'Last 30 Days' },
+              { d: 3650, tr: 'Tüm Zamanlar', en: 'All Time' }
+            ].map(opt => `
+              <button type="button" class="pp-mon-days-btn min-h-[44px] px-3 rounded-xl text-xs font-extrabold border transition ${_founderAnalyticsDays === opt.d ? 'bg-orange-700 text-white border-orange-700' : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50'}" data-mon-days="${opt.d}">${isTrMon ? opt.tr : opt.en}</button>
+            `).join('')}
+          </div>
+          <span class="text-[11px] font-bold text-slate-500">${isTrMon ? '🔒 Yalnızca Kurucu (Admin) Erişimi • KVKK Uyumlu (IP Saklanmaz)' : '🔒 Founder-Only Access • Privacy-First (Zero IP Stored)'}</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+          <div class="rounded-xl bg-indigo-50 border border-indigo-200 p-3">
+            <div class="text-[10px] font-extrabold uppercase text-indigo-800">${isTrMon ? 'Toplam Giriş' : 'Total Visits'}</div>
+            <div class="text-xl font-extrabold text-slate-900 tabular-nums mt-0.5">${Number(anaTotals.total_visits || 0)}</div>
+          </div>
+          <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-3">
+            <div class="text-[10px] font-extrabold uppercase text-emerald-800">${isTrMon ? 'Tekil Ziyaretçi' : 'Unique Visitors'}</div>
+            <div class="text-xl font-extrabold text-emerald-900 tabular-nums mt-0.5">${Number(anaTotals.unique_visitors || 0)}</div>
+          </div>
+          <div class="rounded-xl bg-sky-50 border border-sky-200 p-3">
+            <div class="text-[10px] font-extrabold uppercase text-sky-800">${isTrMon ? 'Ort. Süre' : 'Avg. Time'}</div>
+            <div class="text-lg font-extrabold text-sky-950 tabular-nums mt-0.5">${formatAvgDuration(anaTotals.avg_duration_sec || 0, isTrMon)}</div>
+          </div>
+          <div class="rounded-xl bg-orange-50 border border-orange-200 p-3">
+            <div class="text-[10px] font-extrabold uppercase text-orange-800">${isTrMon ? 'Dril Tıklaması' : 'Drill Clicks'}</div>
+            <div class="text-xl font-extrabold text-orange-900 tabular-nums mt-0.5">${Number(anaTotals.total_drill_clicks || 0)}</div>
+          </div>
+          <div class="col-span-2 sm:col-span-1 rounded-xl bg-violet-50 border border-violet-200 p-3">
+            <div class="text-[10px] font-extrabold uppercase text-violet-800">${isTrMon ? 'Kayıtlı Üye' : 'Registered Users'}</div>
+            <div class="text-xl font-extrabold text-violet-900 tabular-nums mt-0.5">${Number(anaTotals.registered_users || 0)}</div>
+          </div>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
+          <div class="px-3.5 py-2.5 bg-slate-900 text-white text-xs font-extrabold flex items-center justify-between">
+            <span>🏆 ${isTrMon ? 'En Çok Tıklanan Driller & Çalışmalar' : 'Most Clicked Drills & Activities'}</span>
+            <span class="text-[10px] text-orange-300 tabular-nums">Top ${topDrills.length}</span>
+          </div>
+          ${topDrills.length ? `
+            <div class="divide-y divide-slate-100 max-h-64 overflow-y-auto">
+              ${topDrills.map((row, i) => {
+                const it = getItemById(row.item_id);
+                const lbl = it ? getItemDisplayTitle(it) : (row.item_title || row.item_id);
+                const pct = Math.max(8, Math.round((Number(row.clicks || 0) / maxClicks) * 100));
+                return `
+                  <div class="px-3.5 py-2 flex items-center justify-between gap-3 text-xs">
+                    <div class="min-w-0 flex-1 space-y-1">
+                      <div class="flex items-center gap-1.5 min-w-0">
+                        <span class="font-black text-slate-400 tabular-nums shrink-0">${i + 1}.</span>
+                        <span class="font-bold text-slate-900 truncate" title="${escHTML(lbl)}">${escHTML(lbl)}</span>
+                        <span class="px-1.5 py-0.5 rounded bg-slate-100 text-[10px] font-bold text-slate-600 shrink-0">${escHTML(row.item_type || 'drill')}</span>
+                      </div>
+                      <div class="h-1.5 rounded-full bg-slate-100 overflow-hidden"><div class="h-full bg-orange-600 rounded-full" style="width:${pct}%"></div></div>
+                    </div>
+                    <span class="font-extrabold text-orange-700 tabular-nums shrink-0">${Number(row.clicks || 0)}</span>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          ` : `<p class="p-4 text-xs text-slate-500 text-center">${isTrMon ? 'Henüz dril tıklama verisi yok. Kullanıcılar drilleri açtıkça burada sıralanacak.' : 'No drill click data yet.'}</p>`}
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
+            <div class="px-3.5 py-2.5 bg-slate-100 text-slate-800 text-xs font-extrabold flex items-center justify-between">
+              <span>🌍 ${isTrMon ? 'Ülkelere Göre Girişler' : 'Visits by Country'}</span>
+              <span class="text-[10px] text-slate-500 tabular-nums">${Number(anaTotals.unique_countries || 0)} ${isTrMon ? 'ülke' : 'countries'}</span>
+            </div>
+            ${countries.length ? `
+              <div class="divide-y divide-slate-100 max-h-56 overflow-y-auto">
+                ${countries.map(c => {
+                  const pct = Math.max(8, Math.round((Number(c.visits || 0) / maxCountry) * 100));
+                  return `
+                    <div class="px-3.5 py-2 text-xs space-y-1">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-bold text-slate-900 truncate">${escHTML(c.country_name)} <span class="text-slate-400">(${escHTML(c.country_code)})</span></span>
+                        <span class="font-extrabold text-indigo-700 tabular-nums shrink-0">${Number(c.visits || 0)}</span>
+                      </div>
+                      <div class="h-1.5 rounded-full bg-slate-100 overflow-hidden"><div class="h-full bg-indigo-600 rounded-full" style="width:${pct}%"></div></div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            ` : `<p class="p-4 text-xs text-slate-500 text-center">${isTrMon ? 'Henüz ülke verisi yok.' : 'No country data yet.'}</p>`}
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
+            <div class="px-3.5 py-2.5 bg-slate-100 text-slate-800 text-xs font-extrabold flex items-center justify-between">
+              <span>🏙️ ${isTrMon ? 'İl / Şehirlere Göre Girişler' : 'Visits by City / Region'}</span>
+              <span class="text-[10px] text-slate-500 tabular-nums">${Number(anaTotals.unique_cities || 0)} ${isTrMon ? 'şehir' : 'cities'}</span>
+            </div>
+            ${cities.length ? `
+              <div class="divide-y divide-slate-100 max-h-56 overflow-y-auto">
+                ${cities.map(ct => {
+                  const pct = Math.max(8, Math.round((Number(ct.visits || 0) / maxCity) * 100));
+                  const locLbl = [ct.city, ct.region && ct.region !== '-' && ct.region !== ct.city ? ct.region : '', ct.country_name].filter(Boolean).join(', ');
+                  return `
+                    <div class="px-3.5 py-2 text-xs space-y-1">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-bold text-slate-900 truncate" title="${escHTML(locLbl)}">${escHTML(locLbl)}</span>
+                        <span class="font-extrabold text-emerald-700 tabular-nums shrink-0">${Number(ct.visits || 0)}</span>
+                      </div>
+                      <div class="h-1.5 rounded-full bg-slate-100 overflow-hidden"><div class="h-full bg-emerald-600 rounded-full" style="width:${pct}%"></div></div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            ` : `<p class="p-4 text-xs text-slate-500 text-center">${isTrMon ? 'Henüz şehir/il verisi yok.' : 'No city/region data yet.'}</p>`}
+          </div>
+        </div>
+        ${devices.length ? `
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="font-extrabold text-slate-600">📱 ${isTrMon ? 'Cihazlar:' : 'Devices:'}</span>
+            ${devices.map(dv => `<span class="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 font-bold text-slate-800">${escHTML(dv.device_type === 'mobile' ? (isTrMon ? 'Mobil' : 'Mobile') : (dv.device_type === 'tablet' ? 'Tablet' : (isTrMon ? 'Masaüstü' : 'Desktop')))}: <strong class="tabular-nums">${Number(dv.visits || 0)}</strong></span>`).join('')}
+          </div>
+        ` : ''}
+      `;
+
       body.innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-2">
           <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full ${isAdmin ? 'bg-emerald-100 text-emerald-800 border border-emerald-200' : 'bg-slate-200 text-slate-700'}">${isAdmin ? escHTML(t('mon_admin_badge')) : escHTML(t('mon_local_badge'))}</span>
           ${!isAdmin ? `<p class="text-[11px] text-slate-600">${escHTML(t('mon_admin_hint'))}</p>` : ''}
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-          <div class="rounded-xl bg-amber-50 border border-amber-200 p-3">
-            <div class="text-[10px] font-extrabold uppercase text-amber-800">${escHTML(t('mon_total_votes'))}</div>
-            <div class="text-xl font-extrabold text-slate-900 tabular-nums mt-0.5">${Number(totals.total_votes || 0)}</div>
-          </div>
-          <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
-            <div class="text-[10px] font-extrabold uppercase text-slate-600">${escHTML(t('mon_avg_rating'))}</div>
-            <div class="text-xl font-extrabold text-amber-700 tabular-nums mt-0.5">★ ${Number(totals.avg_rating || 0).toFixed(2)}</div>
-          </div>
-          <div class="rounded-xl bg-rose-50 border border-rose-200 p-3">
-            <div class="text-[10px] font-extrabold uppercase text-rose-800">${escHTML(t('mon_open_reports'))}</div>
-            <div class="text-xl font-extrabold text-rose-700 tabular-nums mt-0.5">${Number(totals.open_reports || 0)}</div>
-          </div>
-          <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
-            <div class="text-[10px] font-extrabold uppercase text-slate-600">${escHTML(t('mon_pending_local'))}</div>
-            <div class="text-xl font-extrabold text-slate-900 tabular-nums mt-0.5">${pendingCount}</div>
-          </div>
-        </div>
         <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" class="pp-mon-tab-btn min-h-[44px] px-3.5 rounded-xl text-xs font-extrabold border transition ${_monitoringTab === 'analytics' ? 'bg-orange-700 text-white border-orange-700' : 'bg-white text-slate-700 border-slate-300'}" data-mon-tab="analytics">📊 ${isTrMon ? 'Kurucu Analitik' : 'Founder Analytics'}</button>
           <button type="button" class="pp-mon-tab-btn min-h-[44px] px-3.5 rounded-xl text-xs font-extrabold border transition ${_monitoringTab === 'reports' ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-700 border-slate-300'}" data-mon-tab="reports">${escHTML(t('mon_tab_reports'))} (${reportsAll.length})</button>
           <button type="button" class="pp-mon-tab-btn min-h-[44px] px-3.5 rounded-xl text-xs font-extrabold border transition ${_monitoringTab === 'summary' ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-700 border-slate-300'}" data-mon-tab="summary">${escHTML(t('mon_tab_summary'))} (${summaryRows.length})</button>
         </div>
-        ${_monitoringTab === 'reports' ? `
-          <div class="flex flex-wrap items-center gap-1.5">
-            ${['all', 'open', 'reviewed', 'resolved'].map(f => `
-              <button type="button" class="pp-mon-filter-btn min-h-[44px] px-3 rounded-lg text-[11px] font-bold border transition ${_monitoringStatusFilter === f ? 'bg-rose-700 text-white border-rose-700' : 'bg-white text-slate-700 border-slate-200'}" data-mon-filter="${f}">${f === 'all' ? (state.lang === 'tr' ? 'Tümü' : 'All') : escHTML(statusLabel(f))}</button>
-            `).join('')}
+        ${_monitoringTab === 'analytics' ? analyticsHtml : `
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div class="rounded-xl bg-amber-50 border border-amber-200 p-3">
+              <div class="text-[10px] font-extrabold uppercase text-amber-800">${escHTML(t('mon_total_votes'))}</div>
+              <div class="text-xl font-extrabold text-slate-900 tabular-nums mt-0.5">${Number(totals.total_votes || 0)}</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+              <div class="text-[10px] font-extrabold uppercase text-slate-600">${escHTML(t('mon_avg_rating'))}</div>
+              <div class="text-xl font-extrabold text-amber-700 tabular-nums mt-0.5">★ ${Number(totals.avg_rating || 0).toFixed(2)}</div>
+            </div>
+            <div class="rounded-xl bg-rose-50 border border-rose-200 p-3">
+              <div class="text-[10px] font-extrabold uppercase text-rose-800">${escHTML(t('mon_open_reports'))}</div>
+              <div class="text-xl font-extrabold text-rose-700 tabular-nums mt-0.5">${Number(totals.open_reports || 0)}</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+              <div class="text-[10px] font-extrabold uppercase text-slate-600">${escHTML(t('mon_pending_local'))}</div>
+              <div class="text-xl font-extrabold text-slate-900 tabular-nums mt-0.5">${pendingCount}</div>
+            </div>
           </div>
-          <div class="space-y-2">${reportListHtml}</div>
-        ` : summaryHtml}
+          ${_monitoringTab === 'reports' ? `
+            <div class="flex flex-wrap items-center gap-1.5">
+              ${['all', 'open', 'reviewed', 'resolved'].map(f => `
+                <button type="button" class="pp-mon-filter-btn min-h-[44px] px-3 rounded-lg text-[11px] font-bold border transition ${_monitoringStatusFilter === f ? 'bg-rose-700 text-white border-rose-700' : 'bg-white text-slate-700 border-slate-200'}" data-mon-filter="${f}">${f === 'all' ? (state.lang === 'tr' ? 'Tümü' : 'All') : escHTML(statusLabel(f))}</button>
+              `).join('')}
+            </div>
+            <div class="space-y-2">${reportListHtml}</div>
+          ` : summaryHtml}
+        `}
       `;
     }
 
@@ -14238,7 +14507,12 @@
         return `"${safe.replace(/"/g, '""')}"`;
       };
       let csv = '';
-      if (_monitoringTab === 'reports') {
+      if (_monitoringTab === 'analytics') {
+        const ana = _founderAnalyticsData || {};
+        const drillLines = (ana.top_drills || []).map(r => ['DRILL', r.item_id, r.item_type, r.item_title, r.clicks].map(escCsv).join(','));
+        const cityLines = (ana.cities || []).map(c => ['CITY', c.country_name, c.region, c.city, c.visits].map(escCsv).join(','));
+        csv = '\uFEFFsection,col1,col2,col3,count\n' + [...drillLines, ...cityLines].join('\n');
+      } else if (_monitoringTab === 'reports') {
         csv = '\uFEFFid,item_id,item_type,item_title,reason,details,status,created_at\n' +
           rows.map(r => [r.id || r.localId, r.item_id, r.item_type, r.item_title, r.reason, r.details, r.status, r.created_at].map(escCsv).join(',')).join('\n');
       } else {
@@ -14261,6 +14535,10 @@
     document.getElementById('btn-monitoring-csv')?.addEventListener('click', () => exportMonitoringCsv());
 
     ensureInitialHistoryState();
+    setTimeout(() => { if (typeof trackSiteAnalytics === 'function') trackSiteAnalytics('session_visit'); }, 1500);
+    setInterval(() => { if (document.visibilityState === 'visible' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); }, 60000);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
+    window.addEventListener('pagehide', () => { if (typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
     window.addEventListener('popstate', (e) => {
       if (_ppIgnoreNextPopstate) {
         _ppIgnoreNextPopstate = false;
