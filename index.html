@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=35" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=36" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -232,7 +232,7 @@
       width: 100%;
       height: auto;
       border-radius: 0.75rem;
-      background-color: #edd3a1;
+      background-color: #e0b370;
       border: 1px solid rgba(15, 23, 42, 0.14);
       box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45), 0 2px 6px rgba(15, 23, 42, 0.06);
     }
@@ -415,6 +415,7 @@
       .print-only { display: block!important; padding: 0!important; }
       .pp-print-grid { display: grid!important; grid-template-columns: 1fr 1fr!important; gap: 12px!important; }
       .print-card { break-inside: avoid; page-break-inside: avoid; border: 1px solid var(--pp-border-strong)!important; box-shadow: none!important; }
+      .pp-court-lines [stroke="#ffffff"] { stroke: #64748b!important; }
     }
 .pp-court-flipped svg { transform: rotate(180deg); transition: transform 0.3s ease; }
 .pp-court-flipped svg text { transform-box: fill-box; transform-origin: center; transform: rotate(180deg); }
@@ -3216,7 +3217,7 @@
       const isGame = item.kind === 'game';
       const isAth = item.kind === 'athletic';
       const paintFill = isGame? 'rgba(147, 51, 234, 0.16)': (isAth? 'rgba(16, 185, 129, 0.17)': 'rgba(234, 88, 12, 0.16)');
-      const lineStroke = '#1e293b';
+      const lineStroke = '#ffffff';
 
       const isSoloRoom = item.court === 'solo_room';
       let courtMarkings = '';
@@ -3391,8 +3392,8 @@
         <svg viewBox="0 0 320 240" class="court-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escHTML(item.title[state.lang])}">
           <defs>
             <linearGradient id="${uid}-wood" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#f3d5a0" />
-              <stop offset="100%" stop-color="#e3b772" />
+              <stop offset="0%" stop-color="#e8c084" />
+              <stop offset="100%" stop-color="#d7a55e" />
             </linearGradient>
             <marker id="${uid}-run" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
               <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a" />
@@ -3407,15 +3408,15 @@
               <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d" />
             </marker>
           </defs>
-          <rect width="320" height="240" fill="#edd3a1" />
+          <rect width="320" height="240" fill="#e0b370" />
           <rect width="320" height="240" fill="url(#${uid}-wood)" />
-          <g opacity="0.18" stroke="#9a5b13" stroke-width="0.7">
+          <g opacity="0.16" stroke="#92400e" stroke-width="0.7">
             <line x1="0" y1="30" x2="320" y2="30" /><line x1="0" y1="60" x2="320" y2="60" />
             <line x1="0" y1="90" x2="320" y2="90" /><line x1="0" y1="120" x2="320" y2="120" />
             <line x1="0" y1="150" x2="320" y2="150" /><line x1="0" y1="180" x2="320" y2="180" />
             <line x1="0" y1="210" x2="320" y2="210" />
           </g>
-          ${courtMarkings}
+          <g class="pp-court-lines">${courtMarkings}</g>
           ${zonesSVG}
           ${conesSVG}
           ${looseBallsSVG}
