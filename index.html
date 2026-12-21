@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=38" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=39" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1389,19 +1389,19 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         <!-- Left Column: Session Details & Sequence -->
         <div class="lg:col-span-7 space-y-4">
-          <div class="bg-white rounded-2xl border border-indigo-200/80 p-3.5 sm:p-4 shadow-sm space-y-3">
-            <details id="lab-setup-drawer" class="no-print w-full rounded-xl border border-indigo-200/90 bg-indigo-50/70 px-3 py-1.5">
-              <summary class="cursor-pointer select-none min-h-[44px] flex items-center justify-between gap-2 text-xs font-extrabold text-slate-800 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-                <span><span aria-hidden="true">🛠️</span> <span id="lbl-lab-setup-drawer">Plan Ayarları &amp; Şablonlar</span></span>
-                <span class="text-[11px] font-bold text-slate-600" aria-hidden="true">▾</span>
+          <div class="bg-white rounded-2xl border border-orange-200/80 p-3.5 sm:p-4 shadow-sm space-y-3">
+            <details id="lab-setup-drawer" open class="no-print w-full rounded-2xl border-2 border-orange-300/90 bg-gradient-to-br from-orange-50/90 via-amber-50/60 to-indigo-50/60 shadow-md overflow-hidden">
+              <summary class="cursor-pointer select-none min-h-[48px] px-3.5 py-2.5 bg-gradient-to-r from-orange-600 via-amber-600 to-orange-700 text-white flex items-center justify-between gap-2 text-xs sm:text-sm font-extrabold tracking-tight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                <span class="flex items-center gap-2"><span aria-hidden="true">🛠️</span> <span id="lbl-lab-setup-drawer">Plan Ayarları &amp; Şablonlar</span></span>
+                <span class="px-2 py-0.5 rounded-full bg-slate-950/25 text-[10px] font-extrabold text-white" aria-hidden="true">▾</span>
               </summary>
-              <div class="pt-2 pb-1 space-y-2.5 border-t border-slate-200/80">
+              <div class="p-3 space-y-2.5">
                 <!-- Step 1: Who + Period + Start Date -->
-                <div class="bg-white p-3 rounded-xl border border-indigo-200/80 space-y-2.5">
+                <div class="bg-white/95 p-3 rounded-xl border border-orange-200/80 shadow-sm space-y-2.5">
                   <div id="lab-meta-fields" class="grid grid-cols-1 sm:grid-cols-3 gap-2">
                     <div>
-                      <label for="lab-team-select" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1" data-i18n="lbl_team_group">Takım / Yaş Grubu</label>
-                      <select id="lab-team-select" aria-label="Takım ve yaş grubu seçimi" class="w-full min-h-[44px] px-2.5 py-2 rounded-lg border border-slate-200 bg-slate-50 focus:bg-white text-xs sm:text-sm font-bold text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+                      <label for="lab-team-select" class="block text-[11px] font-extrabold uppercase tracking-wider text-orange-900 mb-1" data-i18n="lbl_team_group">Takım / Yaş Grubu</label>
+                      <select id="lab-team-select" aria-label="Takım ve yaş grubu seçimi" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-orange-200 bg-orange-50/60 focus:bg-white text-xs sm:text-sm font-extrabold text-orange-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
                         <option value="Spor Okulu (6-8 Yaş)">Spor Okulu (6–8)</option>
                         <option value="U10 (8-10 Yaş)">U10 (8–10)</option>
                         <option value="U12 (10-12 Yaş)" selected>U12 (10–12)</option>
@@ -1410,16 +1410,16 @@
                       </select>
                     </div>
                     <div>
-                      <label for="lab-period-select" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1" data-i18n="lbl_period_type">Kayıt Periyodu</label>
-                      <select id="lab-period-select" aria-label="Sezon dönemi seçimi" class="w-full min-h-[44px] px-2.5 py-2 rounded-lg border border-indigo-200 bg-indigo-50/60 focus:bg-white text-xs sm:text-sm font-extrabold text-indigo-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500">
+                      <label for="lab-period-select" class="block text-[11px] font-extrabold uppercase tracking-wider text-indigo-900 mb-1" data-i18n="lbl_period_type">Kayıt Periyodu</label>
+                      <select id="lab-period-select" aria-label="Sezon dönemi seçimi" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-indigo-200 bg-indigo-50/70 focus:bg-white text-xs sm:text-sm font-extrabold text-indigo-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500">
                         <option value="daily" data-i18n="period_daily">Günlük Plan</option>
                         <option value="weekly" data-i18n="period_weekly">Haftalık Plan</option>
                         <option value="monthly" data-i18n="period_monthly">Aylık Plan</option>
                       </select>
                     </div>
                     <div>
-                      <label for="lab-plan-date" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1" data-i18n="lbl_date">Tarih / Başlangıç</label>
-                      <input id="lab-plan-date" aria-label="Antrenman tarihi" type="date" class="w-full min-h-[44px] px-2.5 py-2 rounded-lg border border-slate-200 bg-slate-50 focus:bg-white text-xs sm:text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" />
+                      <label for="lab-plan-date" class="block text-[11px] font-extrabold uppercase tracking-wider text-sky-900 mb-1" data-i18n="lbl_date">Tarih / Başlangıç</label>
+                      <input id="lab-plan-date" aria-label="Antrenman tarihi" type="date" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-sky-200 bg-sky-50/60 focus:bg-white text-xs sm:text-sm font-bold text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500" />
                     </div>
                   </div>
 
@@ -1442,12 +1442,12 @@
                         <option value="75">75 dk</option>
                         <option value="90">90 dk</option>
                       </select>
-                      <button id="btn-auto-build" type="button" class="flex-1 sm:flex-initial min-h-[44px] px-3 py-1.5 bg-orange-700 hover:bg-orange-800 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+                      <button id="btn-auto-build" type="button" class="flex-1 sm:flex-initial min-h-[44px] px-3.5 py-1.5 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
                         <i data-lucide="wand-2" class="w-3.5 h-3.5 shrink-0"></i>
                         <span id="lbl-auto-build-btn" data-i18n="btn_auto_build">Otomatik Oluştur</span>
                       </button>
                     </div>
-                    <select id="lab-roster-count" aria-label="Antrenman katılımcı sayısı" class="no-print w-full sm:w-auto max-w-full min-w-0 truncate min-h-[44px] px-2.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 text-xs font-extrabold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer" title="Salona Gelen Oyuncu Sayısı (Uyumsuz Drilleri Otomatik Uyarır)">
+                    <select id="lab-roster-count" aria-label="Antrenman katılımcı sayısı" class="no-print w-full sm:w-auto max-w-full min-w-0 truncate min-h-[44px] px-2.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-950 text-xs font-extrabold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 cursor-pointer" title="Salona Gelen Oyuncu Sayısı (Uyumsuz Drilleri Otomatik Uyarır)">
                       <option value="0">👥 Gelen Oyuncu: Tümü</option>
                       <option value="4">👥 Salonda 4 Oyuncu Var</option>
                       <option value="5">👥 Salonda 5 Oyuncu Var</option>
@@ -1456,7 +1456,7 @@
                       <option value="10">👥 Salonda 10 Oyuncu Var</option>
                       <option value="12">👥 Salonda 12+ Oyuncu Var</option>
                     </select>
-                    <select id="lab-preset-select" aria-label="Hazır antrenman şablonu seç" class="no-print w-full sm:w-auto max-w-full min-w-0 truncate min-h-[44px] px-2.5 py-1.5 rounded-xl bg-violet-50 hover:bg-violet-100 border border-violet-200 text-violet-900 text-xs font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 cursor-pointer">
+                    <select id="lab-preset-select" aria-label="Hazır antrenman şablonu seç" class="no-print w-full sm:w-auto max-w-full min-w-0 truncate min-h-[44px] px-2.5 py-1.5 rounded-xl bg-violet-50 hover:bg-violet-100 border border-violet-300 text-violet-950 text-xs font-extrabold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 cursor-pointer">
                       <option value="">✨ Hazır Şablon Seç...</option>
                     </select>
                   </div>
@@ -8740,7 +8740,8 @@
     }
 
     function renderAll() {
-      if (window.innerWidth >= 1024) { const qd = document.getElementById('lab-quick-add-drawer'); if (qd) qd.open = true; const sd = document.getElementById('lab-setup-drawer'); if (sd) sd.open = state.labItems.length === 0; }
+      if (window.innerWidth >= 1024) { const qd = document.getElementById('lab-quick-add-drawer'); if (qd) qd.open = true; }
+      const sdInit = document.getElementById('lab-setup-drawer'); if (sdInit && !sdInit.dataset.userToggled) sdInit.open = true;
       applyStaticI18n();
       updateNavBadges();
       renderArenaPillars();
@@ -8848,7 +8849,7 @@
       renderDrillsGrid();
       renderPracticeLab();
       const setupDrw = document.getElementById('lab-setup-drawer');
-      if (setupDrw && state.labItems.length > 0) setupDrw.open = false;
+      if (setupDrw) setupDrw.open = true;
       switchTab('lab');
       showToast(isTr? `⚡ ${ageLabel} için ${targetDur} dk pedagojik antrenman planı hazır!`: `⚡ ${targetDur}m pedagogical plan built for ${ageLabel}!`);
     });
@@ -10361,7 +10362,7 @@
         ? (isTr ? `${_teamDisp} — Aylık Program (${sessions.length} Antrenman • ${firstD}–${lastD})` : `${_teamDisp} — Monthly Plan (${sessions.length} Sessions • ${firstD}–${lastD})`)
         : (isTr ? `${_teamDisp} — Haftalık Program (${sessions.length} Gün • ${firstD}–${lastD})` : `${_teamDisp} — Weekly Plan (${sessions.length} Days • ${firstD}–${lastD})`);
       const setupDrw = document.getElementById('lab-setup-drawer');
-      if (setupDrw) setupDrw.open = false;
+      if (setupDrw) setupDrw.open = true;
       persistState();
       renderAll();
       showToast(isTr
