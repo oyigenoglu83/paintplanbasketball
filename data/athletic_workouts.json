@@ -10822,5 +10822,173 @@
       "tr": "Kolay: Yürüyüşte dizi hafifçe bükülü tut ve bandı daha geniş tutuşla çek. Zor: Her bant açılışının sonunda 2 sn izometrik kürek kemiği sıkıştırması ekle.",
       "en": "Easier: Keep a soft knee bend during the march and hold the band wider. Harder: Pause for 2 seconds with shoulder blades squeezed at full band pull-apart."
     }
+  },
+  {
+    "id": "ap-saq-8x",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 8,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Çift Merdiven Hızlı Ayak & Koç Renk İşaretli Huni Freni Dalgası",
+      "en": "Dual-Ladder Quick-Step & Coach Color-Cue Cone Brake Wave"
+    },
+    "equip": {
+      "tr": "2 çeviklik merdiveni, 8 renkli yer hunisi (4 renk x 2 kulvar), sıfır ek ağırlık",
+      "en": "2 agility ladders, 8 colored floor cones (4 colors x 2 lanes), zero external weight"
+    },
+    "setup": {
+      "tr": "Yarı sahada bekleme sırasını önlemek için 2 paralel çeviklik merdiveni kurulur; her merdivenin çıkışından 3 metre ileriye 4 farklı renkte huni yarım daire biçiminde yerleştirilir. 1 ve 2 numaralı sporcular merdiven başlarında hazır bekler; koç (C) hunilerin karşısında elinde renkli işaret hunileriyle durur.",
+      "en": "Lay two parallel agility ladders across the half court to prevent long lines; place 4 colored cones in a semi-circle 3 meters past each ladder exit. Athletes 1 and 2 line up at the ladder starts while Coach (C) faces them holding colored cue cones."
+    },
+    "rules": {
+      "tr": "Düdükle 1 ve 2 aynı anda merdiven karelerinden ayak uçlarında sessizce iki ayak-içeri adımlarla geçer (3 set x 3 tekrar, çalışma 6–8 sn). Sporcu son 3 merdiven karesindeyken koç (C) bir renk kaldırır; sporcular kalçayı alçaltıp dizleri ayak parmakları hizasında tutarak gösterilen renkli çıkış kapısına frenler, huniye dokunup 1 saniye atletik duruşta sabit kalır. Tekrar arası 20–25 sn yürüyüş, set arası 45 sn tam dinlenme verilir. Dönüş & Rotasyon: Her dalga bitiminde sporcular dış koridordan yürüyerek dönüp sıranın sonuna geçerken sonraki dalga hemen başlar.",
+      "en": "On the whistle, Athletes 1 and 2 run simultaneously through the ladders using light two-feet-in forefoot steps (3 sets x 3 reps, 6–8s work). As athletes enter the final 3 ladder boxes, Coach (C) flashes a color card; athletes drop hips cleanly with knees over toes to brake into the matching colored cone gate, touch the cone, and stick a 1s athletic stance. Allow 20–25s walk-back reset between reps and 45s full rest between sets. Return & Rotation: Walk back outside the lane cones to the end of the line as the next wave launches immediately."
+    },
+    "outcomes": {
+      "tr": "Ayak bileği çabukluğu, görsel uyarana anlık yön değişimi ve güvenli yavaşlama duruşu.",
+      "en": "Forefoot quickness, visual-cue reaction agility, and balanced athletic deceleration."
+    },
+    "cues": {
+      "tr": "\"Ayak uçlarında sessizce sek, kollarını çek ve renk görünce kalçanı alçaltıp dizlerini parmak hizanda sabitle!\"",
+      "en": "\"Stay light on the balls of your feet, pump your arms, and drop your hips with knees over toes on the color flash!\""
+    },
+    "prog": {
+      "tr": "Kolay: Renk kararını koç merdiven başındayken sesli söyleyip hızı orta tempoda tut. Zor: Merdiven çıkışında çapraz adım (crossover step) sonrası çift renk komutu uygula.",
+      "en": "Easier: Call the target color verbally before the ladder exit at moderate speed. Harder: Add a crossover first step out of the ladder and a two-color double touch."
+    }
+  },
+  {
+    "id": "ap-plyo-10x",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 9,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Alçak Düz Huni 90° Çeyrek-Dönüş Sıçrama & 2 Sn Diz-Hizalı Kilit",
+      "en": "Low Flat-Cone 90° Quarter-Turn Hop & 2s Knee-Over-Toe Stick"
+    },
+    "equip": {
+      "tr": "9 alçak düz disk huni (3 paralel 3-huni kulvarı; kasa veya yüksek engel yok)",
+      "en": "9 low flat disc cones (3 parallel 3-cone lanes; no boxes or high drops)"
+    },
+    "setup": {
+      "tr": "Yarı sahada üç paralel kulvar boyunca 90 cm aralıklı 9 alçak düz disk huni yerleştirilir. 1, 2 ve 3 numaralı sporcular başlangıç hunileri önünde atletik duruşta yer alır; koç (C) diz hizasını önden gözlemleyebileceği karşı noktada durur.",
+      "en": "Place 9 low flat disc cones in three parallel lanes at 90 cm intervals across the half court. Athletes 1, 2, and 3 stand in athletic readiness at the first cones while Coach (C) watches frontal knee alignment from ahead."
+    },
+    "rules": {
+      "tr": "Sporcular 3 set x 3 tekrar uygular (toplam 27 yer teması, yüksek basamaktan atlama kesinlikle yok; her tekrar 4–5 sn sürer). Her alçak disk huni üzerinden çift ayakla sıçrarken havada kontrollü 90° çeyrek dönüş (sağ-sol dönüşümlü) yapılır ve her inişte dizler tam ikinci ayak parmağı hizasında, içe çökmeden (zero valgus) 2 saniye sessizce kilitlenir. Tekrarlar arası 25 sn yürüyüş, setler arası 65 sn tam dinlenme verilir (en az 1:6 dinlenme oranı); iniş kalitesi bozulursa set hemen durdurulur. Dönüş & Rotasyon: Sporcular kulvar dışından yürüyerek dönüp sıranın sonuna geçer ve sonraki sporcu kulvar boşalınca başlar.",
+      "en": "Perform 3 sets x 3 reps (27 total low-impact contacts, zero box drops; 4–5s work per rep). Hop with both feet over each flat disc cone while executing a controlled 90° quarter-turn in the air (alternating left/right) and stick a silent 2-second landing with knees tracking cleanly over the second toes and zero inward collapse. Provide 25s walk reset between reps and 65s full rest between sets (1:6+ work-to-rest); stop the set immediately if landing quality drops. Return & Rotation: Walk outside the lane cones to the end of the line as the next athlete starts once the lane clears."
+    },
+    "outcomes": {
+      "tr": "Dönüşlü inişlerde ön çapraz bağ (ACL) ve bilek koruması, rotasyonel gövde kontrolü ve yumuşak fren mekaniği.",
+      "en": "ACL and ankle protection during rotational landings, trunk control, and quiet deceleration mechanics."
+    },
+    "cues": {
+      "tr": "\"Havada 90° temiz dön, ninja gibi parmak ucundan topuğa sessiz in ve dizlerini ayak parmak hizanda 2 sn kilitle!\"",
+      "en": "\"Turn cleanly 90° in mid-air, land toe-to-heel like a ninja, and lock knees straight over toes for 2 seconds!\""
+    },
+    "prog": {
+      "tr": "Kolay: Disk huni olmadan yerde çizgi üzerinde 45° küçük dönüşlü sıçrama yap ve her inişte 3 saniye dur. Zor: 3. çeyrek dönüş inişinin hemen ardından koçun gösterdiği yöne 2 adım kısa savunma kayması ekle.",
+      "en": "Easier: Use flat floor lines with smaller 45° turns and hold each landing for 3 seconds. Harder: Add a 2-step reactive defensive slide in the direction Coach points right after the 3rd landing stick."
+    }
+  },
+  {
+    "id": "ap-str-12x",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 10,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "3 Saniye Tempo Öz-Ağırlık Squat & 2 kg Sağlık Topu Duvar Pası Çifti",
+      "en": "3s Tempo Bodyweight Squat & 2 kg Med-Ball Wall Chest-Pass Pair"
+    },
+    "equip": {
+      "tr": "2–3 yumuşak 2 kg sağlık topu (maks. 3 kg; ek ağır yük yok), 4 sınır hunisi, sağlam duvar veya eş",
+      "en": "2–3 soft 2 kg medicine balls (max 3 kg; no heavy external loads), 4 boundary cones, solid wall or partner"
+    },
+    "setup": {
+      "tr": "İki istasyonlu eşli kuvvet akışı kurulur: Bölge 1’de 1 numara iki huni arasındaki dikdörtgen alanda öz-ağırlık tempo squat için duruş alır; Bölge 2’de ise 2 ve 3 numaralı sporcular duvardan 2 metre uzaktaki kutu içinde 2 kg yumuşak sağlık topuyla karşılıklı pozisyon alır. Koç (C) bel ve diz hizasını yandan gözlemler.",
+      "en": "Set a two-zone partner strength circuit: at Zone 1, Athlete 1 takes stance inside a coned rectangle for bodyweight tempo squats; at Zone 2, Athletes 2 and 3 stand 2 meters from the wall/partner line holding a soft 2 kg medicine ball. Coach (C) monitors spine and knee alignment from the side."
+    },
+    "rules": {
+      "tr": "3 eşli set uygulanır; her istasyonda 8 kontrollü tekrar yapılır (yaklaşık 30 sn çalışma). Bölge 1’de ayak tabanları yere tam basılıyken 3 saniye yavaş iniş, altta 1 sn durak ve kontrollü kalkışla öz-ağırlık squat yapılır; dizler ikinci ayak parmağı hizasını takip eder. Bölge 2’de kaburgalar kilitli (bel çukuru artmadan) ayrık duruştan göğüsten patlayıcı 2 kg sağlık topu pası atılır ve dönüş yumuşak dirsek-diz bükümüyle emilir. İstasyon geçişinde 20 sn yürüyüş, tur sonunda 65 sn tam dinlenme verilir. Dönüş & Rotasyon: Her 8 tekrar sonunda sporcular yürüyerek istasyon değiştirir ve tur tamamlanır.",
+      "en": "Complete 3 paired sets of 8 controlled reps per zone (~30s work). At Zone 1, perform bodyweight squats with a 3-second lowering tempo, 1s bottom pause, and smooth stand while keeping feet flat and knees tracking over the second toes. At Zone 2, brace ribs down (zero lower-back arch) in a split stance, drive a 2 kg med-ball chest pass cleanly, and absorb the return softly with bent knees and elbows. Take 20s walk transition between zones and 65s full rest after each round. Return & Rotation: Walk to swap stations after every 8-rep block to complete the round."
+    },
+    "outcomes": {
+      "tr": "Alt gövde eksantrik kuvveti, diz-ayak bileği kararlılığı ve gövde kilitli kuvvet aktarımı.",
+      "en": "Lower-body eccentric strength, knee-ankle stability, and braced core force transfer."
+    },
+    "cues": {
+      "tr": "\"Ayak tabanını yere köklet, dizlerini parmak uçlarına hizala; sağlık topu pasında belini bükmeden karnını kilitle!\"",
+      "en": "\"Keep tripod feet flat, push knees over toes, and lock your ribs down instead of arching your lower back!\""
+    },
+    "prog": {
+      "tr": "Kolay: Squat inişini sandalye dokunuş derinliğinde sınırla ve pası iki elle eşe yumuşak göğüs pası olarak at. Zor: Squat altında 2 sn izometrik tutuş ekle ve duvar pasını tek adım çapraz güç aktarımıyla uygula.",
+      "en": "Easier: Squat to a touch-and-go bench height and use gentle two-hand partner chest passes. Harder: Add a 2s bottom isometric hold on squats and step into the 2 kg med-ball wall pass."
+    }
+  },
+  {
+    "id": "ap-mob-14x",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 9,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Basketbol Toplu Hamle Göğüs Rotasyonu, Bandlı Bilek & Skapula Döngüsü",
+      "en": "Basketball Lunge T-Spine Reach, Banded Ankle & Scapular Mobility Circuit"
+    },
+    "equip": {
+      "tr": "3–4 basketbol topu (No.6–7), 3–4 hafif uzun direnç bandı, 6 istasyon hunisi (ek ağırlık yok)",
+      "en": "3–4 basketballs (Size 6–7), 3–4 light long resistance bands, 6 station cones (no external weight)"
+    },
+    "setup": {
+      "tr": "Üç istasyonlu yarı saha mobilite halkası kurulur: Bölge 1’de 1 numara basketbol topuyla derin hamle (lunge) göğüs rotasyonu; Bölge 2’de 2 numara dizüstü hafif direnç bandıyla ayak bileği esnekliği; Bölge 3’te 3 numara hafif bantla kürek kemiği açışı uygular. Her istasyon ikişer huniyle işaretlenir, koç (C) nefes temposunu yönetir.",
+      "en": "Arrange a three-station half-court mobility ring marked by 6 cones: Zone 1 (Athlete 1) performs basketball lunge T-spine reaches, Zone 2 (Athlete 2) performs banded half-kneeling ankle dorsiflexion pulses, and Zone 3 (Athlete 3) performs light band scapular pull-aparts. Coach (C) cues breathing cadence."
+    },
+    "rules": {
+      "tr": "2 tam tur uygulanır; her istasyon 40 sn çalışılır, istasyon arası 15 sn sakin yürüyüş ve tur arası 35 sn 4-2-6 burun nefesiyle dinlenme verilir. Bölge 1’de hamlede iç dirseği ön ayağa yaklaştırıp topu yukarı kaldırarak göğüs kafesini ön bacağa döndür (taraf başına 4 nefesli tekrar). Bölge 2’de ön topuğu yerden hiç kaldırmadan dizi kontrollüce 2. ayak parmağı hizasına doğru 8–10 kez ileri esnet. Bölge 3’te omuzları kulaklardan uzak tutup hafif bandı kürek kemiklerini sıkarak göğse aç (10–12 tekrar). Dönüş & Rotasyon: Her 40 saniye sonunda sporcular saat yönünde yürüyerek bir sonraki istasyona geçer.",
+      "en": "Run 2 full circuits of 40s work per station with 15s calm walk transitions and 35s 4-2-6 nasal-breathing rest between rounds. At Zone 1, drop into a deep lunge holding the ball, tuck inside elbow toward front instep, then rotate chest toward the front knee (4 slow breaths/side). At Zone 2, keep the front heel glued to the floor while pulsing the knee smoothly over the second toe for 8–10 reps/side. At Zone 3, keep shoulders down and squeeze shoulder blades on 10–12 slow light-band pull-aparts. Return & Rotation: Walk clockwise to the next cone station every 40 seconds."
+    },
+    "outcomes": {
+      "tr": "Kalça fleksör açılımı, derin şut-savunma duruşu için ayak bileği hareketliliği ve üst sırt-omuz duruş dengesi.",
+      "en": "Hip flexor opening, ankle dorsiflexion for low stance depth, and thoracic-scapular posture resilience."
+    },
+    "cues": {
+      "tr": "\"Ayak bileği çalışmasında topuğunu yere yapıştır; göğüs dönüşünde 4 sn burundan al, 6 sn yavaş nefes ver!\"",
+      "en": "\"Keep your front heel glued to the floor on ankle pulses; inhale 4s and exhale 6s slowly on every thoracic reach!\""
+    },
+    "prog": {
+      "tr": "Kolay: Hamlede arka dizi yumuşakça yere koyup göğüs dönüş açısını ağrısız aralıkta tut. Zor: Her hamle rotasyonu tepesinde basketbol topuyla 2 sn kontrollü baş üstü uzanış ekle.",
+      "en": "Easier: Rest the back knee lightly on the floor during the lunge reach and keep rotation within a comfortable range. Harder: Add a 2-second overhead basketball reach at the top of each lunge rotation."
+    }
   }
 ]

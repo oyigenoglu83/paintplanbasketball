@@ -30070,5 +30070,173 @@
       "tr": "Kolay: Dripling sınırını 3’e çıkar ve her takım en az 2 pas yaptıktan sonra şut atsın. Zor: Perimetre şutu öncesi mutlaka 1 boyalı alan teması (paint touch) şartı koy.",
       "en": "Easier: Allow 3 dribbles per catch with a 2-pass minimum before shooting. Harder: Require a paint touch before any perimeter shot counts."
     }
+  },
+  {
+    "id": "wu-8v",
+    "kind": "drill",
+    "cat": "warmup",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 8,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "wu-8v",
+    "title": {
+      "tr": "Paralel Huni Kulvarında Tenis Toplu Gölge Sürüş & Çapraz El Değişimi Isınması",
+      "en": "Parallel Cone-Lane Tennis-Ball Shadow Dribble & Crossover Warm-Up"
+    },
+    "equip": {
+      "tr": "Her eşe 2 basketbol topu (No.5), 1 tenis topu, 6 yer hunisi (2 paralel kulvar)",
+      "en": "2 basketballs (Size 5), 1 tennis ball, and 6 floor cones per pair (2 parallel lanes)"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki paralel kulvar oluşturacak biçimde 6 huni yerleştirilir (iki sıra arası 2,5 metre). 1 ve 2 numaralı eşler başlangıç hunilerinin önünde basketbol toplarıyla yan yana durur; lider oyuncuda ayrıca bir tenis topu vardır. Koç (C) kulvarların sonunda yüzü oyunculara dönük olarak görsel el işareti verir.",
+      "en": "Set 6 floor cones into two parallel 2.5-meter-wide slalom lanes in the half court. Pairs (Players 1 and 2) line up side by side with basketballs; the leader holds a tennis ball in the free hand. Coach (C) stands at the far end facing the lanes to flash hand cues."
+    },
+    "rules": {
+      "tr": "Oyuncular aynı anda iki paralel kulvardan başı yukarıda ilerler; lider (1) bir eliyle basketbol topunu sürerken diğer eliyle tenis topunu yukarı atıp yakalar, gölge eş (2) ise onun hız ve yönünü aynalar. Orta huni hizasında eşler tenis topunu yerden hafifçe yuvarlayıp el değiştirir ve her huni geçişinde koçun (C) gösterdiği parmak sayısını sesli söyler. Son huni kapısından çıkınca her iki oyuncu dengeli çift ayak duruşu yapıp potaya yakın mesafe turnike ile bitirir; sıra bekleme olmaz. Rotasyon: Çemberden dönen eşler kendi toplarını alıp kulvar ve lider-gölge rollerini değiştirerek başlangıç sırasının arkasına katılır.",
+      "en": "Pairs advance down parallel lanes with heads up: Leader (1) pounds the basketball with one hand while tossing and catching the tennis ball with the other, and Shadow (2) mirrors pace and angle. At the mid-lane cones, partners roll-exchange the tennis ball cleanly while crossing hands and calling out the finger number flashed by Coach (C). Exiting the last cone gate, both players execute a balanced two-foot stop and finish with a close-range layup—zero standing lines. Rotation: Both players rebound their shots, swap lanes and leader-shadow roles, and rejoin the starting queue."
+    },
+    "outcomes": {
+      "tr": "Zayıf el top hissi, baş yukarıda çevre tarama, çift görev koordinasyonu ve neşeli aktif ısınma.",
+      "en": "Weak-hand ball control, eyes-up peripheral scanning, dual-task coordination, and active joyful warm-up."
+    },
+    "cues": {
+      "tr": "\"Gözlerin yerde değil tenis topu ile koçun elinde kalsın; topu parmak uçlarınla güçlü sektir!\"",
+      "en": "\"Keep your eyes on the tennis ball and coach's hand—never the floor—and pound the ball with your fingertips!\""
+    },
+    "prog": {
+      "tr": "Kolay: Tenis topunu yalnızca duraklama hunisinde atıp yakala ve yürüyerek ilerle. Zor: Her huni kapısında bacak arası veya alçak crossover sonrası tenis topunu elden ele geçir.",
+      "en": "Easier: Toss and catch the tennis ball only at the center cone while walking between gates. Harder: Switch hands with a low crossover or between-the-legs dribble at every cone gate."
+    }
+  },
+  {
+    "id": "fw-10v",
+    "kind": "drill",
+    "cat": "footwork",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 10,
+    "players": "6–10",
+    "court": "half",
+    "pro": false,
+    "diagramId": "fw-10v",
+    "title": {
+      "tr": "Kanat Yakalamada Ayrık Durak (Split-Step) & Çift Huni Fren-Pivot Bitiriş Drili",
+      "en": "Wing Catch Split-Step & Dual-Cone Deceleration Pivot Finish"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.5–6), 4 yer hunisi (2 kanat çıkışı + 2 boyalı alan fren kapısı), 1 pota",
+      "en": "2 basketballs (Size 5–6), 4 floor cones (2 wing catch cones + 2 paint deceleration gates), 1 hoop"
+    },
+    "setup": {
+      "tr": "İki kanatta eşzamanlı bekleme olmaması için simetrik istasyon kurulur: pasör (2) serbest atış uzantısı tepesinde topla bekler, hücumcu (1) dip çizgide hazır durur. Kanat 3 sayı çizgisinde 1 numaralı yön hunisi, boyalı alan kenarında ise yardım savunmasını temsil eden 2 numaralı fren hunisi yerleştirilir.",
+      "en": "Run symmetric wing stations to avoid idle lines: Passer (2) holds a ball near the slot while Cutter (1) starts along the baseline. Place Cone 1 on the wing arc as a closeout marker and Cone 2 on the lane edge as a help-defense deceleration marker."
+    },
+    "rules": {
+      "tr": "1 numara dip çizgiden kanat hunisine patlayıcı çıkış yapıp ellerini hedef gösterir ve 2’den pası alırken top havadayken iki ayağını aynı anda yere koyarak dengeli split-step duruşuna oturur. Pasör (2) yakalama anında el kaldırırsa 1 kısa aldatma adımı (jab-step) sonrası savunmayı ekarte edip dengeli orta mesafe şut atar; pasör elini indirirse 1 topu alçaktan süpürüp 1–2 driplingle boyalı alan hunisine dalar, huni önünde keskin çift ayak jump-stop yaparak ön veya ters pivotla açı açar ve panyalı turnikeyle bitirir. Rotasyon: Şutunu atan kendi ribaundunu alıp pasörün arkasına geçer; pasör de hemen dip çizgi sırasına geçerek roller değişir.",
+      "en": "Player 1 sprints from the baseline to the wing cone showing target hands and catches Passer 2's feed with a simultaneous two-foot split-step into triple threat. If Passer 2 flashes a high closeout hand on the catch, Player 1 jabs and rises into a balanced mid-range jump shot; if Passer 2 keeps hands low, Player 1 rips low past Cone 1 for 1–2 hard dribbles to the paint deceleration cone, executes a crisp two-foot jump-stop, pivots (front or reverse) around the cone, and finishes with a bank layup. Rotation: The shooter rebounds their own shot and rotates behind the passer, while the passer steps into the baseline cutter line."
+    },
+    "outcomes": {
+      "tr": "Ekstra adım (steps) yapmadan durma disiplini, hızdan dengeye geçişte diz-kalça kontrolü ve yakın savunmayı okuyarak bitirme.",
+      "en": "Travel-free catch stops, deceleration balance with bent knees, and reading closeout cues into a shot or pivot finish."
+    },
+    "cues": {
+      "tr": "\"Yakalarken iki ayağın aynı anda yere bassın, fren hunisinde kalçanı alçalt ve pivot ayağını yere çivile!\"",
+      "en": "\"Land both feet together on the catch, drop your hips at the paint cone, and nail your pivot foot to the floor!\""
+    },
+    "prog": {
+      "tr": "Kolay: Yakalamada yalnızca ön pivot ve 2 dripling sonrası çift ayak turnike uygula. Zor: Boyalı alan hunisi önünde şut aldatmacası (pump-fake) sonrası adım-at (step-through) panyalı şut ekle.",
+      "en": "Easier: Use only a front pivot on the wing and a 2-dribble two-foot layup at the paint cone. Harder: Add a chin-level shot fake and step-through bank shot off the paint-cone jump-stop."
+    }
+  },
+  {
+    "id": "of-12v",
+    "kind": "drill",
+    "cat": "offense",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 12,
+    "players": "6–10",
+    "court": "half",
+    "pro": false,
+    "diagramId": "of-12v",
+    "title": {
+      "tr": "Üstten-Alttan Perde Okuma & Zayıf Taraf Kayma 2v2 Huni Hücum Kararı",
+      "en": "Over-vs-Under Screen Read & Weak-Side Drift 2v2 Cone Offense"
+    },
+    "equip": {
+      "tr": "1 basketbol topu (No.6), 4 yer hunisi (1 perde noktası hunisi + 3 boşluk/köşe kapısı), ayrım yelekleri, 1 pota",
+      "en": "1 basketball (Size 6), 4 floor cones (1 screen-spot cone + 3 spacing/corner gates), bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Tepe-kanat geçişinde bir perde açısı hunisi, kanat ve iki köşe dışına da 3 boşluk hunisi yerleştirilir. 1 numaralı top yönlendirici tepede topla, 2 numaralı eş ise zayıf taraf kanat hunisinde başlar. X1 bire bir savunmada, X2 ise boyalı alan kenarında yardım pozisyonundadır.",
+      "en": "Place 1 screen-spot cone on the top-wing slot and 3 spacing cones along the opposite wing and corners. Ball-handler (1) starts at the top against X1, while off-ball teammate (2) occupies the weak-side wing cone opposite help defender X2."
+    },
+    "rules": {
+      "tr": "1 numara perde hunisine omuz mesafesinde yaklaşarak X1’in kalça ve ayak tercihini okur: X1 perde hunisinin altından geçerse 1 hiç tereddüt etmeden perde gerisindeki boşluktan ritimli şut kaldırır; X1 üstten sıkı takip ederse 1 dikine potaya sürüş yapar. Sürüş boyalı alan hizasına girdiğinde X2 yardım getirirse, zayıf taraf köşe hunisine doğru açılan 2 numaraya hızlı dışarı pas (kick-out) çıkarılır ve 2 yakala-at şut kullanır; X2 köşede kalırsa 1 teması absorbe edip turnikeyle bitirir. Rotasyon: Hücum çifti her 2 pozisyonda bir savunma çiftiyle yer değiştirir, kenarda bekleyen sonraki ikili hemen tepeden oyuna girer.",
+      "en": "Player 1 brushes tightly off the screen-spot cone and reads X1's hips: if X1 ducks under the cone, Player 1 immediately rises into a rhythm jump shot behind the screen; if X1 fights over the top, Player 1 turns the corner downhill toward the paint. On penetration, if help defender X2 steps in, Player 2 drifts down to the corner spacing cone for a catch-and-shoot three; if X2 hugs the corner, Player 1 finishes at the rim with a layup. Rotation: Pairs play 2 possessions then swap Offense-to-Defense while the waiting pair rotates straight onto the court."
+    },
+    "outcomes": {
+      "tr": "Savunmacının perde geçiş açısını anlık okuma, yardım savunmasını üzerine çekip boş köşe penceresini görme ve 0,5 saniye karar hızı.",
+      "en": "Instant coverage reads off the screen angle, drawing help before kicking to the corner window, and 0.5-second decision speed."
+    },
+    "cues": {
+      "tr": "\"Perde hunisinden boşluk bırakma; savunma alttan geçerse şutunu kaldır, üstten gelirse boyalı alana saldır ve yardımı oku!\"",
+      "en": "\"Brush the screen cone shoulder-tight—shoot if they go under, attack downhill if they chase over, and read the help!\""
+    },
+    "prog": {
+      "tr": "Kolay: X1 savunmacısına pozisyon öncesi 'yalnızca alttan veya yalnızca üstten' sabit görev ver. Zor: Huni yerine canlı perdeci (3) ekleyip devrilme (roll) ile köşe şutu arasında 3v3 okuma oynat.",
+      "en": "Easier: Pre-assign X1 to go strictly under or over so Player 1 masters one read first. Harder: Replace the cone with a live screener (3) to play 3v3 reading the roller vs. corner kick-out."
+    }
+  },
+  {
+    "id": "tr-14v",
+    "kind": "drill",
+    "cat": "transition",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 12,
+    "players": "8–12",
+    "court": "full",
+    "pro": false,
+    "diagramId": "tr-14v",
+    "title": {
+      "tr": "Sayı Sonrası Dip Çıkışlı 4v3 Hayalet Perde (Ghost-Screen) & Mühür-Pas İkinci Dalga Geçişi",
+      "en": "Made-Basket Baseline Inbound 4v3 Ghost-Screen & Seal-Pitch Secondary Transition"
+    },
+    "equip": {
+      "tr": "1 basketbol topu (No.6–7), 5 yer hunisi (2 dip çıkış kapısı + 2 kanat koridor hunisi + 1 hayalet perde açısı hunisi), ayrım yelekleri, tam saha",
+      "en": "1 basketball (Size 6–7), 5 floor cones (2 inbound gate cones + 2 wing lane cones + 1 ghost-screen angle cone), bibs, full court"
+    },
+    "setup": {
+      "tr": "Tam sahada bir dip çizgi dışına 2 çıkış hunisi, karşı yarı saha kanat çizgilerine 2 koridor hunisi ve tepe-slot geçişine 1 hayalet perde hunisi konur. Sayı sonrası 4 hücumcu (1–4) hızla geçişe çıkarken 3 savunmacı (X1–X3) rakip yarı sahada yerleşiktir; bekleyen 4’lü grup ise kenarda hazırdır.",
+      "en": "Place 2 inbound gate cones behind one baseline, 2 wing spacing cones near the opposite flanks, and 1 ghost-screen angle cone at the top-slot intersection on a full court. Four attackers (1–4) trigger off a made basket against three preset defenders (X1–X3), while the next quartet waits ready on the sideline."
+    },
+    "rules": {
+      "tr": "1 numara sayı sonrası dip huni kapısından topu beklemeden 2 numaraya çıkarır ve 3 numara kanat huni kapısından koşup çember altına mühür (seal) kurar. 4 numara ise tepe hunisinin yanına sprint atıp topu getiren 2’ye temas etmeden 'hayalet perde' (ghost-screen) gösterip dışarı açılır. 2 numara X1–X2 eşleşmesini okur: savunma hayalet perdeden 4’ün üstüne çıkarsa 2 dikine penetre edip pota altı mühürüne (3) pas ya da turnike oynar; savunma içeride kalırsa 4’e erken üçlük şut veya ters kanat hunisindeki 1’e ekstra pas verilir. Rotasyon: Hücum bittiğinde topu çıkaran 3 savunmacı dışarı çıkıp dinlenirken önceki hücumun 4’lüsünden 3 oyuncu savunmaya geçer, kenardaki sonraki 4’lü yeni sayı çıkışını başlatır.",
+      "en": "Player 1 steps out through the baseline gate cones and snaps an instant inbound pass to Player 2 while Player 3 sprints wide past the wing cone to seal inside the paint. Player 4 sprints to the top ghost-screen cone, flashes a screen without contact, and pops out behind the arc. Player 2 reads X1–X2: if defense jumps Player 4's pop, Player 2 drives downhill to finish a layup or feed Player 3's paint seal; if defense sinks inside, Player 2 kicks to Player 4 for a catch-and-shoot three or swings to Player 1 at the opposite wing cone. Rotation: After the possession, the 3 defenders rotate off while 3 of the prior attackers stay as the new defense and the waiting quartet initiates the next inbound."
+    },
+    "outcomes": {
+      "tr": "Sayı sonrası sıfır gecikmeli dip çıkış hızı, temasız hayalet perde (ghost-screen) okuma ve pota altı mühür-dış şut dengesi.",
+      "en": "Zero-delay made-basket inbound pace, no-contact ghost-screen popping reads, and paint-seal vs. perimeter shooting balance."
+    },
+    "cues": {
+      "tr": "\"Fileye değdiği an huni kapısından çık; hayalet perdeci savunmayı şaşırtıp boş üçlüğe açıl, mühür oyuncusu iç açıyı tut!\"",
+      "en": "\"Clear the inbound gate the instant the ball drops; ghost-screen and pop to space while the rim runner seals deep!\""
+    },
+    "prog": {
+      "tr": "Kolay: Topu çıkaran 1 numara pas sonrası yavaş tempoda gelip yalnızca güvenlik pası opsiyonu olsun. Zor: 4. savunmacıyı (X4) dip çizgiden tam saha koşturarak 6 saniye içinde 4v4’e dönmeden erken karar almayı zorunlu kıl.",
+      "en": "Easier: Have inbounder 1 trail behind as a safety valve at 3/4 speed. Harder: Release a 4th defender (X4) from the baseline to force an early advantage read before 4v4 sets."
+    }
   }
 ]
