@@ -9974,5 +9974,349 @@
       "tr": "Kolay: Uzun hamlede arka dizini nazikçe yere koy ve kalça geçişinde ellerinle arkadan hafif destek al. Zor: Uzun hamlede her dönüş arasına ön bacağı düzleştirip esnetme akışı ekle.",
       "en": "Easier: Rest the back knee lightly on the floor during the lunge twist and place hands behind hips to assist hip switches. Harder: Add a front-leg hamstring straighten-and-flex between each lunge twist."
     }
+  },
+  {
+    "id": "ap-saq-8s",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 9,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "5-Nokta Mat Hızlı Adım & 4 Metre Huni Kapısı Freni",
+      "en": "5-Dot Agility Mat Quick-Step & 4m Cone-Gate Brake"
+    },
+    "equip": {
+      "tr": "2 kaymaz 5-nokta çeviklik matı (veya 10 düz yer işareti), 4 huni (2 fren kapısı)",
+      "en": "2 non-slip 5-dot agility mats (or 10 flat floor spots), 4 cones (2 braking gates)"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki paralel şeritte başlangıç çizgisinin hemen önüne birer 5-nokta çeviklik matı, matların 4 metre ilerisine ise ikişer huniden oluşan 2 metrelik birer fren kapısı yerleştirilir; koç (C) karşıdan görsel el işaretiyle çıkışları yönetir.",
+      "en": "Set two parallel half-court lanes with a 5-dot agility mat just past the start line and a 2m two-cone braking gate 4m ahead of each mat; Coach (C) cues starts visually from the front."
+    },
+    "rules": {
+      "tr": "Sporcu parmak uçlarında hafif ve sessiz basarak 5-nokta matı üzerinde 4–5 saniye seri ön-arka ve yan adım geçişleri uygular (gözler yerde değil karşıdaki huni kapısında). Koç elini kaldırdığı an sporcu mattan 4 metrelik kısa sprintle fırlar ve huni kapısının içine girerken kalçayı geriye düşürüp dizleri ayak parmak uçlarıyla aynı hizada tutarak sessiz çift ayak fren duruşu (2 sn kilit) yapar. Her sporcu 3 set × 4 tekrar (5–6 sn çalışma) uygular; tekrarlar arasında 20 saniye yürüyerek toparlanma, setler arasında 50 saniye tam dinlenme verilir. Dönüş & Rotasyon: Tekrarı bitiren sporcu yan koridordan yürüyerek sıranın sonuna döner; bir önceki sporcu huni kapısını terk ettiğinde sıradaki başlar.",
+      "en": "Keeping eyes up toward the cone gate, the athlete performs light, quiet forefoot patterns on the 5-dot mat for 4–5s (front-back and lateral taps). On Coach’s raised-hand cue, the athlete bursts 4m forward and sticks a silent two-foot athletic brake inside the 2-cone gate with hips lowered and knees aligned over toes (2s hold). Complete 3 sets × 4 reps (5–6s work) with 20s walk-back recovery between reps and 50s full rest between sets. Return & Rotation: Walk outside the lane back to the queue tail; the next athlete starts as soon as the lane gate clears."
+    },
+    "outcomes": {
+      "tr": "Çok yönlü ayak frekansı, görsel uyarana ilk adım tepkisi ve diz-ayak parmağı hizalı fren kontrolü.",
+      "en": "Multi-directional foot frequency, visual first-step reaction, and knee-over-toe deceleration control."
+    },
+    "cues": {
+      "tr": "\"Bakışın karşı kapıda, ayakların tüy gibi hafif!\" — Hunilerin arasında görünmez sandalyeye oturur gibi dizleri içe kırmadan sessizce dur.",
+      "en": "\"Eyes on the gate, light feet on the dots!\" — Sit hips back into a silent stop between the cones without knees caving inward."
+    },
+    "prog": {
+      "tr": "Kolay: Mat üzerinde yalnızca iki ayak ileri-geri ve sağ-sol adım şablonuyla ritim kur. Zor: Mat üzerinde çapraz X-adımlaması uygula ve fren kapısında koçun gösterdiği sol veya sağ yöne 2 adımlık yan kayma ekle.",
+      "en": "Easier: Use simple two-foot front-back and side-to-side dot rhythms before accelerating. Harder: Run diagonal X-steps on the mat and add a reactive 2-step lateral slide out of the cone gate."
+    }
+  },
+  {
+    "id": "ap-plyo-10s",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 10,
+    "players": "6–15",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Atlama İpi Kısa Pogo Sekmesi & Düdükle Split-Stance Donuş Kilidi",
+      "en": "Jump-Rope Low Pogo Bounces & Reactive Split-Stance Freeze"
+    },
+    "equip": {
+      "tr": "3–6 genç boyu boncuklu atlama ipi, 3 iniş dairesi işareti, 2 yan sınır hunisi",
+      "en": "3–6 youth-sized beaded jump ropes, 3 floor landing circles, 2 boundary cones"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki sınır hunisi arasına eşit aralıklarla 3 iniş dairesi işaretlenir; her dairenin yanında sporcu boyuna uygun birer boncuklu atlama ipi yer alır. Sporcular iki dalga halinde 3'lü gruplara ayrılır; koç (C) merkezden düdük ve form takibi yapar.",
+      "en": "Mark 3 evenly spaced floor landing circles between two boundary cones on the half court, placing one youth-sized beaded jump rope beside each circle. Athletes form two waves in groups of 3 while Coach (C) cues and monitors landing form from center."
+    },
+    "rules": {
+      "tr": "Sporcu 6–8 kez yerden yalnızca 3–5 cm yükselen hafif, yaylı çift ayak pogo sekmesiyle ip atlar (topuklar yere sert vurmaz). Koçun \"DON!\" komutuyla ip çevirmeyi keser ve dairenin içinde 2 saniyelik sessiz split-stance (bir ayak yarım adım önde) veya çift ayak iniş kilidine girer. Her inişte dizlerin mutlaka ayak parmak uçlarıyla aynı hizada kalması (içe çökme sıfır) ve gövdenin dik durması zorunludur. 3 set × 5 seri (tekrar başı 8–10 sn) uygulanır; tekrarlar arasında 15 saniye nefes sıfırlama, setler arasında 60 saniye tam dinlenme verilir. Dönüş & Rotasyon: İlk dalga 5 tekrarı tamamlayıp ipi daire kenarına bırakarak 1 adım geri çekilir ve sonraki dalga ile yer değişir; iki dalga dönüşümlü çalışır.",
+      "en": "Athletes perform 6–8 light, low-amplitude (3–5 cm) elastic pogo bounces with the jump rope without slamming heels. On Coach’s \"FREEZE!\" cue, they stop the rope and stick a silent 2-second split-stance or two-foot landing inside the circle. Mandatory knee-over-toe alignment (zero inward knee collapse) and upright posture are enforced on every lock. Complete 3 sets × 5 sequences (8–10s each) with 15s reset between reps and 60s full rest between sets. Return & Rotation: Wave 1 sets the rope down and steps one pace back to swap with Wave 2 after 5 reps—continuous alternating waves."
+    },
+    "outcomes": {
+      "tr": "Ayak bileği elastisitesi, ritmik yer teması ve diz-ayak ucu hizalı split-stance iniş stabilitesi.",
+      "en": "Ankle stiffness elasticity, rhythmic ground contact, and knee-over-toe split-stance landing stability."
+    },
+    "cues": {
+      "tr": "\"Kısa ve sessiz sek, DON dediğimde dizin ayak ucunu göstersin!\" — İnişte göğsü dik tut ve 2 saniye heykel gibi sabit kal.",
+      "en": "\"Bounce quiet and low—knees tracked over toes on every freeze!\" — Keep chest tall and hold motionless for 2 full seconds."
+    },
+    "prog": {
+      "tr": "Kolay: İp kullanmadan yerinde 6 düşük ayak bileği sekmesi yapıp yalnızca çift ayak iniş kilidi uygula. Zor: Pogo serisi sonunda koçun \"Sağ!\" veya \"Sol!\" işaretiyle 45° dönerek tek bacak baskılı split-stance inişine kilitlen.",
+      "en": "Easier: Perform 6 ropeless low ankle pogo hops into a symmetric two-foot freeze. Harder: Add a coach-cued 45° left or right quarter-turn into the split-stance landing lock."
+    }
+  },
+  {
+    "id": "ap-str-12s",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 10,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Mini-Bantlı Köprü Yürüyüşü & Sabit Bantlı Y-T-W Kürek Postürü İstasyonu",
+      "en": "Mini-Band Glute-Bridge March & Anchored Band Y-T-W Posture Pair"
+    },
+    "equip": {
+      "tr": "2–4 hafif mini-bant (diz üstü), 2–4 güvenli sabitlenmiş hafif uzun direnç bandı, 2 mat, 4 sınır hunisi (yalnızca vücut ağırlığı ve hafif direnç bandı)",
+      "en": "2–4 light mini-bands (above knees), 2–4 securely anchored light resistance bands, 2 mats, 4 boundary cones (bodyweight and light bands only)"
+    },
+    "setup": {
+      "tr": "Yarı sahanın iki yanında 4 huni ile ayrılmış iki paralel kuvvet bölgesi kurulur: Bölge A'da mat ve diz üstü mini-bantlar, Bölge B'de direğe veya sağlam parmaklığa göğüs hizasında sabitlenmiş hafif direnç bantları yer alır. Koç (C) merkezden duruş ve bel kontrolünü gözlemler.",
+      "en": "Set two paired strength zones framed by 4 cones on opposite sides of the half court: Zone A has mats with light above-knee mini-bands, while Zone B has light resistance bands securely anchored at chest height. Coach (C) monitors posture and pelvic control from center."
+    },
+    "rules": {
+      "tr": "Bölge A'da (25 sn) sporcu sırtüstü kalça köprüsüne yükselir, kaburgaları kapalı ve bel çukurunu nötr tutarak mini-bandı hafifçe dışa iter; kalçayı hiç sallamadan sırayla birer dizini kaldırıp indirerek bacak başı 5–6 kontrollü köprü yürüyüşü yapar. Bölge B'de (25 sn) atletik yarı çömelme duruşunda (dizler ayak parmak ucu hizasında) bantla yavaşça Y, T ve W harflerini çizerek 3 tam postür döngüsü tamamlar (omuzlar kulaklara çekilmez). İki istasyon arasında 25 saniye yürüyerek geçiş, her tam set sonunda 50 saniye tam dinlenme verilir (toplam 3 set). Dönüş & Rotasyon: Bölge A ve B'deki eşler 25 saniye bitiminde dış koridordan yürüyerek istasyona geçer ve yer değişir.",
+      "en": "At Zone A (25s), athletes lift into a supine glute bridge with ribs down and knees pressing lightly outward against the mini-band, marching one knee up at a time without pelvic drop (5–6 slow reps/side). At Zone B (25s), standing in an athletic quarter-squat (knees over toes), athletes pull the light anchored band smoothly into Y, T, and W shapes for 3 controlled cycles without shrugging shoulders. Allow 25s transition walk between stations and 50s full rest after each set (3 sets total). Return & Rotation: Pairs walk along the outside lane to swap Zone A and Zone B roles every 25s."
+    },
+    "outcomes": {
+      "tr": "Kalça-gövde (pelvik) stabilitesi, diz içe çökmesini önleyen kalça yan kas aktivasyonu ve şut/pas sonrası skapular postür.",
+      "en": "Lumbo-pelvic stability, glute-medius knee alignment control, and scapular posture strength for shooting and passing."
+    },
+    "cues": {
+      "tr": "\"Kalçan su terazisi gibi düz kalsın, kürek kemiklerini aşağı-geriye sık!\" — Beli bükme, nefesini tutmadan akıcı çalış.",
+      "en": "\"Keep hips level like a spirit level—squeeze shoulder blades back and down!\" — Avoid low-back arching and breathe steadily."
+    },
+    "prog": {
+      "tr": "Kolay: Mini-bant takmadan çift ayak köprü tutuşu ve duvara yaslı kol Y-T-W kaldırışı uygula. Zor: Köprü yürüyüşünde her kaldırışı tepe noktada 2 saniye tut; bantlı Y-T-W'de her harfin sonunda 2 saniye izometrik kilit ekle.",
+      "en": "Easier: Perform unbanded two-leg glute-bridge holds and wall-slide Y-T-W raises. Harder: Add a 2-second isometric pause at the top of every bridge march and every Y-T-W peak."
+    }
+  },
+  {
+    "id": "ap-mob-14s",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 10,
+    "players": "6–15",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Tenis Topu Taban Gevşetme, Bantlı Bacak-Bilek Pompası & Yanal Geçiş",
+      "en": "Tennis-Ball Plantar Release, Banded Hamstring-Ankle Pump & Lateral Duck-Under"
+    },
+    "equip": {
+      "tr": "3–5 tenis topu, 3–5 hafif uzun direnç bandı (veya kayış), 2–3 mat, 2 alçak sınır hunisi/çubuk engel",
+      "en": "3–5 tennis balls, 3–5 light long stretch bands (or yoga straps), 2–3 mats, 2 boundary cones/low hurdle bars"
+    },
+    "setup": {
+      "tr": "Yarı sahada üç istasyonlu toparlanma parkuru kurulur: Bölge 1 (Tenis Topu Ayak Tabanı Gevşetme), Bölge 2 (Mat Üzerinde Bantlı Arka Bacak ve Bilek Pompası), Bölge 3 (Alçak Çubuk/Engel Altından Yanal Kalça Geçişi). Koç (C) 35 saniyelik akışları yönetir.",
+      "en": "Set a 3-station recovery circuit across the half court: Zone 1 (Tennis-Ball Plantar Release), Zone 2 (Mat Banded Hamstring-Ankle Pump), and Zone 3 (Low Hurdle/Bar Lateral Duck-Under). Coach (C) cues 35s rotations from the front."
+    },
+    "rules": {
+      "tr": "Bölge 1'de (35 sn) sporcu tenis topunu ayak tabanındaki kas kemeri boyunca ayak başı 15 saniye nazikçe yuvarlar (topuk kemiğine veya ekleme doğrudan bastırmaz). Bölge 2'de (35 sn) mat üzerinde sırtüstü uzanıp bandı ayak tabanına geçirir; bel boşluğunu yere yakın tutarak bacağı konforlu açıya kaldırır ve bacak başı 6 yavaş ayak bileği çekme-itme (dorsifleksiyon/plantarfleksiyon) pompası yapar. Bölge 3'te (35 sn) sırtı kamburlaştırmadan kalçayı geriye indirerek hayali/alçak çubuk altından sağa-sola 6 akıcı yanal geçiş yapar (dizler ayak parmak ucu hizasında). İki tam tur (tur arası 40 saniye sakin nefesli dinlenme, istasyon geçişlerinde 15 saniye yürüme) uygulanır. Dönüş & Rotasyon: Her 35 saniye bitiminde gruplar saat yönünde yürüyerek sonraki istasyona geçer ve tur tamamlanır.",
+      "en": "At Zone 1 (35s), athletes gently roll a tennis ball under the soft foot arch for 15s per foot (never pressing directly on the heel bone or joints). At Zone 2 (35s), lying supine on a mat with a light band looped under one foot and low back neutral, athletes raise the leg to a comfortable stretch and perform 6 slow ankle dorsiflexion/plantarflexion pumps per leg. At Zone 3 (35s), keeping the spine tall and knees aligned over toes, athletes drop hips into 6 smooth lateral duck-unders. Complete 2 full circuits with 15s calm walk transitions and 40s breathing rest between rounds. Return & Rotation: Groups walk clockwise to the next station every 35s until both rounds finish."
+    },
+    "outcomes": {
+      "tr": "Ayak tabanı-aşil gevşemesi, arka zincir esnekliğiyle ayak bileği hareketliliği ve kalça derinliği.",
+      "en": "Plantar fascia release, integrated posterior-chain and ankle mobility, and athletic hip-drop depth."
+    },
+    "cues": {
+      "tr": "\"Ağrıya zorlama, nefes verirken kasların uzamasına izin ver!\" — Yanal geçişte sırtını dik, dizlerini ayak parmağı hizasında tut.",
+      "en": "\"Never force into sharp pain—exhale as tension releases!\" — Keep spine long and knees over toes during lateral duck-unders."
+    },
+    "prog": {
+      "tr": "Kolay: Taban yuvarlamayı oturarak uygula ve bantlı esnetmede dizi hafif bükülü tut. Zor: Bantlı bacak pozisyonunda 4 saniye nefes vererek aktif düz bacak kaldırma kontrolü ve yanal geçiş sonunda gövde rotasyonu ekle.",
+      "en": "Easier: Roll the foot seated and keep a soft knee bend during the banded hamstring pump. Harder: Add a 4-second active straight-leg raise hold on the mat and a thoracic reach after each lateral duck-under."
+    }
+  },
+  {
+    "id": "ap-saq-8t",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 8,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Kalça Çevirmeli Carioca Koridoru & Düdükle Çift Ayak Huni Freni",
+      "en": "Hip-Cross Carioca Corridor & Whistle Two-Foot Cone Brake"
+    },
+    "equip": {
+      "tr": "6 koridor yönlendirme hunisi, 4 renkli bitiş kapısı hunisi, 1 düdük (ekstra ağırlık yok)",
+      "en": "6 corridor guide cones, 4 colored finish-gate cones, 1 whistle (zero external weights)"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki paralel şerit halinde 8 metrelik yan çapraz adım (carioca) huni koridorları kurulur; her koridorun sonunda 1.5 metre aralıklı ikişer fren hunisi yer alır. 1 ve 2 numaralı sporcular koridor başlangıcında dizleri hafif bükülü hazır beklerken koç (C) karşıdan düdük veya el işareti verir.",
+      "en": "Set two parallel 8m lateral carioca cone corridors across the half court, each ending at a two-cone braking gate 1.5m wide. Athletes 1 and 2 start at the corridor entry in a soft-knee athletic stance while Coach (C) cues from ahead with a whistle or hand signal."
+    },
+    "rules": {
+      "tr": "Sporcular koridor hunileri boyunca omuzları karşıya dönük ve kalçayı alçak tutup seri ön-arka çapraz adım (carioca) ritmiyle yan yan ilerler. Koç düdüğü çaldığı ya da kapıyı işaret ettiği an sporcu öne dönerek 3 metre ivmelenir ve iki huni arasındaki kapıda dizlerini içe çökertmeden, dizler ayak parmağı hizasında kalarak sessiz iki ayak atletik fren duruşunda 2 saniye kilitlenir. 4–5 tur boyunca her 10–12 saniyelik çalışma sonrası 30–35 saniye yürüyerek tam dinlenme verilir; iki blok arasında 60 saniye soluklanma molası uygulanır. Dönüş & Rotasyon: Her tekrar sonunda sporcular koridor dışındaki hunilerin gerisinden yürüyerek başlangıç sırasının sonuna döner.",
+      "en": "Athletes glide sideways through the cone corridor with shoulders square and low hips using crisp front-back carioca crossovers. On Coach's whistle or gate cue, athletes square forward for a 3m burst and stick a silent two-foot athletic brake inside the cone gate for 2 seconds with knees aligned cleanly over toes. Complete 4–5 runs of 10–12s work followed by 30–35s walk-back recovery, plus 60s full rest between 2 blocks. Return & Rotation: After each rep, athletes walk calmly outside the corridor cones back to the end of the start line."
+    },
+    "outcomes": {
+      "tr": "Kalça-ayak bileği çapraz adım koordinasyonu, ani yön değişimi ve diz-hizalı iki ayak yavaşlama dengesi.",
+      "en": "Hip-to-ankle crossover coordination, sudden transition acceleration, and knee-aligned two-foot braking control."
+    },
+    "cues": {
+      "tr": "\"Omuzların karşıya baksın, kalçan akıcı dönsün—düdükte iki ayak sessizce don!\" — Fren anında dizlerin içe kaçmasın.",
+      "en": "\"Keep shoulders square, let your hips rotate—freeze silently on two feet at the whistle!\" — Keep knees tracking over toes on every stop."
+    },
+    "prog": {
+      "tr": "Kolay: Çapraz adımı yavaş yürüyüş temposunda uygulat ve fren kapısında topukları kaldırmadan tam duruş yaptır. Zor: Fren kapısı çıkışında koç sağ veya sol renk hunisini göstersin; sporcu tek adım yön kesmesiyle ekstra 2 metre çıkış yapsın.",
+      "en": "Easier: Slow the carioca cadence to a walking crossover rhythm and emphasize a flat-footed balanced stop at the gate. Harder: Flash a left or right colored cone immediately after the brake for an extra 2m reactive cut."
+    }
+  },
+  {
+    "id": "ap-plyo-10t",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 9,
+    "players": "6–15",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "15 cm Basamaktan Adımla İn-Kilitle (2 Sn) & Kontrollü İleri Mini Sekme",
+      "en": "15 cm Step-Off Quiet Landing Stick (2s) & Controlled Forward Mini-Hop"
+    },
+    "equip": {
+      "tr": "2–3 adet alçak basamak (en fazla 15 cm), 6 iniş hedef halkası ve 2 sınır hunisi (yüksek kasa yok)",
+      "en": "2–3 low plyo steps (15 cm max), 6 landing target rings, and 2 boundary cones (no high boxes)"
+    },
+    "setup": {
+      "tr": "Yarı sahada üç paralel istasyon kurulur; her şeridin başında en fazla 15 cm yüksekliğinde alçak basamak, 1 metre önünde ilk iniş halkası ve 1 metre ilerisinde ikinci bitiş halkası yer alır. 1, 2 ve 3 numaralı sporcular basamak üzerinde hazır beklerken koç (C) karşıdan diz hizasını denetler.",
+      "en": "Set three parallel stations across the half court, each with a 15 cm max low step, a first landing ring 1m ahead, and a second target ring 1m beyond that. Athletes 1, 2, and 3 stand ready on the steps while Coach (C) checks knee alignment from the front."
+    },
+    "rules": {
+      "tr": "Sporcu 15 cm basamaktan yukarı sıçramadan tek adımla öne bırakılarak yere parmak ucundan topuğa doğru sessizce iner; üçlü eklem bükülmesiyle (ayak bileği, diz, kalça) tam 2 saniye hareketsiz kilitlenir. İnişte dizler içe çökmeden doğrudan 2. ayak parmağı hizasında kalır, göğüs dik tutulur. Denge tam sağlandığında sporcu 1 kısa kontrollü ileri mini sekme yapıp ikinci halkada yine diz-ayak parmağı hizalı 2 saniye kilit tutar. Net dozaj: 3 set × 4 tekrar (toplam 16–24 düşük temas); tekrarlar arası 15–20 saniye yürüyerek reset ve setler arası 60–75 saniye tam dinlenme uygulanır (yorgunlukta form bozulursa set durdurulur). Dönüş & Rotasyon: Her tekrar bitiminde sporcular halka dışındaki hunilerin yanından yürüyerek sıranın sonuna döner.",
+      "en": "Athletes step forward off the 15 cm step (never jumping upward or dropping from height) and land softly toe-to-heel into a quiet quarter-squat freeze for 2 full seconds using triple flexion (ankles, knees, hips). Keep both knees tracking cleanly over the second toes with zero inward valgus and chest tall. Once fully balanced, execute one short controlled forward mini-hop into the second ring and stick another 2-second knee-aligned freeze. Net dosage: 3 sets × 4 reps (16–24 low contacts total) with 15–20s walk-resets between reps and 60–75s full rest between sets (stop the set if form fades). Return & Rotation: After each rep, walk calmly outside the cones back to the rear of the line."
+    },
+    "outcomes": {
+      "tr": "Yumuşak eksantrik darbe emilimi, diz valgusunu önleyen tek/çift ayak hizası ve kontrollü ileri sekme dengesi.",
+      "en": "Quiet eccentric force absorption, knee-over-toe valgus prevention, and controlled forward mini-hop mechanics."
+    },
+    "cues": {
+      "tr": "\"Tüy gibi sessiz in, dizlerin 2. ayak parmağına baksın!\" — Çöküşte göğsünü öne düşürme, 2 saniye heykel gibi don.",
+      "en": "\"Land quiet like a feather, track knees over your second toes!\" — Keep chest tall and freeze like a statue for 2 full seconds."
+    },
+    "prog": {
+      "tr": "Kolay: İleri mini sekmeyi çıkar; sadece 15 cm basamaktan adımla iniş ve 2 saniye çift ayak kilidi uygula. Zor: İkinci iniş kilidi sonrası koçun el işaretiyle 2 metrelik kontrollü sağ/sol yön kesmesi ekle.",
+      "en": "Easier: Remove the forward mini-hop and practice only the 15 cm step-off into a 2-second two-foot freeze. Harder: Add a 2m reactive left/right cut cued by Coach's hand signal after the second stick."
+    }
+  },
+  {
+    "id": "ap-str-12t",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 10,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Eğimli Sehpa Şınavı & Mini-Bantlı Duvar Skapular Kaydırma Çifti",
+      "en": "Incline Bench Push-Up & Mini-Band Wall Scapular Slide Pair"
+    },
+    "equip": {
+      "tr": "2–3 sağlam tribün basamağı veya 40–60 cm eğimli sehpa, 3–4 hafif mini-bant, 4 alan hunisi",
+      "en": "2–3 sturdy bleacher steps or 40–60 cm incline benches, 3–4 light mini-bands, 4 zone cones"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki eşli istasyon kurulur: Bölge 1 (huni sınırında sağlam tribün basamağı veya alçak sehpada eğimli şınav) ve Bölge 2 (duvar kenarında hafif mini-bantlı skapular kaydırma). 1 ve 2 numaralı eşler kendi bölgelerinde konumlanırken koç (C) merkezden omurga ve omuz hizasını izler.",
+      "en": "Set a two-zone paired strength station across the half court: Zone 1 (incline push-ups on a sturdy bleacher step or 40–60 cm bench inside boundary cones) and Zone 2 (light mini-band wall scapular slides). Partners 1 and 2 start at opposite zones while Coach (C) monitors spine and shoulder alignment from center."
+    },
+    "rules": {
+      "tr": "Bölge 1’de sporcu ellerini sağlam sehpa veya tribün basamağına omuz genişliğinde yerleştirir, baş-kalça-topuk düz çizgisini bozmadan 2 saniye kontrollü iniş ve 1 saniye güçlü itişle 6–8 eğimli şınav yapar (bel çukurlaşması olmadan). Bölge 2’de sırt ve baş duvara yakın, bel boşluğu kontrollü ve bileklerde hafif mini-bant gerginken kaburgaları dışa fırlatmadan kolları duvara sürterek baş üstüne 8 yavaş skapular kaydırma uygular. İstasyonlar arası 20 saniye geçiş, her eşli tur sonunda 60–75 saniye tam dinlenme verilir; toplam 3 set tamamlanır. Dönüş & Rotasyon: Her set bitiminde eşler yürüyerek yer değiştirir ve sonraki istasyona geçer.",
+      "en": "At Zone 1, athletes place hands shoulder-width on a sturdy bench or bleacher step and perform 6–8 incline push-ups using a 2s controlled lower and 1s crisp press while keeping head, hips, and heels in a straight plank line. At Zone 2, with back near the wall and a light mini-band around the wrists, athletes maintain ribcage control and perform 8 slow overhead wall slides without shrugging or arching the lower back. Allow 20s transition between exercises and 60–75s full rest after each paired round for 3 total sets. Return & Rotation: Partners walk and swap stations after each set until all 3 rounds complete."
+    },
+    "outcomes": {
+      "tr": "Üst vücut itiş kuvveti, gövde (core) hiza kontrolü, kürek kemiği yukarı rotasyonu ve şut/temas omuz sağlığı.",
+      "en": "Upper-body pushing mechanics, plank core alignment, upward scapular control, and youth shoulder durability."
+    },
+    "cues": {
+      "tr": "\"Belin sarkmasın, kaburgalarını kilitle ve dirseklerini 45 derece açıda indir!\" — Omuzları kulaklara çekmeden kürek kemiklerini akıcı kaydır.",
+      "en": "\"Lock your ribs down, keep hips inline, and lower elbows at 45 degrees!\" — Glide shoulder blades smoothly without shrugging."
+    },
+    "prog": {
+      "tr": "Kolay: Duvar açısında daha dik eğimli şınav ve mini-bantsız duvar kol kaydırması uygula. Zor: Eğimli şınavın dip noktasında 1 saniye duraklama ve duvar kaydırmada her tepe noktada 2 saniye nefes veriş kilidi ekle.",
+      "en": "Easier: Use a higher wall incline for push-ups and perform unbanded wall slides. Harder: Add a 1s bottom pause on every incline push-up and a 2s exhale hold at the top of each banded wall slide."
+    }
+  },
+  {
+    "id": "ap-mob-14t",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 9,
+    "players": "6–15",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Oturur Aktif Hamstring Sinir Kaydırma & Duvar Göğüs-Kafesi Nefes Açışı",
+      "en": "Seated Active Hamstring Nerve-Glider & Wall Rib-Cage Breath Opener"
+    },
+    "equip": {
+      "tr": "2–3 saha kenarı sehpa veya mat, 2 istasyon sınır hunisi, duvar hattı (ekstra ağırlık yok)",
+      "en": "2–3 sideline benches or mats, 2 station boundary cones, wall line (zero external weight)"
+    },
+    "setup": {
+      "tr": "Yarı sahada üç toparlanma istasyonu kurulur: Bölge 1 (oturur aktif hamstring ve ayak bileği sinir kaydırma sehpası), Bölge 2 (duvar kenarı 90° göğüs-omuz açma alanı) ve Bölge 3 (sakin burun nefesiyle yürüyüş geçiş koridoru). 1, 2 ve 3 numaralı sporcular istasyonlara dağılır, koç (C) nefes temposunu yönetir.",
+      "en": "Set three recovery zones across the half court: Zone 1 (seated bench for active hamstring and ankle nerve glides), Zone 2 (wall edge for 90-degree pec and rib-cage breathing), and Zone 3 (calm nasal walk corridor). Athletes 1, 2, and 3 spread across the stations while Coach (C) paces the breath rhythm."
+    },
+    "rules": {
+      "tr": "Bölge 1’de (40 sn) sporcu sehpa kenarında omurgayı dik tutarak bir bacağını öne uzatır; ağrı ve karıncalanma sınırının altında kalarak ve yaylanmadan dizi nazikçe açıp ayak bileğini kendine çekip bırakarak bacak başı 8 akıcı sinir kaydırması (flossing) uygular. Bölge 2’de (40 sn) duvar köşesinde önkolunu 90° açıyla yerleştirip gövdeyi nazikçe öne döndürür; belini bükmeden taraf başı 3 adet 4 saniye nefes al–4 saniye tut–6 saniye yavaş nefes ver döngüsüyle göğüs kafesini rahatlatır. İki tam tur uygulanır; istasyon geçişlerinde 15 saniye sakin yürüyüş ve tur arasında 35 saniye nefesli dinlenme verilir. Dönüş & Rotasyon: Her 40 saniye sonunda sporcular saat yönünde yürüyerek bir sonraki istasyona geçer ve iki tur tamamlanır.",
+      "en": "At Zone 1 (40s), seated tall on a bench edge with one leg extended, athletes stay well below sharp tension or tingling and smoothly straighten the knee while flexing and pointing the ankle for 8 fluid nerve-glides per leg—no bouncing. At Zone 2 (40s), placing one forearm at 90 degrees against a wall edge without arching the lower back, athletes gently rotate open for 3 cycles of 4s inhale–4s hold–6s slow exhale per side. Complete 2 full circuits with 15s calm walk transitions and 35s breathing rest between rounds. Return & Rotation: Athletes walk clockwise to the next station every 40s until both circuits complete."
+    },
+    "outcomes": {
+      "tr": "Arka bacak-siyatik hattı aktif hareketliliği, şut-savunma sonrası göğüs/ön omuz gevşemesi ve parasempatik toparlanma.",
+      "en": "Active posterior-chain neural mobility, post-practice chest and anterior-shoulder decompression, and parasympathetic recovery."
+    },
+    "cues": {
+      "tr": "\"Ağrı veya karıncalanmaya zorlama, yaylanmadan kaydır—uzun nefes verirken omuzların aşağı insin!\" — Otururken belini dik tut.",
+      "en": "\"Never push into sharp tension or tingling—glide smoothly and drop shoulders on every long exhale!\" — Keep spine tall while seated."
+    },
+    "prog": {
+      "tr": "Kolay: Oturur kaydırmada dizi hafif bükülü tutup yalnızca ayak bileğini pompala; duvar açısında dönme açısını dar tut. Zor: Son nefes döngüsünde kolu duvar boyunca yukarı kaydırarak torasik uzama ekle.",
+      "en": "Easier: Keep a soft knee bend during seated ankle pumps and use a smaller rotation angle at the wall. Harder: Add a gentle overhead wall slide on the final exhale for extra thoracic extension."
+    }
   }
 ]

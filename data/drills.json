@@ -29230,5 +29230,341 @@
       "tr": "Kolay: İlk turu 2v2 oynat ve DHO sırasında savunmacının temas kurmasını yasakla. Zor: 12 saniyelik hücum süresi ekle ve savunma ribaundu alan takımın karşı yarı saha çizgisine topu çıkarmasıyla anında puan kazanmasını sağla.",
       "en": "Easier: Play 2v2 on round one with zero physical bumping allowed at the DHO exchange. Harder: Add a 12-second shot clock and award defense 1 instant point on a steal or rebound cleared above the arc."
     }
+  },
+  {
+    "id": "at-8s",
+    "kind": "drill",
+    "cat": "athletic",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 9,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramId": "at-8s",
+    "title": {
+      "tr": "Top Üstü Ayak Ritmi, Tenis Topu Yakalama & Huni Kapısı Turnike",
+      "en": "Ball-Tap Rhythm, Tennis-Ball Catch & Cone-Gate Finish"
+    },
+    "equip": {
+      "tr": "Çift başına 1 basketbol topu (No.5), 1 tenis topu, 4 kanat huni kapısı (2 sol + 2 sağ), 1 pota",
+      "en": "1 basketball (Size 5) and 1 tennis ball per pair, 4 wing gate cones (2 left + 2 right), 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada sol ve sağ kanatlarda iki paralel eşli istasyon kurulur; her şeridin önünde 1.5 metre aralıklı ikişer huniden oluşan birer çıkış kapısı bulunur. Oyuncu 1 ve 3 yerde sabit duran basketbol topunun arkasında, eşleri 2 ve 4 ise 2.5 metre önde ellerinde tenis topuyla konumlanır; koç (C) ortadan tempoyu yönetir.",
+      "en": "Set two parallel paired stations on the left and right wings, each facing a 1.5m two-cone exit gate ahead. Players 1 and 3 stand behind a stationary basketball on the floor while Partners 2 and 4 face them 2.5m away holding a tennis ball; Coach (C) monitors tempo from center."
+    },
+    "rules": {
+      "tr": "Oyuncu 1 başı yukarıda kalarak yerdeki basketbol topunun üzerine ayak uçlarıyla hızlı ve hafif dokunuşlar (top üstü adım ritmi) yaparken, eşi 2 tenis topunu değişik yüksekliklerden atar ve 1 tek elle yakalayıp geri gönderir. 4–5 yakalama sonrası Oyuncu 2 elindeki tenis topunu baş üstüne kaldırıp iki huni arasındaki kapıyı işaret ettiği an, Oyuncu 1 ritmi bozmadan yerdeki basketbol topunu kavrar, dış elle sürerek huni kapısından içeri dalar ve panyadan kontrollü iki adım turnike ile bitirir (sol şeritteki 3 ve 4 aynı akışı simetrik uygular). Rotasyon: Her 2 çıkıştan sonra şutör ribaundunu alıp pas veren eşiyle hemen yer değiştirir, iki şeritte bekleyen diğer çiftler beklemeden sahaya girer.",
+      "en": "While keeping eyes up, Player 1 performs rapid, light forefoot taps on top of the stationary basketball as Partner 2 tosses the tennis ball at varied heights for one-hand catches and returns. After 4–5 catches, Partner 2 raises the tennis ball overhead to cue the 2-cone gate; Player 1 smoothly scoops the basketball, attacks through the cone gate with the outside hand, and finishes a balanced two-step bank layup (Players 3 and 4 run the mirror flow on the right). Rotation: After every 2 attacks, the finisher rebounds and swaps roles with their partner while waiting pairs rotate in seamlessly."
+    },
+    "outcomes": {
+      "tr": "Ayak-göz-el koordinasyonu, baş yukarıda çevre tarama ve reaksiyon sonrası dengeli turnike çıkışı.",
+      "en": "Foot-eye-hand coordination, eyes-up visual scanning, and balanced reactive layup takeoffs."
+    },
+    "cues": {
+      "tr": "\"Gözün yerde değil eşinin elinde!\" — Topu kavradığın ilk adımda alçak kal ve huni kapısından panyaya dik çık.",
+      "en": "\"Eyes on your partner, not the floor!\" — Stay low on the scoop and attack straight through the cone gate to the backboard."
+    },
+    "prog": {
+      "tr": "Kolay: Tenis topunu tek el yerine iki elle yakalat ve kapı çıkışından sonra iki ayak duruşuyla yakın panya şutu kullandır. Zor: Eş kapıyı işaret etmek yerine iki renkten birini söylesin; bir renkte huni kapısından turnike, diğer renkte yan çizgiye alçak savunma kayması yaptır.",
+      "en": "Easier: Catch the tennis ball with two hands and finish with a two-foot jump-stop bank shot after the cone gate. Harder: Use a verbal color cue—one color triggers the cone-gate layup while the second cues a low defensive slide to the sideline."
+    }
+  },
+  {
+    "id": "ps-10s",
+    "kind": "drill",
+    "cat": "passing",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 10,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ps-10s",
+    "title": {
+      "tr": "Çift Top Ritim Pası, Görsel El İşareti & Kanat Kapısı Çıkışı",
+      "en": "Two-Ball Push-Pass Rhythm, Visual Hand Cue & Wing Gate Attack"
+    },
+    "equip": {
+      "tr": "İstasyon başına 2 basketbol topu (No.5–6), 4 kanat huni kapısı (2 sol + 2 sağ), 1 pota",
+      "en": "2 basketballs (Size 5–6) per pair, 4 wing gate cones (2 left + 2 right), 1 hoop"
+    },
+    "setup": {
+      "tr": "Sol ve sağ kanat/forvet hatlarında karşılıklı ikişer çift konumlanır; her kanatta 3 sayı yayını kesen 1.5 metrelik ikişer huni kapısı kurulur. Oyuncu 1 ve 3 ikişer topla içeride, alıcılar 2 ve 4 dış kanatta yüzleri eşlerine dönük bekler; koç (C) tepe gerisinden akışı gözlemler.",
+      "en": "Set symmetric pairs on the left and right wings with a 1.5m cone gate straddling each 3-point arc. Players 1 and 3 hold two basketballs inside the slot while receivers 2 and 4 face them on the wings; Coach (C) supervises from behind the top."
+    },
+    "rules": {
+      "tr": "Oyuncu 1 iki basketbol topunu eşzamanlı sabit ritimde yere vururken gözlerini tamamen Oyuncu 2'ye sabitler. Oyuncu 2 aniden sol veya sağ hedef elini kaldırıp kanattaki huni kapısına doğru açık adım atar. Oyuncu 1 diğer elindeki topun driplingini hiç durdurmadan, işaret edilen taraftaki topu bilek kırışıyla tek el itme veya yerden sektirme pası olarak gönderir. Pası üçlü tehditte yakalayan Oyuncu 2, huni kapısından en fazla 2 driplingle içeri delip panyaya turnike (veya iki ayak duruşlu orta mesafe şut) bırakır; aynı anda Oyuncu 1 de ikinci topuyla ters dirseğe sürüp kontrollü duruş yapar (3 ve 4 sağ kanatta aynı akışı uygular). Rotasyon: Her 2 tekrarda pasör ve alıcı hemen roller değişir, bitiren ikili kenarda bekleyen çiftle sıra değişimi yapar.",
+      "en": "Player 1 pounds two basketballs simultaneously while keeping eyes locked on Player 2. Player 2 suddenly flashes a left or right target hand and steps open toward the wing cone gate. Without stopping the off-hand dribble, Player 1 snaps a one-hand push or bounce pass to the signaled hand. Catching in triple threat, Player 2 attacks through the cone gate (max 2 dribbles) for a rim layup or jump-stop midrange jumper, while Player 1 dribbles the second ball to the opposite elbow for a controlled stop (Players 3 and 4 mirror on the right). Rotation: Partners swap passer/finisher roles every 2 reps and rotate immediately with waiting pairs."
+    },
+    "outcomes": {
+      "tr": "Dripling bölünmesini koruyarak tek el isabetli pas çıkarma, görsel hedef okuma ve hızlı huni kapısı çıkışı.",
+      "en": "Accurate one-hand passing off a live two-ball dribble, visual target recognition, and decisive wing-gate attacks."
+    },
+    "cues": {
+      "tr": "\"Pas atarken diğer topun ritmini kaybetme!\" — Hedef eli gördüğün an başparmak aşağı dönsün, pası göğüs/bel hizasına keskin it.",
+      "en": "\"Keep the second dribble alive as you pass!\" — Snap the thumb down toward the flashed target hand and attack the gate cleanly."
+    },
+    "prog": {
+      "tr": "Kolay: Tek elle itme pası öncesi iki topu diz hizasında 3 kez sabit vurup göz işaretiyle yerden sektirme pası verdir. Zor: Oyuncu 2 pası attıran hedef elinin ardından diğer eliyle savunma takibi yapsın; alıcı huni kapısından geçerken ters el turnike veya floater seçsin.",
+      "en": "Easier: Take 3 stationary knee-high pounds before delivering a two-bounce pass on a clear hand cue. Harder: Have Player 1 close out after passing so Player 2 reads the angle for an off-hand layup or floater."
+    }
+  },
+  {
+    "id": "sh-12s",
+    "kind": "drill",
+    "cat": "shooting",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 12,
+    "players": "8–16",
+    "court": "half",
+    "pro": false,
+    "diagramId": "sh-12s",
+    "title": {
+      "tr": "Sandalye Sıyrılma Sürüşü, Ters Kanat Skip Pası & Ekstra Pas Şutu",
+      "en": "Chair-Brush Drive, Weak-Side Skip Pass & Extra-Pass Shooting Flow"
+    },
+    "equip": {
+      "tr": "2 sandalye (sağ ve sol kanat savunmacı engeli), 2 huni (boyalı alan yardım hunisi + sağ köşe hedef hunisi), 2 basketbol topu (No.6), 1 pota",
+      "en": "2 chairs (wing defender markers), 2 cones (paint help cone + right corner target cone), 2 basketballs (Size 6), 1 hoop"
+    },
+    "setup": {
+      "tr": "Sol ve sağ kanat 3 sayı yayı üzerine birer sandalye, boyalı alan merkezine 1 yardım hunisi ve sağ dip köşeye 1 hedef hunisi konur. Oyuncu 1 topla sol slotta, 2 sağ kanat sandalyesi gerisinde, 3 sağ köşe hunisinde ve 4 pota altında ribaund-çıkış noktasında başlar; koç (C) boyalı alan yardım hunisi önünde görsel tepkiyi verir.",
+      "en": "Place one chair on each 3-point wing, 1 help cone in the paint center, and 1 target cone in the right corner. Player 1 starts with the ball at the left slot, 2 behind the right wing chair, 3 at the right corner cone, and 4 under the rim as rebounder-outlet; Coach (C) stands by the paint help cone to cue reads."
+    },
+    "rules": {
+      "tr": "Oyuncu 1 sol kanat sandalyesine doğru patlayıcı sürüp alçak yön değişimiyle serbest elini sandalye kenarından sıyırarak omuz seviyesini düşük tutar ve dirsek hattına sızar. Boyalı alan hunisindeki koçun tepkisini okur: Koç yerinde kalırsa 1 iki ayak duruşlu orta mesafe şut atar; koç yardım adımı çıkarsa 1 tek el ters kanat skip pasını sağ sandalye arkasına açılan 2'ye gönderir. Oyuncu 2 kapanma işaretini okur: Açık kalırsa ritimli catch-and-shoot üçlük/şut kullanır; koçun kanada el uzatmasıyla kapanma gelirse sağ köşe hunisindeki 3'e tek dokunuş ekstra pas aktarır ve 3 dengeli köşe şutuyla bitirir. Rotasyon: Şut havadayken saat yönünde kesintisiz kayma yapılır — 1 → 2 (ters kanat), 2 → 3 (köşe), 3 → 4 (pota altı ribaund), 4 ise aldığı topu bekleyen sıradaki 1'e çıkarıp kuyruğun önüne geçer.",
+      "en": "Player 1 attacks the left wing chair, executes a low change of direction while brushing the chair edge with the free hand to keep shoulders low, and probes the elbow. Reading Coach at the paint help cone: if Coach stays flat, 1 shoots a balanced two-foot pull-up; if Coach steps up to help, 1 snaps a one-hand weak-side skip pass across to 2 relocating behind the right chair. Player 2 reads the closeout cue: shoot an immediate catch-and-shoot jumper if open, or swing a touch extra pass to 3 at the right corner cone for a balanced corner jump shot. Rotation: Continuous clockwise shift on every shot—1 moves to 2, 2 to 3, 3 to 4 (rebounder), and 4 outlets to the next waiting 1."
+    },
+    "outcomes": {
+      "tr": "Sandalye engeli etrafında alçak omuz açısı, yardım okuyarak tek el skip pası ve ekstra pas şut ritmi.",
+      "en": "Low shoulder angle off a wing brush, paint-help skip-pass vision, and one-more extra-pass shooting rhythm."
+    },
+    "cues": {
+      "tr": "\"Sandalye hizasında kalçanı alçalt, başınla yardım savunmasını oku!\" — Pas geldiğinde ayakların şuta önceden hazır olsun.",
+      "en": "\"Drop your hips past the chair and scan the paint help!\" — Have your feet preset on every skip and extra-pass catch."
+    },
+    "prog": {
+      "tr": "Kolay: Skip pasını yakalayan 2 her seferinde şut atsın ve köşedeki 3 ile pas alışverişini ikinci tura bırak. Zor: Yardım hunisine gerçek bir yarı-canlı savunmacı yerleştir ve skip/ekstra pas sonrası 0.5 saniye kuralıyla karar aldır.",
+      "en": "Easier: Have 2 shoot directly off every skip pass on round one before adding the extra corner pass. Harder: Replace the static help cone cue with a live help defender and enforce a 0.5-second catch-and-shoot or swing rule."
+    }
+  },
+  {
+    "id": "df-14s",
+    "kind": "drill",
+    "cat": "defense",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 12,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramId": "df-14s",
+    "title": {
+      "tr": "Merdiven Yanal Çıkışından Huni Frenli Kapanma & Box-Out 1v1",
+      "en": "Ladder Lateral Exit, Cone-Brake Closeout & Box-Out 1v1"
+    },
+    "equip": {
+      "tr": "1 düz çeviklik merdiveni (boyalı alan hattında), 4 huni (2 merdiven sınır hunisi + 2 kanat kapanma fren hunisi), 2 basketbol topu (No.6–7), 1 pota",
+      "en": "1 flat agility ladder (across the lower paint), 4 cones (2 ladder end cones + 2 wing closeout brake cones), 2 basketballs (Size 6–7), 1 hoop"
+    },
+    "setup": {
+      "tr": "Alt boyalı alan çizgisine yatay olarak iki huniyle sabitlenen 1 çeviklik merdiveni yerleştirilir; sağ ve sol kanat 3 sayı yayının 1 adım içine birer kapanma fren hunisi konur. Savunmacı X1 merdiven merkezinde, hücumcular 1 ve 2 sağ-sol kanat yayında, koç (C) ise tepe gerisinde topla hazır bekler.",
+      "en": "Place a flat agility ladder horizontally across the lower paint framed by 2 end cones, and set 1 closeout brake cone just inside each 3-point wing. Defender X1 starts over the ladder center while attackers 1 and 2 space on opposite wings; Coach (C) holds the ball above the top."
+    },
+    "rules": {
+      "tr": "Savunmacı X1 merdiven karelerinde hızlı ve alçak yanal adım (lateral in-out) ritmine başlar. Koç aniden sol veya sağ kanattaki oyuncuya (örneğin 1'e) keskin pas gönderir. Top elden çıktığı an X1 merdivenden patlayıcı çıkış yapıp o kanattaki kapanma fren hunisinde son 2 adımını sıkıştırarak (chop-step, iç el yukarıda, diz-ayak ucu hizalı) kontrollü closeout uygular. Hücumcu 1 en fazla 2 driplingle canlı 1v1 oynar; savunma açısını kırarsa panyaya turnike veya floater bitirişi arar, dışarı kapanılırsa dengeli şut kullanır. Şut kalktığı an X1 ön kol temaslı kutulama (box-out) yapıp ribaundu alana kadar pozisyon bitmez. Rotasyon: Pozisyon sonunda savunmacı X1 hücum kanadına geçer, hücumcu 1 tepe gerisinden topu koça aktarır ve sıradaki savunmacı merdivene girer; iki kanat sürekli dönüşümlü çalışır.",
+      "en": "Defender X1 begins rapid, low lateral in-out steps across the agility ladder. Without warning, Coach snaps a crisp pass to either wing (1 or 2). As the ball leaves Coach's hands, X1 explodes out of the ladder toward that wing's brake cone, chopping the final two steps (high inside hand, knees aligned over toes) into a balanced closeout. The receiver plays live 1v1 with a strict 2-dribble max—attacking for a rim layup/floater or shooting a balanced jumper against the contest. On the shot release, X1 must execute a forearm-bar box-out and secure the rebound. Rotation: X1 rotates to the wing offense, the attacker outlets to Coach and joins the next defensive rep—alternating wings continuously."
+    },
+    "outcomes": {
+      "tr": "Yanal ayak frekansından hızlı frenli closeout geçişi, 2 driplinglik 1v1 savunma açısı ve temaslı box-out disiplini.",
+      "en": "Lateral foot-speed into controlled deceleration closeouts, 2-dribble 1v1 containment, and physical box-out habits."
+    },
+    "cues": {
+      "tr": "\"Merdivende alçak kal, kapanma hunisinde frenle ve elini şuta kaldır!\" — Şut atıldığı an dönüp rakibini temasla kutula.",
+      "en": "\"Stay low in the ladder, chop your steps at the brake cone, and contest high!\" — Locate and box out on every shot release."
+    },
+    "prog": {
+      "tr": "Kolay: Merdiven çıkışını pas yerine koçun el işaretiyle başlat ve hücumcunun şut öncesi 1 pas aldatması sonrası sabit şut atmasını sağla. Zor: Pas gitmeyen kanattaki oyuncuyu (2) zayıf taraf hücum ribaundu kovalayıcısı olarak aktif et ya da merdivenden 2 metre geride ek sprint başlat.",
+      "en": "Easier: Trigger the ladder exit on a visual point before passing and limit offense to a shot-fake pull-up. Harder: Allow the weak-side wing (2) to crash for offensive rebounds or start the ladder lateral steps from deeper inside the paint."
+    }
+  },
+  {
+    "id": "bh-8t",
+    "kind": "drill",
+    "cat": "ballhandling",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 9,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramId": "bh-8t",
+    "title": {
+      "tr": "Serbest Huni Dokun-Çek & Renk Komutlu İkili Kapı Sürüşü",
+      "en": "Random-Cone Tap-Pull & Color-Cue Dual-Gate Drive"
+    },
+    "equip": {
+      "tr": "Oyuncu başına 1 basketbol topu (No.5), 3–6 dağınık kırmızı/sarı huni, 4 kanat çıkış kapısı hunisi, 1 pota",
+      "en": "1 basketball (Size 5) per player, 3–6 scattered red/yellow cones, 4 wing exit-gate cones, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada 3 sayı yayı içine iki renkli (kırmızı ve sarı) dağınık huniler serbest şekilde yerleştirilir; sol ve sağ kanatta ikişer huniden 1.5 metrelik birer çıkış kapısı kurulur. 1, 2, 3 ve 4 numaralı oyuncular kendi toplarıyla serbest başlangıç noktalarında yer alırken koç (C) boyalı alan önünden renkli el/huni işaretini gösterir.",
+      "en": "Place scattered two-color cones (red and yellow) inside the half-court 3-point arc and set two 1.5m wing exit cone gates on the left and right wings. Players 1, 2, 3, and 4 start on court with their own basketballs while Coach (C) displays a colored hand/cone cue from the top of the key."
+    },
+    "rules": {
+      "tr": "Tüm oyuncular bekleme sırası olmadan aynı anda başı yukarıda kalarak alçak driplingle dağınık hunilere boş elleriyle dokunup yön değiştirerek geri çekilir; aynı huniye art arda iki kez dokunmak yasaktır (en az 4 farklı huni kuralı). Koç elindeki kırmızı veya sarı işareti kaldırdığı an oyuncular en yakın eşleşen renkli kanat huni kapısına doğru patlayıcı ilk adımla yönelir, kapıdan geçip kontrollü iki adım panya turnikesi veya iki ayak duruşuyla yakın şut bitirir. Rotasyon: Her 2 kapı bitirişi sonrası oyuncular ribaundunu alıp 10 saniye nefeslenerek karşı kapı işareti için saha içi başlangıç noktalarına döner.",
+      "en": "With zero waiting lines, all players dribble simultaneously with eyes up, tapping scattered cones with their off-hand and pulling back into a change-of-direction—never touching the same cone twice in a row (4-cone minimum rule). When Coach flashes red or yellow, players burst through the matching wing cone gate and finish with a balanced two-step bank layup or jump-stop close shot. Rotation: After every 2 gate finishes, finishers rebound their ball, catch a 10s breath, and reset on the court for the opposite gate cue."
+    },
+    "outcomes": {
+      "tr": "Baş yukarıda çevre tarama, dağınık alanda alçak el değiştirme ve görsel uyarana göre tek/çift adım bitiriş kararı.",
+      "en": "Eyes-up visual scanning, low change-of-direction control in traffic, and reactive layup or jump-stop finishing."
+    },
+    "cues": {
+      "tr": "\"Huniyi değil koçun rengini oku!\" — Dokunduğun elinle kalçayı alçak tut, kapıdan geçerken adımlarını panyaya kilitle.",
+      "en": "\"Read Coach's color, not the cone!\" — Stay low on the cone tap and lock your finishing steps toward the backboard through the gate."
+    },
+    "prog": {
+      "tr": "Kolay: Sadece baskın elle dripling yaptır ve kapı çıkışında iki ayak duruşuyla yakın panya şutu kullandır. Zor: İki huni kapısı arasına pasif rehber koy; kapı kapalıysa ters kanat kapısına çapraz adımla geçip zayıf el turnikesi bitirsin.",
+      "en": "Easier: Allow dominant-hand dribbling only and finish with a two-foot jump-stop bank shot. Harder: Place a shadow guide near one gate; if blocked, cross over to the opposite cone gate for a weak-hand layup."
+    }
+  },
+  {
+    "id": "ct-10t",
+    "kind": "drill",
+    "cat": "cutting",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 10,
+    "players": "5–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ct-10t",
+    "title": {
+      "tr": "4 Köşe Kat Kapısı: Pas-Ver, X1 Savunma Arası Kes & Boşalan Köşe Turnikesi",
+      "en": "4-Corner Cut-Gate Box: Pass, X1 Gap-Slash & Replace Layup"
+    },
+    "equip": {
+      "tr": "Grup başına 1 basketbol topu (No.5–6), 4 köşe yerleşim hunisi, boyalı alanda 2 kat kapısı hunisi, 1 pota",
+      "en": "1 basketball (Size 5–6) per 5-player group, 4 perimeter corner cones, 2 paint cut-gate cones, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada serbest atış uzantısı ve 3 sayı yayı çevresinde 4 adet köşe hunisi bir kare oluşturacak şekilde dizilir; boyalı alan ortasında iki huniden oluşan dar bir kat kapısı kurulur. Hücum oyuncuları 1, 2, 3 ve 4 köşe hunilerinde konumlanırken aktif savunmacı X1 karenin içinde pas kanallarını tarar; koç (C) kenardan tempoyu yönetir.",
+      "en": "Set 4 perimeter corner cones around the arc and elbow extensions, plus a 2-cone cut gate inside the paint. Offensive players 1, 2, 3, and 4 occupy the 4 corner cones while active defender X1 patrols inside reading passing lanes; Coach (C) monitors from the side."
+    },
+    "rules": {
+      "tr": "Çapraz pas yasaktır; top sahibi (1) pas aldatması (pass fake) kullanarak yalnızca komşu köşe hunisindeki eşine (2 veya 3) göğüs ya da sekme pası verir. X1 komşu kanalı önden kapatmaya çıktığı an veya koç kısa düdük çaldığında, pası atan ya da boştaki oyuncu X1’in arkasındaki boyalı alan huni kapısından hızla çembere kat eder, ver-kaç pasını yakalayıp panyadan iki adım turnike veya kontrollü duruş şutu ile bitirir; kalan oyuncular boşalan köşe hunisini saat yönünde doldurur. Rotasyon: Bitiriş yapan oyuncu kendi ribaundunu alıp yeni savunmacı (X1) olur, eski savunmacı ise boş köşe hunisine geçer ve bekleyen gruplar beklemeden sahaya girer.",
+      "en": "Diagonal passes are forbidden—the ball handler (1) uses a sharp pass fake to hit only an adjacent corner cone (2 or 3). Whenever X1 overplays a neighbor lane or Coach blows a quick whistle, the passer or off-ball teammate slashes behind X1 through the paint cone gate to catch the return pass for a bank layup or jump-stop finish while teammates rotate clockwise to fill the vacated cone. Rotation: The finisher rebounds and becomes the new defender (X1) as the prior defender fills the open corner cone and waiting groups cycle in seamlessly."
+    },
+    "outcomes": {
+      "tr": "Pas aldatmasıyla açı yaratma, komşu pas disiplini, savunma arkası kat zamanlaması ve boş alan doldurma.",
+      "en": "Pass-fake angle creation, adjacent spacing discipline, back-cut timing behind pressure, and automatic spot-filling."
+    },
+    "cues": {
+      "tr": "\"Çapraz pas yok—aldat, komşuya ver ve savunmanın sırtına kes!\" — Kat sonrası ellerini hedef olarak göğüs hizasında hazır tut.",
+      "en": "\"No skip-diagonal—fake, pass adjacent, and cut behind the defender's back!\" — Show chest-level target hands on every cut."
+    },
+    "prog": {
+      "tr": "Kolay: X1 sadece bir elini kaldırarak yarı hızda pas kanalı gölgesi yapsın ve kat eden oyuncu iki ayak duruşuyla şut kullansın. Zor: Topa en fazla 1 dripling kısıtı koy; X1 kat kapısını kapatırsa şutör pası ters köşe hunisine aktarsın ve köşeden şut atılsın.",
+      "en": "Easier: Have X1 play at half-speed with one hand up as a shadow cue and finish off a two-foot jump-stop. Harder: Cap the ball at 1 dribble; if X1 shuts off the paint gate, kick to the weak-side corner cone for an open shot."
+    }
+  },
+  {
+    "id": "rb-12t",
+    "kind": "drill",
+    "cat": "rebounding",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 10,
+    "players": "6–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "rb-12t",
+    "title": {
+      "tr": "Üç Açı Şut Sekmesi: Yön Okumalı Ters Pivot Box-Out & Yüksek Kanat Çıkışı",
+      "en": "3-Angle Carom Read: Reverse-Pivot Box-Out, High Chin-Seal & Wing Outlet"
+    },
+    "equip": {
+      "tr": "İstasyon başına 1 basketbol topu (No.6), 4 kanat ve köşe çıkış hunisi, 1 pota ve panya",
+      "en": "1 basketball (Size 6) per group, 4 wing and corner outlet cones, 1 hoop and backboard"
+    },
+    "setup": {
+      "tr": "Yarı sahada boyalı alanın iki yanında hücumcu (1) ile savunmacı (X1) eşleşir; sol ve sağ kanat çıkış çizgilerinde 2 numaralı çıkış koşucusu ile diğer kanatta 3 numaralı destek koşucusu ikişer çıkış hunisi arasında bekler. Koç (C) tepe, sol veya sağ forvetten üç farklı şut açısından topu kasten çembere/panyaya atmak üzere konumlanır.",
+      "en": "Inside the half court, Offense (1) and Defender (X1) match up along the lane blocks while Outlet Runner 2 and Support Runner 3 wait between wing-cone gates on opposite sidelines. Coach (C) shifts across three perimeter shooting angles (top and both wings) to toss live missed shots off the rim or backboard."
+    },
+    "rules": {
+      "tr": "Koç (C) üç açıdan birinden topu kasten çembere ya da panya köşesine atar. X1 şut anında hücumcuyu göz ucuyla bulup kol savurmadan kalça-ön kol temasıyla ters pivot (reverse-pivot) kutulama kurar; şut açısına göre kısa/uzun sekme yönünü okuyup topu en yüksek noktada iki elle kapar ve çene altında mühürleyip geniş tabanda (dizler ayak parmağı hizasında) dengeli iner. Topu yere vurmadan kanat hunilerine koşan 2 numaraya keskin çıkış (outlet) pası verir; pası alan 2 numara tek driplingle orta/dış şut ya da ters koşan 3 numaraya pasla turnike bitirir. Rotasyon: Bitiriş sonrası X1 kanat koşucusuna, 1 numaralı hücumcu savunmacı rolüne, 2 ile 3 ise sıradaki üçlü gruba katılarak saat yönünde yer değiştirir.",
+      "en": "Coach (C) intentionally tosses a live miss from one of three perimeter angles. On shot release, X1 spots 1, executes a forearm-free reverse-pivot hip box-out, reads the short/long carom trajectory, snatches the ball high with two hands, chin-seals it, and lands on a wide knee-over-toe base. Without dribbling, X1 pivots outside to fire a crisp outlet pass to wing-cone runner 2, who hits a one-dribble pull-up or feeds trailing 3 for a layup. Rotation: X1 becomes a wing runner, 1 rotates to box-out defender, and 2/3 cycle clockwise into the next trio."
+    },
+    "outcomes": {
+      "tr": "Farklı şut açılarına göre sekme okuma, ters pivot box-out tekniği, güvenli iniş dengesi ve hızlı kanat çıkış pası.",
+      "en": "Multi-angle carom reading, reverse-pivot box-out sealing, balanced landing mechanics, and rapid wing outlet passing."
+    },
+    "cues": {
+      "tr": "\"Açıyı oku, ters pivotla kalçayı yerleştir ve en tepede iki elle kopar!\" — İnişte dizlerini ayak parmağı hizasında aç, kanat hunisine bak.",
+      "en": "\"Read the angle, reverse-pivot to seal with your hips, and snatch high with two hands!\" — Land wide with knees over toes and snap to the wing cone."
+    },
+    "prog": {
+      "tr": "Kolay: Koç hep tepe noktasından şut atsın ve hücumcu yarı hızda gölge kutulama baskısı uygulasın. Zor: Koç her turda üç açıdan birine ani adım atarak şut göndersin ve 1 numara çıkış pası sonrası 5 saniyelik 2v1 bitirişi bozmak için geri koşsun.",
+      "en": "Easier: Shoot from the top only while offense applies half-speed box-out pressure. Harder: Shift shooting angles dynamically each rep and have 1 sprint back to contest a 5-second 2v1 transition finish by 2 and 3."
+    }
+  },
+  {
+    "id": "ssg-14t",
+    "kind": "drill",
+    "cat": "ssg",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 12,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ssg-14t",
+    "title": {
+      "tr": "3v3 Domino Avantaj Zinciri: Dip Huni Geç Kapanma & Yarım Saniye Ekstra Pas Oyunu",
+      "en": "3v3 Domino Chain: Baseline-Cone Delayed Closeout & Half-Second Extra-Pass SSG"
+    },
+    "equip": {
+      "tr": "1 basketbol topu (No.6–7), 4 çevre yerleşim hunisi, dip çizgide 1 gecikmeli savunma hunisi, ayrım yelekleri, 1 pota",
+      "en": "1 basketball (Size 6–7), 4 perimeter spacing cones, 1 baseline delay cone, team bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada tepe, iki kanat ve zayıf köşeye 4 adet çevre yerleşim hunisi konur; dip çizgi yanına ise gecikmeli savunma çıkışını belirleyen 1 adet başlangıç hunisi yerleştirilir. Hücum üçlüsü (1, 2, 3) çevre hunilerinde konumlanırken savunmadan X1 ve X2 boyalı alan çevresinde bekler; 3. savunmacı X3 ise dip çizgi hunisinin yanında ilk pası bekler.",
+      "en": "Place 4 perimeter spacing cones at the top, both wings, and weak corner, plus 1 baseline delay cone beside the paint. Offensive trio (1, 2, 3) starts on perimeter cones while defenders X1 and X2 guard inside the arc and X3 waits next to the baseline delay cone."
+    },
+    "rules": {
+      "tr": "Oyun 1 numaranın 2 numaraya ilk pasıyla başlar; pas anında dip çizgideki X3 yerdeki huniye dokunup gecikmeli closeout ile 3v3 savunmayı tamamlamaya koşar. İlk closeout’a saldıran 2 numara yakala-at şut kullanır veya en fazla 1 penetre driplingiyle yardım savunmasını çeker; bu ilk penetre sonrası her pas yakalamada \"yarım saniye domino ekstra pas kuralı\" geçerlidir (pas sonrası ikinci dripling yasak—0.5 saniye içinde ya açık şut atılır ya da \"bir fazla\" ekstra pasla boş köşe/kat oyuncusu bulunur). Pas atan her oyuncu hemen çembere keser veya boş çevre hunisine açılır; ekstra pas (hockey assist) sonrası boyalı alan turnikesi 2 puan, perimetre şutu 1 puan sayılır. Rotasyon: Her hücum veya top kaybı sonrası takımlar anında hücum-savunma rol değişir, kenarda bekleyen üçlü varsa dip huni girişinden kesintisiz sıraya girer.",
+      "en": "Play starts on 1's opening pass to 2; on the pass, X3 must touch the baseline delay cone before recovering into a live 3v3 closeout. Player 2 attacks the delayed closeout with either a catch-and-shoot or a max 1-dribble penetration drive to draw help; on every pass after that initial drive, the half-second domino extra-pass rule applies—zero second dribbles allowed, forcing a 0.5s catch-and-shoot or one-more extra pass to the open corner/cutter. Every passer immediately cuts or relocates to an open perimeter cone; paint layups off an extra pass score 2 points while perimeter jumpers score 1 point. Rotation: Teams swap offense/defense after every possession while any waiting trio enters smoothly from the baseline cone."
+    },
+    "outcomes": {
+      "tr": "İlk penetre sonrası 0.5 saniye ekstra pas zinciri, driplingsiz hızlı karar verme ve gecikmeli closeout cezalandırma.",
+      "en": "Post-drive 0.5-second extra-pass chaining, zero-second-dribble decision speed, and punishing delayed closeout rotations."
+    },
+    "cues": {
+      "tr": "\"Penetre sonrası topu bekletme—yarım saniyede at ya da bir fazla pası ver!\" — Pası atan oyuncu hemen boş huniye veya çembere hareketlensin.",
+      "en": "\"Never hold after the drive—0.5 seconds to shoot or hit the one-more pass!\" — Passers immediately cut or relocate to an open cone."
+    },
+    "prog": {
+      "tr": "Kolay: Dip huni mesafesini uzat ve domino pasları sonrası yakalayan oyuncuya 1 kaçış driplingi hakkı tanı. Zor: İlk closeout dahil tüm hücumda 0 dripling (yalnızca pas-kat-ekstra pas) kuralı ve 8 saniyelik hücum süresi uygula.",
+      "en": "Easier: Move the baseline delay cone farther out and allow 1 escape dribble on post-drive catches. Harder: Enforce a 0-dribble pass-and-cut constraint from the opening catch with an 8-second shot clock."
+    }
   }
 ]
