@@ -45490,5 +45490,257 @@
       "EXCESSIVE_FATIGUE",
       "FORM_BREAKDOWN"
     ]
+  },
+  {
+    "id": "ps-8w",
+    "kind": "drill",
+    "cat": "passing",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 10,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ps-8w",
+    "title": {
+      "tr": "Hareketli Koni Kapısı Pası, Muz Katı & Çift Ayak Panya Bitirişi",
+      "en": "On-the-Move Cone-Gate Pass, Banana Cut & Two-Foot Bank Layup"
+    },
+    "equip": {
+      "tr": "2–3 basketbol topu (No.5), 4 yer hunisi (2 pas kapısı hunisi + 1 kanat yay hunisi + 1 dip çizgi başlangıç hunisi), 1 pota",
+      "en": "2–3 basketballs (Size 5), 4 floor cones (2 passing-gate cones + 1 outer wing arc cone + 1 baseline start cone), 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada sol tepe-kanat koridoruna 1,5 metre aralıklı 2 pas kapısı hunisi, sağ kanat dışına 1 muz katı dönüş hunisi ve sol dip çizgi köşesine 1 başlangıç hunisi yerleştirilir. 1 numaralı oyuncu topla sol dip çizgi başlangıç hunisinde, 2 numaralı oyuncu sağ kanat dışında pas hedefi olarak bekler; koç (C) tepe gerisinden gözlem yapar.",
+      "en": "On the half court, place 2 passing-gate cones 1.5 m apart across the top-to-wing lane, 1 outer wing arc cone for the curved banana cut, and 1 start cone on the left baseline corner. Player 1 starts with the ball at the baseline cone, Player 2 sets up outside the right wing as the moving receiver, and Coach (C) observes above the top."
+    },
+    "rules": {
+      "tr": "1 numaralı oyuncu başlangıç hunisinden gözleri yukarıda 2–3 kontrollü hız driplingiyle çıkar ve durmadan iki huni arasındaki pas kapısından kanada açılan 2 numaralı arkadaşına keskin göğüs veya sekme pası atar. Pası çıkaran 1, hemen sağ kanattaki dış huninin arkasından geniş kavisli bir \"muz katı\" (banana cut) çizerek çembere hızlanır. 2 numaralı alıcı, 1’in hızına göre dönüş pasını verir; 1 topu yakalayıp dengeli çift ayak duruşuyla (jump-stop) kontrollü panya turnikesi bitirir. Rotasyon: Şut sonrası 1 kendi ribaundunu alıp topu sıradaki dip çizgi oyuncusuna bırakarak sağ kanat alıcı istasyonuna geçer; 2 ise pası verdikten hemen sonra dip çizgi başlangıç sırasının sonuna katılır.",
+      "en": "Player 1 explodes off the baseline start cone with 2–3 eyes-up speed dribbles and threads a crisp chest or bounce pass on the move through the 2-cone passing gate to Player 2 flashing to the right wing. Immediately after releasing the pass, Player 1 loops wide around the outer wing cone in a curved banana cut toward the rim. Player 2 reads the cutter’s speed and delivers a leading return pass; Player 1 catches cleanly into a balanced two-foot jump-stop and finishes with a controlled bank layup. Rotation: Player 1 grabs their own rebound, passes out to the next baseline player, and rotates to the wing receiver spot, while Player 2 sprints to the baseline start line immediately after the return pass."
+    },
+    "outcomes": {
+      "tr": "Koşu halinde huni kapısından isabetli pas çıkarma, kavisli kat açısı koruma ve çift ayak dengeli panya bitirişi.",
+      "en": "Accurate on-the-move passing through narrow cone gates, wide curved cutting angles, and balanced two-foot bank finishes."
+    },
+    "cues": {
+      "tr": "\"Gözün hedef ellerde kalsın, pası iki huninin tam ortasından geçir ve dış huninin etrafından kavis çizip çift ayakla panyayı kullan!\"",
+      "en": "\"Keep your eyes on the target hands, thread the pass cleanly between the gate cones, loop wide around the outer cone, and finish off two feet!\""
+    },
+    "prog": {
+      "tr": "Kolay: İlk 2 turda pasör huni kapısı önünde kısa jump-stop yapıp sabit iki elle pas atsın, ardından muz katına çıksın. Zor: Alıcı sağ veya sol el hedefini son anda açsın (yüksek el = hemen ver-kaç turnikesi; aşağı işaret = sahte verip ters köşeye kat).",
+      "en": "Easier: Let the passer pause briefly with a jump-stop at the gate before passing and starting the banana cut. Harder: Have the wing receiver flash a late high or low target hand so the cutter reads whether to finish high or counter underneath."
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "cognitive"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "İki elle göğüs/sekme pas ve temel çift ayak jump-stop kontrolü"
+    ],
+    "regression": "İlk 2 turda pasör huni kapısı önünde kısa jump-stop yapıp sabit iki elle pas atsın, ardından muz katına çıksın.",
+    "progression": "Alıcı sağ veya sol el hedefini son anda açsın (yüksek el = hemen ver-kaç turnikesi; aşağı işaret = sahte verip ters köşeye kat).",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
+  },
+  {
+    "id": "ct-10w",
+    "kind": "drill",
+    "cat": "cutting",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 12,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ct-10w",
+    "title": {
+      "tr": "Renkli Kapı Pas-Ver, Savunma Omzu Okuma & Arka Kapı / Dirsek Şutu Katı",
+      "en": "Colored-Gate Give-and-Go, Shoulder-Read Backdoor Cut & Elbow Shot"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.5–6), 4 yer hunisi (2 pas kapısı hunisi + 1 dip arka kapı hunisi + 1 dirsek açılma hunisi), 1 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 5–6), 4 floor cones (2 passing-gate cones + 1 baseline backdoor cone + 1 elbow flare cone), 1 colored bib, 1 hoop"
+    },
+    "setup": {
+      "tr": "Tepe ile sağ kanat arasında 2 pas kapısı hunisi, boyalı alan sağ dip blok dışına 1 arka kapı hunisi ve sağ dirsek uzantısına 1 açılma hunisi konur. 1 topla tepede, 2 sağ kanatta, 3 ise sol köşede sıradaki pasör olarak hazır bekler; yelekli X1 savunmacısı pas kapısı gerisinde pozisyon alır; koç (C) oyun akışını yönlendirir.",
+      "en": "Set 2 passing-gate cones between the top and right wing, 1 backdoor cone near the right low block, and 1 flare cone at the right elbow. Player 1 starts at the top with the ball, Player 2 on the right wing, Player 3 ready in the left corner, and bibbed defender X1 positioned behind the passing gate; Coach (C) guides reads."
+    },
+    "rules": {
+      "tr": "1 numaralı oyuncu tepeden iki huni kapısının içinden sağ kanattaki 2’ye keskin pas atar ve anında X1’in üst omzunu okur. X1 pas kanalını kapatıp üst çizgiyi kesmeye zıplarsa, 1 yön değiştirip dip arka kapı hunisinin dışından çembere arka kapı katı (backdoor) yapar ve dönüş pasıyla tek/çift ayak turnike bitirir. X1 geri çekilip boyalı alanı korursa, 1 dirsek hunisine açılıp dengeli yakala-at orta mesafe şutu kaldırır. Rotasyon: Şut/turnike sonrası 1 kendi ribaundunu alıp 3’ün boşalttığı sol köşeye geçer; pası atan 2 yeni X1 savunmacısı olur; önceki X1 tepe sırasının sonuna katılır ve 3 hemen yeni topla tepeye çıkar.",
+      "en": "Player 1 fires a crisp pass from the top through the cone gate to Player 2 on the right wing and immediately reads defender X1’s top shoulder. If X1 jumps into the passing lane to deny the face cut, Player 1 plants hard and cuts backdoor around the baseline cone to catch a bounce/chest return for a controlled layup. If X1 sags toward the paint, Player 1 flares to the elbow cone for a balanced catch-and-shoot jump shot. Rotation: Player 1 rebounds their finish and rotates to the left corner; Player 2 becomes the new defender X1; X1 rotates to the top line while Player 3 steps straight to the top with the second ball."
+    },
+    "outcomes": {
+      "tr": "Pas sonrası anlık savunma omuzu okuma, ön kat/arka kapı/dirsek açılması ayrımı ve hızlı üçlü istasyon rotasyonu.",
+      "en": "Instant post-pass defender shoulder reading, clean separation between backdoor cuts and elbow flares, and crisp 3-spot rotation."
+    },
+    "cues": {
+      "tr": "\"Pası kapıdan çıkarır çıkarmaz savunmacının göğsüne bak: Üstünü kapatırsa arka kapı hunisinden çembere dal, geri kaçarsa dirsekte şutunu hazırla!\"",
+      "en": "\"Read the defender’s chest the instant you pass through the gate: if they overplay high, plant and slice backdoor; if they sag, flare to the elbow ready to shoot!\""
+    },
+    "prog": {
+      "tr": "Kolay: Savunmacı X1 %60 tempoda yalnızca el işaretiyle (yukarı/aşağı) yön versin ki hücumcu iki kat kapısını net seçsin. Zor: X1’e pas sonrası serbest takip hakkı tanı ve 3 numaralı oyuncuyu zayıf taraf köşesinden canlı denge kaymasına (shake) dahil et.",
+      "en": "Easier: Have X1 play at 60% speed using clear high/low hand cues so the cutter locks in both footwork reads. Harder: Allow X1 to contest live after the pass and activate Player 3 from the weak-side corner for a secondary drift read."
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "cognitive"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "V-kat yön değiştirme adımı ve temel yakala-at şut mekaniği"
+    ],
+    "regression": "Savunmacı X1 %60 tempoda yalnızca el işaretiyle (yukarı/aşağı) yön versin ki hücumcu iki kat kapısını net seçsin.",
+    "progression": "X1’e pas sonrası serbest takip hakkı tanı ve 3 numaralı oyuncuyu zayıf taraf köşesinden canlı denge kaymasına (shake) dahil et.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "AGE_EQUIPMENT_MISMATCH"
+    ]
+  },
+  {
+    "id": "of-12w",
+    "kind": "drill",
+    "cat": "offense",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 13,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "of-12w",
+    "title": {
+      "tr": "Fırça Huni Çıkışı, Yardım Savunması Okumalı Floater & Köşe Ayrılma Pası 2v2",
+      "en": "Brush-Cone Drive, Help-Read Floater & Corner Relocation 2v2"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6), 4 yer hunisi (2 fırça geçit hunisi + 1 boyalı alan yardım hunisi + 1 köşe ayrılma hunisi), savunma yelekleri, 1 pota",
+      "en": "2 basketballs (Size 6), 4 floor cones (2 brush-gate cones + 1 paint-help cone + 1 corner relocation cone), colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Sol forvette omuz teması simülasyonu için 2 fırça hunisi, boyalı alan merkezinde 1 yardım savunması hunisi ve sağ köşede 1 ayrılma hunisi yerleştirilir. 1 topla sol forvetteki fırça kapısı arkasında, 2 sağ köşede yer alır. Yelekli X1 1’in hemen gerisinde takip konumunda, X2 ise boyalı alan yardım hunisinde durur; koç (C) sağ kanattan oyunu başlatır.",
+      "en": "Set 2 tight brush-gate cones on the left slot, 1 paint-help cone inside the lane, and 1 relocation cone in the right corner. Attacker 1 starts with the ball behind the slot brush gate and Attacker 2 sets up in the right corner. Bibbed defender X1 starts trailing behind the brush cones while X2 anchors at the paint-help cone; Coach (C) supervises from the wing."
+    },
+    "rules": {
+      "tr": "Koçun işaretiyle 1 alçak kalça açısıyla fırça hunilerinin arasından en fazla 2 driplingle orta koridora patlar; X1 geriden kovalayarak temas açısını kapatmaya çalışır. 1, boyalı alan hunisindeki yardım savunmacısı X2’yi okur: X2 çemberi kapatmak için öne adım atarsa, 1 tek elle köşe hunisi boyunca dışarı açılan 2’ye keskin pas çıkarıp yakala-at üçlük/orta şut veya kapanma üstü sürüş yaratır. X2 köşedeki 2’ye yapışık kalırsa, 1 fırça hunisi çıkışı boyalı alan penceresinden yüksek yaylı floater veya kontrollü çift ayak turnike ile bitirir. Rotasyon: Tek pozisyon (sayı veya savunma durdurması) sonunda Hücum → Savunma, Savunma → dip çizgide bekleyen sıraya geçer, bekleyen 2’li grup hemen hücuma girer.",
+      "en": "On Coach’s signal, Attacker 1 drops hips and bursts cleanly through the brush-cone gate into the lane in at most 2 dribbles while X1 pursues from behind. Attacker 1 reads help defender X2 at the paint cone: if X2 steps up to wall off the rim, 1 snaps a one-hand kick-out pass to Attacker 2 relocating along the corner cone for an open catch-and-shoot jump shot or closeout attack; if X2 stays attached to 2, 1 elevates inside the lane window for a soft high-arc floater or two-foot layup ahead of X1. Rotation: After every single possession (score or stop), Offense flips to Defense, Defense rotates to the waiting baseline pair, and the waiting pair steps straight into Offense."
+    },
+    "outcomes": {
+      "tr": "Fırça geçişi sonrası sıfır tereddütlü koridor saldırısı, yardım savunmacısına göre floater/köşe pası ayrımı ve hızlı 2v2 rotasyon.",
+      "en": "Decisive lane attack off a tight brush angle, clear help-defender reads between floaters and corner kick-outs, and rapid 2v2 rotation."
+    },
+    "cues": {
+      "tr": "\"Fırça hunisini kalçanla sıyırıp iki driplingde boyalı alana in; yardım edenin göğsünü gör: Çembere gelirse köşeyi besle, kalırsa yumuşak floater kaldır!\"",
+      "en": "\"Brush the cone with your hip and attack in 2 dribbles; read the help chest—if they step up, kick to the corner; if they hug, elevate for the floater!\""
+    },
+    "prog": {
+      "tr": "Kolay: X1 fırça hunisinin iki adım gerisinden başlasın ve X2 yalnızca ileri veya geri adım seçimi yaparak okuma penceresini netleştirsin. Zor: X2’nin erken yardımda köşe pasına tam kapanma yapmasına ve 2’nin ekstra saldırıyla 2v2’yi 6 saniye içinde bitirmesine izin ver.",
+      "en": "Easier: Start X1 two steps behind the brush gate and limit X2 to a clear step-up or stay read. Harder: Let X2 recover fully to close out the corner shooter so 2 attacks the closeout live within a 6-second clock."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Sıçrama duruşu (jump-stop), tek el pas ve kontrollü floater/turnike dengesi"
+    ],
+    "regression": "X1 fırça hunisinin iki adım gerisinden başlasın ve X2 yalnızca ileri veya geri adım seçimi yaparak okuma penceresini netleştirsin.",
+    "progression": "X2’nin erken yardımda köşe pasına tam kapanma yapmasına ve 2’nin ekstra saldırıyla 2v2’yi 6 saniye içinde bitirmesine izin ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "FORM_BREAKDOWN"
+    ]
+  },
+  {
+    "id": "ssg-14w",
+    "kind": "drill",
+    "cat": "ssg",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "9–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ssg-14w",
+    "title": {
+      "tr": "Çift Dirsek Huni Dokunuşlu 3v3 Geri Kazanım & Ters Kanat Boşaltma Oyunu",
+      "en": "Dual-Elbow Touch-Cone 3v3 Scramble Recovery & Empty-Side Attack SSG"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6–7), 4 yer hunisi (sol dirsek ve sağ dip blokta 2 renkli dokunuş hunisi + sağ kanat ve sol köşede 2 yerleşim hunisi), 3 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6–7), 4 floor cones (2 colored touch-cones at left elbow and right block + 2 spacing cones on wing and corner), 3 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada sol dirsek ve sağ dip blok çizgisine 2 renkli dokunuş hunisi, sağ kanat ve sol köşe dışına ise 2 hücum yerleşim hunisi yerleştirilir. 1 topla tepede, 2 sağ kanat hunisinde, 3 sol köşe hunisinde yer alır. Yelekli 3 savunmacı (X1, X2, X3) boyalı alan içinde üçgen düzeninde bekler; koç (C) tepe gerisinden yön işareti verir.",
+      "en": "Place 2 colored touch-cones at the left elbow and right low block, plus 2 perimeter spacing cones at the right wing and left corner. Attackers 1 (top, ball), 2 (right wing cone), and 3 (left corner cone) space the arc while bibbed defenders X1–X3 start in a paint triangle; Coach (C) gives the start cue from above the top."
+    },
+    "rules": {
+      "tr": "Koçun sesli veya el işareti komutuyla boyalı alandaki 2 savunmacı (X1 ve X2) hızla sol dirsek ve sağ blok dokunuş hunilerine dokunup geri kazanım sprinti atarken X3 tek başına ilk yardımı savunur. Hücum, oluşan 3v2 geçici avantajı en fazla 2 dripling ve 0,5 saniye top tutma kısıtıyla kullanır: 1 boş koridora sürerken topsuz 3 savunma yardımına göre dip çizgiden karşı köşeye kayar ya da 45° kanada açılır. Hücum 8 saniye içinde dengeli yakala-at şut, floater veya turnike ile bitirmek zorundadır. Rotasyon: Her tek hücum sonunda (sayı veya savunma ribaundu/top kaybı) Hücum takımı kenardaki bekleme istasyonuna geçer, Savunma takımı Hücuma çıkar ve bekleyen 3’lü grup beklemeden boyalı alan savunmasına girer.",
+      "en": "On Coach’s visual or verbal cue, two paint defenders (X1 and X2) sprint to tag the left-elbow and right-block touch-cones before recovering into live defense while X3 protects the rim. Offense attacks the fleeting 3v2 scramble under a strict 2-dribble per touch and 0.5-second decision cap: as 1 attacks the gap, off-ball 3 reads the rotation to drift baseline or shake 45° behind the action. Offense must finish within 8 seconds with a rhythm jump shot, floater, or layup. Rotation: After every single possession, Offense rotates to the active sideline pod, Defense flips to Offense, and the waiting trio steps directly into the paint."
+    },
+    "outcomes": {
+      "tr": "Geri kazanım savunmasına karşı 0,5 saniye karar hızı, topsuz oyuncunun yardım açısına göre boş tarafa kayması ve tempolu 3v3 rotasyon.",
+      "en": "0.5-second decision speed against scramble recovery, off-ball empty-side drift/shake reads, and continuous 3v3 pod rotation."
+    },
+    "cues": {
+      "tr": "\"Savunma hunilere koştuğu an topu bekletme: İki driplingi aşmadan boşluğu zorla; topsuzlar yardım edenin sırtına kayıp şut veya kat penceresi açsın!\"",
+      "en": "\"Attack the instant defenders tag the cones: max 2 dribbles into the gap while off-ball players relocate behind the help defender’s eyes!\""
+    },
+    "prog": {
+      "tr": "Kolay: Savunmacılar yalnızca tek bir dirsek hunisine dokunsun ve hücuma 10 saniye şut süresi tanı. Zor: Her ekstra pas (hockey assist) sonrası isabetli şutu +1 bonus puanla ödüllendir ve savunmaya temiz ribaund sonrası tam puan hakkı ver.",
+      "en": "Easier: Have only one defender tag the elbow cone and extend the shot clock to 10 seconds. Harder: Award +1 bonus point for extra-pass (\"hockey assist\") scores and award the defense a full point for every clean defensive rebound."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "0,5 sn hızlı karar verme, yakın savunmaya saldırı ve güvenli iniş dengesi"
+    ],
+    "regression": "Savunmacılar yalnızca tek bir dirsek hunisine dokunsun ve hücuma 10 saniye şut süresi tanı.",
+    "progression": "Her ekstra pas (hockey assist) sonrası isabetli şutu +1 bonus puanla ödüllendir ve savunmaya temiz ribaund sonrası tam puan hakkı ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "FORM_BREAKDOWN"
+    ]
   }
 ]

@@ -16488,5 +16488,255 @@
       "EXCESSIVE_FATIGUE",
       "GROWTH_SPURT_PHV"
     ]
+  },
+  {
+    "id": "ap-saq-8z",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 9,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Çift Görevli Zemin Diski Sekme & Koç İşaretli Renkli Huni Kapısı İvmelenmesi",
+      "en": "Dual-Task Floor-Dot Hop & Coach-Signal Colored Cone-Gate Burst"
+    },
+    "equip": {
+      "tr": "2 paralel kulvar için 8 adet düz zemin diski (veya yer işareti), 4 adet 2 farklı renkte çıkış kapısı hunisi",
+      "en": "8 flat floor dots (4 per lane) for 2 parallel tracks, 4 colored exit-gate cones (2 colors)"
+    },
+    "setup": {
+      "tr": "Yarı sahada paralel 2 hız-çeviklik kulvarı kurulur: Her kulvarda zikzak dizilmiş 4 düz zemin diski ve 3 metre ileride sağ/sol iki farklı renkte çıkış kapısı hunisi bulunur. Sporcular kulvar başlarında 1 ve 2 numara olarak bekler; koç (C) elindeki renk işaretiyle kapıların önünde yüzü sporculara dönük durur.",
+      "en": "Set 2 parallel SAQ lanes on the half court: each lane holds 4 zig-zag flat floor dots followed 3 meters ahead by two colored cone exit gates (left/right). Athletes line up as Lane 1 and Lane 2 starters while Coach (C) stands facing them holding visual color/hand cues."
+    },
+    "rules": {
+      "tr": "Sporcular her iki kulvarda sırayla ayak ucu üzerinde sessiz ve elastik çift ayak sekmesiyle 4 zemin diskini yaklaşık 3–4 saniyede geçer (topuk yere vurmaz, dizler yumuşak ve ayak parmağı hizasındadır). 4. diske basıldığı an sporcu başını kaldırıp koçun kaldırdığı renk veya el yönünü okur, o taraftaki huni kapısına patlayıcı ilk adımla hızlanıp kapı çıkışında 1 saniyelik dengeli çift ayak jump-stop ile sabitlenir. Her kulvardan birer sporcu aynı anda çıkar; sporcu başına 4 tekrar yapılır ve tekrarlar arası yürüyerek dönüşte 35–40 sn tam dinlenme verilir. Dönüş & Rotasyon: Çıkış kapısını geçen sporcu yan çizgi dışından yürüyerek sıranın sonuna döner; öndeki eş kapıyı boşalttığı an sonraki dalga başlar.",
+      "en": "Athletes in both lanes bounce lightly on the balls of their feet across the 4 zig-zag floor dots in 3–4 seconds (quiet forefoot contacts, knees soft and aligned over toes). The instant they land on the 4th dot, they snap their eyes up to read Coach’s raised color/hand direction, accelerate sharply through the matching cone gate, and stick a balanced 1-second two-foot jump-stop at the exit. Complete 4 reps per athlete with 35–40s walk-back rest between reps to keep nervous-system quality crisp. Return & Rotation: After sticking the gate finish, athletes walk back outside the lane to the back of the line; the next wave starts immediately once the exit gates clear."
+    },
+    "outcomes": {
+      "tr": "Baş yukarıda çevresel görsel tarama, ayak ucu elastik ritmi, yön değiştirme ve dengeli çift ayak frenleme.",
+      "en": "Head-up visual scanning under movement, elastic forefoot rhythm, and balanced two-foot deceleration."
+    },
+    "cues": {
+      "tr": "\"Disklere kedi gibi sessiz dokun, son diskte başını kaldırıp rengi yakala ve kapıdan geçip çift ayakla heykel gibi don!\"",
+      "en": "\"Tap the dots like a quiet cat, snap your eyes up on the final dot to read the color, burst through the gate, and freeze like a statue!\""
+    },
+    "prog": {
+      "tr": "Kolay: İlk 2 turda koç rengi koşu başlamadan önce söylesin ki sporcu görsel okuma yerine önce ritmi oturtsun. Zor: Sporcu elinde No.5 basketbol topuyla sağ/sol sabit pas tutuşu koruyarak diskleri geçsin ve kapı çıkışında üçlü tehdit duruşuna insin.",
+      "en": "Easier: Call the gate color before takeoff for the first 2 reps so athletes groove foot rhythm first. Harder: Have athletes hold a Size 5 basketball at chest level through the dots and stick a triple-threat stance at the exit gate."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Ayak ucu hafif sekme ritmi ve temel çift ayak duruş kontrolü"
+    ],
+    "regression": "İlk 2 turda koç rengi koşu başlamadan önce söylesin ki sporcu görsel okuma yerine önce ritmi oturtsun.",
+    "progression": "Sporcu elinde No.5 basketbol topuyla sağ/sol sabit pas tutuşu koruyarak diskleri geçsin ve kapı çıkışında üçlü tehdit duruşuna insin.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "EXCESSIVE_FATIGUE"
+    ]
+  },
+  {
+    "id": "ap-plyo-10z",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 10,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Tek Ayak Yanal Patenci Sıçraması & 2 Saniye Diz-Hizalı Sessiz Denge Kilidi",
+      "en": "Single-Leg Lateral Skater Bound & 2-Second Knee-Aligned Stick Balance"
+    },
+    "equip": {
+      "tr": "Eşli çalışma alanı başına 4 adet düz zemin diski (70–80 cm zikzak aralıklı), 2 sınır hunisi; parke veya şok emici zemin",
+      "en": "4 flat floor dots per partner lane (spaced 70–80 cm diagonally), 2 boundary cones; wooden court or cushioned floor"
+    },
+    "setup": {
+      "tr": "Yarı sahada 2 ayrı eşli pliometrik istasyon kurulur: Her istasyonda 70–80 cm çapraz aralıklı 4 zemin diski ve iki uçta sınır hunileri yer alır. Her istasyonda 2 sporcu karşılıklı durur (1 uygulayıcı, 2 form kontrolörü); koç (C) tüm grupların diz-ayak parmağı hizasını izler.",
+      "en": "Set 2 partner plyometric lanes on the half court: each lane has 4 flat floor dots spaced 70–80 cm diagonally with 2 end cones. Partners face each other across the dots (Athlete 1/3 performs while Partner 2/4 monitors landing alignment), with Coach (C) overseeing knee-over-toe mechanics."
+    },
+    "rules": {
+      "tr": "Sporcular toplam 3 set × 6 yanal patenci sıçraması (her bacağa 3 temas = toplam 18 yer teması; NSCA gençlik üst sınırının güvenle içinde) uygular. Dış ayakla yana güçlü itiş sonrası sporcu karşı tek ayak üzerine parmak ucundan topuğa yumuşak ve sessiz biçimde iner, kalçayı geriye alıp çeyrek-squat pozisyonunda dizini mutlaka 2./3. ayak parmağı hizasında tutar (içe diz çökmesi/valgus kesinlikle yok) ve gövde sallanmadan tam 2 saniye sabit kilitlenir. Her set sonunda 50 sn tam dinlenme verilir; sesli/sert iniş veya denge kaybı görülürse set derhal durdurulur. Dönüş & Rotasyon: 50 sn dinlenme aralığında uygulayıcı ile form kontrolörü eş yer değiştirir ve sonraki sete geçer.",
+      "en": "Athletes complete 3 sets × 6 alternating lateral skater bounds (3 contacts per leg = 18 total ground contacts, safely within NSCA youth guidelines). Push laterally off the outside leg, land silently toe-to-heel on the opposite single leg into an athletic quarter-squat with strict knee-over-toe alignment (zero inward knee valgus) and level hips, and freeze motionless for 2 full seconds before rebounding back. Provide 50s full rest between sets; stop the set immediately on any loud landing or wobble. Return & Rotation: During the 50s rest interval, performer and form-checker partners swap roles before starting the next set."
+    },
+    "outcomes": {
+      "tr": "Tek bacak yanal kuvvet emilimi, diz-ayak parmağı hizalı iniş güvenliği (ÖÇB/bilek koruma) ve ilk adım patlayıcılığı.",
+      "en": "Single-leg lateral force absorption, knee-over-toe landing safety (ACL/ankle protection), and lateral first-step power."
+    },
+    "cues": {
+      "tr": "\"Yana it, tek ayakla kedi gibi sessiz in; dizin tam ayak parmağının üstünde kalsın ve 2 tam saniye kıpırdamadan kilitle!\"",
+      "en": "\"Push laterally, land silent like a cat on one foot—keep your knee strictly over your toes and stick the freeze for 2 full seconds!\""
+    },
+    "prog": {
+      "tr": "Kolay: Disk aralığını 55 cm’ye çek ve inişte denge sallanırsa arka ayak parmak ucunun yere hafifçe dokunmasına izin ver. Zor: 2 saniye kilit anında eşinin göğüs hizasından attığı basketbol topunu yakalayıp dengeni bozmadan geri ver.",
+      "en": "Easier: Narrow dot spacing to 55 cm and allow a light trailing-toe tap for balance if needed. Harder: Catch and return a chest pass from your partner during the 2-second single-leg freeze without losing alignment."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Çift ayak yumuşak iniş ve 10 sn tek ayak statik denge kontrolü"
+    ],
+    "regression": "Disk aralığını 55 cm’ye çek ve inişte denge sallanırsa arka ayak parmak ucunun yere hafifçe dokunmasına izin ver.",
+    "progression": "2 saniye kilit anında eşinin göğüs hizasından attığı basketbol topunu yakalayıp dengeni bozmadan geri ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "OVERUSE_LOAD_SPIKE",
+      "GROWTH_SPURT_PHV"
+    ]
+  },
+  {
+    "id": "ap-str-12z",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 11,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Ayı Yürüyüşü Omuz Dokunuşu (Anti-Rotasyon) & 2 kg Hafif Sağlık Topu Ayrık Adım Göğüs İtişi",
+      "en": "Hover Bear-Crawl Shoulder Tap & 2 kg Light Med-Ball Split-Stance Chest Push"
+    },
+    "equip": {
+      "tr": "2 adet 2 kg hafif sağlık topu (ağır ağırlık yok), 6 yer hunisi (2 istasyon bölgesi), yalnızca vücut ağırlığı ve hafif sağlık topu",
+      "en": "2 light 2 kg medicine balls (zero heavy weights), 6 floor cones (2 station zones), bodyweight plus light med-ball"
+    },
+    "setup": {
+      "tr": "Yarı sahada bekleme olmadan çalışan 2 güç-denge istasyonu kurulur: A İstasyonu’nda 2 huni arasında vücut ağırlığı gövde bölgesi, B İstasyonu’nda ise 4 huniyle işaretlenmiş 3 metre mesafeli eşli sağlık topu pas bölgesi yer alır. 1 numara A İstasyonu’nda, 2 ve 3 numaralı eşler B İstasyonu’nda başlar; koç (C) bel çökmesi olmamasını ve diz hizasını denetler.",
+      "en": "Set 2 continuous stations on the half court: Station A is a bodyweight core zone between 2 cones, and Station B is a 3-meter partner med-ball pass zone marked by 4 cones. Athlete 1 starts at Station A while partners 2 and 3 work at Station B; Coach (C) monitors neutral lumbar posture and knee alignment."
+    },
+    "rules": {
+      "tr": "Sporcular 3 tur döngü uygular. A İstasyonu’nda sporcu eller omuz altında, dizler yerden yalnızca 3 cm yukarıda asılı ayı (bear-hover) pozisyonunda gövdeyi ve kalçayı hiç sallamadan sırayla karşı omza dokunur (her tarafa 8 kontrollü dokunuş; bel çukurlaşması olursa dizleri yere koyup sıfırla). B İstasyonu’nda eşler ayrık adım (split-stance, ön diz ayak parmağı hizasında) duruşunda 2 kg hafif sağlık topunu arka bacak itişiyle birlikte göğüsten karşı eşe patlayıcı biçimde iter (6 sağ ayak önde + 6 sol ayak önde). Her istasyon sonrası 45 sn tam dinlenme verilir; hız veya form düşerse set bitirilir. Dönüş & Rotasyon: 45 sn dinlenme sonunda sporcular ok yönünde A ve B istasyonları arasında yer değiştirerek sonraki tura geçer.",
+      "en": "Athletes complete 3 circuit rounds. At Station A, hold a hover bear position (hands under shoulders, knees 3 cm off the floor, neutral flat spine) and alternate slow opposite shoulder taps without hip sway (8 controlled taps per side; drop knees to reset if lower back sags). At Station B, partners stand 3 meters apart in an athletic split stance (front knee aligned over toes) and drive a 2 kg light medicine ball explosively from the chest using rear-leg push (6 reps right-leg forward + 6 left-leg forward). Rest 45s between stations; stop early if velocity or alignment drops. Return & Rotation: After the 45s rest, athletes rotate cleanly between Stations A and B to start the next round."
+    },
+    "outcomes": {
+      "tr": "Dönme dirençli (anti-rotasyon) gövde stabilitesi, omuz/kürek dayanıklılığı ve bacaklardan kola kesintisiz güç aktarımı.",
+      "en": "Anti-rotation core stability, scapular control, and kinetic lower-to-upper body push power."
+    },
+    "cues": {
+      "tr": "\"Ayı duruşunda sırtında su bardağı varmış gibi kalçanı hiç oynatma; pas itişinde ise gücü kolundan önce arka ayağından başlat!\"",
+      "en": "\"Keep your hips steady as if balancing a cup of water on your back during taps; drive the med-ball push from your back leg through your chest!\""
+    },
+    "prog": {
+      "tr": "Kolay: A İstasyonu’nda omuz dokunuşunu dizler yerde veya yüksek plankta uygula; sağlık topu yerine No.6 basketbol topuyla 2 metre mesafede çalış. Zor: A İstasyonu’nda 2 ileri + 2 geri yavaş ayı adımı ekle; B İstasyonu’nda topu yakalarken tek adımlı frenleme yap.",
+      "en": "Easier: Perform shoulder taps from an elevated bench or full high-plank; use a Size 6 basketball at 2 meters instead of the 2 kg med-ball. Harder: Add 2 slow bear-crawl steps forward and back at Station A, and absorb the med-ball catch with a quick split-step deceleration."
+    },
+    "phase": 4,
+    "load_types": [
+      "mechanical",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "20 sn nötr yüksek plank duruşu ve ayrık adım denge kontrolü"
+    ],
+    "regression": "A İstasyonu’nda omuz dokunuşunu dizler yerde veya yüksek plankta uygula; sağlık topu yerine No.6 basketbol topuyla 2 metre mesafede çalış.",
+    "progression": "A İstasyonu’nda 2 ileri + 2 geri yavaş ayı adımı ekle; B İstasyonu’nda topu yakalarken tek adımlı frenleme yap.",
+    "safety_flags": [
+      "FORM_BREAKDOWN",
+      "EXCESSIVE_FATIGUE",
+      "GROWTH_SPURT_PHV"
+    ]
+  },
+  {
+    "id": "ap-mob-14z",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 9,
+    "players": "6–15",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Yarım Dizüstü Ayak Bileği Yaylanması, Yanal Adduktor Kayışı & Burun Nefesli Hamstring Soğuması",
+      "en": "Half-Kneeling Ankle Dorsiflexion Rock, Lateral Adductor Glide & Nasal-Breathing Hamstring Recovery"
+    },
+    "equip": {
+      "tr": "6 yer hunisi (3 istasyon mat/alan sınırı), yalnızca vücut ağırlığı (ekipmansız saha soğuma düzeni)",
+      "en": "6 floor cones (3 station lane boundaries), bodyweight only (minimal court recovery setup)"
+    },
+    "setup": {
+      "tr": "Yarı sahada 3 sporculuk veya eşli 3 mobilite alanı 6 huni ile ayrılır: Sporcular (1, 2, 3) aralarında rahat hareket mesafesi olacak şekilde aynı hizada yerleşir; koç (C) önde nefes ve tempo akışını yönetir.",
+      "en": "Mark 3 spacious bodyweight mobility lanes on the half court with 6 cones. Athletes (1, 2, 3) space out evenly across the stations while Coach (C) leads breathing cadence and alignment from the front."
+    },
+    "rules": {
+      "tr": "Sporcular antrenman sonu veya hareket hazırlığı olarak 3 aşamalı kontrollü akışı 2 tur uygular: (1) Yarım dizüstü pozisyonda ön topuk yere tamamen yapışık kalacak şekilde diz öne doğru ayak parmaklarının üzerine yumuşakça 8 kez yaylandırılır (topuk kalkmaz, ağrı sınırına zorlanmaz). (2) Geniş yan duruşta gövde dik tutularak iki huni arasında sağa ve sola 6’şar yavaş yanal adduktor kayışı yapılır (bükülen diz ayak parmağı hizasında). (3) Son bölümde yerde oturur/sırtüstü pozisyonda sıçrama ve yaylanma olmadan her bacak için 25 sn nazik hamstring germe + 4 sn burundan nefes alma / 6 sn yavaş verme ritmi uygulanır. Dönüş & Rotasyon: Her aşama arası 15 sn soluklanma sonrası grup eş zamanlı olarak 2. tura geçer veya huni alanları arasında saat yönünde istasyon değiştirir.",
+      "en": "Athletes perform 2 smooth rounds of a 3-part mobility and recovery flow: (1) Half-kneeling ankle dorsiflexion rocks—keep the front heel glued flat to the court while gently driving the knee forward over the toes for 8 controlled reps per side (pain-free range, zero heel lift). (2) Wide-stance lateral adductor glides between the lane cones for 6 slow reps per side with an upright torso and bent knee tracking over toes. (3) Finish seated/supine with zero bouncing for 25s gentle static hamstring holds per leg paired with 4s nasal inhales and 6s slow exhales. Return & Rotation: After 15s easy transition breathing, athletes rotate clockwise across cone zones or begin Round 2 together."
+    },
+    "outcomes": {
+      "tr": "Ayak bileği dorsifleksiyon açıklığı, savunma kayması için kasık/kalça hareketliliği ve burun nefesiyle parasempatik toparlanma.",
+      "en": "Ankle dorsiflexion range for safe landings, groin/hip mobility for defensive slides, and parasympathetic recovery via nasal breathing."
+    },
+    "cues": {
+      "tr": "\"Ön topuğunu yere yapıştırıp dizini yumuşakça öne taşı; soğumada kesinlikle yaylanma yapma, 6 saniye yavaş nefes vererek kası serbest bırak!\"",
+      "en": "\"Glue your front heel to the floor as the knee glides forward; zero bouncing in recovery holds—melt tension on every 6-second exhale!\""
+    },
+    "prog": {
+      "tr": "Kolay: Yarım dizüstü pozisyonda arka dizin altına ince havlu koy ve yanal kayışı dar açıda tut. Zor: Yanal kayışın alt noktasında 2 sn durup kolları öne uzatarak gövde dengesini pekiştir.",
+      "en": "Easier: Pad the back knee with a folded towel during ankle rocks and narrow the lateral glide stance. Harder: Pause 2 seconds at the bottom of each lateral glide with arms reached forward for upper-back alignment."
+    },
+    "phase": 5,
+    "load_types": [
+      "technical"
+    ],
+    "intensity": "low",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Aktif antrenman bloğu tamamlanmış olmalı (Faz 5 kapanış/soğuma)",
+      "Ağrısız eklem hareket açıklığı ve sakin burun nefesi kontrolü"
+    ],
+    "regression": "Yarım dizüstü pozisyonda arka dizin altına ince havlu koy ve yanal kayışı dar açıda tut.",
+    "progression": "Yanal kayışın alt noktasında 2 sn durup kolları öne uzatarak gövde dengesini pekiştir.",
+    "safety_flags": [
+      "FORM_BREAKDOWN"
+    ]
   }
 ]
