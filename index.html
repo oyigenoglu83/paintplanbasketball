@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=43" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=44" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -4059,10 +4059,13 @@
       }
       const mbhDurSel = document.getElementById('mbh-qp-dur');
       if (mbhDurSel) {
+        const isU8Mbh = state.ageFilter === '6-8';
         mbhDurSel.setAttribute('aria-label', isTr ? 'Hızlı plan süresi' : 'Quick plan duration');
         Array.from(mbhDurSel.options).forEach(opt => {
+          opt.disabled = isU8Mbh && Number(opt.value || 60) > 60;
           opt.textContent = isTr ? `${opt.value} dk Antrenman` : `${opt.value} min Practice`;
         });
+        if (isU8Mbh && Number(mbhDurSel.value || 60) > 60) mbhDurSel.value = '60';
       }
       const mbhGo = document.getElementById('btn-mbh-quick-plan');
       if (mbhGo) mbhGo.textContent = isTr ? 'Oluştur →' : 'Build →';
@@ -4653,6 +4656,14 @@
         }
       }
       const teamVal = document.getElementById('lab-team-select')?.value || '';
+      const labDurSel = document.getElementById('lab-target-mins');
+      if (labDurSel) {
+        const isU8Lab = teamVal.includes('6-8');
+        Array.from(labDurSel.options).forEach(opt => {
+          opt.disabled = isU8Lab && Number(opt.value || 60) > 60;
+        });
+        if (isU8Lab && Number(labDurSel.value || 60) > 60) labDurSel.value = '60';
+      }
       if (hintEl) {
         if (period !== 'daily' && dCount >= 6) {
           hintEl.classList.remove('hidden');
@@ -11375,6 +11386,12 @@
           }
           state.labWeekdays = cur.filter(x => x !== wd);
         } else {
+          if (cur.length >= 5) {
+            showToast(state.lang === 'tr'
+              ? '🛡️ Spor Bilimi Kuralı (F2): Haftada en az 2 tam dinlenme günü zorunludur (en fazla 5 gün seçilebilir).'
+              : '🛡️ Training Science Rule (F2): At least 2 full rest days per week are mandatory (max 5 days).');
+            return;
+          }
           state.labWeekdays = sortWeekdaysMonFirst([...cur, wd]);
         }
         persistState();

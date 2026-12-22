@@ -157,3 +157,39 @@ test('All 1,100 activities (Drills, Games, Athletic, Solo) meet diagram geometry
   const ssot = readJson('ecosystem/SSOT.json');
   assert.equal(drills.length + games.length + athletic.length + solo.length, ssot.inventory.coach_total + ssot.inventory.solo_drills);
 });
+
+test('All PRESET_TEMPLATES enforce KB v1.1.0 Phase 1->5 order, U8 <= 60m gate, and drills have real regression/progression', () => {
+  const drills = readJson('data/drills.json');
+  const games = readJson('data/games.json');
+  const athletic = readJson('data/athletic_workouts.json');
+  const solo = readJson('data/solo_drills.json');
+  const byId = Object.fromEntries([...drills, ...games, ...athletic, ...solo].map((x) => [x.id, x]));
+
+  for (const d of drills) {
+    assert.ok(d.phase >= 1 && d.phase <= 5, `Drill ${d.id} missing valid phase`);
+    assert.ok(Array.isArray(d.load_types) && d.load_types.length > 0, `Drill ${d.id} missing load_types`);
+    assert.ok(Array.isArray(d.safety_flags) && d.safety_flags.length > 0, `Drill ${d.id} missing safety_flags`);
+    assert.ok(Array.isArray(d.prerequisites) && d.prerequisites.length > 0, `Drill ${d.id} missing prerequisites`);
+    assert.ok(typeof d.regression === 'string' && d.regression.trim().length >= 12, `Drill ${d.id} missing/short regression`);
+    assert.ok(typeof d.progression === 'string' && d.progression.trim().length >= 12, `Drill ${d.id} missing/short progression`);
+  }
+
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const tplMatch = html.match(/const PRESET_TEMPLATES = \[([\s\S]*?)\n    \];/);
+  assert.ok(tplMatch, 'PRESET_TEMPLATES not found in index.html');
+  const templates = Function('return [' + tplMatch[1] + ']')();
+  assert.ok(templates.length >= 37, 'Expected at least 37 PRESET_TEMPLATES');
+
+  for (const tpl of templates) {
+    const phases = tpl.items.map((it) => byId[it.drillId]?.phase);
+    assert.equal(phases[0], 1, `Template ${tpl.id} must start with Phase 1 (warmup)`);
+    assert.equal(phases[phases.length - 1], 5, `Template ${tpl.id} must end with Phase 5 (cooldown/mobility)`);
+    for (let i = 0; i < phases.length - 1; i++) {
+      assert.ok(phases[i] <= phases[i + 1], `Template ${tpl.id} breaks ascending phase order (${phases[i]} -> ${phases[i + 1]})`);
+    }
+    if (/6-8/.test(tpl.team || '')) {
+      const totalMin = tpl.items.reduce((s, it) => s + Number(it.duration || 0), 0);
+      assert.ok(totalMin <= 60, `U8 Template ${tpl.id} exceeds 60 min cap (${totalMin} min)`);
+    }
+  }
+});

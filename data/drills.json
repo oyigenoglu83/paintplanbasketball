@@ -220,8 +220,8 @@
       "en": "RAMP 70% → 85% → 100% build-up; zero inward knee collapse (valgus) on landings, chest tall, crisp communication. Land quietly with knees aligned over toes; decelerate with low hips."
     },
     "prog": {
-      "tr": "Kolay: Tek top. Zor: Son 2 dakikada canlı 1v1 savunma kayması ekle.",
-      "en": "Easier: Single ball. Harder: Add live 1v1 slide containment in final 2 min."
+      "tr": "Kolay: Tek topla orta tempoda ritmi oturtarak başla. Zor: Son 2 dakikada canlı 1v1 savunma kayması ekle.",
+      "en": "Easier: Start with 1 ball at moderate tempo to lock in rhythm. Harder: Add live 1v1 slide containment in final 2 min."
     },
     "phase": 1,
     "load_types": [
@@ -236,7 +236,7 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Tek top.",
+    "regression": "Tek topla orta tempoda ritmi oturtarak başla.",
     "progression": "Son 2 dakikada canlı 1v1 savunma kayması ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
@@ -848,7 +848,7 @@
       "en": "Push from the outside of the ball to snap the crossover low below knee level; add a brief hesitation pause before accelerating explosively."
     },
     "prog": {
-      "tr": "Kolay: Yürüyerek. Zor: Her hunide 1 saniye duraksama ekle.",
+      "tr": "Kolay: Yürüyerek ile düşük tempoda temiz form oturt. Zor: Her hunide 1 saniye duraksama ekle.",
       "en": "Easier: Walk pace. Harder: Add a hesitation pause at each cone."
     },
     "phase": 2,
@@ -865,7 +865,7 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Yürüyerek.",
+    "regression": "Yürüyerek ile düşük tempoda temiz form oturt.",
     "progression": "Her hunide 1 saniye duraksama ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
@@ -1100,8 +1100,8 @@
       "en": "Never wait flat-footed for the ball; step toward every pass to prevent steals, call names loud, and catch with two hands into triple threat. Show W target hands, step into the pass, finish thumbs down (bounce 2/3 distance), and use a quick pass fake."
     },
     "prog": {
-      "tr": "Kolay: 1 top. Zor: Aynı anda 2 topla zamanlama ve görüş testi.",
-      "en": "Easier: 1 ball. Harder: 2 balls moving simultaneously."
+      "tr": "Kolay: 1 topla göğüs pası ritmini oturtup tempo kontrolü sağla. Zor: Aynı anda 2 topla zamanlama ve görüş testi.",
+      "en": "Easier: Use 1 ball with chest passes to groove passing rhythm first. Harder: 2 balls moving simultaneously."
     },
     "phase": 2,
     "load_types": [
@@ -1117,7 +1117,7 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "1 top.",
+    "regression": "1 topla göğüs pası ritmini oturtup tempo kontrolü sağla.",
     "progression": "Aynı anda 2 topla zamanlama ve görüş testi.",
     "safety_flags": [
       "MISSING_WARMUP",
@@ -1163,7 +1163,7 @@
       "en": "Fake high to lift defenders' hands and pass low off the bounce; pivot around pressure on your planted foot and never throw soft lobs."
     },
     "prog": {
-      "tr": "Kolay: 3v1 başla. Zor: Her oyuncuya 3 saniye top tutma limiti koy.",
+      "tr": "Kolay: 3v1 başla ile düşük tempoda temiz form oturt. Zor: Her oyuncuya 3 saniye top tutma limiti koy.",
       "en": "Easier: Start 3v1. Harder: 3-second hold limit per player."
     },
     "phase": 2,
@@ -1180,7 +1180,7 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "3v1 başla.",
+    "regression": "3v1 başla ile düşük tempoda temiz form oturt.",
     "progression": "Her oyuncuya 3 saniye top tutma limiti koy.",
     "safety_flags": [
       "MISSING_WARMUP",
@@ -1856,8 +1856,8 @@
       "en": "Never crowd teammates—keep all three spots wide and balanced."
     },
     "prog": {
-      "tr": "Kolay: 3v0 akış. Zor: 3v3 canlı savunma ile perde olmadan sayı üretme.",
-      "en": "Easier: 3v0 flow. Harder: Live 3v3 no-screen motion."
+      "tr": "Kolay: 3v0 savunmasız akışla pas-kat zamanlamasını netleştir. Zor: 3v3 canlı savunma ile perde olmadan sayı üretme.",
+      "en": "Easier: Run 3v0 without defense to groove pass-and-cut timing first. Harder: Live 3v3 no-screen motion."
     },
     "phase": 3,
     "load_types": [
@@ -1873,7 +1873,7 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "3v0 akış.",
+    "regression": "3v0 savunmasız akışla pas-kat zamanlamasını netleştir.",
     "progression": "3v3 canlı savunma ile perde olmadan sayı üretme.",
     "safety_flags": [
       "MISSING_WARMUP",
@@ -2486,7 +2486,7 @@
       "en": "On deep shots do not sink under the rim—seal your man out beyond the lane."
     },
     "prog": {
-      "tr": "Kolay: 2v2 başla. Zor: Hücum ribaundu = hücuma 2 puan, savunma takımı sahada kalır.",
+      "tr": "Kolay: 2v2 başla ile düşük tempoda temiz form oturt. Zor: Hücum ribaundu = hücuma 2 puan, savunma takımı sahada kalır.",
       "en": "Easier: Start 2v2. Harder: Offensive board scores 2 pts and keeps defense on floor."
     },
     "phase": 3,
@@ -2503,7 +2503,7 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "2v2 başla.",
+    "regression": "2v2 başla ile düşük tempoda temiz form oturt.",
     "progression": "Hücum ribaundu = hücuma 2 puan, savunma takımı sahada kalır.",
     "safety_flags": [
       "MISSING_WARMUP",
@@ -27197,8 +27197,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topu elde taşıyarak hızlı yürüyüşle yap. Zorlaştır: Huniye giderken zayıf elle hafif dripling ekle.",
+    "regression": "Topu elde taşıyarak hızlı yürüyüşle yap.",
+    "progression": "Huniye giderken zayıf elle hafif dripling ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -27258,8 +27258,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yerden pas ve daha yavaş kayma temposu kullan. Zorlaştır: Her 3 pasta bir 180 derece dönüş ekle.",
+    "regression": "Yerden pas ve daha yavaş kayma temposu kullan.",
+    "progression": "Her 3 pasta bir 180 derece dönüş ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -27320,8 +27320,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece baskın elle ve daha kısa mesafede yap. Zorlaştır: İkinci hunide mutlaka zayıf ele geç.",
+    "regression": "Sadece baskın elle ve daha kısa mesafede yap.",
+    "progression": "İkinci hunide mutlaka zayıf ele geç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27383,8 +27383,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Geri çekilme sonrası kısa duraksama ile yön değiştir. Zorlaştır: İki el arasında bacak arası geçiş kullan.",
+    "regression": "Geri çekilme sonrası kısa duraksama ile yön değiştir.",
+    "progression": "İki el arasında bacak arası geçiş kullan.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27446,8 +27446,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Üçgeni biraz daralt ve göğüs pası kullan. Zorlaştır: Koç 'TERS!' deyince pas yönünü anında çevir.",
+    "regression": "Üçgeni biraz daralt ve göğüs pası kullan.",
+    "progression": "Koç 'TERS!' deyince pas yönünü anında çevir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27509,8 +27509,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas öncesi duraksamadan sade koşuyla kes. Zorlaştır: Kesme sonunda tek adımda turnike bitirişi ekle.",
+    "regression": "Pas öncesi duraksamadan sade koşuyla kes.",
+    "progression": "Kesme sonunda tek adımda turnike bitirişi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27572,8 +27572,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hunileri çembere yarım adım yaklaştır. Zorlaştır: Her istasyonda üst üste 2 isabet bulunca yan istasyona geç.",
+    "regression": "Hunileri çembere yarım adım yaklaştır.",
+    "progression": "Her istasyonda üst üste 2 isabet bulunca yan istasyona geç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27635,8 +27635,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Durarak yakala-at ile başla. Zorlaştır: Pas geldiğinde şut aldatması + tek dripling orta mesafe ekle.",
+    "regression": "Durarak yakala-at ile başla.",
+    "progression": "Pas geldiğinde şut aldatması + tek dripling orta mesafe ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27698,8 +27698,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Driplingsiz bir adım + çift ayak duruşla uygula. Zorlaştır: Duruşta kısa şut aldatması yapıp panyadan bitir.",
+    "regression": "Driplingsiz bir adım + çift ayak duruşla uygula.",
+    "progression": "Duruşta kısa şut aldatması yapıp panyadan bitir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -27761,8 +27761,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 2 adımı sayarak ('1-sağ, 2-sol') çalış. Zorlaştır: Zayıf el panya bitirişi zorunlu olsun.",
+    "regression": "Yürüyüş temposunda 2 adımı sayarak ('1-sağ, 2-sol') çalış.",
+    "progression": "Zayıf el panya bitirişi zorunlu olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -27824,8 +27824,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topsuz sadece ayak hareketiyle 3 tur tekrarla. Zorlaştır: Her duruşta hem sağ hem sol pivot ayağını sırayla kullan.",
+    "regression": "Topsuz sadece ayak hareketiyle 3 tur tekrarla.",
+    "progression": "Her duruşta hem sağ hem sol pivot ayağını sırayla kullan.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27887,8 +27887,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı yerine huni kullanarak tek başına çalış. Zorlaştır: Savunmacı geri çekilirse şut, yaklaşırsa ters pivotla geçiş yap.",
+    "regression": "Savunmacı yerine huni kullanarak tek başına çalış.",
+    "progression": "Savunmacı geri çekilirse şut, yaklaşırsa ters pivotla geçiş yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -27950,8 +27950,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyerek okları takip edip 2 tur rota ezberle. Zorlaştır: 4 pas sonunda kesen oyuncuya pas atıp turnike ile bitir.",
+    "regression": "Yürüyerek okları takip edip 2 tur rota ezberle.",
+    "progression": "4 pas sonunda kesen oyuncuya pas atıp turnike ile bitir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28013,8 +28013,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı sadece tek seçenek (dışarı açılma) versin. Zorlaştır: Savunmacı canlı karar versin ve kesen oyuncu şut/turnike ile bitirsin.",
+    "regression": "Savunmacı sadece tek seçenek (dışarı açılma) versin.",
+    "progression": "Savunmacı canlı karar versin ve kesen oyuncu şut/turnike ile bitirsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28076,8 +28076,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topsuz sadece el işaretiyle zikzak kayma yap. Zorlaştır: Hücumcu hızını %80'e çıkarıp yön değişimini serbest yapsın.",
+    "regression": "Topsuz sadece el işaretiyle zikzak kayma yap.",
+    "progression": "Hücumcu hızını %80'e çıkarıp yön değişimini serbest yapsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28139,8 +28139,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas sonrası sadece 2 driplinglik kontrollü 1v1 oynat. Zorlaştır: Tam canlı 1v1 (maksimum 3 dripling) ile sonlandır.",
+    "regression": "Pas sonrası sadece 2 driplinglik kontrollü 1v1 oynat.",
+    "progression": "Tam canlı 1v1 (maksimum 3 dripling) ile sonlandır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28202,8 +28202,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Koç topu yumuşakça panyadan sektirsin. Zorlaştır: Ribaund sonrası 2 saniye içinde çıkış pası zorunlu olsun.",
+    "regression": "Koç topu yumuşakça panyadan sektirsin.",
+    "progression": "Ribaund sonrası 2 saniye içinde çıkış pası zorunlu olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28265,8 +28265,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular %50 güçle ribaunda girsin. Zorlaştır: Hücum ribaundu alınırsa 2 puan, savunma çıkış pasını tamamlarsa 2 puan yaz.",
+    "regression": "Hücumcular %50 güçle ribaunda girsin.",
+    "progression": "Hücum ribaundu alınırsa 2 puan, savunma çıkış pasını tamamlarsa 2 puan yaz.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28328,8 +28328,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yarım sahada ve tek pasla uygula. Zorlaştır: Karşı potada bitiriş sonrası aynı üçlü geri koşarak dönüş yapsın.",
+    "regression": "Yarım sahada ve tek pasla uygula.",
+    "progression": "Karşı potada bitiriş sonrası aynı üçlü geri koşarak dönüş yapsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28391,8 +28391,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı sadece boyalı alan içinde beklesin. Zorlaştır: 4 saniyelik hızlı bitiriş süresi koy.",
+    "regression": "Savunmacı sadece boyalı alan içinde beklesin.",
+    "progression": "4 saniyelik hızlı bitiriş süresi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28454,8 +28454,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sabit 4 noktada sadece hızlı paslaşma yap. Zorlaştır: Her pas sonrası pası veren oyuncu boş köşe hunisine kaysın.",
+    "regression": "Sabit 4 noktada sadece hızlı paslaşma yap.",
+    "progression": "Her pas sonrası pası veren oyuncu boş köşe hunisine kaysın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28517,8 +28517,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yardım savunmacısı (X3) her seferinde topa çıksın. Zorlaştır: X3 canlı karar versin—yardıma gelirse köşeye pas, kalırsa turnike.",
+    "regression": "Yardım savunmacısı (X3) her seferinde topa çıksın.",
+    "progression": "X3 canlı karar versin—yardıma gelirse köşeye pas, kalırsa turnike.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28580,8 +28580,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas zorunluluğunu 2 pasa indir. Zorlaştır: En fazla 2 dripling kuralı ekle.",
+    "regression": "Pas zorunluluğunu 2 pasa indir.",
+    "progression": "En fazla 2 dripling kuralı ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28643,8 +28643,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmada sadece ilk dripling yönlendirmesini puanla. Zorlaştır: 14 saniyelik hücum süresi ekle.",
+    "regression": "Savunmada sadece ilk dripling yönlendirmesini puanla.",
+    "progression": "14 saniyelik hücum süresi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -28705,8 +28705,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas değişimini duraksayarak yap. Zorlaştır: Çapraz yerden pas ve zayıf el dripling zorunlu olsun.",
+    "regression": "Pas değişimini duraksayarak yap.",
+    "progression": "Çapraz yerden pas ve zayıf el dripling zorunlu olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -28766,8 +28766,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sabit %70 tempoda iki topla çalış. Zorlaştır: Her pas sonrası 1 saniyelik savunma kapatma duruşu ekle.",
+    "regression": "Sabit %70 tempoda iki topla çalış.",
+    "progression": "Her pas sonrası 1 saniyelik savunma kapatma duruşu ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -28828,8 +28828,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Bacak arası yerine sade çapraz geçiş kullan. Zorlaştır: İkinci huni sonrasında tek adım duruş şutu ekle.",
+    "regression": "Bacak arası yerine sade çapraz geçiş kullan.",
+    "progression": "İkinci huni sonrasında tek adım duruş şutu ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -28891,8 +28891,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 %70 baskı ve el geride savunsun. Zorlaştır: 5 saniye içinde merkez hunisini geçme zorunluluğu koy.",
+    "regression": "X1 %70 baskı ve el geride savunsun.",
+    "progression": "5 saniye içinde merkez hunisini geçme zorunluluğu koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -28954,8 +28954,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 sadece bir adım yana kayarak pas kanalını daraltsın. Zorlaştır: Pas sonrası 4 anında yakala-at şutu kullansın.",
+    "regression": "X1 sadece bir adım yana kayarak pas kanalını daraltsın.",
+    "progression": "Pas sonrası 4 anında yakala-at şutu kullansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -29017,8 +29017,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 sadece pasif el baskısı uygulasın. Zorlaştır: 3 keserken 2 ters kanada perdeleme yapıp ikinci pas opsiyonu açsın.",
+    "regression": "X5 sadece pasif el baskısı uygulasın.",
+    "progression": "3 keserken 2 ters kanada perdeleme yapıp ikinci pas opsiyonu açsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -29080,8 +29080,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Orta mesafe hunisinden başla. Zorlaştır: Her iki kanattan üst üste 3 isabet hedefi koy.",
+    "regression": "Orta mesafe hunisinden başla.",
+    "progression": "Her iki kanattan üst üste 3 isabet hedefi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -29143,8 +29143,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yakala-at çıkışıyla 10 tekrar yap. Zorlaştır: 60 saniyede en az 8 isabet barajı koy.",
+    "regression": "Sadece yakala-at çıkışıyla 10 tekrar yap.",
+    "progression": "60 saniyede en az 8 isabet barajı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -29206,8 +29206,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 kollarını yanda sabit tutsun. Zorlaştır: X1 bir elini yukarı kaldırsın ve oyuncu gözyaşı opsiyonu eklesin.",
+    "regression": "X1 kollarını yanda sabit tutsun.",
+    "progression": "X1 bir elini yukarı kaldırsın ve oyuncu gözyaşı opsiyonu eklesin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -29269,8 +29269,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X2'nin tepkisini önceden belirleyerek 5’er tekrar yap. Zorlaştır: X1 takip baskısı yapsın ve X2 canlı karar versin.",
+    "regression": "X2'nin tepkisini önceden belirleyerek 5’er tekrar yap.",
+    "progression": "X1 takip baskısı yapsın ve X2 canlı karar versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -29332,8 +29332,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Aldatma olmadan doğrudan ters pivot + şut yap. Zorlaştır: Şut aldatması sonrası ters yöne tek dripling bitiriş ekle.",
+    "regression": "Aldatma olmadan doğrudan ters pivot + şut yap.",
+    "progression": "Şut aldatması sonrası ters yöne tek dripling bitiriş ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -29395,8 +29395,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı yerine pasif duruşla ayak sırasını 5’er kez tekrarla. Zorlaştır: X1 canlı savunsun—dip açıksa dönüş şutu, kapalıysa step-through.",
+    "regression": "Savunmacı yerine pasif duruşla ayak sırasını 5’er kez tekrarla.",
+    "progression": "X1 canlı savunsun—dip açıksa dönüş şutu, kapalıysa step-through.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -29458,8 +29458,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 her seferinde topa çıksın ve 5'e pas çalışılsın. Zorlaştır: X5 canlı karar versin (drop veya hedge).",
+    "regression": "X5 her seferinde topa çıksın ve 5'e pas çalışılsın.",
+    "progression": "X5 canlı karar versin (drop veya hedge).",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29521,8 +29521,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 5v0 tempoda her iki seçeneği 5’er kez tekrarla. Zorlaştır: 2 savunmacı ekleyip canlı 3v2 perde okumasına geç.",
+    "regression": "5v0 tempoda her iki seçeneği 5’er kez tekrarla.",
+    "progression": "2 savunmacı ekleyip canlı 3v2 perde okumasına geç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29584,8 +29584,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: %70 hücum hızında sadece iletişim ve ayak yerleşimini çalış. Zorlaştır: Tam canlı 2v2 bitirişine kadar oynat.",
+    "regression": "%70 hücum hızında sadece iletişim ve ayak yerleşimini çalış.",
+    "progression": "Tam canlı 2v2 bitirişine kadar oynat.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29647,8 +29647,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk penetreyi kontrollü başlatıp X-out adımlarını yürüyerek oturt. Zorlaştır: Tam canlı 3v3'te her durdurma 2 savunma puanı yazsın.",
+    "regression": "İlk penetreyi kontrollü başlatıp X-out adımlarını yürüyerek oturt.",
+    "progression": "Tam canlı 3v3'te her durdurma 2 savunma puanı yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29710,8 +29710,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular 1 saniye gecikmeli ribaunda girsin. Zorlaştır: Top yere değerse hücuma 1 puan, havada kapılırsa savunmaya 2 puan yaz.",
+    "regression": "Hücumcular 1 saniye gecikmeli ribaunda girsin.",
+    "progression": "Top yere değerse hücuma 1 puan, havada kapılırsa savunmaya 2 puan yaz.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29773,8 +29773,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Çıkış pası için 3 saniye süre tanı. Zorlaştır: Hücum ribaundu olursa oyun canlı 2v2 devam etsin.",
+    "regression": "Çıkış pası için 3 saniye süre tanı.",
+    "progression": "Hücum ribaundu olursa oyun canlı 2v2 devam etsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29836,8 +29836,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar sadece boyalı alan içinde kaysın. Zorlaştır: 6 saniye içinde bitiriş zorunluluğu koy.",
+    "regression": "Savunmacılar sadece boyalı alan içinde kaysın.",
+    "progression": "6 saniye içinde bitiriş zorunluluğu koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29899,8 +29899,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 4v2 ile başlayıp çember koşusunun etkisini göster. Zorlaştır: Savunma topu kaparsa anında ters sahaya 3v3 dönüş yapsın.",
+    "regression": "4v2 ile başlayıp çember koşusunun etkisini göster.",
+    "progression": "Savunma topu kaparsa anında ters sahaya 3v3 dönüş yapsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -29962,8 +29962,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Her penetre sonrası 'DON!' komutuyla 5 noktanın dengesini kontrol et. Zorlaştır: 3 savunmacı ekleyip canlı 5v3 pas-şut akışı oyna.",
+    "regression": "Her penetre sonrası 'DON!' komutuyla 5 noktanın dengesini kontrol et.",
+    "progression": "3 savunmacı ekleyip canlı 5v3 pas-şut akışı oyna.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -30025,8 +30025,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 sadece yardıma çıksın ve 5'e kısa pas çalışılsın. Zorlaştır: Tam 5v4 canlı hücumda smaçör pası 3 puan yazsın.",
+    "regression": "X5 sadece yardıma çıksın ve 5'e kısa pas çalışılsın.",
+    "progression": "Tam 5v4 canlı hücumda smaçör pası 3 puan yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -30088,8 +30088,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk dışarı pas (kick-out) isabeti de 2 puan yazsın. Zorlaştır: Oyuncu başına maksimum 3 dripling sınırı koy.",
+    "regression": "İlk dışarı pas (kick-out) isabeti de 2 puan yazsın.",
+    "progression": "Oyuncu başına maksimum 3 dripling sınırı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -30151,8 +30151,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Karar süresini 1 saniyeye çıkar. Zorlaştır: 12 saniyelik hücum süresi ve zorunlu en az 1 köşe pası ekle.",
+    "regression": "Karar süresini 1 saniyeye çıkar.",
+    "progression": "12 saniyelik hücum süresi ve zorunlu en az 1 köşe pası ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -30213,8 +30213,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topu göğüste tutarak hafif jog yap. Zorlaştır: Huniye giderken zayıf elle dripling ekle.",
+    "regression": "Topu göğüste tutarak hafif jog yap.",
+    "progression": "Huniye giderken zayıf elle dripling ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -30274,8 +30274,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece düz koşu ve göğüs pası kullan. Zorlaştır: İki topu aynı anda dolaştır.",
+    "regression": "Sadece düz koşu ve göğüs pası kullan.",
+    "progression": "İki topu aynı anda dolaştır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -30336,8 +30336,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece baskın elle çalış. Zorlaştır: Dönüş yolunda mutlaka zayıf elle dripling yap.",
+    "regression": "Sadece baskın elle çalış.",
+    "progression": "Dönüş yolunda mutlaka zayıf elle dripling yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30399,8 +30399,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 5 tekrar aldatma oturt. Zorlaştır: Merkez hunisinde çapraz geçişle ters tarafa açıl.",
+    "regression": "Yürüyüş temposunda 5 tekrar aldatma oturt.",
+    "progression": "Merkez hunisinde çapraz geçişle ters tarafa açıl.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30462,8 +30462,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece tek pas türüyle 20 pas tamamla. Zorlaştır: Koç 'TERS!' deyince pas yönünü anında değiştir.",
+    "regression": "Sadece tek pas türüyle 20 pas tamamla.",
+    "progression": "Koç 'TERS!' deyince pas yönünü anında değiştir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30525,8 +30525,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Huni önünde kısa duraksama sonrası kes. Zorlaştır: Yakalama sonrası tek dripling panya bitirişi ekle.",
+    "regression": "Huni önünde kısa duraksama sonrası kes.",
+    "progression": "Yakalama sonrası tek dripling panya bitirişi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30588,8 +30588,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Çembere yarım adım daha yaklaş. Zorlaştır: 3 istasyonda toplam 10 isabet hedefini takımca tamamla.",
+    "regression": "Çembere yarım adım daha yaklaş.",
+    "progression": "3 istasyonda toplam 10 isabet hedefini takımca tamamla.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30651,8 +30651,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyerek dirsek hunisine gelip yakala-at yap. Zorlaştır: Her iki dirsekten üst üste 2’şer isabet bul.",
+    "regression": "Yürüyerek dirsek hunisine gelip yakala-at yap.",
+    "progression": "Her iki dirsekten üst üste 2’şer isabet bul.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30714,8 +30714,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Driplingsiz tek adım + çift ayak bitirişle başla. Zorlaştır: Sol kanattan sadece sol elle bitiriş yap.",
+    "regression": "Driplingsiz tek adım + çift ayak bitirişle başla.",
+    "progression": "Sol kanattan sadece sol elle bitiriş yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -30777,8 +30777,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yavaş tempoda 2 adımı sayarak çalış. Zorlaştır: Zayıf el bitirişi zorunlu olsun.",
+    "regression": "Yavaş tempoda 2 adımı sayarak çalış.",
+    "progression": "Zayıf el bitirişi zorunlu olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -30840,8 +30840,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topsuz sadece ayaklarla 3 tur yap. Zorlaştır: Her turda sol ve sağ pivot ayağını değiştir.",
+    "regression": "Topsuz sadece ayaklarla 3 tur yap.",
+    "progression": "Her turda sol ve sağ pivot ayağını değiştir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30903,8 +30903,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı yerine huni kullan. Zorlaştır: Savunmacı geri çekilirse şut opsiyonu ekle.",
+    "regression": "Savunmacı yerine huni kullan.",
+    "progression": "Savunmacı geri çekilirse şut opsiyonu ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -30966,8 +30966,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Önce yürüyerek 2 tur rotayı uygula. Zorlaştır: 4 pas sonunda kesen oyuncuya pasla bitiriş ekle.",
+    "regression": "Önce yürüyerek 2 tur rotayı uygula.",
+    "progression": "4 pas sonunda kesen oyuncuya pasla bitiriş ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31029,8 +31029,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı sadece dış açılışa izin versin. Zorlaştır: Canlı savunma okumasıyla şut veya turnike bitirişi yap.",
+    "regression": "Savunmacı sadece dış açılışa izin versin.",
+    "progression": "Canlı savunma okumasıyla şut veya turnike bitirişi yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31092,8 +31092,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topsuz sadece koç el işaretiyle kayma yap. Zorlaştır: Hücumcu hızını artırıp serbest yön değiştirsin.",
+    "regression": "Topsuz sadece koç el işaretiyle kayma yap.",
+    "progression": "Hücumcu hızını artırıp serbest yön değiştirsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31155,8 +31155,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcu en fazla 2 dripling kullansın. Zorlaştır: Tam canlı 1v1 (maksimum 3 dripling) oynat.",
+    "regression": "Hücumcu en fazla 2 dripling kullansın.",
+    "progression": "Tam canlı 1v1 (maksimum 3 dripling) oynat.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31218,8 +31218,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Koç yumuşak panya atışı yapsın. Zorlaştır: İnişten sonra 2 saniye içinde çıkış pası ver.",
+    "regression": "Koç yumuşak panya atışı yapsın.",
+    "progression": "İnişten sonra 2 saniye içinde çıkış pası ver.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31281,8 +31281,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular %50 güçle girsin. Zorlaştır: Temiz çıkış pası 2 savunma puanı, hücum ribaundu 2 hücum puanı yazsın.",
+    "regression": "Hücumcular %50 güçle girsin.",
+    "progression": "Temiz çıkış pası 2 savunma puanı, hücum ribaundu 2 hücum puanı yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31344,8 +31344,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yarım sahada tek pasla uygula. Zorlaştır: Bitiriş sonrası aynı üçlü geri dönüş koşusu yapsın.",
+    "regression": "Yarım sahada tek pasla uygula.",
+    "progression": "Bitiriş sonrası aynı üçlü geri dönüş koşusu yapsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31407,8 +31407,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 boyalı alan çizgisinde sabit kalsın. Zorlaştır: 4 saniyelik bitiriş süresi koy.",
+    "regression": "X1 boyalı alan çizgisinde sabit kalsın.",
+    "progression": "4 saniyelik bitiriş süresi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31470,8 +31470,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sabit 4 noktada hızlı paslaşma yap. Zorlaştır: Her pas sonrası pasör boş köşe hunisine kaysın.",
+    "regression": "Sabit 4 noktada hızlı paslaşma yap.",
+    "progression": "Her pas sonrası pasör boş köşe hunisine kaysın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31533,8 +31533,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X3 her seferinde yardıma çıksın. Zorlaştır: X3 canlı karar versin.",
+    "regression": "X3 her seferinde yardıma çıksın.",
+    "progression": "X3 canlı karar versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31596,8 +31596,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas zorunluluğunu 1 pasa indir. Zorlaştır: Oyuncu başına en fazla 2 dripling kuralı ekle.",
+    "regression": "Pas zorunluluğunu 1 pasa indir.",
+    "progression": "Oyuncu başına en fazla 2 dripling kuralı ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31659,8 +31659,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece ilk dripling yönlendirmesini puanla. Zorlaştır: 14 saniyelik hücum süresi ekle.",
+    "regression": "Sadece ilk dripling yönlendirmesini puanla.",
+    "progression": "14 saniyelik hücum süresi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -31721,8 +31721,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas değişiminde kısa duraksama yap. Zorlaştır: Zayıf el dripling ve yerden çapraz pas kullan.",
+    "regression": "Pas değişiminde kısa duraksama yap.",
+    "progression": "Zayıf el dripling ve yerden çapraz pas kullan.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -31782,8 +31782,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sabit %70 tempoda çalış. Zorlaştır: Her pas sonrası 1 saniyelik closeout freni ekle.",
+    "regression": "Sabit %70 tempoda çalış.",
+    "progression": "Her pas sonrası 1 saniyelik closeout freni ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -31844,8 +31844,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Arkadan geçiş yerine bacak arası geçiş kullan. Zorlaştır: İkinci huniden sonra tek dripling duruş şutu ekle.",
+    "regression": "Arkadan geçiş yerine bacak arası geçiş kullan.",
+    "progression": "İkinci huniden sonra tek dripling duruş şutu ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -31907,8 +31907,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 %70 baskı uygulasın. Zorlaştır: 5 saniye içinde üst huniyi geçme şartı koy.",
+    "regression": "X1 %70 baskı uygulasın.",
+    "progression": "5 saniye içinde üst huniyi geçme şartı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -31970,8 +31970,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 tek adım yana kaysın. Zorlaştır: 4 topu alır almaz ritimli yakala-at şutu kullansın.",
+    "regression": "X1 tek adım yana kaysın.",
+    "progression": "4 topu alır almaz ritimli yakala-at şutu kullansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -32033,8 +32033,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 pasif el baskısı yapsın. Zorlaştır: Ters kanattaki 2 de perdelemeye gelip ikinci pas opsiyonu açsın.",
+    "regression": "X5 pasif el baskısı yapsın.",
+    "progression": "Ters kanattaki 2 de perdelemeye gelip ikinci pas opsiyonu açsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -32096,8 +32096,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Orta mesafe hunisinden başla. Zorlaştır: Her iki kanattan üst üste 3'er isabet bul.",
+    "regression": "Orta mesafe hunisinden başla.",
+    "progression": "Her iki kanattan üst üste 3'er isabet bul.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -32159,8 +32159,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yakala-at çıkışıyla 10 tekrar yap. Zorlaştır: 60 saniyede en az 8 isabet barajı koy.",
+    "regression": "Sadece yakala-at çıkışıyla 10 tekrar yap.",
+    "progression": "60 saniyede en az 8 isabet barajı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -32222,8 +32222,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 kollarını yanda tutsun. Zorlaştır: X1 elini kaldırsın ve oyuncu floater opsiyonu eklesin.",
+    "regression": "X1 kollarını yanda tutsun.",
+    "progression": "X1 elini kaldırsın ve oyuncu floater opsiyonu eklesin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -32285,8 +32285,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X2'nin tepkisini önceden belirle. Zorlaştır: X1 takip baskısı yapsın ve X2 canlı karar versin.",
+    "regression": "X2'nin tepkisini önceden belirle.",
+    "progression": "X1 takip baskısı yapsın ve X2 canlı karar versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -32348,8 +32348,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Şut aldatması olmadan doğrudan dönüp at. Zorlaştır: Aldatma sonrası ters yöne tek dripling bitiriş ekle.",
+    "regression": "Şut aldatması olmadan doğrudan dönüp at.",
+    "progression": "Aldatma sonrası ters yöne tek dripling bitiriş ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -32411,8 +32411,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pasif savunmacıya karşı ayak sırasını 5’er kez tekrarla. Zorlaştır: Canlı X1 savunmasıyla dönüş şutu veya step-through seç.",
+    "regression": "Pasif savunmacıya karşı ayak sırasını 5’er kez tekrarla.",
+    "progression": "Canlı X1 savunmasıyla dönüş şutu veya step-through seç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -32474,8 +32474,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 her seferinde topa çıksın. Zorlaştır: X5 canlı drop veya show kararı versin.",
+    "regression": "X5 her seferinde topa çıksın.",
+    "progression": "X5 canlı drop veya show kararı versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32537,8 +32537,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 5v0 tempoda her iki seçeneği 5’er kez uygula. Zorlaştır: 2 savunmacı ekleyip canlı 3v2 perde okumasına geç.",
+    "regression": "5v0 tempoda her iki seçeneği 5’er kez uygula.",
+    "progression": "2 savunmacı ekleyip canlı 3v2 perde okumasına geç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32600,8 +32600,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: %70 hücum hızında ayak yerleşimini oturt. Zorlaştır: Tam canlı 2v2 bitirişine kadar oynat.",
+    "regression": "%70 hücum hızında ayak yerleşimini oturt.",
+    "progression": "Tam canlı 2v2 bitirişine kadar oynat.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32663,8 +32663,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X-out adımlarını yürüyerek 2 tur oturt. Zorlaştır: Canlı 3v3'te her durdurma 2 savunma puanı yazsın.",
+    "regression": "X-out adımlarını yürüyerek 2 tur oturt.",
+    "progression": "Canlı 3v3'te her durdurma 2 savunma puanı yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32726,8 +32726,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular 1 saniye gecikmeli girsin. Zorlaştır: Top yere değerse hücuma 1 puan, havada kapılırsa savunmaya 2 puan yaz.",
+    "regression": "Hücumcular 1 saniye gecikmeli girsin.",
+    "progression": "Top yere değerse hücuma 1 puan, havada kapılırsa savunmaya 2 puan yaz.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32789,8 +32789,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Çıkış pası için 3 saniye süre tanı. Zorlaştır: Hücum ribaundu olursa oyun canlı 2v2 devam etsin.",
+    "regression": "Çıkış pası için 3 saniye süre tanı.",
+    "progression": "Hücum ribaundu olursa oyun canlı 2v2 devam etsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32852,8 +32852,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar sadece boyalı alan içinde kaysın. Zorlaştır: 6 saniyelik bitiriş süresi koy.",
+    "regression": "Savunmacılar sadece boyalı alan içinde kaysın.",
+    "progression": "6 saniyelik bitiriş süresi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32915,8 +32915,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 4v2 ile başlayıp çember koşusunun etkisini göster. Zorlaştır: Savunma topu kaparsa anında ters sahaya 3v3 dönüş yapsın.",
+    "regression": "4v2 ile başlayıp çember koşusunun etkisini göster.",
+    "progression": "Savunma topu kaparsa anında ters sahaya 3v3 dönüş yapsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -32978,8 +32978,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Her penetre sonrası 'DON!' diyerek 5 noktanın dengesini kontrol et. Zorlaştır: 3 savunmacı ekleyip canlı 5v3 akış oyna.",
+    "regression": "Her penetre sonrası 'DON!' diyerek 5 noktanın dengesini kontrol et.",
+    "progression": "3 savunmacı ekleyip canlı 5v3 akış oyna.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -33041,8 +33041,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 her seferinde yardıma çıksın. Zorlaştır: Canlı 5v4 hücumda smaçör pası 3 puan yazsın.",
+    "regression": "X5 her seferinde yardıma çıksın.",
+    "progression": "Canlı 5v4 hücumda smaçör pası 3 puan yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -33104,8 +33104,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk dışarı pas isabeti de 2 puan yazsın. Zorlaştır: Oyuncu başına maksimum 3 dripling sınırı koy.",
+    "regression": "İlk dışarı pas isabeti de 2 puan yazsın.",
+    "progression": "Oyuncu başına maksimum 3 dripling sınırı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -33167,8 +33167,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Karar süresini 1 saniyeye çıkar. Zorlaştır: 12 saniyelik hücum süresi ve zorunlu köşe pası ekle.",
+    "regression": "Karar süresini 1 saniyeye çıkar.",
+    "progression": "12 saniyelik hücum süresi ve zorunlu köşe pası ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -33229,8 +33229,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topu göğüste tutarak hafif yürüyüş-koşu yap. Zorlaştır: Huniye giderken zayıf elle hafif dripling ekle.",
+    "regression": "Topu göğüste tutarak hafif yürüyüş-koşu yap.",
+    "progression": "Huniye giderken zayıf elle hafif dripling ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -33290,8 +33290,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Düz jog ve göğüs pasıyla yap. Zorlaştır: İki topla eş zamanlı akışa geç.",
+    "regression": "Düz jog ve göğüs pasıyla yap.",
+    "progression": "İki topla eş zamanlı akışa geç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -33352,8 +33352,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece baskın elle çalış. Zorlaştır: Dönüş yolunda zayıf el zorunlu olsun.",
+    "regression": "Sadece baskın elle çalış.",
+    "progression": "Dönüş yolunda zayıf el zorunlu olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33415,8 +33415,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Huni önünde kısa duraksamayla geç. Zorlaştır: Çapraz geçiş yerine bacak arası kullan.",
+    "regression": "Huni önünde kısa duraksamayla geç.",
+    "progression": "Çapraz geçiş yerine bacak arası kullan.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33478,8 +33478,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Üçgeni daraltıp sadece göğüs pası kullan. Zorlaştır: Koç 'TERS!' deyince yönü anında çevir.",
+    "regression": "Üçgeni daraltıp sadece göğüs pası kullan.",
+    "progression": "Koç 'TERS!' deyince yönü anında çevir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33541,8 +33541,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Duraksamadan sade koşuyla kes. Zorlaştır: Yakalama sonrası tek adım panya bitirişi ekle.",
+    "regression": "Duraksamadan sade koşuyla kes.",
+    "progression": "Yakalama sonrası tek adım panya bitirişi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33604,8 +33604,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hunileri yarım adım yaklaştır. Zorlaştır: Her istasyonda üst üste 2 isabet bulunca dön.",
+    "regression": "Hunileri yarım adım yaklaştır.",
+    "progression": "Her istasyonda üst üste 2 isabet bulunca dön.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33667,8 +33667,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyerek dirsek hunisine gelip yakala-at yap. Zorlaştır: Şut aldatması + tek dripling orta mesafe ekle.",
+    "regression": "Yürüyerek dirsek hunisine gelip yakala-at yap.",
+    "progression": "Şut aldatması + tek dripling orta mesafe ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33730,8 +33730,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Driplingsiz tek adım + çift ayak bitirişle başla. Zorlaştır: Sol kanattan sadece sol elle bitir.",
+    "regression": "Driplingsiz tek adım + çift ayak bitirişle başla.",
+    "progression": "Sol kanattan sadece sol elle bitir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -33793,8 +33793,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 2 adımı sayarak çalış. Zorlaştır: Zayıf el panya bitirişi zorunlu olsun.",
+    "regression": "Yürüyüş temposunda 2 adımı sayarak çalış.",
+    "progression": "Zayıf el panya bitirişi zorunlu olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -33856,8 +33856,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topsuz sadece ayaklarla 3 tur yap. Zorlaştır: Her turda pivot ayağını değiştir.",
+    "regression": "Topsuz sadece ayaklarla 3 tur yap.",
+    "progression": "Her turda pivot ayağını değiştir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33919,8 +33919,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı yerine huni kullan. Zorlaştır: Savunmacı geri çekilirse şut, yaklaşırsa geçiş yap.",
+    "regression": "Savunmacı yerine huni kullan.",
+    "progression": "Savunmacı geri çekilirse şut, yaklaşırsa geçiş yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -33982,8 +33982,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Önce yürüyerek 2 tur rotayı oturt. Zorlaştır: 4 pas sonunda kesen oyuncuya pasla bitir.",
+    "regression": "Önce yürüyerek 2 tur rotayı oturt.",
+    "progression": "4 pas sonunda kesen oyuncuya pasla bitir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34045,8 +34045,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacı sadece dış açılışı versin. Zorlaştır: Canlı savunma okumasıyla şut veya turnike bitirişi yap.",
+    "regression": "Savunmacı sadece dış açılışı versin.",
+    "progression": "Canlı savunma okumasıyla şut veya turnike bitirişi yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34108,8 +34108,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Topsuz sadece koç el işaretiyle kay. Zorlaştır: Hücumcu hızını artırıp serbest yön değiştirsin.",
+    "regression": "Topsuz sadece koç el işaretiyle kay.",
+    "progression": "Hücumcu hızını artırıp serbest yön değiştirsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34171,8 +34171,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcu en fazla 2 dripling kullansın. Zorlaştır: Canlı 1v1 (maksimum 3 dripling) oynat.",
+    "regression": "Hücumcu en fazla 2 dripling kullansın.",
+    "progression": "Canlı 1v1 (maksimum 3 dripling) oynat.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34234,8 +34234,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Koç yumuşak panya atışı yapsın. Zorlaştır: İnişten sonra 2 saniye içinde çıkış pası zorunlu olsun.",
+    "regression": "Koç yumuşak panya atışı yapsın.",
+    "progression": "İnişten sonra 2 saniye içinde çıkış pası zorunlu olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34297,8 +34297,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular %50 güçle girsin. Zorlaştır: Temiz çıkış pası 2 savunma puanı, hücum ribaundu 2 hücum puanı yazsın.",
+    "regression": "Hücumcular %50 güçle girsin.",
+    "progression": "Temiz çıkış pası 2 savunma puanı, hücum ribaundu 2 hücum puanı yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34360,8 +34360,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yarım sahada tek pasla uygula. Zorlaştır: Bitiriş sonrası aynı üçlü geri dönüş koşusu yapsın.",
+    "regression": "Yarım sahada tek pasla uygula.",
+    "progression": "Bitiriş sonrası aynı üçlü geri dönüş koşusu yapsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34423,8 +34423,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 boyalı alan çizgisinde sabit kalsın. Zorlaştır: 4 saniyelik bitiriş süresi koy.",
+    "regression": "X1 boyalı alan çizgisinde sabit kalsın.",
+    "progression": "4 saniyelik bitiriş süresi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34486,8 +34486,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sabit 4 noktada hızlı paslaşma yap. Zorlaştır: Her pas sonrası pasör boş köşe hunisine kaysın.",
+    "regression": "Sabit 4 noktada hızlı paslaşma yap.",
+    "progression": "Her pas sonrası pasör boş köşe hunisine kaysın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34549,8 +34549,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X3 her seferinde yardıma çıksın. Zorlaştır: X3 canlı karar versin.",
+    "regression": "X3 her seferinde yardıma çıksın.",
+    "progression": "X3 canlı karar versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34612,8 +34612,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas zorunluluğunu 1 pasa indir. Zorlaştır: Oyuncu başına en fazla 2 dripling kuralı ekle.",
+    "regression": "Pas zorunluluğunu 1 pasa indir.",
+    "progression": "Oyuncu başına en fazla 2 dripling kuralı ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34675,8 +34675,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece ilk dripling yönlendirmesini puanla. Zorlaştır: 14 saniyelik hücum süresi ekle.",
+    "regression": "Sadece ilk dripling yönlendirmesini puanla.",
+    "progression": "14 saniyelik hücum süresi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -34737,8 +34737,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pas değişiminde kısa duraksama yap. Zorlaştır: Zayıf el dripling ve yerden çapraz pas kullan.",
+    "regression": "Pas değişiminde kısa duraksama yap.",
+    "progression": "Zayıf el dripling ve yerden çapraz pas kullan.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -34798,8 +34798,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sabit %70 tempoda çalış. Zorlaştır: Her pas sonrası 1 saniyelik closeout freni ekle.",
+    "regression": "Sabit %70 tempoda çalış.",
+    "progression": "Her pas sonrası 1 saniyelik closeout freni ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -34860,8 +34860,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Bacak arası yerine ön çapraz geçiş kullan. Zorlaştır: İkinci huniden sonra tek dripling duruş şutu ekle.",
+    "regression": "Bacak arası yerine ön çapraz geçiş kullan.",
+    "progression": "İkinci huniden sonra tek dripling duruş şutu ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -34923,8 +34923,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 %70 baskı uygulasın. Zorlaştır: 5 saniye içinde üst huniyi geçme şartı koy.",
+    "regression": "X1 %70 baskı uygulasın.",
+    "progression": "5 saniye içinde üst huniyi geçme şartı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -34986,8 +34986,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 tek adım yana kaysın. Zorlaştır: 4 topu alır almaz ritimli yakala-at şutu kullansın.",
+    "regression": "X1 tek adım yana kaysın.",
+    "progression": "4 topu alır almaz ritimli yakala-at şutu kullansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -35049,8 +35049,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 pasif el baskısı yapsın. Zorlaştır: Ters kanattaki 2 de perdelemeye gelip ikinci pas opsiyonu açsın.",
+    "regression": "X5 pasif el baskısı yapsın.",
+    "progression": "Ters kanattaki 2 de perdelemeye gelip ikinci pas opsiyonu açsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -35112,8 +35112,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Orta mesafe hunisinden başla. Zorlaştır: Her iki kanattan üst üste 3'er isabet bul.",
+    "regression": "Orta mesafe hunisinden başla.",
+    "progression": "Her iki kanattan üst üste 3'er isabet bul.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -35175,8 +35175,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yakala-at çıkışıyla 10 tekrar yap. Zorlaştır: 60 saniyede en az 8 isabet barajı koy.",
+    "regression": "Sadece yakala-at çıkışıyla 10 tekrar yap.",
+    "progression": "60 saniyede en az 8 isabet barajı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -35238,8 +35238,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 kollarını yanda tutsun. Zorlaştır: X1 elini kaldırsın ve oyuncu floater opsiyonu eklesin.",
+    "regression": "X1 kollarını yanda tutsun.",
+    "progression": "X1 elini kaldırsın ve oyuncu floater opsiyonu eklesin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -35301,8 +35301,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X2'nin tepkisini önceden belirle. Zorlaştır: X1 takip baskısı yapsın ve X2 canlı karar versin.",
+    "regression": "X2'nin tepkisini önceden belirle.",
+    "progression": "X1 takip baskısı yapsın ve X2 canlı karar versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -35364,8 +35364,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Şut aldatması olmadan doğrudan dönüp at. Zorlaştır: Aldatma sonrası ters yöne tek dripling bitiriş ekle.",
+    "regression": "Şut aldatması olmadan doğrudan dönüp at.",
+    "progression": "Aldatma sonrası ters yöne tek dripling bitiriş ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -35427,8 +35427,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Pasif savunmacıya karşı ayak sırasını 5’er kez tekrarla. Zorlaştır: Canlı X1 savunmasıyla dönüş şutu veya step-through seç.",
+    "regression": "Pasif savunmacıya karşı ayak sırasını 5’er kez tekrarla.",
+    "progression": "Canlı X1 savunmasıyla dönüş şutu veya step-through seç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -35490,8 +35490,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 her seferinde topa çıksın. Zorlaştır: X5 canlı drop veya show kararı versin.",
+    "regression": "X5 her seferinde topa çıksın.",
+    "progression": "X5 canlı drop veya show kararı versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35553,8 +35553,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 5v0 tempoda her iki seçeneği 5’er kez uygula. Zorlaştır: 2 savunmacı ekleyip canlı 3v2 perde okumasına geç.",
+    "regression": "5v0 tempoda her iki seçeneği 5’er kez uygula.",
+    "progression": "2 savunmacı ekleyip canlı 3v2 perde okumasına geç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35616,8 +35616,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: %70 hücum hızında ayak yerleşimini oturt. Zorlaştır: Tam canlı 2v2 bitirişine kadar oynat.",
+    "regression": "%70 hücum hızında ayak yerleşimini oturt.",
+    "progression": "Tam canlı 2v2 bitirişine kadar oynat.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35679,8 +35679,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X-out adımlarını yürüyerek 2 tur oturt. Zorlaştır: Canlı 3v3'te her durdurma 2 savunma puanı yazsın.",
+    "regression": "X-out adımlarını yürüyerek 2 tur oturt.",
+    "progression": "Canlı 3v3'te her durdurma 2 savunma puanı yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35742,8 +35742,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular 1 saniye gecikmeli girsin. Zorlaştır: Top yere değerse hücuma 1 puan, havada kapılırsa savunmaya 2 puan yaz.",
+    "regression": "Hücumcular 1 saniye gecikmeli girsin.",
+    "progression": "Top yere değerse hücuma 1 puan, havada kapılırsa savunmaya 2 puan yaz.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35805,8 +35805,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Çıkış pası için 3 saniye süre tanı. Zorlaştır: Hücum ribaundu olursa oyun canlı 2v2 devam etsin.",
+    "regression": "Çıkış pası için 3 saniye süre tanı.",
+    "progression": "Hücum ribaundu olursa oyun canlı 2v2 devam etsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35868,8 +35868,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar sadece boyalı alan içinde kaysın. Zorlaştır: 6 saniyelik bitiriş süresi koy.",
+    "regression": "Savunmacılar sadece boyalı alan içinde kaysın.",
+    "progression": "6 saniyelik bitiriş süresi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35931,8 +35931,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 4v2 ile başlayıp çember koşusunun etkisini göster. Zorlaştır: Savunma topu kaparsa anında ters sahaya 3v3 dönüş yapsın.",
+    "regression": "4v2 ile başlayıp çember koşusunun etkisini göster.",
+    "progression": "Savunma topu kaparsa anında ters sahaya 3v3 dönüş yapsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -35994,8 +35994,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Her penetre sonrası 'DON!' diyerek 5 noktanın dengesini kontrol et. Zorlaştır: 3 savunmacı ekleyip canlı 5v3 akış oyna.",
+    "regression": "Her penetre sonrası 'DON!' diyerek 5 noktanın dengesini kontrol et.",
+    "progression": "3 savunmacı ekleyip canlı 5v3 akış oyna.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -36057,8 +36057,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 her seferinde yardıma çıksın. Zorlaştır: Canlı 5v4 hücumda smaçör pası 3 puan yazsın.",
+    "regression": "X5 her seferinde yardıma çıksın.",
+    "progression": "Canlı 5v4 hücumda smaçör pası 3 puan yazsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -36120,8 +36120,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk dışarı pas isabeti de 2 puan yazsın. Zorlaştır: Oyuncu başına maksimum 3 dripling sınırı koy.",
+    "regression": "İlk dışarı pas isabeti de 2 puan yazsın.",
+    "progression": "Oyuncu başına maksimum 3 dripling sınırı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -36183,8 +36183,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Karar süresini 1 saniyeye çıkar. Zorlaştır: 12 saniyelik hücum süresi ve zorunlu köşe pası ekle.",
+    "regression": "Karar süresini 1 saniyeye çıkar.",
+    "progression": "12 saniyelik hücum süresi ve zorunlu köşe pası ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -36245,8 +36245,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 2 huni arasında uygula. Zorlaştır: Her hunide el değiştirerek üçgeni iki kez dön.",
+    "regression": "Yürüyüş temposunda 2 huni arasında uygula.",
+    "progression": "Her hunide el değiştirerek üçgeni iki kez dön.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -36306,8 +36306,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Tek topla yavaş tempoda uygula. Zorlaştır: Pas türü her 10 saniyede bir yerden pasa dönsün.",
+    "regression": "Tek topla yavaş tempoda uygula.",
+    "progression": "Pas türü her 10 saniyede bir yerden pasa dönsün.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -36368,8 +36368,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece baskın elle düz kapıdan geç. Zorlaştır: İkinci kapıda zayıf el ile çapraz geçiş yap.",
+    "regression": "Sadece baskın elle düz kapıdan geç.",
+    "progression": "İkinci kapıda zayıf el ile çapraz geçiş yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36431,8 +36431,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İki ayak duruş yapıp göğüs pası ver. Zorlaştır: Son huniden zayıf el driplingiyle çıkıp pası ver.",
+    "regression": "İki ayak duruş yapıp göğüs pası ver.",
+    "progression": "Son huniden zayıf el driplingiyle çıkıp pası ver.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36494,8 +36494,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yerinde sabit üçgen pas çalış. Zorlaştır: Her ikinci pası yerden sekme pas olarak uygula.",
+    "regression": "Sadece yerinde sabit üçgen pas çalış.",
+    "progression": "Her ikinci pası yerden sekme pas olarak uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36557,8 +36557,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yön değişimi olmadan saat yönünde çalış. Zorlaştır: Merkez oyuncu topu en fazla 1 saniye tutsun.",
+    "regression": "Yön değişimi olmadan saat yönünde çalış.",
+    "progression": "Merkez oyuncu topu en fazla 1 saniye tutsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36620,8 +36620,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Driplingsiz doğrudan huniden yakala-at uygula. Zorlaştır: Arka arkaya 4 panya isabeti hedefi koy.",
+    "regression": "Driplingsiz doğrudan huniden yakala-at uygula.",
+    "progression": "Arka arkaya 4 panya isabeti hedefi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36683,8 +36683,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Adım mesafesini potaya 1 metre yaklaştır. Zorlaştır: 1-2 adım yerine sıçrama duruşu ile şuta kalk.",
+    "regression": "Adım mesafesini potaya 1 metre yaklaştır.",
+    "progression": "1-2 adım yerine sıçrama duruşu ile şuta kalk.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36746,8 +36746,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Tüm duruşları iki ayak üzerinde yap. Zorlaştır: Son hunide koçun gösterdiği yöne 2 adımlık çıkış sprinti ekle.",
+    "regression": "Tüm duruşları iki ayak üzerinde yap.",
+    "progression": "Son hunide koçun gösterdiği yöne 2 adımlık çıkış sprinti ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -36809,8 +36809,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk seti topsuz uygulayıp adımları oturt. Zorlaştır: Tepe hunide koçun sol/sağ işaretine göre son sürat çıkış yap.",
+    "regression": "İlk seti topsuz uygulayıp adımları oturt.",
+    "progression": "Tepe hunide koçun sol/sağ işaretine göre son sürat çıkış yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -36872,8 +36872,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Şut yerine koça pas vererek pivotu 5 kez tekrarla. Zorlaştır: Pivot sonrası şut aldatması ekleyip panyaya git.",
+    "regression": "Şut yerine koça pas vererek pivotu 5 kez tekrarla.",
+    "progression": "Pivot sonrası şut aldatması ekleyip panyaya git.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36935,8 +36935,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Jab adımı sonrası sadece tek dripling duruş yap. Zorlaştır: Jab sonrası 2 kez potaya, 2 kez ters yöne çapraz geçiş uygula.",
+    "regression": "Jab adımı sonrası sadece tek dripling duruş yap.",
+    "progression": "Jab sonrası 2 kez potaya, 2 kez ters yöne çapraz geçiş uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -36998,8 +36998,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş hızında pas ve kesme zamanlamasını 3 tur dene. Zorlaştır: Sağ kanattan (3) aynı akışı aynalayarak uygula.",
+    "regression": "Yürüyüş hızında pas ve kesme zamanlamasını 3 tur dene.",
+    "progression": "Sağ kanattan (3) aynı akışı aynalayarak uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37061,8 +37061,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar yarı pasif başlasın. Zorlaştır: Canlı 2v2 oynanır, her takım en fazla 2 driplingle skor arar.",
+    "regression": "Savunmacılar yarı pasif başlasın.",
+    "progression": "Canlı 2v2 oynanır, her takım en fazla 2 driplingle skor arar.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37124,8 +37124,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcu sadece yürüme hızında sağa-sola gitsin. Zorlaştır: Süreyi 20 saniyeye çıkar ve yön değişim hızını artır.",
+    "regression": "Hücumcu sadece yürüme hızında sağa-sola gitsin.",
+    "progression": "Süreyi 20 saniyeye çıkar ve yön değişim hızını artır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37187,8 +37187,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece pas-kayma konumlanmasını şutsuz 6 pas boyunca çalış. Zorlaştır: 3. pastan sonra canlı 2v2 hücum başlasın.",
+    "regression": "Sadece pas-kayma konumlanmasını şutsuz 6 pas boyunca çalış.",
+    "progression": "3. pastan sonra canlı 2v2 hücum başlasın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37250,8 +37250,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Koç topu doğrudan panyadan oyuncunun önüne bıraksın. Zorlaştır: İki oyuncu aynı anda ribaund için sıçrayıp ilk yakalayan pas çıkarsın.",
+    "regression": "Koç topu doğrudan panyadan oyuncunun önüne bıraksın.",
+    "progression": "İki oyuncu aynı anda ribaund için sıçrayıp ilk yakalayan pas çıkarsın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37313,8 +37313,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular yarı hızda ribaunda yürüsün. Zorlaştır: Hücum ribaundu alınırsa 2. şans şutu canlı oynansın.",
+    "regression": "Hücumcular yarı hızda ribaunda yürüsün.",
+    "progression": "Hücum ribaundu alınırsa 2. şans şutu canlı oynansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37376,8 +37376,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Orta hunide durup pas ver. Zorlaştır: Pas alan oyuncu tek dripling veya sıfır dripling ile turnike bitirsin.",
+    "regression": "Orta hunide durup pas ver.",
+    "progression": "Pas alan oyuncu tek dripling veya sıfır dripling ile turnike bitirsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37439,8 +37439,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 sadece sağa veya sola sabit adım atsın. Zorlaştır: Top orta sahadan 6 saniye içinde skorla sonuçlansın.",
+    "regression": "X1 sadece sağa veya sola sabit adım atsın.",
+    "progression": "Top orta sahadan 6 saniye içinde skorla sonuçlansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37502,8 +37502,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yakala-dur şeklinde çalış. Zorlaştır: Sağ ve sol kanatlardan dönüşümlü panya bitirişi ekle.",
+    "regression": "Sadece yakala-dur şeklinde çalış.",
+    "progression": "Sağ ve sol kanatlardan dönüşümlü panya bitirişi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37565,8 +37565,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X2 her seferinde pas kanalını abartılı kapatsın. Zorlaştır: X2 canlı karar versin — kapatırsa arka kapı, geride kalırsa dışarı çıkıp yakala-at.",
+    "regression": "X2 her seferinde pas kanalını abartılı kapatsın.",
+    "progression": "X2 canlı karar versin — kapatırsa arka kapı, geride kalırsa dışarı çıkıp yakala-at.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37628,8 +37628,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Şut öncesi en az 1 pas yeterli olsun. Zorlaştır: Pas-kes ile gelen basketler 2 puan değerinde olsun.",
+    "regression": "Şut öncesi en az 1 pas yeterli olsun.",
+    "progression": "Pas-kes ile gelen basketler 2 puan değerinde olsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37691,8 +37691,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece boyalı alana dokunup pas çıkarmak +1 puan versin. Zorlaştır: Her oyuncuya pozisyon başına en fazla 3 dripling sınırı koy.",
+    "regression": "Sadece boyalı alana dokunup pas çıkarmak +1 puan versin.",
+    "progression": "Her oyuncuya pozisyon başına en fazla 3 dripling sınırı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -37753,8 +37753,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece tek topla üçgen pas-dripling akışı uygula. Zorlaştır: Her turda zayıf elle dripling yap.",
+    "regression": "Sadece tek topla üçgen pas-dripling akışı uygula.",
+    "progression": "Her turda zayıf elle dripling yap.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -37814,8 +37814,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Merkez oyuncu 2 saniye durarak pas aktarsın. Zorlaştır: Koçun 'DEĞİŞ!' komutunda oyuncular koridor değiştirsin.",
+    "regression": "Merkez oyuncu 2 saniye durarak pas aktarsın.",
+    "progression": "Koçun 'DEĞİŞ!' komutunda oyuncular koridor değiştirsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -37876,8 +37876,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Üst hunide iki ayak durup göğüs pası ver. Zorlaştır: Zayıf el in-and-out ile başlayıp pası ters elle çıkar.",
+    "regression": "Üst hunide iki ayak durup göğüs pası ver.",
+    "progression": "Zayıf el in-and-out ile başlayıp pası ters elle çıkar.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -37939,8 +37939,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 %70 baskıyla başlasın. Zorlaştır: X1 canlı savunma yapsın, 1 4 saniye içinde yardım hunisini geçsin.",
+    "regression": "X1 %70 baskıyla başlasın.",
+    "progression": "X1 canlı savunma yapsın, 1 4 saniye içinde yardım hunisini geçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -38002,8 +38002,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar sabit yardım pozisyonunda beklesin. Zorlaştır: 3 topu alınca 2 saniye içinde şut veya penetre kararı versin.",
+    "regression": "Savunmacılar sabit yardım pozisyonunda beklesin.",
+    "progression": "3 topu alınca 2 saniye içinde şut veya penetre kararı versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -38065,8 +38065,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar yarı hızda rotasyon yapsın. Zorlaştır: 4 pas içinde köşeden boş şut oluşturma hedefi koy.",
+    "regression": "Savunmacılar yarı hızda rotasyon yapsın.",
+    "progression": "4 pas içinde köşeden boş şut oluşturma hedefi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -38128,8 +38128,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yakala-at serisiyle 5 isabet hedefle. Zorlaştır: Sağ ve sol kanattan toplam 8/10 isabet hedefi koy.",
+    "regression": "Sadece yakala-at serisiyle 5 isabet hedefle.",
+    "progression": "Sağ ve sol kanattan toplam 8/10 isabet hedefi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -38191,8 +38191,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 sadece kısa closeout yapsın. Zorlaştır: X1 canlı closeout yapsın, şutör 2 saniye içinde karar versin.",
+    "regression": "X1 sadece kısa closeout yapsın.",
+    "progression": "X1 canlı closeout yapsın, şutör 2 saniye içinde karar versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -38254,8 +38254,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Süreyi 15 saniyeye indir. Zorlaştır: Tepe hunide koçun işaret ettiği yöne son sprint ekle.",
+    "regression": "Süreyi 15 saniyeye indir.",
+    "progression": "Tepe hunide koçun işaret ettiği yöne son sprint ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -38317,8 +38317,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Dinlenme süresini 45 saniyeye çıkar. Zorlaştır: Pas sonrası 2'den geri pas alıp panyaya bitir.",
+    "regression": "Dinlenme süresini 45 saniyeye çıkar.",
+    "progression": "Pas sonrası 2'den geri pas alıp panyaya bitir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -38380,8 +38380,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 2 adımlık ritmi topsuz ve toplu tekrarla. Zorlaştır: Sol ve sağ kanattan zayıf el bitirişi uygula.",
+    "regression": "Yürüyüş temposunda 2 adımlık ritmi topsuz ve toplu tekrarla.",
+    "progression": "Sol ve sağ kanattan zayıf el bitirişi uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -38443,8 +38443,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 pasif dip çizgi engeli koysun. Zorlaştır: X1 canlı savunma yapsın, 1 dip çizgi veya orta spin seçsin.",
+    "regression": "X1 pasif dip çizgi engeli koysun.",
+    "progression": "X1 canlı savunma yapsın, 1 dip çizgi veya orta spin seçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -38506,8 +38506,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 her pozisyonda yüksek çıksın. Zorlaştır: Canlı 2v2 oynanır ve sol kanattaki 2 de yardım çekerse pas seçeneği olur.",
+    "regression": "X5 her pozisyonda yüksek çıksın.",
+    "progression": "Canlı 2v2 oynanır ve sol kanattaki 2 de yardım çekerse pas seçeneği olur.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -38569,8 +38569,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 ve X5 her pozisyonda ikili sıkıştırma uygulasın. Zorlaştır: Savunma canlı olarak drop veya trap seçsin.",
+    "regression": "X1 ve X5 her pozisyonda ikili sıkıştırma uygulasın.",
+    "progression": "Savunma canlı olarak drop veya trap seçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -38632,8 +38632,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 6 pas boyunca şutsuz sadece kayma-konumlanma çalış. Zorlaştır: Koçun düdüğüyle pozisyon canlı 3v3'e dönsün.",
+    "regression": "6 pas boyunca şutsuz sadece kayma-konumlanma çalış.",
+    "progression": "Koçun düdüğüyle pozisyon canlı 3v3'e dönsün.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -38695,8 +38695,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk penetreyi yarı hızda uygulayıp rotasyon duraklarını kontrol et. Zorlaştır: Tam canlı 4v4; 2 arka arkaya durdurma yapan savunma çıkar.",
+    "regression": "İlk penetreyi yarı hızda uygulayıp rotasyon duraklarını kontrol et.",
+    "progression": "Tam canlı 4v4; 2 arka arkaya durdurma yapan savunma çıkar.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -38758,8 +38758,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular %60 çabayla ribaunda girsin. Zorlaştır: Hücum ribaundu olursa canlı 2. şans oyunu oynansın.",
+    "regression": "Hücumcular %60 çabayla ribaunda girsin.",
+    "progression": "Hücum ribaundu olursa canlı 2. şans oyunu oynansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -38821,8 +38821,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Koç sadece tepeden şut atsın. Zorlaştır: Savunma ribaundu sonrası 5 saniye içinde orta sahayı geçme şartı koy.",
+    "regression": "Koç sadece tepeden şut atsın.",
+    "progression": "Savunma ribaundu sonrası 5 saniye içinde orta sahayı geçme şartı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -38884,8 +38884,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar sadece ilk pasa reaksiyon versin. Zorlaştır: Pozisyon 7 saniye içinde skorla bitmezse savunma 1 puan alır.",
+    "regression": "Savunmacılar sadece ilk pasa reaksiyon versin.",
+    "progression": "Pozisyon 7 saniye içinde skorla bitmezse savunma 1 puan alır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -38947,8 +38947,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X3 sadece çemberi korusun. Zorlaştır: İlk 8 saniyede en az 2 pasla boş şut veya turnike üret.",
+    "regression": "X3 sadece çemberi korusun.",
+    "progression": "İlk 8 saniyede en az 2 pasla boş şut veya turnike üret.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -39010,8 +39010,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X2 her turda sabit baskı uygulasın. Zorlaştır: X2 canlı karar versin — baskı varsa arka kapı, mesafe varsa şut.",
+    "regression": "X2 her turda sabit baskı uygulasın.",
+    "progression": "X2 canlı karar versin — baskı varsa arka kapı, mesafe varsa şut.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -39073,8 +39073,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece curl okumasını 5’er kez tekrarla. Zorlaştır: X2 canlı takip veya alttan geçiş seçsin.",
+    "regression": "Sadece curl okumasını 5’er kez tekrarla.",
+    "progression": "X2 canlı takip veya alttan geçiş seçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -39136,8 +39136,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Karar süresini 2 saniye yap. Zorlaştır: Pozisyon başına toplam 10 saniye hücum süresi uygula.",
+    "regression": "Karar süresini 2 saniye yap.",
+    "progression": "Pozisyon başına toplam 10 saniye hücum süresi uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -39199,8 +39199,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücum süresini 16 saniye yap. Zorlaştır: İki arka arkaya savunma durdurması yapan takım 1 maç puanı kazanır.",
+    "regression": "Hücum süresini 16 saniye yap.",
+    "progression": "İki arka arkaya savunma durdurması yapan takım 1 maç puanı kazanır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -39261,8 +39261,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İki huni arasında yürüyüş temposunda uygula. Zorlaştır: Her durakta dripling elini değiştir.",
+    "regression": "İki huni arasında yürüyüş temposunda uygula.",
+    "progression": "Her durakta dripling elini değiştir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -39322,8 +39322,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Tek topla yavaş tempoda uygula. Zorlaştır: Her 15 saniyede bir yerden sekme pasa geç.",
+    "regression": "Tek topla yavaş tempoda uygula.",
+    "progression": "Her 15 saniyede bir yerden sekme pasa geç.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -39384,8 +39384,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk kapıda durup el değiştir. Zorlaştır: Geri dönüşü sadece zayıf el ile tamamla.",
+    "regression": "İlk kapıda durup el değiştir.",
+    "progression": "Geri dönüşü sadece zayıf el ile tamamla.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -39447,8 +39447,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Üst hunide iki ayak duruş yapıp göğüs pası ver. Zorlaştır: Zayıf elle çapraz çıkıp ters el pası ver.",
+    "regression": "Üst hunide iki ayak duruş yapıp göğüs pası ver.",
+    "progression": "Zayıf elle çapraz çıkıp ters el pası ver.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -39510,8 +39510,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sabit üçgende sadece paslaşma yap. Zorlaştır: Her ikinci pası yerden sekme pas olarak at.",
+    "regression": "Sabit üçgende sadece paslaşma yap.",
+    "progression": "Her ikinci pası yerden sekme pas olarak at.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -39573,8 +39573,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece tek yönde 20 temiz pas hedefle. Zorlaştır: Merkez oyuncu topu en fazla 1 saniye tutsun.",
+    "regression": "Sadece tek yönde 20 temiz pas hedefle.",
+    "progression": "Merkez oyuncu topu en fazla 1 saniye tutsun.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -39636,8 +39636,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Driplingsiz yakala-at uygula. Zorlaştır: Sağ ve sol taraftan toplam 6 panya isabeti bul.",
+    "regression": "Driplingsiz yakala-at uygula.",
+    "progression": "Sağ ve sol taraftan toplam 6 panya isabeti bul.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -39699,8 +39699,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hunileri bir adım potaya yaklaştır. Zorlaştır: 1-2 adım yerine çift ayak sıçrama duruşu ile şut at.",
+    "regression": "Hunileri bir adım potaya yaklaştır.",
+    "progression": "1-2 adım yerine çift ayak sıçrama duruşu ile şut at.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -39762,8 +39762,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 2 huni arasında çalış. Zorlaştır: Tepe hunide koçun işaret ettiği yöne 2 adım hızlan.",
+    "regression": "Yürüyüş temposunda 2 huni arasında çalış.",
+    "progression": "Tepe hunide koçun işaret ettiği yöne 2 adım hızlan.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -39825,8 +39825,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk seti topsuz uygulayıp adımları oturt. Zorlaştır: Tepe hunide koçun canlı sol/sağ işaretine tepki ver.",
+    "regression": "İlk seti topsuz uygulayıp adımları oturt.",
+    "progression": "Tepe hunide koçun canlı sol/sağ işaretine tepki ver.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -39888,8 +39888,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Şut yerine koça pas vererek ters pivotu 5 kez çalış. Zorlaştır: Pivot sonrası şut aldatması ekleyip panyaya git.",
+    "regression": "Şut yerine koça pas vererek ters pivotu 5 kez çalış.",
+    "progression": "Pivot sonrası şut aldatması ekleyip panyaya git.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -39951,8 +39951,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Jab sonrası tek dripling iki ayak duruş yap. Zorlaştır: Direkt çıkış ve çapraz adım çıkışını dönüşümlü uygula.",
+    "regression": "Jab sonrası tek dripling iki ayak duruş yap.",
+    "progression": "Direkt çıkış ve çapraz adım çıkışını dönüşümlü uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -40014,8 +40014,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 3 tekrar yap. Zorlaştır: Kesme sonunda iki ayak sıçrama duruşuyla bitir.",
+    "regression": "Yürüyüş temposunda 3 tekrar yap.",
+    "progression": "Kesme sonunda iki ayak sıçrama duruşuyla bitir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40077,8 +40077,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar yarı pasif başlasın. Zorlaştır: Her oyuncuya pozisyon başına en fazla 2 dripling sınırı koy.",
+    "regression": "Savunmacılar yarı pasif başlasın.",
+    "progression": "Her oyuncuya pozisyon başına en fazla 2 dripling sınırı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40140,8 +40140,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcu yürüme hızında yön değiştirsin. Zorlaştır: Süreyi 20 saniyeye çıkar ve tempoyu artır.",
+    "regression": "Hücumcu yürüme hızında yön değiştirsin.",
+    "progression": "Süreyi 20 saniyeye çıkar ve tempoyu artır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40203,8 +40203,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 6 pas boyunca şutsuz sadece kayma konumlanması çalış. Zorlaştır: 3. pastan sonra canlı 2v2 hücum başlasın.",
+    "regression": "6 pas boyunca şutsuz sadece kayma konumlanması çalış.",
+    "progression": "3. pastan sonra canlı 2v2 hücum başlasın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40266,8 +40266,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Koç topu panyadan yumuşakça oyuncunun önüne bıraksın. Zorlaştır: İki oyuncu aynı anda ribaund için sıçrasın.",
+    "regression": "Koç topu panyadan yumuşakça oyuncunun önüne bıraksın.",
+    "progression": "İki oyuncu aynı anda ribaund için sıçrasın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40329,8 +40329,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular yarı hızda ribaunda girsin. Zorlaştır: Hücum ribaundu alınırsa 2. şans canlı oynansın.",
+    "regression": "Hücumcular yarı hızda ribaunda girsin.",
+    "progression": "Hücum ribaundu alınırsa 2. şans canlı oynansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40392,8 +40392,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Orta hunide kısa duruş yapıp pas ver. Zorlaştır: Pas alan oyuncu sıfır veya tek driplingle bitirsin.",
+    "regression": "Orta hunide kısa duruş yapıp pas ver.",
+    "progression": "Pas alan oyuncu sıfır veya tek driplingle bitirsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40455,8 +40455,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 sadece sağa veya sola sabit adım atsın. Zorlaştır: Orta sahadan 6 saniye içinde skor üretilsin.",
+    "regression": "X1 sadece sağa veya sola sabit adım atsın.",
+    "progression": "Orta sahadan 6 saniye içinde skor üretilsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40518,8 +40518,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yakala-dur şeklinde uygula. Zorlaştır: Sağ ve sol kanatlardan dönüşümlü panya bitirişi ekle.",
+    "regression": "Sadece yakala-dur şeklinde uygula.",
+    "progression": "Sağ ve sol kanatlardan dönüşümlü panya bitirişi ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40581,8 +40581,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X2 her turda abartılı baskı yapsın. Zorlaştır: X2 canlı karar versin — kapatırsa arka kapı, geride kalırsa dışarı şut.",
+    "regression": "X2 her turda abartılı baskı yapsın.",
+    "progression": "X2 canlı karar versin — kapatırsa arka kapı, geride kalırsa dışarı şut.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40644,8 +40644,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar ilk 2 saniye pasif başlasın. Zorlaştır: Şut öncesi en az 2 pas şartı koy.",
+    "regression": "Savunmacılar ilk 2 saniye pasif başlasın.",
+    "progression": "Şut öncesi en az 2 pas şartı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40707,8 +40707,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Temiz bir ekstra pas bile +1 puan versin. Zorlaştır: Pozisyon başına oyuncu başına en fazla 3 dripling sınırı koy.",
+    "regression": "Temiz bir ekstra pas bile +1 puan versin.",
+    "progression": "Pozisyon başına oyuncu başına en fazla 3 dripling sınırı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -40769,8 +40769,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Tek topla üçgen pas-dripling akışı uygula. Zorlaştır: Her turda zayıf el driplingi şartı koy.",
+    "regression": "Tek topla üçgen pas-dripling akışı uygula.",
+    "progression": "Her turda zayıf el driplingi şartı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -40830,8 +40830,8 @@
       "Ağrısız temel koşu ve eklem hareket açıklığı",
       "Kaymaz ve engelden arındırılmış zemin"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Merkezde kısa duruş izni ver. Zorlaştır: Koçun 'DEĞİŞ!' komutunda oyuncular canlı koridor değiştirsin.",
+    "regression": "Merkezde kısa duruş izni ver.",
+    "progression": "Koçun 'DEĞİŞ!' komutunda oyuncular canlı koridor değiştirsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN"
@@ -40892,8 +40892,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Üst hunide iki ayak duruş yapıp göğüs pası ver. Zorlaştır: Zayıf el ile başlayıp ters el pası çıkar.",
+    "regression": "Üst hunide iki ayak duruş yapıp göğüs pası ver.",
+    "progression": "Zayıf el ile başlayıp ters el pası çıkar.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -40955,8 +40955,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 %70 baskıyla başlasın. Zorlaştır: X1 canlı savunma yapsın, 1 4 saniye içinde yardım hunisini geçsin.",
+    "regression": "X1 %70 baskıyla başlasın.",
+    "progression": "X1 canlı savunma yapsın, 1 4 saniye içinde yardım hunisini geçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -41018,8 +41018,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar sabit yardım pozisyonunda beklesin. Zorlaştır: 3 topu alınca 2 saniye içinde şut veya penetre kararı versin.",
+    "regression": "Savunmacılar sabit yardım pozisyonunda beklesin.",
+    "progression": "3 topu alınca 2 saniye içinde şut veya penetre kararı versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -41081,8 +41081,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar yarı hızda rotasyon yapsın. Zorlaştır: 4 pas içinde köşeden boş şut oluştur.",
+    "regression": "Savunmacılar yarı hızda rotasyon yapsın.",
+    "progression": "4 pas içinde köşeden boş şut oluştur.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -41144,8 +41144,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece yakala-at serisiyle 5 isabet hedefle. Zorlaştır: İki kanattan toplam 8/10 isabet hedefi koy.",
+    "regression": "Sadece yakala-at serisiyle 5 isabet hedefle.",
+    "progression": "İki kanattan toplam 8/10 isabet hedefi koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -41207,8 +41207,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 sadece kısa closeout yapsın. Zorlaştır: X1 canlı closeout yapsın, şutör 2 saniye içinde karar versin.",
+    "regression": "X1 sadece kısa closeout yapsın.",
+    "progression": "X1 canlı closeout yapsın, şutör 2 saniye içinde karar versin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -41270,8 +41270,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Süreyi 15 saniyeye indir. Zorlaştır: Tepe hunide koçun işaret ettiği yöne son sprint ekle.",
+    "regression": "Süreyi 15 saniyeye indir.",
+    "progression": "Tepe hunide koçun işaret ettiği yöne son sprint ekle.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -41333,8 +41333,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Dinlenme süresini 45 saniyeye çıkar. Zorlaştır: Pas sonrası 2'den geri pas alıp panyaya bitir.",
+    "regression": "Dinlenme süresini 45 saniyeye çıkar.",
+    "progression": "Pas sonrası 2'den geri pas alıp panyaya bitir.",
     "safety_flags": [
       "MISSING_WARMUP",
       "FORM_BREAKDOWN",
@@ -41396,8 +41396,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Yürüyüş temposunda 2 adımlık ritmi tekrarla. Zorlaştır: Sol ve sağ kanattan zayıf el bitirişi uygula.",
+    "regression": "Yürüyüş temposunda 2 adımlık ritmi tekrarla.",
+    "progression": "Sol ve sağ kanattan zayıf el bitirişi uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -41459,8 +41459,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 pasif dip çizgi engeli koysun. Zorlaştır: X1 canlı savunma yapsın, 1 dip çizgi veya orta spin seçsin.",
+    "regression": "X1 pasif dip çizgi engeli koysun.",
+    "progression": "X1 canlı savunma yapsın, 1 dip çizgi veya orta spin seçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "AGE_EQUIPMENT_MISMATCH",
@@ -41522,8 +41522,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X5 her pozisyonda yüksek çıksın. Zorlaştır: Canlı 2v2 oynanır ve sol kanattaki 2 pas seçeneği olur.",
+    "regression": "X5 her pozisyonda yüksek çıksın.",
+    "progression": "Canlı 2v2 oynanır ve sol kanattaki 2 pas seçeneği olur.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -41585,8 +41585,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X1 ve X5 her pozisyonda ikili sıkıştırma uygulasın. Zorlaştır: Savunma canlı drop veya trap seçsin.",
+    "regression": "X1 ve X5 her pozisyonda ikili sıkıştırma uygulasın.",
+    "progression": "Savunma canlı drop veya trap seçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -41648,8 +41648,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: 6 pas boyunca şutsuz sadece kayma-konumlanma çalış. Zorlaştır: Koçun düdüğüyle canlı 3v3'e dön.",
+    "regression": "6 pas boyunca şutsuz sadece kayma-konumlanma çalış.",
+    "progression": "Koçun düdüğüyle canlı 3v3'e dön.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -41711,8 +41711,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: İlk penetreyi yarı hızda uygulayıp rotasyon duraklarını kontrol et. Zorlaştır: Tam canlı 4v4; 2 arka arkaya durdurma yapan çıkar.",
+    "regression": "İlk penetreyi yarı hızda uygulayıp rotasyon duraklarını kontrol et.",
+    "progression": "Tam canlı 4v4; 2 arka arkaya durdurma yapan çıkar.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -41774,8 +41774,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücumcular %60 çabayla ribaunda girsin. Zorlaştır: Hücum ribaundu olursa canlı 2. şans oyunu oynansın.",
+    "regression": "Hücumcular %60 çabayla ribaunda girsin.",
+    "progression": "Hücum ribaundu olursa canlı 2. şans oyunu oynansın.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -41837,8 +41837,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Koç sadece tepeden şut atsın. Zorlaştır: Savunma ribaundu sonrası 5 saniye içinde orta sahayı geçme şartı koy.",
+    "regression": "Koç sadece tepeden şut atsın.",
+    "progression": "Savunma ribaundu sonrası 5 saniye içinde orta sahayı geçme şartı koy.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -41900,8 +41900,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Savunmacılar sadece ilk pasa reaksiyon versin. Zorlaştır: Pozisyon 7 saniye içinde skorla bitmezse savunma 1 puan alır.",
+    "regression": "Savunmacılar sadece ilk pasa reaksiyon versin.",
+    "progression": "Pozisyon 7 saniye içinde skorla bitmezse savunma 1 puan alır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -41963,8 +41963,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X3 sadece çemberi korusun. Zorlaştır: İlk 8 saniyede en az 2 pasla boş şut veya turnike üret.",
+    "regression": "X3 sadece çemberi korusun.",
+    "progression": "İlk 8 saniyede en az 2 pasla boş şut veya turnike üret.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -42026,8 +42026,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: X2 her turda sabit baskı uygulasın. Zorlaştır: X2 canlı karar versin — baskı varsa arka kapı, mesafe varsa şut.",
+    "regression": "X2 her turda sabit baskı uygulasın.",
+    "progression": "X2 canlı karar versin — baskı varsa arka kapı, mesafe varsa şut.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -42089,8 +42089,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Sadece curl okumasını 5’er kez tekrarla. Zorlaştır: X2 canlı takip veya alttan geçiş seçsin.",
+    "regression": "Sadece curl okumasını 5’er kez tekrarla.",
+    "progression": "X2 canlı takip veya alttan geçiş seçsin.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -42152,8 +42152,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Karar süresini 2 saniye yap. Zorlaştır: Pozisyon başına toplam 10 saniye hücum süresi uygula.",
+    "regression": "Karar süresini 2 saniye yap.",
+    "progression": "Pozisyon başına toplam 10 saniye hücum süresi uygula.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
@@ -42215,8 +42215,8 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
-    "progression": "Kolaylaştır: Hücum süresini 16 saniye yap. Zorlaştır: İki arka arkaya savunma durdurması yapan takım 1 maç puanı kazanır.",
+    "regression": "Hücum süresini 16 saniye yap.",
+    "progression": "İki arka arkaya savunma durdurması yapan takım 1 maç puanı kazanır.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
