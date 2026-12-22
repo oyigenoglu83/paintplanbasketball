@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=45" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=46" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1018,6 +1018,12 @@
 
         <!-- Zone 3 (Vibrant Color-Coded Categories): 12 Pedagogical Categories -->
         <div class="flex flex-nowrap sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar p-2 rounded-2xl bg-gradient-to-r from-orange-50/90 via-amber-50/60 to-slate-50 border border-orange-200/80" id="category-filter-bar"></div>
+
+        <!-- Zone 4 (Game Format Filter): 1v0–5v0, 1v1–5v5, 2v1/3v2/4v3 -->
+        <div class="space-y-1.5">
+          <div class="flex flex-nowrap sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar p-1.5 rounded-2xl bg-emerald-50/80 border border-emerald-200/80" id="format-filter-bar"></div>
+          <div class="hidden flex-nowrap sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar px-1.5" id="format-sub-bar"></div>
+        </div>
 
         <!-- Active Filter Summary -->
         <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-slate-100 text-xs text-slate-500">
@@ -3129,6 +3135,7 @@
       activeTab: 'drills',
       ageFilter: 'all',
       catFilter: 'all',
+      formatFilter: 'all',
       courtFilter: 'all',
       drillViewMode: 'grid',
       drillVisibleLimit: 24,
@@ -3928,6 +3935,7 @@
       let activeCount = 0;
       if (state.ageFilter && state.ageFilter!== 'all') activeCount++;
       if (state.catFilter && state.catFilter!== 'all') activeCount++;
+      if (state.formatFilter && state.formatFilter!== 'all') activeCount++;
       if (state.activeGroupFilter && state.activeGroupFilter!== 'all') activeCount++;
       if (state.courtFilter && state.courtFilter!== 'all') activeCount++;
       if (state.rosterCount && Number(state.rosterCount) > 0) activeCount++;
@@ -4001,6 +4009,66 @@
           </button>
         `;
       }).join('');
+
+      const FORMAT_GROUPS = [
+        { id: 'all', icon: '⚡', tr: 'Tüm Formatlar', en: 'All Formats', subs: [] },
+        { id: 'vs0', icon: '📐', tr: '1v0–5v0 Sıfıra Karşı', en: '1v0–5v0 Unopposed', subs: ['1v0', '2v0', '3v0', '4v0', '5v0'] },
+        { id: 'equal', icon: '⚔️', tr: '1v1–5v5 Eşit Sayı', en: '1v1–5v5 Equal', subs: ['1v1', '2v2', '3v3', '4v4', '5v5'] },
+        { id: 'adv', icon: '🚀', tr: '2v1 • 3v2 • 4v3 Üstünlük', en: '2v1 • 3v2 • 4v3 Advantage', subs: ['2v1', '3v2', '4v3'] }
+      ];
+      const fmtBar = document.getElementById('format-filter-bar');
+      const fmtSubBar = document.getElementById('format-sub-bar');
+      if (fmtBar) {
+        const fmtPool = allDrillsForCount.filter(d => {
+          if (state.ageFilter !== 'all' && !(d.ages || []).includes(state.ageFilter)) return false;
+          if (state.catFilter !== 'all' && d.cat !== state.catFilter) return false;
+          return true;
+        });
+        const activeGroup = FORMAT_GROUPS.find(g => g.id === state.formatFilter || g.subs.includes(state.formatFilter)) || FORMAT_GROUPS[0];
+        fmtBar.innerHTML = FORMAT_GROUPS.map(g => {
+          const isAct = activeGroup.id === g.id;
+          const cnt = g.id === 'all' ? fmtPool.length : fmtPool.filter(d => matchesFormatFilter(d, g.id)).length;
+          return `
+            <button type="button" data-format="${g.id}" aria-pressed="${isAct ? 'true' : 'false'}" class="format-chip shrink-0 min-h-[44px] px-3 py-2 rounded-xl text-xs border transition flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
+              isAct
+                ? 'bg-emerald-700 text-white border-emerald-700 shadow-sm font-extrabold'
+                : 'bg-white text-emerald-950 border-emerald-200/90 font-bold hover:bg-emerald-100/70'
+            }">
+              <span aria-hidden="true" class="text-sm leading-none">${g.icon}</span>
+              <span>${g[state.lang]}</span>
+              <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold tabular-nums ${
+                isAct ? 'bg-white/20 text-white' : 'bg-emerald-100 text-emerald-800'
+              }">${cnt}</span>
+            </button>
+          `;
+        }).join('');
+        if (fmtSubBar) {
+          if (activeGroup.subs.length > 0) {
+            fmtSubBar.classList.remove('hidden');
+            fmtSubBar.classList.add('flex');
+            fmtSubBar.innerHTML = activeGroup.subs.map(sf => {
+              const subAct = state.formatFilter === sf;
+              const subCnt = fmtPool.filter(d => matchesFormatFilter(d, sf)).length;
+              return `
+                <button type="button" data-format="${sf}" aria-pressed="${subAct ? 'true' : 'false'}" class="format-chip shrink-0 min-h-[44px] px-3 py-1.5 rounded-xl text-xs border transition flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
+                  subAct
+                    ? 'bg-slate-900 text-white border-slate-900 font-extrabold shadow-sm'
+                    : 'bg-white text-slate-800 border-slate-200 font-bold hover:border-emerald-400 hover:bg-emerald-50/60'
+                }">
+                  <span>${sf}</span>
+                  <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold tabular-nums ${
+                    subAct ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
+                  }">${subCnt}</span>
+                </button>
+              `;
+            }).join('');
+          } else {
+            fmtSubBar.classList.add('hidden');
+            fmtSubBar.classList.remove('flex');
+            fmtSubBar.innerHTML = '';
+          }
+        }
+      }
 
       const courtBar = document.getElementById('court-area-filter-bar');
       if (courtBar) {
@@ -4143,6 +4211,46 @@
       }
     }
 
+    const FORMAT_PATTERNS = {
+      '1v0': /\b1\s*[vx]\s*0\b|1'e\s*0|bire\s*sıfır/i,
+      '2v0': /\b2\s*[vx]\s*0\b|2'ye\s*0|ikiye\s*sıfır/i,
+      '3v0': /\b3\s*[vx]\s*0\b|3'e\s*0|üçe\s*sıfır/i,
+      '4v0': /\b4\s*[vx]\s*0\b|4'e\s*0|dörde\s*sıfır/i,
+      '5v0': /\b5\s*[vx]\s*0\b|5'e\s*0|beşe\s*sıfır/i,
+      '1v1': /\b1\s*[vx]\s*1\b|1'e\s*1|bire\s*bir/i,
+      '2v2': /\b2\s*[vx]\s*2\b|2'ye\s*2|ikiye\s*iki/i,
+      '3v3': /\b3\s*[vx]\s*3\b|3'e\s*3|üçe\s*üç/i,
+      '4v4': /\b4\s*[vx]\s*4\b|4'e\s*4|dörde\s*dört/i,
+      '5v5': /\b5\s*[vx]\s*5\b|5'e\s*5|beşe\s*beş/i,
+      '2v1': /\b2\s*[vx]\s*1\b|2'ye\s*1|ikiye\s*bir/i,
+      '3v2': /\b3\s*[vx]\s*2\b|3'e\s*2|üçe\s*iki/i,
+      '4v3': /\b4\s*[vx]\s*3\b|4'e\s*3|dörde\s*üç/i
+    };
+    const FORMAT_GROUP_MAP = {
+      vs0: ['1v0', '2v0', '3v0', '4v0', '5v0'],
+      equal: ['1v1', '2v2', '3v3', '4v4', '5v5'],
+      adv: ['2v1', '3v2', '4v3']
+    };
+    function getDrillFormats(d) {
+      if (d._formats) return d._formats;
+      const found = [];
+      if (d.format) found.push(d.format);
+      const txt = `${d.title?.tr || ''} ${d.title?.en || ''} ${d.setup?.tr || ''} ${d.rules?.tr || ''}`;
+      for (const [fmt, rx] of Object.entries(FORMAT_PATTERNS)) {
+        if (!found.includes(fmt) && rx.test(txt)) found.push(fmt);
+      }
+      d._formats = found;
+      return found;
+    }
+    function matchesFormatFilter(d, filter) {
+      if (!filter || filter === 'all') return true;
+      const fmts = getDrillFormats(d);
+      if (FORMAT_GROUP_MAP[filter]) {
+        return FORMAT_GROUP_MAP[filter].some(f => fmts.includes(f));
+      }
+      return fmts.includes(filter);
+    }
+
     function parseMinPlayers(pStr) {
       const m = String(pStr || '').match(/\d+/);
       return m? Number(m[0]): 1;
@@ -4158,6 +4266,7 @@
         if (state.ageFilter!== 'all' && d.age!== state.ageFilter) return false;
         if (state.courtFilter!== 'all' && d.court!== state.courtFilter) return false;
         if (state.catFilter!== 'all' && d.cat!== state.catFilter) return false;
+        if (state.formatFilter && state.formatFilter!== 'all' && !matchesFormatFilter(d, state.formatFilter)) return false;
         if (state.catFilter === 'all' && state.activeGroupFilter!== 'all') {
           const ag = ARENA_GROUPS.find(x => x.id === state.activeGroupFilter);
           if (ag && ag.cats.length &&!ag.cats.includes(d.cat)) return false;
@@ -4167,7 +4276,8 @@
             d.title.tr, d.title.en,
             d.outcomes.tr, d.outcomes.en,
             d.rules.tr, d.rules.en,
-            getCat(d.cat).tr, getCat(d.cat).en
+            getCat(d.cat).tr, getCat(d.cat).en,
+            getDrillFormats(d).join(' ')
           ].join(' ').toLowerCase();
           if (!hay.includes(q)) return false;
         }
@@ -4183,7 +4293,7 @@
 
       const resetBtn = document.getElementById('btn-reset-all-filters');
       if (resetBtn) {
-        const hasActiveFilter = state.ageFilter!== 'all' || state.catFilter!== 'all' || state.courtFilter!== 'all' || state.activeGroupFilter!== 'all' || state.favOnly || state.searchQuery.trim()!== '';
+        const hasActiveFilter = state.ageFilter!== 'all' || state.catFilter!== 'all' || (state.formatFilter && state.formatFilter!== 'all') || state.courtFilter!== 'all' || state.activeGroupFilter!== 'all' || state.favOnly || state.searchQuery.trim()!== '';
         resetBtn.textContent = state.lang === 'tr'? '✕ Filtreleri Sıfırla': '✕ Clear Filters';
         if (hasActiveFilter) resetBtn.classList.remove('hidden');
         else resetBtn.classList.add('hidden');
@@ -8411,6 +8521,7 @@
       if (e.target.closest('#btn-reset-all-filters, .btn-reset-all-filters-inline')) {
         state.ageFilter = 'all';
         state.catFilter = 'all';
+        state.formatFilter = 'all';
         state.courtFilter = 'all';
         state.activeGroupFilter = 'all';
         state.favOnly = false;
@@ -10772,6 +10883,7 @@
     document.getElementById('btn-mobile-clear-filters')?.addEventListener('click', () => {
       state.ageFilter = 'all';
       state.catFilter = 'all';
+      state.formatFilter = 'all';
       state.activeGroupFilter = 'all';
       state.courtFilter = 'all';
       state.rosterCount = 0;
@@ -11095,6 +11207,16 @@
       const courtAreaBtn = e.target.closest('.court-area-chip');
       if (courtAreaBtn) {
         state.courtFilter = courtAreaBtn.dataset.courtArea;
+        renderFilters();
+        renderDrillsGrid();
+        return;
+      }
+
+      const fmtBtn = e.target.closest('.format-chip');
+      if (fmtBtn) {
+        const nextFmt = fmtBtn.dataset.format;
+        state.formatFilter = state.formatFilter === nextFmt && nextFmt !== 'all' ? 'all' : nextFmt;
+        state.drillVisibleLimit = 24;
         renderFilters();
         renderDrillsGrid();
         return;

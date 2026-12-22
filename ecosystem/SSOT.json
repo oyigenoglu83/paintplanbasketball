@@ -33,14 +33,14 @@
     ]
   },
   "inventory": {
-    "coach_drills": 728,
+    "coach_drills": 748,
     "coach_games": 120,
     "coach_athletic_workouts": 264,
-    "coach_total": 1112,
+    "coach_total": 1132,
     "solo_drills": 100,
     "solo_routines": 9,
     "ready_templates": 37,
-    "diagrams": 848,
+    "diagrams": 868,
     "forbidden_legacy_counts": [
       612
     ]

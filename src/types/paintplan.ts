@@ -33,6 +33,7 @@ export interface BaseActivity {
 export interface DrillItem extends BaseActivity {
   kind: 'drill';
   diagramId: string;
+  format?: string;
 }
 
 export interface GameItem extends BaseActivity {
