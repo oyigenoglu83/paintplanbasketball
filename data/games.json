@@ -41,7 +41,28 @@
     "prog": {
       "tr": "Kolay: 1 köpekbalığı. Zor: Sadece zayıf elle geçiş.",
       "en": "Easier: 1 shark. Harder: Weak-hand dribbling only."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "1 köpekbalığı.",
+    "progression": "Sadece zayıf elle geçiş.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-2",
@@ -71,8 +92,8 @@
       "en": "Players spread across half-court lines; 2 taggers wear pinnies."
     },
     "rules": {
-      "tr": "Hem kaçanlar hem ebeler SADECE saha çizgilerinin (3 sayı, faul, boyalı alan, kenar) üzerinde hareket edebilir; çizgi dışına basmak yasaktır! Yakalanan oyuncu 3 zıplama yapıp devam eder veya ebe değişir. Tur & Rol Rotasyonu: Her 45–60 saniyede bir veya ebeleme/top çelme gerçekleştiğinde roller değişir; savunan/ebe gruba geçer, yeni ebe düdükle sonraki turu başlatır.",
-      "en": "Everyone may ONLY move along painted court lines (3-point, key, sideline, baseline)—no cutting across open floor! Tagged players do 3 jumps or swap tagger. Round & Role Rotation: Every 45–60 seconds or on a tag/steal, roles swap—the tagger/defender joins the active group and the new tagger starts the next round on the whistle."
+      "tr": "Hem kaçanlar hem ebeler SADECE saha çizgilerinin (pota yakını temel form, faul, boyalı alan, kenar) üzerinde hareket edebilir; çizgi dışına basmak yasaktır! Yakalanan oyuncu 3 zıplama yapıp devam eder veya ebe değişir. Tur & Rol Rotasyonu: Her 45–60 saniyede bir veya ebeleme/top çelme gerçekleştiğinde roller değişir; savunan/ebe gruba geçer, yeni ebe düdükle sonraki turu başlatır.",
+      "en": "Everyone may ONLY move along painted court lines (close-range form shot, key, sideline, baseline)—no cutting across open floor! Tagged players do 3 jumps or swap tagger. Round & Role Rotation: Every 45–60 seconds or on a tag/steal, roles swap—the tagger/defender joins the active group and the new tagger starts the next round on the whistle."
     },
     "outcomes": {
       "tr": "Basketbol saha çizgilerini ezberleme, keskin dönüş dengesi, yön farkındalığı.",
@@ -85,7 +106,28 @@
     "prog": {
       "tr": "Kolay: Topsuz yürüme/koşu. Zor: Top sürerek sadece çizgi üstünde kaçış.",
       "en": "Easier: Ball-free running. Harder: Must dribble continuously on the lines."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Topsuz yürüme/koşu.",
+    "progression": "Top sürerek sadece çizgi üstünde kaçış.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-3",
@@ -129,7 +171,28 @@
     "prog": {
       "tr": "Kolay: 1 ebe. Zor: Çözen oyuncu zayıf elle pas atarak çözsün.",
       "en": "Easier: 1 tagger. Harder: Unfreeze using a weak-hand bounce pass."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "1 ebe.",
+    "progression": "Çözen oyuncu zayıf elle pas atarak çözsün.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-4",
@@ -173,7 +236,28 @@
     "prog": {
       "tr": "Kolay: Topsuz koşu. Zor: Top sürerek git, huniyle birlikte geri dön.",
       "en": "Easier: Ball-free sprint. Harder: Dribble with one hand while carrying cone back."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Topsuz koşu.",
+    "progression": "Top sürerek git, huniyle birlikte geri dön.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-5",
@@ -217,7 +301,28 @@
     "prog": {
       "tr": "Kolay: Sadece 3 renk. Zor: \"Geri Vites!\" komutuyla geri geri dripling ekle.",
       "en": "Easier: 3 colors only. Harder: Add \"Reverse!\" for backward dribbling."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece 3 renk.",
+    "progression": "\"Geri Vites!\" komutuyla geri geri dripling ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-6",
@@ -261,7 +366,28 @@
     "prog": {
       "tr": "Kolay: Geniş saha. Zor: Son 1 dakikada alanı sadece boyalı alana daralt.",
       "en": "Easier: Full half-court. Harder: Shrink boundary to the paint in final minute."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Geniş saha.",
+    "progression": "Son 1 dakikada alanı sadece boyalı alana daralt.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-7",
@@ -305,7 +431,28 @@
     "prog": {
       "tr": "Kolay: 30 saniye. Zor: Sadece yerden pas geçerli.",
       "en": "Easier: 30-second rounds. Harder: Bounce passes only."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "30 saniye.",
+    "progression": "Sadece yerden pas geçerli.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-8",
@@ -349,7 +496,28 @@
     "prog": {
       "tr": "Kolay: 1v1 eşli. Zor: Tüm grup serbest alanda (herkes herkese karşı).",
       "en": "Easier: 1v1 pairs. Harder: Free-for-all across the half-court."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "1v1 eşli.",
+    "progression": "Tüm grup serbest alanda (herkes herkese karşı).",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-9",
@@ -393,7 +561,28 @@
     "prog": {
       "tr": "Kolay: Pota yakını 2 metre. Zor: Serbest atış çizgisinden başla.",
       "en": "Easier: 2m from rim. Harder: Start from full free-throw line."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Pota yakını 2 metre.",
+    "progression": "Serbest atış çizgisinden başla.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-10",
@@ -437,7 +626,28 @@
     "prog": {
       "tr": "Kolay: Topsuz hareketler. Zor: Her iki elde top sekerek taklit.",
       "en": "Easier: Ball-free moves. Harder: Continuous dribbling while mirroring."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Topsuz hareketler.",
+    "progression": "Her iki elde top sekerek taklit.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-11",
@@ -481,7 +691,28 @@
     "prog": {
       "tr": "Kolay: Takım başına 3 kule. Zor: Kuleyi yıkmak için önce en az 3 pas şartı.",
       "en": "Easier: 3 towers per side. Harder: Require 3 consecutive passes before targeting a tower."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Takım başına 3 kule.",
+    "progression": "Kuleyi yıkmak için önce en az 3 pas şartı.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-12",
@@ -525,7 +756,28 @@
     "prog": {
       "tr": "Kolay: Pota altında 1 panyalı şut denemesi yeterli. Zor: Geri dönüşte zayıf el driplingi.",
       "en": "Easier: 1 shot attempt counts. Harder: Weak-hand dribble on return leg."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Pota altında 1 panyalı şut denemesi yeterli.",
+    "progression": "Geri dönüşte zayıf el driplingi.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-13",
@@ -569,7 +821,28 @@
     "prog": {
       "tr": "Kolay: Yürüme temposunda dönüş. Zor: \"KARA DELİK!\" komutunda herkes çemberin ortasına girip topu baş üstüne kaldırır.",
       "en": "Easier: Walking tempo. Harder: On \"BLACK HOLE!\" sprint to the center dot and hold ball overhead."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yürüme temposunda dönüş.",
+    "progression": "\"KARA DELİK!\" komutunda herkes çemberin ortasına girip topu baş üstüne kaldırır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-14",
@@ -614,7 +887,28 @@
     "prog": {
       "tr": "Kolay: Korsan (ebe) pasif kol açar. Zor: 2 korsan + sadece yerden pas kuralı.",
       "en": "Easier: Passive pirate. Harder: 2 pirates + bounce passes only."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Korsan (ebe) pasif kol açar.",
+    "progression": "2 korsan + sadece yerden pas kuralı.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-15",
@@ -658,7 +952,28 @@
     "prog": {
       "tr": "Kolay: Pota yakını panyalı atış noktaları. Zor: Son altın huniyi kazanmak için 2 ardışık isabet şartı.",
       "en": "Easier: Close-range bank-shot spots. Harder: Final golden cone requires 2 consecutive makes."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Pota yakını panyalı atış noktaları.",
+    "progression": "Son altın huniyi kazanmak için 2 ardışık isabet şartı.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-16",
@@ -702,7 +1017,28 @@
     "prog": {
       "tr": "Kolay: 3v1 tek muhafız. Zor: Her oyuncu topu en fazla 2 saniye tutabilir.",
       "en": "Easier: 3v1 single guardian. Harder: 2-second hold limit per catch."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "3v1 tek muhafız.",
+    "progression": "Her oyuncu topu en fazla 2 saniye tutabilir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-17",
@@ -746,7 +1082,28 @@
     "prog": {
       "tr": "Kolay: Topsuz huniye dokunup orta çemberdeki topu alma. Zor: Antrenör iki renk birden söyler (\"Önce Sarı, Sonra Kırmızı!\").",
       "en": "Easier: Sprint ball-free to the cone, then grab a ball in the paint. Harder: Coach calls a two-color combo (\"Yellow then Red!\")."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Topsuz huniye dokunup orta çemberdeki topu alma.",
+    "progression": "Antrenör iki renk birden söyler (\"Önce Sarı, Sonra Kırmızı!\").",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-18",
@@ -791,7 +1148,28 @@
     "prog": {
       "tr": "Kolay: Panyaya değen her şut 1 puan, giren 2 puan. Zor: Serbest atış çizgisi içinden şut.",
       "en": "Easier: Hitting the backboard square counts if playing with ages 6–8. Harder: Must shoot from outside the lane."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Panyaya değen her şut 1 puan, giren 2 puan.",
+    "progression": "Serbest atış çizgisi içinden şut.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-19",
@@ -835,7 +1213,28 @@
     "prog": {
       "tr": "Kolay: Antrenör eliyle de yönü gösterir. Zor: \"TERS PUSULA!\" modunda söylenen yönün tam tersine gidilir.",
       "en": "Easier: Coach points to the direction while calling it. Harder: \"Opposite Compass!\"—dribble to the opposite direction called."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Antrenör eliyle de yönü gösterir.",
+    "progression": "\"TERS PUSULA!\" modunda söylenen yönün tam tersine gidilir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-20",
@@ -880,7 +1279,28 @@
     "prog": {
       "tr": "Kolay: 1 ebe. Zor: Kurtarmak için sadece yerden pas geçerli.",
       "en": "Easier: 1 tagger only. Harder: Rescue requires two quick bounce passes."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "1 ebe.",
+    "progression": "Kurtarmak için sadece yerden pas geçerli.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-21",
@@ -924,7 +1344,28 @@
     "prog": {
       "tr": "Kolay: 2 dakikada toplam takım isabet rekoru. Zor: Üst üste 5 kesintisiz isabet hedefi.",
       "en": "Easier: Total team makes in 2 minutes. Harder: Hit 5 consecutive makes without a miss."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "2 dakikada toplam takım isabet rekoru.",
+    "progression": "Üst üste 5 kesintisiz isabet hedefi.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-22",
@@ -969,7 +1410,28 @@
     "prog": {
       "tr": "Kolay: Göğüs pasıyla 1 tam tur. Zor: Çemberdeki oyuncular da yavaşça yan kayma yaparken hareketli paslaşma.",
       "en": "Easier: Stationary outer ring. Harder: Outer ring slides clockwise while passing with the center hub."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Göğüs pasıyla 1 tam tur.",
+    "progression": "Çemberdeki oyuncular da yavaşça yan kayma yaparken hareketli paslaşma.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-23",
@@ -1013,7 +1475,28 @@
     "prog": {
       "tr": "Kolay: 3v2 hücum üstünlüğüyle oyun. Zor: Aynı kaleden üst üste iki gol atmak yasak (diğer kaleye gitme şartı).",
       "en": "Easier: Play 3v2 with an extra passer. Harder: Cannot score at the same gate twice in a row."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "3v2 hücum üstünlüğüyle oyun.",
+    "progression": "Aynı kaleden üst üste iki gol atmak yasak (diğer kaleye gitme şartı).",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-24",
@@ -1057,7 +1540,28 @@
     "prog": {
       "tr": "Kolay: Kaçan şutun ribaundunu yere düşmeden havada yakalarsan +1 can/puan. Zor: Son 3 puanı tam sayı (21) olarak bulma kuralı.",
       "en": "Easier: Catching your own rebound in the air before it bounces saves +1 bonus point. Harder: Must hit exact 21 points to win."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Kaçan şutun ribaundunu yere düşmeden havada yakalarsan +1 can/puan.",
+    "progression": "Son 3 puanı tam sayı (21) olarak bulma kuralı.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-25",
@@ -1101,7 +1605,28 @@
     "prog": {
       "tr": "Kolay: Tek yengeç muhafız. Zor: Koridor içinden geçerken zayıf el kullanma zorunluluğu.",
       "en": "Easier: 1 Crab guardian. Harder: Must switch to weak hand while crossing the corridor."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Tek yengeç muhafız.",
+    "progression": "Koridor içinden geçerken zayıf el kullanma zorunluluğu.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-26",
@@ -1145,7 +1670,28 @@
     "prog": {
       "tr": "Kolay: Topsuz koşu ve çift ayak duruş. Zor: Herkes top sürerek ada değiştirir.",
       "en": "Easier: Ball-free sprinting. Harder: All players dribble a basketball while switching islands."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Topsuz koşu ve çift ayak duruş.",
+    "progression": "Herkes top sürerek ada değiştirir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-27",
@@ -1189,7 +1735,28 @@
     "prog": {
       "tr": "Kolay: Halkalar birbirine 3 metre yakın. Zor: Ortada pasları kesmeye çalışan 1 gezici haydut!",
       "en": "Easier: 3m ring spacing. Harder: Add 1 roaming interceptor trying to deflect deliveries."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Halkalar birbirine 3 metre yakın.",
+    "progression": "Ortada pasları kesmeye çalışan 1 gezici haydut!",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-28",
@@ -1233,7 +1800,28 @@
     "prog": {
       "tr": "Kolay: Yakın mesafe (2 metre) gökkuşağı. Zor: Her rengi tamamlamak için o noktadan 2 isabet şartı.",
       "en": "Easier: 2m close-range arc. Harder: Require 2 makes at each color cone to collect it."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yakın mesafe (2 metre) gökkuşağı.",
+    "progression": "Her rengi tamamlamak için o noktadan 2 isabet şartı.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-29",
@@ -1277,7 +1865,28 @@
     "prog": {
       "tr": "Kolay: Herkes İnşaatçı (antrenörün devirdiği hunileri dikme). Zor: Sadece zayıf elle dripling yaparken huni dikme!",
       "en": "Easier: All kids work together to stand up cones tipped by the coach. Harder: Weak-hand dribbling only for 45 seconds."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Herkes İnşaatçı (antrenörün devirdiği hunileri dikme).",
+    "progression": "Sadece zayıf elle dripling yaparken huni dikme!",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-30",
@@ -1322,7 +1931,28 @@
     "prog": {
       "tr": "Kolay: Sadece el-ele dokunuş. Zor: Her iki oyuncu da tek eliyle top sürerken diğer eliyle dokunuş arar.",
       "en": "Easier: Tag partner's hands only. Harder: Both players dribble a basketball with one hand during the duel."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece el-ele dokunuş.",
+    "progression": "Her iki oyuncu da tek eliyle top sürerken diğer eliyle dokunuş arar.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-31",
@@ -1366,7 +1996,28 @@
     "prog": {
       "tr": "Kolay: 3 saniye süre. Zor: Ortada 2 ebe + sadece yerden pas geçerli.",
       "en": "Easier: 3-second hold limit. Harder: Add a 2nd interceptor inside the circle."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "3 saniye süre.",
+    "progression": "Ortada 2 ebe + sadece yerden pas geçerli.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-32",
@@ -1410,7 +2061,28 @@
     "prog": {
       "tr": "Kolay: Her 1 isabette piyon 1 basamak ilerler. Zor: 5. basamakta kazanmak için serbest atış çizgisinden son vuruş!",
       "en": "Easier: Advance the pawn on every single make for ages 6–8. Harder: Step 5 requires a free-throw make to seal the win."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Her 1 isabette piyon 1 basamak ilerler.",
+    "progression": "5. basamakta kazanmak için serbest atış çizgisinden son vuruş!",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-33",
@@ -1455,7 +2127,28 @@
     "prog": {
       "tr": "Kolay: Sağ elle senkronize dripling. Zor: Karşı halkaya geçerken ortada bacak arası / crossover yapma.",
       "en": "Easier: Dominant hand synchronization. Harder: Execute a crossover in the middle while swapping rings."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sağ elle senkronize dripling.",
+    "progression": "Karşı halkaya geçerken ortada bacak arası / crossover yapma.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-34",
@@ -1499,7 +2192,28 @@
     "prog": {
       "tr": "Kolay: Topsuz ateş ve buz. Zor: Elinde basketbol topuyla \"Ateş\"te dripling, \"Buz\"da üçlü tehdit heykeli!",
       "en": "Easier: Ball-free movement. Harder: Dribble continuously on Fire and freeze in triple threat on Ice."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Topsuz ateş ve buz.",
+    "progression": "Elinde basketbol topuyla \"Ateş\"te dripling, \"Buz\"da üçlü tehdit heykeli!",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-35",
@@ -1543,7 +2257,28 @@
     "prog": {
       "tr": "Kolay: 3v2 (hücumda 1 kişi fazla). Zor: Kaptan pası yakaladıktan sonra potaya panyalı şut atarsa +1 bonus puan!",
       "en": "Easier: 3v2 numerical advantage. Harder: Captain shoots a bank shot right after catching for a bonus point."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "3v2 (hücumda 1 kişi fazla).",
+    "progression": "Kaptan pası yakaladıktan sonra potaya panyalı şut atarsa +1 bonus puan!",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-36",
@@ -1587,7 +2322,28 @@
     "prog": {
       "tr": "Kolay: Sıra fark etmeksizin 3 noktadan 1'er isabet. Zor: Sol -> Orta -> Sağ sırasıyla hiç kaçırmadan 3'te 3 yapma bonusu!",
       "en": "Easier: Hit all 3 spots in any order. Harder: Bonus point for hitting Left -> Center -> Right in 3 consecutive shots."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sıra fark etmeksizin 3 noktadan 1'er isabet.",
+    "progression": "Sol -> Orta -> Sağ sırasıyla hiç kaçırmadan 3'te 3 yapma bonusu!",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-37",
@@ -1631,7 +2387,28 @@
     "prog": {
       "tr": "Kolay: Her oyuncuya yetecek kadar halka konur, son giren 2 squat yapar. Zor: Halkaya girmeden önce 1 kez el değiştirme şartı.",
       "en": "Easier: One ring per player; last to freeze does 2 frog hops. Harder: Perform a crossover before stepping into a ring."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Her oyuncuya yetecek kadar halka konur, son giren 2 squat yapar.",
+    "progression": "Halkaya girmeden önce 1 kez el değiştirme şartı.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-38",
@@ -1675,7 +2452,28 @@
     "prog": {
       "tr": "Kolay: Sadece düz koşuyla saat yönünde köşe değişimi. Zor: Her köşeye vardığında 2 kez çift ayak dikey sıçrama.",
       "en": "Easier: Forward running clockwise only. Harder: Add 2 vertical tuck jumps at every corner arrival."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece düz koşuyla saat yönünde köşe değişimi.",
+    "progression": "Her köşeye vardığında 2 kez çift ayak dikey sıçrama.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-39",
@@ -1719,7 +2517,28 @@
     "prog": {
       "tr": "Kolay: Topu yakaladıktan sonra 2 saniye durup hedefe bakma. Zor: Aynı beşgen içinde 2 top aynı anda yıldız rotasında döner.",
       "en": "Easier: Allow a 2-second pause on each catch. Harder: Introduce a second ball rotating in the same star pattern simultaneously."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Topu yakaladıktan sonra 2 saniye durup hedefe bakma.",
+    "progression": "Aynı beşgen içinde 2 top aynı anda yıldız rotasında döner.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-40",
@@ -1763,7 +2582,28 @@
     "prog": {
       "tr": "Kolay: Toplam 12 isabete ilk ulaşan takım kazanır. Zor: Üst üste 4 isabet yakalayan takım +3 bonus puan alır.",
       "en": "Easier: Race to 12 total makes with no streak requirement. Harder: Every 4-in-a-row streak awards +3 bonus points."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Toplam 12 isabete ilk ulaşan takım kazanır.",
+    "progression": "Üst üste 4 isabet yakalayan takım +3 bonus puan alır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-41",
@@ -1807,7 +2647,28 @@
     "prog": {
       "tr": "Kolay: Köpekbalığı sadece tek ayak sekerek veya yengeç yürüyüşüyle hareket edebilir. Zor: Boyalı alanda 2 köpekbalığı bulunur.",
       "en": "Easier: Sharks must move in a defensive crab slide only. Harder: Add a second shark inside the paint."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Köpekbalığı sadece tek ayak sekerek veya yengeç yürüyüşüyle hareket edebilir.",
+    "progression": "Boyalı alanda 2 köpekbalığı bulunur.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-42",
@@ -1852,7 +2713,28 @@
     "prog": {
       "tr": "Kolay: Sadece yana kayma adımıyla huniye dokunma. Zor: Huniye ayakla değil alçak çömelerek elle dokunma zorunluluğu.",
       "en": "Easier: Defensive slides only between the cones. Harder: Must touch the base of the cone with a low hip hinge."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece yana kayma adımıyla huniye dokunma.",
+    "progression": "Huniye ayakla değil alçak çömelerek elle dokunma zorunluluğu.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-43",
@@ -1896,7 +2778,28 @@
     "prog": {
       "tr": "Kolay: İki huni arası tünel genişliği 1 metre yapılır. Zor: Tünel daraltılır (45 cm) veya tek elle yan yerden pas (pocket bounce pass) denenir.",
       "en": "Easier: Widen the cone tunnel to 1m. Harder: Narrow the gate or use one-hand side bounce passes around a defender cone."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "İki huni arası tünel genişliği 1 metre yapılır.",
+    "progression": "Tünel daraltılır (45 cm) veya tek elle yan yerden pas (pocket bounce pass) denenir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-44",
@@ -1941,7 +2844,28 @@
     "prog": {
       "tr": "Kolay: Çembere yakın 5 gezegen noktası. Zor: Her gezegenin alınabilmesi için o noktadan 2 isabet gerekir.",
       "en": "Easier: Place all 5 planet cones inside the paint. Harder: Each planet requires 2 makes before it can be collected."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Çembere yakın 5 gezegen noktası.",
+    "progression": "Her gezegenin alınabilmesi için o noktadan 2 isabet gerekir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-45",
@@ -1986,7 +2910,28 @@
     "prog": {
       "tr": "Kolay: Tek Hazine Avcısı vardır ve sadece yürüyerek yaklaşabilir. Zor: Her oyuncu hem kendi topunu sürer hem diğerlerinin topuna dokunmaya çalışır.",
       "en": "Easier: One hunter moving at a fast walk. Harder: Every player has a ball and tries to tap others' balls while protecting their own."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Tek Hazine Avcısı vardır ve sadece yürüyerek yaklaşabilir.",
+    "progression": "Her oyuncu hem kendi topunu sürer hem diğerlerinin topuna dokunmaya çalışır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-46",
@@ -2030,7 +2975,28 @@
     "prog": {
       "tr": "Kolay: Sadece düz koşuyla istasyonlara gitme. Zor: Her turda trenin en arkadaki vagonu öne geçip yeni lokomotif olur.",
       "en": "Easier: Jogging trains only. Harder: The caboose sprints to the front after every station stop to become the new engine."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece düz koşuyla istasyonlara gitme.",
+    "progression": "Her turda trenin en arkadaki vagonu öne geçip yeni lokomotif olur.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-47",
@@ -2075,7 +3041,28 @@
     "prog": {
       "tr": "Kolay: Saat yönünde sırayla yanındaki arkadaşına pas. Zor: Pası atan oyuncu hemen çemberin ortasına koşup dokunur ve yerine geri döner.",
       "en": "Easier: Pass clockwise in order around the circle. Harder: After every pass, tap the center of the circle with one foot before catching again."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Saat yönünde sırayla yanındaki arkadaşına pas.",
+    "progression": "Pası atan oyuncu hemen çemberin ortasına koşup dokunur ve yerine geri döner.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-48",
@@ -2120,7 +3107,28 @@
     "prog": {
       "tr": "Kolay: 4 hunilik kule hedefi ve yakın mesafe panyalı atış. Zor: Üst üste 2 şut kaçarsa kulenin en üstündeki 1 huni aşağı indirilir.",
       "en": "Easier: 4-cone tower from close bank-shot spots. Harder: Two consecutive misses require unstacking one cone."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "4 hunilik kule hedefi ve yakın mesafe panyalı atış.",
+    "progression": "Üst üste 2 şut kaçarsa kulenin en üstündeki 1 huni aşağı indirilir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-49",
@@ -2165,7 +3173,28 @@
     "prog": {
       "tr": "Kolay: Saat yönünde sağ elle yavaş yörünge dönüşü. Zor: Koç (C) \"TERS YÖRÜNGE!\" dediğinde aynı huninin etrafında diğer elle ters yöne dönme.",
       "en": "Easier: Clockwise orbits at a jog. Harder: On \"REVERSE ORBIT!\", switch hands immediately and circle the same cone the opposite way."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Saat yönünde sağ elle yavaş yörünge dönüşü.",
+    "progression": "Koç (C) \"TERS YÖRÜNGE!\" dediğinde aynı huninin etrafında diğer elle ters yöne dönme.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-50",
@@ -2209,7 +3238,28 @@
     "prog": {
       "tr": "Kolay: Kaptan koç (C) komut verirken koluyla yönü de gösterir. Zor: Kaptan koluyla ters yönü gösterip şaşırtmaca yapar (sadece sese uyulur).",
       "en": "Easier: Captain coach (C) points in the same direction as the voice call. Harder: Captain points the wrong way to test listening focus."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Kaptan koç (C) komut verirken koluyla yönü de gösterir.",
+    "progression": "Kaptan koluyla ters yönü gösterip şaşırtmaca yapar (sadece sese uyulur).",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-51",
@@ -2253,7 +3303,28 @@
     "prog": {
       "tr": "Kolay: X1 sadece kollarını açarak yürüyebilir. Zor: Pası tamamlayan Kule Bekçisi ile Köprü Oyuncu her sayıda yer değiştirir.",
       "en": "Easier: Interceptor X1 can only slide along one line. Harder: After relaying the ball, 2 swaps places with the receiving tower."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "X1 sadece kollarını açarak yürüyebilir.",
+    "progression": "Pası tamamlayan Kule Bekçisi ile Köprü Oyuncu her sayıda yer değiştirir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-52",
@@ -2298,7 +3369,28 @@
     "prog": {
       "tr": "Kolay: Panyaya değip giren her basket 1 altın kazandırır. Zor: Panya kullanmadan giren şutlar altın sayılmaz (sadece panyalı isabet!).",
       "en": "Easier: Move shooting spots one step closer to the block. Harder: Only clean backboard bank makes count toward the treasure chest."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Panyaya değip giren her basket 1 altın kazandırır.",
+    "progression": "Panya kullanmadan giren şutlar altın sayılmaz (sadece panyalı isabet!).",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-53",
@@ -2343,7 +3435,28 @@
     "prog": {
       "tr": "Kolay: Olduğu yerde sabit sağ veya sol el dripling sırasında sayı okuma. Zor: Huninin etrafında sekiz çizerken veya bacak arası yaparken sayı okuma.",
       "en": "Easier: Stationary waist-high dribble while calling the numbers. Harder: Continuous figure-8 or V-dribbles around the cone while reading finger flashes."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Olduğu yerde sabit sağ veya sol el dripling sırasında sayı okuma.",
+    "progression": "Huninin etrafında sekiz çizerken veya bacak arası yaparken sayı okuma.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-54",
@@ -2387,7 +3500,28 @@
     "prog": {
       "tr": "Kolay: Koç (C) hem sesli söyler hem kol hareketini yavaş yapar. Zor: \"TERS MIKNATIS!\" turunda koç \"ÇEK!\" dediğinde geri, \"İT!\" dediğinde ileri gidilir.",
       "en": "Easier: Clear voice and arm signals together. Harder: \"Opposite Magnet\" mode where players do the reverse of the verbal call."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Koç (C) hem sesli söyler hem kol hareketini yavaş yapar.",
+    "progression": "\"TERS MIKNATIS!\" turunda koç \"ÇEK!\" dediğinde geri, \"İT!\" dediğinde ileri gidilir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-55",
@@ -2431,7 +3565,28 @@
     "prog": {
       "tr": "Kolay: Tek topla saat yönünde göğüs pası. Zor: Dışarıdaki oyunculardan birinde ikinci bir top daha olur; merkezdeki oyuncu iki topu ardışık çevirir.",
       "en": "Easier: Single ball moving clockwise with chest passes. Harder: Add a second ball on the outside rim so the hub player relays two balls in rhythm."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Tek topla saat yönünde göğüs pası.",
+    "progression": "Dışarıdaki oyunculardan birinde ikinci bir top daha olur; merkezdeki oyuncu iki topu ardışık çevirir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-56",
@@ -2476,7 +3631,28 @@
     "prog": {
       "tr": "Kolay: Her halkadan 1 isabetle bir sonraki renge geçiş. Zor: Her halkadan üst üste 2 isabet bulmadan diğer renge geçilemez.",
       "en": "Easier: 1 make per ring advances you to the next color. Harder: Must hit 2 shots at each colored ring to advance."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Her halkadan 1 isabetle bir sonraki renge geçiş.",
+    "progression": "Her halkadan üst üste 2 isabet bulmadan diğer renge geçilemez.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-57",
@@ -2520,7 +3696,28 @@
     "prog": {
       "tr": "Kolay: Sağ elle giderken sol kol kalkan, dönerken tam tersi. Zor: Her ateş komutunda el değiştirip diğer kolu kalkan yapma.",
       "en": "Easier: Keep the ball in one hand for the full trip. Harder: Switch hands and switch shield arms on every \"FIRE!\" call."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sağ elle giderken sol kol kalkan, dönerken tam tersi.",
+    "progression": "Her ateş komutunda el değiştirip diğer kolu kalkan yapma.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-58",
@@ -2565,7 +3762,28 @@
     "prog": {
       "tr": "Kolay: Sırayla Yağmur → Gök Gürültüsü → Şimşek akışı. Zor: Koç (C) komutları rastgele ve hızlı sırada verir.",
       "en": "Easier: Predictable Rain → Thunder → Lightning sequence. Harder: Rapid randomized calls from the coach (C)."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sırayla Yağmur → Gök Gürültüsü → Şimşek akışı.",
+    "progression": "Koç (C) komutları rastgele ve hızlı sırada verir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-59",
@@ -2610,7 +3828,28 @@
     "prog": {
       "tr": "Kolay: Sadece göğüs pasıyla halka değişimi. Zor: İki yöne zikzak paslarda tek el yan yerden pas kullanımı.",
       "en": "Easier: Stationary passing down and back before adding the follow run. Harder: Keep two parcels moving through the 4-player zig-zag at the same time."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece göğüs pasıyla halka değişimi.",
+    "progression": "İki yöne zikzak paslarda tek el yan yerden pas kullanımı.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-60",
@@ -2654,7 +3893,28 @@
     "prog": {
       "tr": "Kolay: Her isabet 1 yıldız yakar (4 isabet = galibiyet). Zor: Tüm yıldızları yaktıktan sonra takımca faul çizgisinden 1 \"Süper Yıldız\" atışı daha gerekir.",
       "en": "Easier: 4 total makes from close range to win. Harder: After lighting all 4 stars, the team must make 1 final free-throw \"Super Star\" shot to seal the win."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Her isabet 1 yıldız yakar (4 isabet = galibiyet).",
+    "progression": "Tüm yıldızları yaktıktan sonra takımca faul çizgisinden 1 \"Süper Yıldız\" atışı daha gerekir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-61",
@@ -2699,7 +3959,28 @@
     "prog": {
       "tr": "Kolay: Geniş huni kapıları ve yavaş yürüyüş temposu. Zor: Labirent içinde 1 oyuncu \"Labirent Bekçisi\" olur ve toplara dokunmaya çalışır.",
       "en": "Easier: Wide cone gates at a controlled jog. Harder: Add a live \"Maze Patrol\" tagger inside the cone zone."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Geniş huni kapıları ve yavaş yürüyüş temposu.",
+    "progression": "Labirent içinde 1 oyuncu \"Labirent Bekçisi\" olur ve toplara dokunmaya çalışır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-62",
@@ -2743,7 +4024,28 @@
     "prog": {
       "tr": "Kolay: Yavaş tempoda sırayla Yengeç → Kartal → Kaplumbağa. Zor: Koç (C) hızlı ve şaşırtmalı sırada komut verir.",
       "en": "Easier: Predictable Crab → Eagle → Turtle sequence. Harder: Rapid-fire randomized calls from the coach (C)."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda sırayla Yengeç → Kartal → Kaplumbağa.",
+    "progression": "Koç (C) hızlı ve şaşırtmalı sırada komut verir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-63",
@@ -2788,7 +4090,28 @@
     "prog": {
       "tr": "Kolay: Sadece Şifre 1 (orta) ve Şifre 2 (sağ yan adım). Zor: Şifre 4 eklendiğinde baş üstü pas atılır.",
       "en": "Easier: Use only Code 1 and Code 2. Harder: Add \"CODE 4!\" for a two-hand overhead pass over the gate."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece Şifre 1 (orta) ve Şifre 2 (sağ yan adım).",
+    "progression": "Şifre 4 eklendiğinde baş üstü pas atılır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-64",
@@ -2833,7 +4156,28 @@
     "prog": {
       "tr": "Kolay: Her anahtar noktasında 2 isabet yeterli olur. Zor: Son anahtar açıldıktan sonra faul çizgisinden 1 \"Büyük Kilit\" isabeti gerekir.",
       "en": "Easier: 2 makes per keyhole to unlock. Harder: Require 1 final team free-throw make to open the master lock."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Her anahtar noktasında 2 isabet yeterli olur.",
+    "progression": "Son anahtar açıldıktan sonra faul çizgisinden 1 \"Büyük Kilit\" isabeti gerekir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-65",
@@ -2877,7 +4221,28 @@
     "prog": {
       "tr": "Kolay: Fener dönmeden önce koç (C) \"IŞIK GELİYOR!\" diye uyarır. Zor: Işık yandığında el değiştirip tek diz bükülü alçak duruşta bekleme.",
       "en": "Easier: Coach (C) gives a 1-second warning before turning. Harder: Execute a quick crossover every time the beam turns on."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Fener dönmeden önce koç (C) \"IŞIK GELİYOR!\" diye uyarır.",
+    "progression": "Işık yandığında el değiştirip tek diz bükülü alçak duruşta bekleme.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-66",
@@ -2922,7 +4287,28 @@
     "prog": {
       "tr": "Kolay: 3 saniyelik kısa geri sayım + huniye koşu. Zor: Koç (C) geri sayım sırasında \"İPTAL!\" derse herkes roket duruşunda 2 saniye donar.",
       "en": "Easier: 3-second countdown without the vertical jump. Harder: If the coach (C) calls \"ABORT!\", freeze in your low stance without jumping."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "3 saniyelik kısa geri sayım + huniye koşu.",
+    "progression": "Koç (C) geri sayım sırasında \"İPTAL!\" derse herkes roket duruşunda 2 saniye donar.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-67",
@@ -2966,7 +4352,28 @@
     "prog": {
       "tr": "Kolay: 3.5 metre mesafeden çift el yerden pas. Zor: Her 4 pasta bir koçun (C) komutuyla yerden pas ile göğüs pası yer değiştirir.",
       "en": "Easier: Bounce passes at 3.5m. Harder: Switch between chest passes and bounce passes every time the coach (C) claps."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "3.5 metre mesafeden çift el yerden pas.",
+    "progression": "Her 4 pasta bir koçun (C) komutuyla yerden pas ile göğüs pası yer değiştirir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-68",
@@ -3011,7 +4418,28 @@
     "prog": {
       "tr": "Kolay: Her iki halkadan 1'er deneme hakkı (her isabet 1 puan). Zor: İki halkayı üst üste kaçırmadan tamamlayan oyuncuya +1 ekstra takım bonusu.",
       "en": "Easier: Take one shot from each ring on every turn (1 point per make). Harder: Hitting both rings back-to-back awards a 3-point Waterfall Bonus."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Her iki halkadan 1'er deneme hakkı (her isabet 1 puan).",
+    "progression": "İki halkayı üst üste kaçırmadan tamamlayan oyuncuya +1 ekstra takım bonusu.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-69",
@@ -3055,7 +4483,28 @@
     "prog": {
       "tr": "Kolay: Koç hareketleri yavaş yapar ve sesli ipucu verir. Zor: Koç \"TERS AYNA!\" dediğinde çocuklar koçun tam tersini (koç çömelirse yüksek dripling, kalkarsa alçak dripling) yapar.",
       "en": "Easier: Coach moves slowly and calls out cues aloud. Harder: Add an \"OPPOSITE MIRROR!\" round where children dribble high when the coach squats and low when the coach stands tall."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Koç hareketleri yavaş yapar ve sesli ipucu verir.",
+    "progression": "Koç \"TERS AYNA!\" dediğinde çocuklar koçun tam tersini (koç çömelirse yüksek dripling, kalkarsa alçak dripling) yapar.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-70",
@@ -3100,7 +4549,28 @@
     "prog": {
       "tr": "Kolay: Sadece koşu ve çift ayak duruşla ada yakalama. Zor: İki çocuk el ele veya omuz mesafesinde eşleşerek adaya aynı anda senkronize kayma ile ulaşır.",
       "en": "Easier: Run and stop on two feet at each island cone. Harder: Pair up side-by-side and defensive-slide in sync to reach the called island together."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece koşu ve çift ayak duruşla ada yakalama.",
+    "progression": "İki çocuk el ele veya omuz mesafesinde eşleşerek adaya aynı anda senkronize kayma ile ulaşır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-71",
@@ -3144,7 +4614,28 @@
     "prog": {
       "tr": "Kolay: Yerden sekerek paslarla 30 saniyede 12 pas hedefi. Zor: Her pas veren oyuncu pasından hemen sonra ortadaki iç huniye dokunup kendi köşesine geri açılır.",
       "en": "Easier: Use bounce passes with a goal of 12 clean catches in 30 seconds. Harder: After every pass, the passer must tap the nearest inner cone and pop back out before receiving the next pass."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yerden sekerek paslarla 30 saniyede 12 pas hedefi.",
+    "progression": "Her pas veren oyuncu pasından hemen sonra ortadaki iç huniye dokunup kendi köşesine geri açılır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-72",
@@ -3188,7 +4679,28 @@
     "prog": {
       "tr": "Kolay: Çembere daha yakın hunilerden panyalı atış (panya = 2 puan). Zor: Takım olarak 90 saniyede 3 fenerin tamamından en az 5'er Altın Fener (toplam 15 puan) toplama görevi.",
       "en": "Easier: Move the lantern cones closer and award 2 points for every square-hit backboard bank shot. Harder: Team challenge to light all three lanterns with 5 makes each within 90 seconds."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Çembere daha yakın hunilerden panyalı atış (panya = 2 puan).",
+    "progression": "Takım olarak 90 saniyede 3 fenerin tamamından en az 5'er Altın Fener (toplam 15 puan) toplama görevi.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-73",
@@ -3232,7 +4744,28 @@
     "prog": {
       "tr": "Kolay: Kapı aralığı geniş tutulur ve şifre sadece 1 sert dripling olur. Zor: Kapının içinden geçerken bacak arası veya el değiştirme şifresi eklenir.",
       "en": "Easier: Widen the gate and require just one pound dribble inside. Harder: Require a clean crossover inside the gate before exiting."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Kapı aralığı geniş tutulur ve şifre sadece 1 sert dripling olur.",
+    "progression": "Kapının içinden geçerken bacak arası veya el değiştirme şifresi eklenir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-74",
@@ -3277,7 +4810,28 @@
     "prog": {
       "tr": "Kolay: Sadece koşu ve çift ayak duruş. Zor: Her istasyon hunisine vardığında 360 derece kontrollü dönüş yapıp tekrar alçak duruşa inme.",
       "en": "Easier: Jogging and two-foot freeze stops only. Harder: Add a controlled 180-degree jump turn at each cone before freezing."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sadece koşu ve çift ayak duruş.",
+    "progression": "Her istasyon hunisine vardığında 360 derece kontrollü dönüş yapıp tekrar alçak duruşa inme.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-75",
@@ -3321,7 +4875,28 @@
     "prog": {
       "tr": "Kolay: Sabit pas tipiyle 45 saniyede 15 teslimat hedefi. Zor: Pas atan her kurye pasından sonra bir adım merkeze dokunup geri açılır.",
       "en": "Easier: Stick to one pass type with a 15-pass goal in 45 seconds. Harder: After every pass, sprint in to touch the center cone and pop back out."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Sabit pas tipiyle 45 saniyede 15 teslimat hedefi.",
+    "progression": "Pas atan her kurye pasından sonra bir adım merkeze dokunup geri açılır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-76",
@@ -3365,7 +4940,28 @@
     "prog": {
       "tr": "Kolay: Çembere değen her atış +1 Yıldız olarak sayılır. Zor: 2 dakika içinde 3 yıldızın her birinden en az 4'er isabet çıkarma zorunluluğu.",
       "en": "Easier: Award 1 Star for every rim hit to keep beginners encouraged. Harder: Each of the three star cones must record at least 4 makes within the 2-minute clock."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Çembere değen her atış +1 Yıldız olarak sayılır.",
+    "progression": "2 dakika içinde 3 yıldızın her birinden en az 4'er isabet çıkarma zorunluluğu.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-77",
@@ -3409,7 +5005,28 @@
     "prog": {
       "tr": "Kolay: Koç el işaretiyle birlikte vites numarasını sesli söyler. Zor: Koç yumruk yaparsa çocuklar kendi etrafında kontrollü bir dönüş yapıp diğer ele geçer.",
       "en": "Easier: Coach calls out the gear numbers aloud alongside the hand signs. Harder: A closed fist cues a controlled spin and hand switch."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Koç el işaretiyle birlikte vites numarasını sesli söyler.",
+    "progression": "Koç yumruk yaparsa çocuklar kendi etrafında kontrollü bir dönüş yapıp diğer ele geçer.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-78",
@@ -3454,7 +5071,28 @@
     "prog": {
       "tr": "Kolay: İstasyonda çift ayak alçak basketbol duruşunda donma. Zor: Tek ayak dengedeyken ellerle hayali uzay kaskını takma (gözler açık, gövde dik).",
       "en": "Easier: Freeze in a two-foot low basketball stance at each station. Harder: Tap both shoulders slowly while holding the 3-second single-leg balance."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "İstasyonda çift ayak alçak basketbol duruşunda donma.",
+    "progression": "Tek ayak dengedeyken ellerle hayali uzay kaskını takma (gözler açık, gövde dik).",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-79",
@@ -3498,7 +5136,28 @@
     "prog": {
       "tr": "Kolay: 3 saniye tutma süresi ve sadece göğüs pası. Zor: Koç \"TERS YÖN!\" dediğinde pas yönü anında değişir.",
       "en": "Easier: Allow 3 seconds per catch with chest passes only. Harder: Reverse passing direction immediately on the coach's \"SWITCH!\" call."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "3 saniye tutma süresi ve sadece göğüs pası.",
+    "progression": "Koç \"TERS YÖN!\" dediğinde pas yönü anında değişir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-80",
@@ -3542,7 +5201,28 @@
     "prog": {
       "tr": "Kolay: Çembere veya panya karesine değen her şut +1 Puan sayılır. Zor: Takım 2 dakikada 35 Altın Puan hedefler ve her oyuncunun zayıf taraf hunisinden en az 2 isabeti şarttır.",
       "en": "Easier: Award 1 point for any shot touching the rim or backboard square. Harder: Raise the team target to 35 points in 2 minutes with at least 2 makes per spot."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Çembere veya panya karesine değen her şut +1 Puan sayılır.",
+    "progression": "Takım 2 dakikada 35 Altın Puan hedefler ve her oyuncunun zayıf taraf hunisinden en az 2 isabeti şarttır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-81",
@@ -3586,7 +5266,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sabit yürüyüş temposunda sadece baskın elle oyna. Zorlaştır: Çift sayı gelince sağ, tek sayı gelince sol elle dripling zorunlu olsun.",
       "en": "Easier: Walk with dominant hand only. Harder: Even numbers require right hand, odd numbers require left hand."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sabit yürüyüş temposunda sadece baskın elle oyna. Zorlaştır: Çift sayı gelince sağ, tek sayı gelince sol elle dripling zorunlu olsun.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-82",
@@ -3630,7 +5331,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece sağa-sola tek yönlü ayna adımlarıyla oyna. Zorlaştır: Lider 10 saniyede bir değişsin ve dondurmada tek ayak denge ekle.",
       "en": "Easier: Mirror left-right slides only. Harder: Switch leaders every 10 seconds and freeze on one foot."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece sağa-sola tek yönlü ayna adımlarıyla oyna. Zorlaştır: Lider 10 saniyede bir değişsin ve dondurmada tek ayak denge ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-83",
@@ -3674,7 +5396,28 @@
     "prog": {
       "tr": "Kolaylaştır: Tek topla ve daha kısa köşe mesafesiyle oyna. Zorlaştır: İki topu aynı anda dolaştır ve koç 'TERS!' deyince yönü değiştir.",
       "en": "Easier: Use one ball with tighter corner spacing. Harder: Run two balls simultaneously and reverse on 'SWITCH!'."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Tek topla ve daha kısa köşe mesafesiyle oyna. Zorlaştır: İki topu aynı anda dolaştır ve koç 'TERS!' deyince yönü değiştir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-84",
@@ -3718,7 +5461,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hunileri bir adım yaklaştır ve hedefi 18 puan yap. Zorlaştır: Her oyuncu attıktan sonra saat yönünde bir sonraki istasyona kaysın.",
       "en": "Easier: Step cones closer and set target to 18 points. Harder: Rotate clockwise to the next station after every shot."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hunileri bir adım yaklaştır ve hedefi 18 puan yap. Zorlaştır: Her oyuncu attıktan sonra saat yönünde bir sonraki istasyona kaysın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-85",
@@ -3762,7 +5526,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: Koç 'FIRTINA!' dediğinde herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
       "en": "Easier: Use dominant hand only. Harder: On 'STORM!' everyone drops into 5 low protect dribbles in place."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: Koç 'FIRTINA!' dediğinde herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-86",
@@ -3806,7 +5591,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece koş ve dur komutlarıyla oyna. Zorlaştır: Dondurma sonrası geriye doğru kontrollü yan kayma ekle.",
       "en": "Easier: Use simple run-and-freeze cues only. Harder: Add a controlled lateral slide back after each freeze."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece koş ve dur komutlarıyla oyna. Zorlaştır: Dondurma sonrası geriye doğru kontrollü yan kayma ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-87",
@@ -3850,7 +5656,28 @@
     "prog": {
       "tr": "Kolaylaştır: Tek topla ve 2 saniye tutma süresiyle oyna. Zorlaştır: İki topu aynı çemberde eş zamanlı dolaştır.",
       "en": "Easier: Use one ball with a 2-second hold limit. Harder: Circulate two balls simultaneously around the circle."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Tek topla ve 2 saniye tutma süresiyle oyna. Zorlaştır: İki topu aynı çemberde eş zamanlı dolaştır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-88",
@@ -3894,7 +5721,28 @@
     "prog": {
       "tr": "Kolaylaştır: Merdiven hedefini 6 basamak yap. Zorlaştır: 5. basamaktan sonra hunileri 1 büyük adım geriye al.",
       "en": "Easier: Set the ladder goal to 6 rungs. Harder: Move cones one big step back after reaching rung 5."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Merdiven hedefini 6 basamak yap. Zorlaştır: 5. basamaktan sonra hunileri 1 büyük adım geriye al.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-89",
@@ -3938,7 +5786,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: Yörünge dönüşünde topu belden 1 tur çevirip devam et.",
       "en": "Easier: Use dominant hand only. Harder: Add one waist wrap during each orbit turn."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: Yörünge dönüşünde topu belden 1 tur çevirip devam et.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-90",
@@ -3982,7 +5851,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece 2 vites ve düz koşuyla oyna. Zorlaştır: İstasyon freninde tek ayak üzerinde 3 saniye denge ekle.",
       "en": "Easier: Use two straight-run gears only. Harder: Hold a 3-second single-leg balance at each station."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece 2 vites ve düz koşuyla oyna. Zorlaştır: İstasyon freninde tek ayak üzerinde 3 saniye denge ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-91",
@@ -4026,7 +5916,28 @@
     "prog": {
       "tr": "Kolaylaştır: Tek topla 5 tur hedefi koy. Zorlaştır: İki topu aynı anda zıt köşelerden başlat.",
       "en": "Easier: Use one ball with a 5-lap goal. Harder: Start two balls simultaneously from opposite corners."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Tek topla 5 tur hedefi koy. Zorlaştır: İki topu aynı anda zıt köşelerden başlat.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-92",
@@ -4070,7 +5981,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hunileri bir adım yaklaştırıp hedefi 20 puan yap. Zorlaştır: Her oyuncu attıktan sonra kendi ribaundunu alıp pasla sonraki arkadaşına versin.",
       "en": "Easier: Step cones closer with a 20-point target. Harder: Grab your own rebound and crisp-pass to the next shooter."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hunileri bir adım yaklaştırıp hedefi 20 puan yap. Zorlaştır: Her oyuncu attıktan sonra kendi ribaundunu alıp pasla sonraki arkadaşına versin.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-93",
@@ -4114,7 +6046,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: 'DALGA!' komutunda herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
       "en": "Easier: Use dominant hand only. Harder: On 'WAVE!' everyone drops into 5 low protect dribbles in place."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: 'DALGA!' komutunda herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-94",
@@ -4158,7 +6111,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece koş ve çift ayak dur komutlarıyla oyna. Zorlaştır: Fren sonrası geriye kontrollü yan kayma ekle.",
       "en": "Easier: Use run-and-stop cues only. Harder: Add a controlled lateral slide back after each brake."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece koş ve çift ayak dur komutlarıyla oyna. Zorlaştır: Fren sonrası geriye kontrollü yan kayma ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-95",
@@ -4202,7 +6176,28 @@
     "prog": {
       "tr": "Kolaylaştır: Tek topla 20 pas hedefi koy. Zorlaştır: İki topu aynı anda dolaştır ve 'TERS!' deyince yön değiştir.",
       "en": "Easier: Use one ball with a 20-pass goal. Harder: Run two balls simultaneously and reverse on 'SWITCH!'."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Tek topla 20 pas hedefi koy. Zorlaştır: İki topu aynı anda dolaştır ve 'TERS!' deyince yön değiştir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-96",
@@ -4246,7 +6241,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hedefi 16 puan yap. Zorlaştır: 12 puandan sonra hunileri bir büyük adım geriye al.",
       "en": "Easier: Set the team goal to 16 points. Harder: Move cones one big step back after 12 points."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hedefi 16 puan yap. Zorlaştır: 12 puandan sonra hunileri bir büyük adım geriye al.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-97",
@@ -4290,7 +6306,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: 'TRAFİK!' komutunda herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
       "en": "Easier: Use dominant hand only. Harder: On 'TRAFFIC!' everyone drops into 5 low protect dribbles in place."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: 'TRAFİK!' komutunda herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-98",
@@ -4334,7 +6371,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece koş ve dondur komutlarıyla oyna. Zorlaştır: Dondurma sonrası geriye yan kaymayla dön.",
       "en": "Easier: Use run-and-freeze cues only. Harder: Slide back laterally after every freeze."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece koş ve dondur komutlarıyla oyna. Zorlaştır: Dondurma sonrası geriye yan kaymayla dön.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-99",
@@ -4378,7 +6436,28 @@
     "prog": {
       "tr": "Kolaylaştır: Tek topla 5 tur hedefi koy. Zorlaştır: İki topu zıt köşelerden aynı anda başlat.",
       "en": "Easier: Use one ball with a 5-lap goal. Harder: Start two balls simultaneously from opposite corners."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Tek topla 5 tur hedefi koy. Zorlaştır: İki topu zıt köşelerden aynı anda başlat.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-100",
@@ -4422,7 +6501,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hunileri bir adım yaklaştırıp hedefi 22 puan yap. Zorlaştır: Her oyuncu kendi ribaundunu alıp pasla sonraki arkadaşına versin.",
       "en": "Easier: Step cones closer with a 22-point goal. Harder: Grab your own rebound and pass to the next shooter."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hunileri bir adım yaklaştırıp hedefi 22 puan yap. Zorlaştır: Her oyuncu kendi ribaundunu alıp pasla sonraki arkadaşına versin.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-101",
@@ -4466,7 +6566,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: 'METEOR!' komutunda herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
       "en": "Easier: Use dominant hand only. Harder: On 'METEOR!' everyone drops into 5 low protect dribbles in place."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece baskın elle oyna. Zorlaştır: 'METEOR!' komutunda herkes olduğu yerde 5 alçak koruma driplingi yapsın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-102",
@@ -4510,7 +6631,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece koş ve heykel komutlarıyla oyna. Zorlaştır: Heykel sonrası geriye kontrollü yan kayma ekle.",
       "en": "Easier: Use run-and-statue cues only. Harder: Add a controlled lateral slide back after each freeze."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece koş ve heykel komutlarıyla oyna. Zorlaştır: Heykel sonrası geriye kontrollü yan kayma ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-103",
@@ -4554,7 +6696,28 @@
     "prog": {
       "tr": "Kolaylaştır: Tek topla 20 pas hedefi koy. Zorlaştır: İki topu aynı anda dolaştır ve 'TERS!' deyince yön değiştir.",
       "en": "Easier: Use one ball with a 20-pass goal. Harder: Run two balls simultaneously and reverse on 'SWITCH!'."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Tek topla 20 pas hedefi koy. Zorlaştır: İki topu aynı anda dolaştır ve 'TERS!' deyince yön değiştir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-104",
@@ -4598,7 +6761,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hedefi 18 puan yap. Zorlaştır: 14 puandan sonra hunileri bir büyük adım geriye al.",
       "en": "Easier: Set the team goal to 18 points. Harder: Move cones one big step back after 14 points."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hedefi 18 puan yap. Zorlaştır: 14 puandan sonra hunileri bir büyük adım geriye al.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-105",
@@ -4642,7 +6826,28 @@
     "prog": {
       "tr": "Kolaylaştır: İki ayak üzerinde durarak 5 alçak dripling yap. Zorlaştır: Her yeni rampada zayıf elle dripling uygula.",
       "en": "Easier: Hold a two-foot stop for 5 low dribbles. Harder: Switch to the weak hand at every new pad."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: İki ayak üzerinde durarak 5 alçak dripling yap. Zorlaştır: Her yeni rampada zayıf elle dripling uygula.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-106",
@@ -4687,7 +6892,28 @@
     "prog": {
       "tr": "Kolaylaştır: Yer değiştirmeden sabit hat üzerinde 20 temiz pas hedefi koy. Zorlaştır: Tüm paslar yerden sekme pas olsun.",
       "en": "Easier: Complete 20 stationary bridge passes first. Harder: Use crisp bounce passes for every relay."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Yer değiştirmeden sabit hat üzerinde 20 temiz pas hedefi koy. Zorlaştır: Tüm paslar yerden sekme pas olsun.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-107",
@@ -4731,7 +6957,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hunileri potaya 1 adım yaklaştır. Zorlaştır: Her oyuncu bir sağ, bir sol panya açısından şut kullansın.",
       "en": "Easier: Move cones one step closer. Harder: Alternate right-side and left-side bank stations."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hunileri potaya 1 adım yaklaştır. Zorlaştır: Her oyuncu bir sağ, bir sol panya açısından şut kullansın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-108",
@@ -4776,7 +7023,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece ileri koşu ve iki ayak duruş komutları kullan. Zorlaştır: Komutlara 'Zıpla-Dön' (180° yumuşak iniş) ekle.",
       "en": "Easier: Use forward run and jump-stop cues only. Harder: Add a soft 180-degree jump-turn cue."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece ileri koşu ve iki ayak duruş komutları kullan. Zorlaştır: Komutlara 'Zıpla-Dön' (180° yumuşak iniş) ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-109",
@@ -4820,7 +7088,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece Yeşil ve Kırmızı komutlarını kullan. Zorlaştır: Sarı ışıkta zayıf elle dripling şartı koy.",
       "en": "Easier: Use only Green and Red cues. Harder: Require weak-hand dribbling on Yellow."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece Yeşil ve Kırmızı komutlarını kullan. Zorlaştır: Sarı ışıkta zayıf elle dripling şartı koy.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-110",
@@ -4865,7 +7154,28 @@
     "prog": {
       "tr": "Kolaylaştır: Huniye dokunmadan sabit üçlü paslaşma yap. Zorlaştır: Her ikinci pas yerden sekme pas olsun.",
       "en": "Easier: Complete stationary trio passes first. Harder: Make every second pass a sharp bounce pass."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Huniye dokunmadan sabit üçlü paslaşma yap. Zorlaştır: Her ikinci pas yerden sekme pas olsun.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-111",
@@ -4909,7 +7219,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hunileri bir adım potaya yaklaştır. Zorlaştır: Her oyuncu sağ ve sol kanattan dönüşümlü şut kullansın.",
       "en": "Easier: Move cones one step closer. Harder: Rotate players between right and left wings every turn."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hunileri bir adım potaya yaklaştır. Zorlaştır: Her oyuncu sağ ve sol kanattan dönüşümlü şut kullansın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-112",
@@ -4954,7 +7285,28 @@
     "prog": {
       "tr": "Kolaylaştır: Duruşları iki ayak üzerinde yap. Zorlaştır: Dönüşte 2 adımlık hızlı çıkış koşusu ekle.",
       "en": "Easier: Freeze on two feet. Harder: Add a two-step acceleration burst on the return cue."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Duruşları iki ayak üzerinde yap. Zorlaştır: Dönüşte 2 adımlık hızlı çıkış koşusu ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-113",
@@ -4998,7 +7350,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece baskın elle adaların etrafından dön. Zorlaştır: Dönüşte 2 saniye tek ayak denge driplingi ekle.",
       "en": "Easier: Use strong hand only. Harder: Add a two-second single-leg balance dribble at each island."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece baskın elle adaların etrafından dön. Zorlaştır: Dönüşte 2 saniye tek ayak denge driplingi ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-114",
@@ -5043,7 +7416,28 @@
     "prog": {
       "tr": "Kolaylaştır: Huniye koşmadan sabit hat üzerinde 20 temiz pas yap. Zorlaştır: Tüm paslar yerden sekme pas olsun.",
       "en": "Easier: Complete 20 stationary passes first. Harder: Use bounce passes for every relay."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Huniye koşmadan sabit hat üzerinde 20 temiz pas yap. Zorlaştır: Tüm paslar yerden sekme pas olsun.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-115",
@@ -5087,7 +7481,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hunileri bir adım potaya yaklaştır. Zorlaştır: Her oyuncu bir sağ, bir sol kanattan şut kullansın.",
       "en": "Easier: Move cones one step closer. Harder: Alternate right-side and left-side stations."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hunileri bir adım potaya yaklaştır. Zorlaştır: Her oyuncu bir sağ, bir sol kanattan şut kullansın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-116",
@@ -5132,7 +7547,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece ileri koşu ve duruş komutları kullan. Zorlaştır: Komutlara 'Tek Ayak Denge' duruşu ekle.",
       "en": "Easier: Use forward run and stop cues only. Harder: Add a single-leg balance freeze cue."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece ileri koşu ve duruş komutları kullan. Zorlaştır: Komutlara 'Tek Ayak Denge' duruşu ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-117",
@@ -5176,7 +7612,28 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece baskın elle gezegenleri gez. Zorlaştır: Her durakta 2 saniye tek ayak denge driplingi ekle.",
       "en": "Easier: Use strong hand only. Harder: Add a two-second single-leg balance dribble at each stop."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece baskın elle gezegenleri gez. Zorlaştır: Her durakta 2 saniye tek ayak denge driplingi ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-118",
@@ -5221,7 +7678,28 @@
     "prog": {
       "tr": "Kolaylaştır: Huniye koşmadan sabit üçlü paslaşma yap. Zorlaştır: Her ikinci pas yerden sekme pas olsun.",
       "en": "Easier: Complete stationary trio passes first. Harder: Make every second pass a sharp bounce pass."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Huniye koşmadan sabit üçlü paslaşma yap. Zorlaştır: Her ikinci pas yerden sekme pas olsun.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-119",
@@ -5265,7 +7743,28 @@
     "prog": {
       "tr": "Kolaylaştır: Hunileri bir adım potaya yaklaştır. Zorlaştır: Her oyuncu sağ ve sol kanattan dönüşümlü şut kullansın.",
       "en": "Easier: Move cones one step closer. Harder: Rotate players between right and left wings every turn."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Hunileri bir adım potaya yaklaştır. Zorlaştır: Her oyuncu sağ ve sol kanattan dönüşümlü şut kullansın.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   },
   {
     "id": "gm-120",
@@ -5310,6 +7809,27 @@
     "prog": {
       "tr": "Kolaylaştır: Sadece ileri koşu ve iki ayak duruş komutları kullan. Zorlaştır: 'KUPA!' komutunda tek ayak denge duruşu yap.",
       "en": "Easier: Use forward run and stop cues only. Harder: Freeze in a single-leg balance on 'TROPHY!'."
-    }
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Hızı ve savunma baskısını düşürerek temel formu sadeleştir.",
+    "progression": "Kolaylaştır: Sadece ileri koşu ve iki ayak duruş komutları kullan. Zorlaştır: 'KUPA!' komutunda tek ayak denge duruşu yap.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   }
 ]

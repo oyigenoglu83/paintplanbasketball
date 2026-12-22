@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=42" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=43" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -4434,654 +4434,43 @@
 
 
     const PRESET_TEMPLATES = [
-      {
-        id: 'tpl-u10-fun',
-        team: 'U10 (8-10 Yaş)', period: 'daily',
-        trTitle: 'U10 Keşif: Top Sevgisi, Denge & Oyun (60 dk)',
-        enTitle: 'U10 Discovery: Ball Mastery, Balance & Games (60 min)',
-        trNotes: 'Eğlenceli oyunlarla baş yukarıda dripling ve çift ayak duruş odağı',
-        enNotes: 'Game-based eyes-up dribbling and two-foot jump-stop focus',
-        items: [
-          { drillId: 'wu-8b', duration: 8 },
-          { drillId: 'gm-13', duration: 8 },
-          { drillId: 'fw-8', duration: 10 },
-          { drillId: 'bh-8', duration: 10 },
-          { drillId: 'sh-8', duration: 12 },
-          { drillId: 'gm-1', duration: 12 }
-        ]
-      },
-      {
-        id: 'tpl-u12-fund',
-        team: 'U12 (10-12 Yaş)', period: 'daily',
-        trTitle: 'U12 Temel Beceri: Hareketli Pas & Turnike Akışı (65 dk)',
-        enTitle: 'U12 Fundamentals: Motion Passing & Layup Flow (65 min)',
-        trNotes: 'Pas sonrası anında hareket ve her iki elle turnike bitirişi',
-        enNotes: 'Move immediately after passing and bilateral layup finishing',
-        items: [
-          { drillId: 'wu-10', duration: 8 },
-          { drillId: 'ath-10b', duration: 10 },
-          { drillId: 'pa-10b', duration: 11 },
-          { drillId: 'sh-10', duration: 12 },
-          { drillId: 'off-10', duration: 12 },
-          { drillId: 'ssg-10', duration: 12 }
-        ]
-      },
-      {
-        id: 'tpl-u14-team',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 Haftalık Ana Plan: Penetre-Ekstra Pas & Kabuk Savunma (75 dk)',
-        enTitle: 'U14 Weekly Core Plan: Drive-Extra Pass & Shell Defense (75 min)',
-        trNotes: 'Boyalı alana temas, ekstra pas ve sesli yardım savunması',
-        enNotes: 'Paint touch, one-more extra pass, and vocal help defense',
-        items: [
-          { drillId: 'wu-12', duration: 10 },
-          { drillId: 'ap-saq-12b', duration: 10 },
-          { drillId: 'fw-12b', duration: 12 },
-          { drillId: 'sh-12b', duration: 13 },
-          { drillId: 'def-12', duration: 15 },
-          { drillId: 'ssg-12', duration: 15 }
-        ]
-      },
-      {
-        id: 'tpl-u16-comp',
-        team: 'U16 (14-16 Yaş)', period: 'monthly',
-        trTitle: 'U16 Aylık Yarışma Bloğu: Pick & Roll, Geçiş & Kondisyon (80 dk)',
-        enTitle: 'U16 Monthly Competition Block: PnR, Transition & RSA (80 min)',
-        trNotes: 'Maç temposunda ikili oyun okuması, hızlı geçiş ve 4. periyot kondisyonu',
-        enNotes: 'Game-speed ball-screen reads, wave transition, and 4th-quarter stamina',
-        items: [
-          { drillId: 'wu-14', duration: 10 },
-          { drillId: 'bh-14b', duration: 12 },
-          { drillId: 'off-14', duration: 15 },
-          { drillId: 'def-14', duration: 14 },
-          { drillId: 'tr-14', duration: 15 },
-          { drillId: 'ap-str-14', duration: 14 }
-        ]
-      },
-      {
-        id: 'tpl-ath-nmt',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'Atletik Performans & Sakatlık Önleme Özel Seansı (55 dk)',
-        enTitle: 'Athletic Performance & Injury Prevention Session (55 min)',
-        trNotes: 'SAQ çabukluk, diz-bilek koruyucu iniş mekaniği ve basketbol core kuvveti',
-        enNotes: 'SAQ quickness, ACL/ankle landing mechanics, and basketball core stability',
-        items: [
-          { drillId: 'wu-12', duration: 8 },
-          { drillId: 'ap-saq-12', duration: 10 },
-          { drillId: 'ap-saq-12b', duration: 10 },
-          { drillId: 'ap-plyo-12', duration: 10 },
-          { drillId: 'ap-str-12', duration: 10 },
-          { drillId: 'ssg-12', duration: 7 }
-        ]
-      },
-      {
-        id: 'tpl-school-6-10',
-        team: 'Spor Okulu (6-8 Yaş)', period: 'daily',
-        trTitle: 'Spor Okulu Cumartesi: Eğlenceli Hareket, Pas & Oyun Şenliği (55 dk)',
-        enTitle: 'Sports School Saturday: Fun Movement, Passing & Game Fest (55 min)',
-        trNotes: 'Sıra beklemeden herkesin topla aktif olduğu yüksek eğlenceli hafta sonu akışı',
-        enNotes: 'Zero line-waiting weekend festival keeping every kid active with a ball',
-        items: [
-          { drillId: 'wu-8', duration: 8 },
-          { drillId: 'gm-13', duration: 8 },
-          { drillId: 'cut-8b', duration: 9 },
-          { drillId: 'gm-14', duration: 10 },
-          { drillId: 'sh-8', duration: 10 },
-          { drillId: 'gm-7', duration: 10 }
-        ]
-      },
-      {
-        id: 'tpl-u12-def-reb',
-        team: 'U12 (10-12 Yaş)', period: 'weekly',
-        trTitle: 'U12 Haftalık Savunma, Ribaunt & Hızlı Çıkış Planı (65 dk)',
-        enTitle: 'U12 Weekly Defense, Rebounding & Outlet Break Plan (65 min)',
-        trNotes: 'Alçak savunma kayması, çift el ribaunt ve kenar çıkış pasıyla hızlı hücum',
-        enNotes: 'Low defensive slides, two-hand rebounding, and sideline outlet fast breaks',
-        items: [
-          { drillId: 'wu-10b', duration: 8 },
-          { drillId: 'def-10', duration: 11 },
-          { drillId: 'reb-10', duration: 11 },
-          { drillId: 'tr-10b', duration: 12 },
-          { drillId: 'cut-10b', duration: 11 },
-          { drillId: 'gm-15', duration: 12 }
-        ]
-      },
-      {
-        id: 'tpl-u16-sh-off',
-        team: 'U16 (14-16 Yaş)', period: 'daily',
-        trTitle: 'U16 Günlük Şut, Flare Perde & 7 Sn Hücum Seansı (70 dk)',
-        enTitle: 'U16 Daily Shooting, Flare Screens & 7-Sec Offense (70 min)',
-        trNotes: 'Hareketli perdeden şut hazırlığı, boyalı alan teması ve hızlı karar verme',
-        enNotes: 'Off-screen shot preparation, mandatory paint touches, and quick decisions',
-        items: [
-          { drillId: 'wu-14', duration: 10 },
-          { drillId: 'fw-14b', duration: 12 },
-          { drillId: 'sh-14', duration: 12 },
-          { drillId: 'sh-14b', duration: 12 },
-          { drillId: 'cut-14', duration: 12 },
-          { drillId: 'ssg-14b', duration: 12 }
-        ]
-      },
-      {
-        id: 'tpl-u14-post-tr',
-        team: 'U14 (12-14 Yaş)', period: 'daily',
-        trTitle: 'U14 Günlük Post Besleme, UCLA Kat & 2v1 Trailer Geçiş (70 dk)',
-        enTitle: 'U14 Daily Post Entry, UCLA Cuts & 2v1 Trailer Break (70 min)',
-        trNotes: 'Yüksek post üzerinden topsuz kesmeler ve hızlı hücumda arkadan gelen uzun kullanımı',
-        enNotes: 'High-post split/UCLA cuts and using the trailing big in transition',
-        items: [
-          { drillId: 'wu-12b', duration: 10 },
-          { drillId: 'bh-12b', duration: 12 },
-          { drillId: 'cut-12b', duration: 12 },
-          { drillId: 'off-12b', duration: 12 },
-          { drillId: 'tr-12b', duration: 12 },
-          { drillId: 'ssg-12b', duration: 12 }
-        ]
-      },
-      {
-        id: 'tpl-u16-horns-trap',
-        team: 'U16 (14-16 Yaş)', period: 'weekly',
-        trTitle: 'U16 Haftalık Taktik: Horns Hücum, Spain PnR & No-Middle Savunma (80 dk)',
-        enTitle: 'U16 Weekly Tactics: Horns Offense, Spain PnR & No-Middle Defense (80 min)',
-        trNotes: 'Yarı saha set okumaları (Horns/Spain PnR) ve orta yasaklı agresif takım savunması',
-        enNotes: 'Half-court tactical reads (Horns/Spain PnR) paired with No-Middle team defense',
-        items: [
-          { drillId: 'wu-14b', duration: 10 },
-          { drillId: 'ap-saq-14b', duration: 12 },
-          { drillId: 'pa-14b', duration: 12 },
-          { drillId: 'off-14b', duration: 15 },
-          { drillId: 'off-14c', duration: 15 },
-          { drillId: 'ssg-14c', duration: 16 }
-        ]
-      },
-      {
-        id: 'tpl-u10-pass-space',
-        team: 'U10 (8-10 Yaş)', period: 'weekly',
-        trTitle: 'U10 Haftalık Paslaşma, Geniş Alan & Pusula Oyun Planı (60 dk)',
-        enTitle: 'U10 Weekly Passing, Wide Spacing & Compass Game Plan (60 min)',
-        trNotes: 'Huni kapılarına koşarak pas alma, kalabalıktan kaçınma ve eğlenceli oyunlar',
-        enNotes: 'Moving to target gates to receive passes, wide court spacing, and fun games',
-        items: [
-          { drillId: 'wu-8c', duration: 8 },
-          { drillId: 'gm-19', duration: 9 },
-          { drillId: 'pa-8c', duration: 10 },
-          { drillId: 'off-8c', duration: 11 },
-          { drillId: 'ssg-8c', duration: 12 },
-          { drillId: 'gm-20', duration: 10 }
-        ]
-      },
-      {
-        id: 'tpl-u14-skip-trap',
-        team: 'U14 (12-14 Yaş)', period: 'monthly',
-        trTitle: 'U14 Aylık Gelişim Bloğu: Skip Pas, Dip Sıkıştırma & Reaktif Çeviklik (75 dk)',
-        enTitle: 'U14 Monthly Development Block: Skip Passes, Baseline Traps & Reactive Agility (75 min)',
-        trNotes: 'Zayıf tarafa hızlı top aktarma, dip çizgi ikili sıkıştırma rotasyonu ve tek bacak iniş kontrolü',
-        enNotes: 'Cross-court skip-and-swing ball movement, baseline trap rotations, and single-leg landing control',
-        items: [
-          { drillId: 'wu-12c', duration: 9 },
-          { drillId: 'ath-12c', duration: 11 },
-          { drillId: 'ap-plyo-12c', duration: 11 },
-          { drillId: 'pa-12c', duration: 14 },
-          { drillId: 'def-12c', duration: 15 },
-          { drillId: 'ssg-12', duration: 15 }
-        ]
-      },
-      {
-        id: 'tpl-u12-flex-reversal',
-        team: 'U12 (10-12 Yaş)', period: 'monthly',
-        trTitle: 'U12 Aylık Takım Hücumu: Taraf Değiştirme, Köşe Doldurma & Laker Katı (70 dk)',
-        enTitle: 'U12 Monthly Team Offense: Ball Reversal, Corner Fill & Laker Cuts (70 min)',
-        trNotes: 'Topu Doğu-Batı çevirme, kesen oyuncunun yerini köşeden doldurma ve post üzerinden ver-kaç',
-        enNotes: 'East-to-West ball reversal, corner-to-wing replacement fills, and post give-and-go cuts',
-        items: [
-          { drillId: 'wu-10c', duration: 9 },
-          { drillId: 'fw-10c', duration: 11 },
-          { drillId: 'bh-10c', duration: 11 },
-          { drillId: 'cut-10c', duration: 12 },
-          { drillId: 'off-10c', duration: 13 },
-          { drillId: 'ssg-10c', duration: 14 }
-        ]
-      },
-      {
-        id: 'tpl-u16-zoom-blitz',
-        team: 'U16 (14-16 Yaş)', period: 'monthly',
-        trTitle: 'U16 Aylık Elit Paket: 5-Out Zoom, Sıkıştırma Yarma (Split) & Post Sıkıştırma (85 dk)',
-        enTitle: 'U16 Monthly Elite Block: 5-Out Zoom, Trap Splitting & Post Double-Teams (85 min)',
-        trNotes: 'Modern 5-Out Zoom DHO, ikili sıkıştırmayı ortadan delme ve alçak post rotasyonları',
-        enNotes: 'Modern 5-Out Zoom DHO actions, splitting ball-screen traps, and low-post trap rotations',
-        items: [
-          { drillId: 'wu-14c', duration: 10 },
-          { drillId: 'ap-saq-14d', duration: 12 },
-          { drillId: 'bh-14d', duration: 13 },
-          { drillId: 'pa-14c', duration: 13 },
-          { drillId: 'off-14d', duration: 18 },
-          { drillId: 'def-14c', duration: 19 }
-        ]
-      },
-      {
-        id: 'tpl-u14-flex-elevator',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 Haftalık Şutör Kurtarma: Flex, Blind-Pig & Pin-Down Şut Planı (75 dk)',
-        enTitle: 'U14 Weekly Shooter Actions: Flex, Blind-Pig & Pin-Down Shooting (75 min)',
-        trNotes: 'Topsuz perdelerden (Pin-down/Flex) kıvrılma-açılma okumaları ve yüksek post arka kapı pasları',
-        enNotes: 'Reading curl vs fade off pin-downs, Flex screen-the-screener timing, and Blind-Pig cuts',
-        items: [
-          { drillId: 'wu-12c', duration: 9 },
-          { drillId: 'ath-12d', duration: 10 },
-          { drillId: 'fw-12d', duration: 12 },
-          { drillId: 'sh-12d', duration: 14 },
-          { drillId: 'cut-12d', duration: 14 },
-          { drillId: 'off-12c', duration: 16 }
-        ]
-      },
-      {
-        id: 'tpl-u12-monthly-decision',
-        team: 'U12 (10-12 Yaş)', period: 'monthly',
-        trTitle: 'U12 Aylık Karar Verme & Avantaj Basketbolu (4 Hafta)',
-        enTitle: 'U12 Monthly Decision & Advantage Basketball (4 Weeks)',
-        trNotes: '1. Hafta: Triple-threat ayak oyunları ve tempo değişimi. 2. Hafta: Ver-git katları ve üçgen yerleşim. 3. Hafta: 2v1 hızlı hücum okuması. 4. Hafta: 2v2 huni avantajlı SSG turnuvası.',
-        enNotes: 'Week 1: Triple-threat footwork & pace change. Week 2: Give-and-go cuts & triangle spacing. Week 3: 2v1 transition reads. Week 4: 2v2 cone-advantage SSG tournament.',
-        items: [
-          { drillId: 'wu-10d', duration: 8 },
-          { drillId: 'ap-plyo-10e', duration: 8 },
-          { drillId: 'fw-10d', duration: 10 },
-          { drillId: 'bh-10d', duration: 10 },
-          { drillId: 'ct-10d', duration: 10 },
-          { drillId: 'of-10d', duration: 10 },
-          { drillId: 'tr-10d', duration: 10 },
-          { drillId: 'ssg-10d', duration: 12 },
-          { drillId: 'gm-39', duration: 10 },
-          { drillId: 'gm-40', duration: 10 }
-        ]
-      },
-      {
-        id: 'tpl-u16-monthly-pro-system',
-        team: 'U16 (14-16 Yaş)', period: 'monthly',
-        trTitle: 'U16 Aylık Pro Spacing, Spain PnR & Savunma Rotasyonları (4 Hafta)',
-        enTitle: 'U16 Monthly Pro Spacing, Spain PnR & Defensive Rotations (4 Weeks)',
-        trNotes: '1. Hafta: 5-10-5 çeviklik, ghost-screen şutlar ve Ice savunması. 2. Hafta: Spain PnR okumaları ve Kopenhag kuvveti. 3. Hafta: Serbest atış wedge box-out ve çapraz pliometrik. 4. Hafta: Tam hız 3v3/4v4 kombine maç simülasyonu.',
-        enNotes: 'Week 1: 5-10-5 COD, ghost-screen shooting & Ice coverage. Week 2: Spain PnR reads & Copenhagen groin strength. Week 3: Wedge box-out & diagonal plyometrics. Week 4: Full-speed 3v3/4v4 system scrimmage.',
-        items: [
-          { drillId: 'wu-14d', duration: 10 },
-          { drillId: 'ap-saq-14e', duration: 10 },
-          { drillId: 'ap-plyo-14e', duration: 10 },
-          { drillId: 'ap-str-14e', duration: 10 },
-          { drillId: 'ath-14d', duration: 10 },
-          { drillId: 'ps-14d', duration: 12 },
-          { drillId: 'sh-14d', duration: 12 },
-          { drillId: 'df-14d', duration: 12 },
-          { drillId: 'rb-14d', duration: 10 },
-          { drillId: 'ssg-14c', duration: 12 }
-        ]
-      },
-      {
-        id: 'tpl-u10-monthly-fundamentals',
-        team: 'U10 (8-10 Yaş)', period: 'monthly',
-        trTitle: 'U10 Aylık Temel Beceriler, Denge & Oyun İçi Karar (4 Hafta)',
-        enTitle: 'U10 Monthly Core Fundamentals, Balance & Game Decisions (4 Weeks)',
-        trNotes: '1. Hafta: 1-2 ritim stopları ve uçak dengesi pivotları. 2. Hafta: Trafik lambası dripling ve üçgen yerden pas. 3. Hafta: Dirsek adım-şut ve yüzücü ribaund sıyrılması. 4. Hafta: 4-Out pas çarkı ve 2 paslı boyalı alan kapısı SSG.',
-        enNotes: 'Week 1: 1-2 rhythm stops & airplane balance pivots. Week 2: Traffic-light dribbling & triangle bounce passing. Week 3: Elbow step-in shooting & swim-move rebounding. Week 4: 4-Out pass carousel & 2-pass paint-gate SSG.',
-        items: [
-          { drillId: 'wu-8e', duration: 8 },
-          { drillId: 'ap-saq-8f', duration: 8 },
-          { drillId: 'ap-str-8f', duration: 8 },
-          { drillId: 'fw-8e', duration: 10 },
-          { drillId: 'bh-8e', duration: 8 },
-          { drillId: 'ps-8e', duration: 8 },
-          { drillId: 'sh-8e', duration: 10 },
-          { drillId: 'of-8e', duration: 10 },
-          { drillId: 'rb-8e', duration: 8 },
-          { drillId: 'ssg-8e', duration: 10 },
-          { drillId: 'gm-45', duration: 8 },
-          { drillId: 'gm-48', duration: 10 }
-        ]
-      }
-,
-      {
-        id: 'tpl-u10-game-day-prep',
-        team: 'U10 (8-10 Yaş)', period: 'weekly',
-        trTitle: 'U10 Haftalık Maç Hazırlığı: V-Kat, Panyalı Şut & 2v2 Ver-Git (60 dk)',
-        enTitle: 'U10 Weekly Game-Day Prep: V-Cuts, Bank Shots & 2v2 Give-and-Go (60 min)',
-        trNotes: 'Parlak parmak ucu ısınması, yakala-çeneye al dengesi, V-kat boşa çıkma ve 2v2 dirsek hunili ver-git maç hazırlığı.',
-        enNotes: 'Fingertip warm-up, catch-and-chin balance, V-cut separation, and 2v2 elbow-cone give-and-go game preparation.',
-        items: [
-          { drillId: 'wu-8f', duration: 8 },
-          { drillId: 'ap-plyo-8f', duration: 8 },
-          { drillId: 'fw-8f', duration: 8 },
-          { drillId: 'ps-8f', duration: 8 },
-          { drillId: 'ct-8f', duration: 9 },
-          { drillId: 'sh-8f', duration: 9 },
-          { drillId: 'ssg-8f', duration: 10 }
-        ]
-      }
-,
-      {
-        id: 'tpl-u14-transition-press-break',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 Haftalık Hızlı Hücum, 4-Out Flash & Topsuz Perde Seansı (70 dk)',
-        enTitle: 'U14 Weekly Fast Break, 4-Out Flash & Off-Ball Screen Session (70 min)',
-        trNotes: 'Eşli çift top ısınma, elmas çeviklik, spin-seal ayak oyunu, 3 koridor hızlı hücum ve topsuz perde zorunluluklu 3v3 SSG.',
-        enNotes: 'Two-ball partner warm-up, diamond agility, spin-seal footwork, 3-lane transition, and mandatory off-ball screen 3v3 SSG.',
-        items: [
-          { drillId: 'wu-12f', duration: 8 },
-          { drillId: 'ap-plyo-12g', duration: 8 },
-          { drillId: 'ath-12f', duration: 9 },
-          { drillId: 'fw-12f', duration: 9 },
-          { drillId: 'ps-12f', duration: 9 },
-          { drillId: 'tr-12f', duration: 9 },
-          { drillId: 'df-12f', duration: 9 },
-          { drillId: 'ssg-12f', duration: 9 }
-        ]
-      }
-,
-      {
-        id: 'tpl-u12-defensive-wall',
-        team: 'U12 (10-12 Yaş)', period: 'weekly',
-        trTitle: 'U12 Haftalık Savunma Duvarı, Kapatma & Hızlı Hücum Seansı (65 dk)',
-        enTitle: 'U12 Weekly Defensive Wall, Closeout & Fast-Break Session (65 min)',
-        trNotes: 'Kalça açma ısınması, şerit kapatma ve sahipsiz top kapma, kanat pasını kapatma, dirsek box-out ve 2v1 bırakma paslı hızlı hücum.',
-        enNotes: 'Hip-gate warm-up, lane closeout & loose-ball scoop, wing denial into help drop, elbow box-out, and 2v1 drop-pass transition.',
-        items: [
-          { drillId: 'wu-10f', duration: 8 },
-          { drillId: 'ap-saq-10g', duration: 8 },
-          { drillId: 'ath-10f', duration: 9 },
-          { drillId: 'df-10f', duration: 10 },
-          { drillId: 'rb-10f', duration: 9 },
-          { drillId: 'tr-10f', duration: 10 },
-          { drillId: 'ssg-10f', duration: 11 }
-        ]
-      }
-,
-      {
-        id: 'tpl-mobility-recovery',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 Eklem Mobilizasyonu, Sakatlık Önleme & Toparlanma Seansı (45 dk)',
-        enTitle: 'U14 Joint Mobility, Injury Prevention & Recovery Session (45 min)',
-        trNotes: 'Yüksek maç/idman haftalarında eklem sağlığını koruyan dinamik mobilizasyon, 90/90 kalça açılışı, kasık esnekliği ve hafif tempo şut/pas toparlanma akışı.',
-        enNotes: 'Active recovery and joint-prep session for heavy game weeks: dynamic mobility, 90/90 hips, adductor glides, and low-impact shooting/passing rhythm.',
-        items: [
-          { drillId: 'ap-mob-12a', duration: 8 },
-          { drillId: 'ap-mob-12b', duration: 8 },
-          { drillId: 'ap-mob-12c', duration: 8 },
-          { drillId: 'ps-12g', duration: 10 },
-          { drillId: 'sh-12g', duration: 11 }
-        ]
-      }
-,
-      {
-        id: 'tpl-u16-clutch-endgame',
-        team: 'U16 (14-16 Yaş)', period: 'weekly',
-        trTitle: 'U16 Haftalık Maç Sonu, Double-Drag & Blitz Kısa Devrilme Seansı (75 dk)',
-        enTitle: 'U16 Weekly Endgame, Double-Drag & Blitz Short-Roll Session (75 min)',
-        trNotes: 'CARs eklem hazırlığı, perde reddi veer-step bitiriş, Double-Drag throwback okuması, Next savunma rotasyonu ve blitz short-roll 3v3 SSG.',
-        enNotes: 'CARs joint prep, screen-reject veer finishes, Double-Drag throwback reads, Next defensive rotation, and blitz short-roll 3v3 SSG.',
-        items: [
-          { drillId: 'wu-14g', duration: 9 },
-          { drillId: 'ap-mob-14d', duration: 8 },
-          { drillId: 'bh-14g', duration: 10 },
-          { drillId: 'ps-14g', duration: 10 },
-          { drillId: 'sh-14g', duration: 10 },
-          { drillId: 'df-14g', duration: 10 },
-          { drillId: 'ssg-14g', duration: 10 },
-          { drillId: 'ap-mob-14e', duration: 8 }
-        ]
-      }
-,
-      {
-        id: 'tpl-u10-ball-security-vision',
-        team: 'U10 (8-10 Yaş)', period: 'weekly',
-        trTitle: 'U10 Haftalık Top Koruma, Saha Görüşü & Eklem Mobilitesi Seansı (60 dk)',
-        enTitle: 'U10 Weekly Ball Security, Court Vision & Joint Mobility Session (60 min)',
-        trNotes: 'Baş üstü yüksek sekme ısınması, fok-yavru köpek omurga mobilitesi, yakala-çeneye al-alçak süpür, asansör dripling, gülen yüz şut yayı ve Hazine Karesi 2v2 SSG.',
-        enNotes: 'Overhead high-skip warm-up, seal-to-puppy mobility, catch-chin-sweep footwork, elevator dribbling, smiling-arc shooting, and Treasure Box 2v2 SSG.',
-        items: [
-          { drillId: 'wu-8h', duration: 8 },
-          { drillId: 'ap-mob-8f', duration: 6 },
-          { drillId: 'fw-8h', duration: 8 },
-          { drillId: 'bh-8h', duration: 8 },
-          { drillId: 'ps-8h', duration: 8 },
-          { drillId: 'sh-8h', duration: 8 },
-          { drillId: 'ssg-8h', duration: 8 },
-          { drillId: 'ap-mob-8g', duration: 6 }
-        ]
-      }
-
-,
-      {
-        id: 'tpl-u14-two-way-spacing-mobility',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 Çift Yönlü Spacing, Paint-Touch Ekstra Pas & Eklem Mobilitesi Seansı (75 dk)',
-        enTitle: 'U14 Two-Way Spacing, Paint-Touch Extra Pass & Joint Mobility Session (75 min)',
-        trNotes: 'Üç koridor kalça açma ısınması, combat-base ayak bileği mobilitesi, cep çekişi dripling, flare-out şut, boyalı alan teması + ekstra pas hücumu, X-out savunma rotasyonu ve Dirsek Kapısı 3v3 SSG.',
-        enNotes: 'Three-lane hip-gate warm-up, combat-base ankle mobility, pocket-pull dribbling, flare-out shooting, paint-touch extra-pass offense, X-out defensive rotation, and Elbow-Gate 3v3 SSG.',
-        items: [
-          { drillId: 'wu-12h', duration: 8 },
-          { drillId: 'ap-mob-12g', duration: 7 },
-          { drillId: 'bh-12h', duration: 10 },
-          { drillId: 'ps-12h', duration: 10 },
-          { drillId: 'sh-12h', duration: 10 },
-          { drillId: 'off-12h', duration: 10 },
-          { drillId: 'df-12h', duration: 10 },
-          { drillId: 'ssg-12h', duration: 10 }
-        ]
-      }
-
-,
-      {
-        id: 'tpl-u12-agility-finishing-flow',
-        team: 'U12 (10-12 Yaş)', period: 'daily',
-        trTitle: 'U12 Çeviklik, Euro-Adım Bitiriş & Backdoor Kesme Akışı (60 dk)',
-        enTitle: 'U12 Agility, Euro-Step Finishing & Backdoor Cut Flow (60 min)',
-        trNotes: 'Çapraz koridor iki toplu ısınma, derin squat kalça mobilitesi, kanat jab + Euro-adım bitirişi, üçgen in-and-out dripling, nail flaş pas aktarımı, arka kapı kesmesi ve İki Köşe Dokunuşu 3v3 SSG.',
-        enNotes: 'Diagonal two-ball warm-up, deep-squat mobility, wing jab into Euro-step finish, triangle in-and-out dribble, nail flash ball reversal, backdoor cut, and Dual-Block Touch 3v3 SSG.',
-        items: [
-          { drillId: 'wu-10i', duration: 8 },
-          { drillId: 'ap-mob-10h', duration: 6 },
-          { drillId: 'fw-10i', duration: 8 },
-          { drillId: 'bh-10i', duration: 8 },
-          { drillId: 'ps-10i', duration: 8 },
-          { drillId: 'ct-10i', duration: 10 },
-          { drillId: 'ssg-10i', duration: 12 }
-        ]
-      }
-
-,
-      {
-        id: 'tpl-u16-read-react-endgame',
-        team: 'U16 (14-16 Yaş)', period: 'weekly',
-        trTitle: 'U16 Çift Yönlü Read & React, İkiz Perde & Drop-Tag Savunma Seansı (75 dk)',
-        enTitle: 'U16 Two-Way Read & React, Double-Drag & Drop-Tag Defense Session (75 min)',
-        trNotes: 'Çift kanat split-step ısınması, adduktor + açık kitap torasik mobilitesi, retreat-behind 1v1 dripling, sol PnR short-roll okuması, sol DHO şut, sol ikiz perde hücumu, drop & low-tag savunma ve 4v4 Hockey-Assist SSG.',
-        enNotes: 'Dual-wing split-step warm-up, adductor open-book mobility, retreat-behind 1v1, left PnR short-roll reads, left DHO shooting, left double-drag offense, drop & low-tag defense, and 4v4 Hockey-Assist SSG.',
-        items: [
-          { drillId: 'wu-14i', duration: 8 },
-          { drillId: 'ap-mob-14h', duration: 7 },
-          { drillId: 'bh-14i', duration: 10 },
-          { drillId: 'ps-14i', duration: 10 },
-          { drillId: 'sh-14i', duration: 10 },
-          { drillId: 'off-14i', duration: 10 },
-          { drillId: 'df-14i', duration: 10 },
-          { drillId: 'ssg-14i', duration: 10 }
-        ]
-      },
-      {
-        id: 'tpl-u10-footwork-balance-joy',
-        team: 'U10 (8-10 Yaş)', period: 'weekly',
-        trTitle: 'U10 Ayak İşi, Denge & Oyun Neşesi (60 dk)',
-        enTitle: 'U10 Footwork, Balance & Game Joy (60 min)',
-        trNotes: '8–10 yaş için 4 temel beceri, mobilizasyon ve sıfır beklemeli Şifre Kırıcı Dripling oyunuyla dengeli 60 dakikalık akış.',
-        enNotes: 'Balanced 60-minute flow for ages 8–10 combining fundamentals, mobility, and the zero-wait Code-Breaker Dribble Bridge game.',
-        items: [
-          { drillId: 'wu-8j', duration: 7 },
-          { drillId: 'ap-mob-8i', duration: 6 },
-          { drillId: 'bh-8j', duration: 8 },
-          { drillId: 'ps-8j', duration: 8 },
-          { drillId: 'ft-8j', duration: 8 },
-          { drillId: 'sh-8j', duration: 8 },
-          { drillId: 'df-8j', duration: 7 },
-          { drillId: 'gm-81', duration: 8 }
-        ]
-      },
-      {
-        id: 'tpl-u14-spacing-pick-defense',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 İkili Oyun, Alan Paylaşımı & Savunma Akışı (75 dk)',
-        enTitle: 'U14 Pick-and-Roll, Spacing & Defense Flow (75 min)',
-        trNotes: '12–14 yaş için 5-out yerleşim, ikili oyun hücum/savunma okumaları, ekstra pas 3v3 ve yüksek tempolu ısınma içeren 75 dakikalık komple plan.',
-        enNotes: 'Complete 75-minute session for ages 12–14 blending 5-out spacing, pick-and-roll reads, drop defense, and extra-pass 3v3.',
-        items: [
-          { drillId: 'wu-12j', duration: 8 },
-          { drillId: 'ap-mob-12i', duration: 7 },
-          { drillId: 'bh-12j', duration: 9 },
-          { drillId: 'sh-12j', duration: 10 },
-          { drillId: 'off-12j', duration: 10 },
-          { drillId: 'df-12j', duration: 10 },
-          { drillId: 'sp-12j', duration: 10 },
-          { drillId: 'ssg-12j', duration: 11 }
-        ]
-      },
-      {
-        id: 'tpl-u12-transition-defense-flow',
-        team: 'U12 (10-12 Yaş)', period: 'weekly',
-        trTitle: 'U12 Hızlı Hücum, Kapatma Savunması & Zincir Pas (60 dk)',
-        enTitle: 'U12 Transition, Closeout Defense & Chain Pass (60 min)',
-        trNotes: '10–12 yaş için 2v1 hızlı hücum kararları, kanat kapatma savunması, mobilizasyon ve Yıldırım Zincir Pas oyunuyla dengeli 60 dakikalık akış.',
-        enNotes: 'Balanced 60-minute session for ages 10–12 combining 2v1 transition reads, wing closeouts, mobility, and the Lightning Chain Pass game.',
-        items: [
-          { drillId: 'wu-10k', duration: 8 },
-          { drillId: 'ap-mob-10j', duration: 7 },
-          { drillId: 'bh-10k', duration: 8 },
-          { drillId: 'ps-10k', duration: 8 },
-          { drillId: 'df-10k', duration: 9 },
-          { drillId: 'tr-10k', duration: 10 },
-          { drillId: 'gm-91', duration: 10 }
-        ]
-      },
-      {
-        id: 'tpl-u16-halfcourt-execution-lab',
-        team: 'U16 (14-16 Yaş)', period: 'weekly',
-        trTitle: 'U16 Yarı Saha Uygulama, X-Out Savunma & 0.5 Sn Karar (75 dk)',
-        enTitle: 'U16 Half-Court Execution, X-Out Defense & 0.5s Trigger (75 min)',
-        trNotes: '14–16 yaş için yüksek post pasörlüğü, 5-out perde/slip akışı, X-out yardım savunması ve 0.5 sn karar 4v4 oyunuyla 75 dakikalık maç temposu planı.',
-        enNotes: 'Game-speed 75-minute session for ages 14–16 combining high-post playmaking, 5-out pin-down/slip, X-out defense, and 0.5s trigger 4v4.',
-        items: [
-          { drillId: 'wu-14k', duration: 9 },
-          { drillId: 'ap-mob-14j', duration: 8 },
-          { drillId: 'ps-14k', duration: 10 },
-          { drillId: 'sh-14k', duration: 10 },
-          { drillId: 'off-14k', duration: 11 },
-          { drillId: 'df-14k', duration: 11 },
-          { drillId: 'ssg-14k', duration: 16 }
-        ]
-      },
-      {
-        id: 'tpl-u10-golden-100-games-fest',
-        team: 'U10 (8-10 Yaş)', period: 'weekly',
-        trTitle: 'U10 100. Oyun Festivali: Temel Beceri & Altın Panya (60 dk)',
-        enTitle: 'U10 100th Game Festival: Fundamentals & Golden Bank (60 min)',
-        trNotes: '8–10 yaş için 100. spor okulu oyunu (Altın Panya Şampiyonluk Turu), vitesli dripling, üçgen pas ve çocuk duruşu soğumasıyla dengeli 60 dakikalık şenlik planı.',
-        enNotes: 'Celebratory 60-minute flow for ages 8–10 featuring the 100th sports-school game (Golden Bank Championship), gear-shift dribbling, triangle passing, and child-pose cooldown.',
-        items: [
-          { drillId: 'wu-8l', duration: 7 },
-          { drillId: 'ap-mob-8k', duration: 7 },
-          { drillId: 'bh-8l', duration: 8 },
-          { drillId: 'ps-8l', duration: 8 },
-          { drillId: 'ft-8l', duration: 8 },
-          { drillId: 'sh-8l', duration: 9 },
-          { drillId: 'gm-100', duration: 13 }
-        ]
-      },
-      {
-        id: 'tpl-u14-defense-transition-mastery',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 Savunma, Ribaund & 3v2 Geçiş Ustalığı (75 dk)',
-        enTitle: 'U14 Defense, Rebounding & 3v2 Transition Mastery (75 min)',
-        trNotes: '12–14 yaş için ikili oyun drop savunması, kanat box-out ribaund, 3v2 hızlı hücum, 5-out dönüş ve boyalı alan ekstra pas 3v3 oyunuyla 75 dakikalık akış.',
-        enNotes: '75-minute flow for ages 12–14 blending ball-screen drop defense, wing box-outs, 3v2 fast breaks, 5-out circle motion, and paint-touch extra-pass 3v3.',
-        items: [
-          { drillId: 'wu-12l', duration: 8 },
-          { drillId: 'ap-mob-12k', duration: 7 },
-          { drillId: 'bh-12l', duration: 9 },
-          { drillId: 'df-12l', duration: 10 },
-          { drillId: 'rb-12l', duration: 9 },
-          { drillId: 'tr-12l', duration: 10 },
-          { drillId: 'sp-12l', duration: 11 },
-          { drillId: 'ssg-12l', duration: 11 }
-        ]
-      },
-      {
-        id: 'tpl-u12-900-milestone-complete',
-        team: 'U12 (10-12 Yaş)', period: 'weekly',
-        trTitle: 'U12 900. Çalışma Özel: Tam Saha Beceri & Oyun Akışı (70 dk)',
-        enTitle: 'U12 900-Module Milestone: Complete Skill & Game Flow (70 min)',
-        trNotes: '10–12 yaş için dinamik paslı ısınma, üçgen hesitation dripling, elmas pas ağı, dirsek şutu, 2v2 yardım savunması, boyalı alan 3v3 oyunu ve Köprü Pas Ekspresi ile 70 dakikalık komple antrenman.',
-        enNotes: 'Complete 70-minute U12 session combining dynamic pass warm-up, triangle hesitation dribbling, diamond passing, elbow shooting, 2v2 help defense, 3v3 paint-touch game, and Bridge Pass Express.',
-        items: [
-          { drillId: 'wu-10m', duration: 8 },
-          { drillId: 'ap-mob-10l', duration: 7 },
-          { drillId: 'bh-10m', duration: 9 },
-          { drillId: 'ps-10m', duration: 8 },
-          { drillId: 'sh-10m', duration: 9 },
-          { drillId: 'df-10m', duration: 9 },
-          { drillId: 'ssg-10m', duration: 10 },
-          { drillId: 'gm-106', duration: 10 }
-        ]
-      },
-      {
-        id: 'tpl-u16-match-tempo-execution',
-        team: 'U16 (14-16 Yaş)', period: 'weekly',
-        trTitle: 'U16 Maç Temposu Karar, Kısa Devrilme & 4v4 Rotasyon (80 dk)',
-        enTitle: 'U16 Match-Tempo Execution, Short-Roll & 4v4 Rotation (80 min)',
-        trNotes: '14–16 yaş için üç koridor tempo ısınması, baskıda geri çekilme, closeout okumalı şut, ikili oyun kısa devrilme, 4v4 yardım-rotasyon savunması, 4v3 erken hücum ve 12 sn avantaj 4v4 oyunu.',
-        enNotes: '80-minute U16 session blending three-lane tempo warm-up, retreat-dribble pressure relief, live closeout shooting, short-roll playmaking, 4v4 help-rotate defense, 4v3 early offense, and 12s advantage 4v4.',
-        items: [
-          { drillId: 'wu-14m', duration: 9 },
-          { drillId: 'ap-mob-14l', duration: 8 },
-          { drillId: 'bh-14m', duration: 10 },
-          { drillId: 'sh-14m', duration: 10 },
-          { drillId: 'off-14m', duration: 11 },
-          { drillId: 'df-14m', duration: 10 },
-          { drillId: 'tr-14m', duration: 10 },
-          { drillId: 'ssg-14m', duration: 12 }
-        ]
-      },
-      {
-        id: 'tpl-u10-joyful-complete-session',
-        team: 'U10 (8-10 Yaş)', period: 'weekly',
-        trTitle: 'U10 Neşeli Temel Beceri, Denge & Oyun Akışı (65 dk)',
-        enTitle: 'U10 Joyful Fundamentals, Balance & Game Flow (65 min)',
-        trNotes: '8–10 yaş için renkli huni ısınması, iki el koridor driplingi, üçgen pas, yakın açı panya şutu, pas-kes temeli, 2v2 mini maç, Korsan Hazinesi oyunu ve kedi-inek soğumasıyla 65 dakikalık neşeli akış.',
-        enNotes: 'Joyful 65-minute U10 flow blending color-cone warm-up, two-hand corridor dribbling, triangle passing, close bank shooting, give-and-go basics, 2v2 mini game, Pirate Treasure game, and cat-cow cool-down.',
-        items: [
-          { drillId: 'wu-8n', duration: 8 },
-          { drillId: 'bh-8n', duration: 9 },
-          { drillId: 'ps-8n', duration: 8 },
-          { drillId: 'sh-8n', duration: 9 },
-          { drillId: 'off-8n', duration: 8 },
-          { drillId: 'ssg-8n', duration: 9 },
-          { drillId: 'gm-113', duration: 8 },
-          { drillId: 'ap-mob-8m', duration: 6 }
-        ]
-      },
-      {
-        id: 'tpl-u14-1000-grand-milestone',
-        team: 'U14 (12-14 Yaş)', period: 'weekly',
-        trTitle: 'U14 1.000 Çalışma Özel: Komple Hücum, Savunma & Geçiş (75 dk)',
-        enTitle: 'U14 1,000-Module Milestone: Complete Offense, Defense & Transition (75 min)',
-        trNotes: '1.000 çalışmalık kütüphane dönüm noktası için 12–14 yaş komple antrenman: çift top üçgen ısınma, çapraz geçiş, dirsek şutu, ikili oyun cep pası, 3v3 yardım savunması, 3v2 hızlı hücum, 1 sn karar 3v3 oyunu ve torasik mobilite soğuması.',
-        enNotes: '1,000-module milestone U14 session combining two-ball triangle warm-up, double-cross kick-out, elbow shooting, 2v2 ball-screen pocket pass, 3v3 shell defense, 3v2 fast break, 1-second 3v3 game, and thoracic mobility cool-down.',
-        items: [
-          { drillId: 'wu-12n', duration: 8 },
-          { drillId: 'bh-12n', duration: 9 },
-          { drillId: 'sh-12n', duration: 10 },
-          { drillId: 'off-12n', duration: 10 },
-          { drillId: 'df-12n', duration: 10 },
-          { drillId: 'tr-12n', duration: 10 },
-          { drillId: 'ssg-12n', duration: 10 },
-          { drillId: 'ap-mob-12m', duration: 8 }
-        ]
-      }
-
+      {"id":"tpl-u10-fun","team":"U10 (8-10 Yaş)","period":"daily","trTitle":"U10 Keşif: Top Sevgisi, Denge & Oyun (60 dk)","enTitle":"U10 Discovery: Ball Mastery, Balance & Games (60 min)","trNotes":"Eğlenceli oyunlarla baş yukarıda dripling ve çift ayak duruş odağı","enNotes":"Game-based eyes-up dribbling and two-foot jump-stop focus","items":[{"drillId":"wu-8b","duration":8},{"drillId":"fw-8","duration":10},{"drillId":"bh-8","duration":8},{"drillId":"sh-8","duration":10},{"drillId":"gm-13","duration":8},{"drillId":"gm-1","duration":10},{"drillId":"ap-mob-8a","duration":6}]},
+      {"id":"tpl-u12-fund","team":"U12 (10-12 Yaş)","period":"daily","trTitle":"U12 Temel Beceri: Hareketli Pas & Turnike Akışı (65 dk)","enTitle":"U12 Fundamentals: Motion Passing & Layup Flow (65 min)","trNotes":"Pas sonrası anında hareket ve her iki elle turnike bitirişi","enNotes":"Move immediately after passing and bilateral layup finishing","items":[{"drillId":"wu-10","duration":8},{"drillId":"ath-10b","duration":10},{"drillId":"pa-10b","duration":11},{"drillId":"sh-10","duration":10},{"drillId":"off-10","duration":10},{"drillId":"ssg-10","duration":10},{"drillId":"ap-mob-10a","duration":6}]},
+      {"id":"tpl-u14-team","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Haftalık Ana Plan: Penetre-Ekstra Pas & Kabuk Savunma (75 dk)","enTitle":"U14 Weekly Core Plan: Drive-Extra Pass & Shell Defense (75 min)","trNotes":"Boyalı alana temas, ekstra pas ve sesli yardım savunması","enNotes":"Paint touch, one-more extra pass, and vocal help defense","items":[{"drillId":"wu-12","duration":10},{"drillId":"ap-saq-12b","duration":10},{"drillId":"fw-12b","duration":12},{"drillId":"sh-12b","duration":11},{"drillId":"def-12","duration":13},{"drillId":"ssg-12","duration":13},{"drillId":"ap-mob-12a","duration":6}]},
+      {"id":"tpl-u16-comp","team":"U16 (14-16 Yaş)","period":"monthly","trTitle":"U16 Aylık Yarışma Bloğu: Pick & Roll, Geçiş & Kondisyon (80 dk)","enTitle":"U16 Monthly Competition Block: PnR, Transition & RSA (80 min)","trNotes":"Maç temposunda ikili oyun okuması, hızlı geçiş ve 4. periyot kondisyonu","enNotes":"Game-speed ball-screen reads, wave transition, and 4th-quarter stamina","items":[{"drillId":"wu-14","duration":10},{"drillId":"bh-14b","duration":12},{"drillId":"off-14","duration":15},{"drillId":"def-14","duration":12},{"drillId":"tr-14","duration":13},{"drillId":"ap-str-14","duration":12},{"drillId":"ap-mob-14a","duration":6}]},
+      {"id":"tpl-ath-nmt","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"Atletik Performans & Sakatlık Önleme Özel Seansı (55 dk)","enTitle":"Athletic Performance & Injury Prevention Session (55 min)","trNotes":"SAQ çabukluk, diz-bilek koruyucu iniş mekaniği ve basketbol core kuvveti","enNotes":"SAQ quickness, ACL/ankle landing mechanics, and basketball core stability","items":[{"drillId":"wu-12","duration":8},{"drillId":"ap-saq-12","duration":10},{"drillId":"ap-saq-12b","duration":8},{"drillId":"ap-plyo-12","duration":8},{"drillId":"ssg-12","duration":7},{"drillId":"ap-str-12","duration":8},{"drillId":"ap-mob-12a","duration":6}]},
+      {"id":"tpl-school-6-10","team":"Spor Okulu (6-8 Yaş)","period":"daily","trTitle":"Spor Okulu Cumartesi: Eğlenceli Hareket, Pas & Oyun Şenliği (55 dk)","enTitle":"Sports School Saturday: Fun Movement, Passing & Game Fest (55 min)","trNotes":"Sıra beklemeden herkesin topla aktif olduğu yüksek eğlenceli hafta sonu akışı","enNotes":"Zero line-waiting weekend festival keeping every kid active with a ball","items":[{"drillId":"wu-8","duration":8},{"drillId":"sh-8","duration":10},{"drillId":"gm-13","duration":8},{"drillId":"cut-8b","duration":7},{"drillId":"gm-14","duration":8},{"drillId":"gm-7","duration":8},{"drillId":"ap-mob-8a","duration":6}]},
+      {"id":"tpl-u12-def-reb","team":"U12 (10-12 Yaş)","period":"weekly","trTitle":"U12 Haftalık Savunma, Ribaunt & Hızlı Çıkış Planı (65 dk)","enTitle":"U12 Weekly Defense, Rebounding & Outlet Break Plan (65 min)","trNotes":"Alçak savunma kayması, çift el ribaunt ve kenar çıkış pasıyla hızlı hücum","enNotes":"Low defensive slides, two-hand rebounding, and sideline outlet fast breaks","items":[{"drillId":"wu-10b","duration":8},{"drillId":"def-10","duration":11},{"drillId":"reb-10","duration":11},{"drillId":"cut-10b","duration":9},{"drillId":"gm-15","duration":10},{"drillId":"tr-10b","duration":10},{"drillId":"ap-mob-10a","duration":6}]},
+      {"id":"tpl-u16-sh-off","team":"U16 (14-16 Yaş)","period":"daily","trTitle":"U16 Günlük Şut, Flare Perde & 7 Sn Hücum Seansı (70 dk)","enTitle":"U16 Daily Shooting, Flare Screens & 7-Sec Offense (70 min)","trNotes":"Hareketli perdeden şut hazırlığı, boyalı alan teması ve hızlı karar verme","enNotes":"Off-screen shot preparation, mandatory paint touches, and quick decisions","items":[{"drillId":"wu-14","duration":10},{"drillId":"fw-14b","duration":12},{"drillId":"sh-14","duration":12},{"drillId":"sh-14b","duration":10},{"drillId":"cut-14","duration":10},{"drillId":"ssg-14b","duration":10},{"drillId":"ap-mob-14a","duration":6}]},
+      {"id":"tpl-u14-post-tr","team":"U14 (12-14 Yaş)","period":"daily","trTitle":"U14 Günlük Post Besleme, UCLA Kat & 2v1 Trailer Geçiş (70 dk)","enTitle":"U14 Daily Post Entry, UCLA Cuts & 2v1 Trailer Break (70 min)","trNotes":"Yüksek post üzerinden topsuz kesmeler ve hızlı hücumda arkadan gelen uzun kullanımı","enNotes":"High-post split/UCLA cuts and using the trailing big in transition","items":[{"drillId":"wu-12b","duration":10},{"drillId":"bh-12b","duration":12},{"drillId":"cut-12b","duration":12},{"drillId":"off-12b","duration":10},{"drillId":"ssg-12b","duration":10},{"drillId":"tr-12b","duration":10},{"drillId":"ap-mob-12a","duration":6}]},
+      {"id":"tpl-u16-horns-trap","team":"U16 (14-16 Yaş)","period":"weekly","trTitle":"U16 Haftalık Taktik: Horns Hücum, Spain PnR & No-Middle Savunma (80 dk)","enTitle":"U16 Weekly Tactics: Horns Offense, Spain PnR & No-Middle Defense (80 min)","trNotes":"Yarı saha set okumaları (Horns/Spain PnR) ve orta yasaklı agresif takım savunması","enNotes":"Half-court tactical reads (Horns/Spain PnR) paired with No-Middle team defense","items":[{"drillId":"wu-14b","duration":10},{"drillId":"ap-saq-14b","duration":12},{"drillId":"pa-14b","duration":12},{"drillId":"off-14b","duration":13},{"drillId":"off-14c","duration":13},{"drillId":"ssg-14c","duration":14},{"drillId":"ap-mob-14a","duration":6}]},
+      {"id":"tpl-u10-pass-space","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 Haftalık Paslaşma, Geniş Alan & Pusula Oyun Planı (60 dk)","enTitle":"U10 Weekly Passing, Wide Spacing & Compass Game Plan (60 min)","trNotes":"Huni kapılarına koşarak pas alma, kalabalıktan kaçınma ve eğlenceli oyunlar","enNotes":"Moving to target gates to receive passes, wide court spacing, and fun games","items":[{"drillId":"wu-8c","duration":8},{"drillId":"pa-8c","duration":10},{"drillId":"gm-19","duration":9},{"drillId":"off-8c","duration":9},{"drillId":"ssg-8c","duration":10},{"drillId":"gm-20","duration":8},{"drillId":"ap-mob-8a","duration":6}]},
+      {"id":"tpl-u14-skip-trap","team":"U14 (12-14 Yaş)","period":"monthly","trTitle":"U14 Aylık Gelişim Bloğu: Skip Pas, Dip Sıkıştırma & Reaktif Çeviklik (75 dk)","enTitle":"U14 Monthly Development Block: Skip Passes, Baseline Traps & Reactive Agility (75 min)","trNotes":"Zayıf tarafa hızlı top aktarma, dip çizgi ikili sıkıştırma rotasyonu ve tek bacak iniş kontrolü","enNotes":"Cross-court skip-and-swing ball movement, baseline trap rotations, and single-leg landing control","items":[{"drillId":"wu-12c","duration":9},{"drillId":"ath-12c","duration":11},{"drillId":"ap-plyo-12c","duration":11},{"drillId":"pa-12c","duration":12},{"drillId":"def-12c","duration":13},{"drillId":"ssg-12","duration":13},{"drillId":"ap-mob-12a","duration":6}]},
+      {"id":"tpl-u12-flex-reversal","team":"U12 (10-12 Yaş)","period":"monthly","trTitle":"U12 Aylık Takım Hücumu: Taraf Değiştirme, Köşe Doldurma & Laker Katı (70 dk)","enTitle":"U12 Monthly Team Offense: Ball Reversal, Corner Fill & Laker Cuts (70 min)","trNotes":"Topu Doğu-Batı çevirme, kesen oyuncunun yerini köşeden doldurma ve post üzerinden ver-kaç","enNotes":"East-to-West ball reversal, corner-to-wing replacement fills, and post give-and-go cuts","items":[{"drillId":"wu-10c","duration":9},{"drillId":"fw-10c","duration":11},{"drillId":"bh-10c","duration":11},{"drillId":"cut-10c","duration":10},{"drillId":"off-10c","duration":11},{"drillId":"ssg-10c","duration":12},{"drillId":"ap-mob-10a","duration":6}]},
+      {"id":"tpl-u16-zoom-blitz","team":"U16 (14-16 Yaş)","period":"monthly","trTitle":"U16 Aylık Elit Paket: 5-Out Zoom, Sıkıştırma Yarma (Split) & Post Sıkıştırma (85 dk)","enTitle":"U16 Monthly Elite Block: 5-Out Zoom, Trap Splitting & Post Double-Teams (85 min)","trNotes":"Modern 5-Out Zoom DHO, ikili sıkıştırmayı ortadan delme ve alçak post rotasyonları","enNotes":"Modern 5-Out Zoom DHO actions, splitting ball-screen traps, and low-post trap rotations","items":[{"drillId":"wu-14c","duration":10},{"drillId":"ap-saq-14d","duration":12},{"drillId":"bh-14d","duration":13},{"drillId":"pa-14c","duration":11},{"drillId":"off-14d","duration":16},{"drillId":"def-14c","duration":17},{"drillId":"ap-mob-14a","duration":6}]},
+      {"id":"tpl-u14-flex-elevator","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Haftalık Şutör Kurtarma: Flex, Blind-Pig & Pin-Down Şut Planı (75 dk)","enTitle":"U14 Weekly Shooter Actions: Flex, Blind-Pig & Pin-Down Shooting (75 min)","trNotes":"Topsuz perdelerden (Pin-down/Flex) kıvrılma-açılma okumaları ve yüksek post arka kapı pasları","enNotes":"Reading curl vs fade off pin-downs, Flex screen-the-screener timing, and Blind-Pig cuts","items":[{"drillId":"wu-12c","duration":9},{"drillId":"ath-12d","duration":10},{"drillId":"fw-12d","duration":12},{"drillId":"sh-12d","duration":12},{"drillId":"cut-12d","duration":12},{"drillId":"off-12c","duration":14},{"drillId":"ap-mob-12a","duration":6}]},
+      {"id":"tpl-u12-monthly-decision","team":"U12 (10-12 Yaş)","period":"monthly","trTitle":"U12 Aylık Karar Verme & Avantaj Basketbolu (4 Hafta)","enTitle":"U12 Monthly Decision & Advantage Basketball (4 Weeks)","trNotes":"1. Hafta: Triple-threat ayak oyunları ve tempo değişimi. 2. Hafta: Ver-git katları ve üçgen yerleşim. 3. Hafta: 2v1 hızlı hücum okuması. 4. Hafta: 2v2 huni avantajlı SSG turnuvası.","enNotes":"Week 1: Triple-threat footwork & pace change. Week 2: Give-and-go cuts & triangle spacing. Week 3: 2v1 transition reads. Week 4: 2v2 cone-advantage SSG tournament.","items":[{"drillId":"wu-10d","duration":8},{"drillId":"ap-plyo-10e","duration":8},{"drillId":"fw-10d","duration":10},{"drillId":"bh-10d","duration":10},{"drillId":"ct-10d","duration":10},{"drillId":"of-10d","duration":10},{"drillId":"ssg-10d","duration":12},{"drillId":"gm-39","duration":8},{"drillId":"gm-40","duration":8},{"drillId":"tr-10d","duration":8},{"drillId":"ap-mob-10a","duration":6}]},
+      {"id":"tpl-u16-monthly-pro-system","team":"U16 (14-16 Yaş)","period":"monthly","trTitle":"U16 Aylık Pro Spacing, Spain PnR & Savunma Rotasyonları (4 Hafta)","enTitle":"U16 Monthly Pro Spacing, Spain PnR & Defensive Rotations (4 Weeks)","trNotes":"1. Hafta: 5-10-5 çeviklik, ghost-screen şutlar ve Ice savunması. 2. Hafta: Spain PnR okumaları ve Kopenhag kuvveti. 3. Hafta: Serbest atış wedge box-out ve çapraz pliometrik. 4. Hafta: Tam hız 3v3/4v4 kombine maç simülasyonu.","enNotes":"Week 1: 5-10-5 COD, ghost-screen shooting & Ice coverage. Week 2: Spain PnR reads & Copenhagen groin strength. Week 3: Wedge box-out & diagonal plyometrics. Week 4: Full-speed 3v3/4v4 system scrimmage.","items":[{"drillId":"wu-14d","duration":10},{"drillId":"ap-saq-14e","duration":10},{"drillId":"ap-plyo-14e","duration":10},{"drillId":"ath-14d","duration":10},{"drillId":"ps-14d","duration":12},{"drillId":"sh-14d","duration":12},{"drillId":"df-14d","duration":12},{"drillId":"rb-14d","duration":8},{"drillId":"ssg-14c","duration":10},{"drillId":"ap-str-14e","duration":8},{"drillId":"ap-mob-14a","duration":6}]},
+      {"id":"tpl-u10-monthly-fundamentals","team":"U10 (8-10 Yaş)","period":"monthly","trTitle":"U10 Aylık Temel Beceriler, Denge & Oyun İçi Karar (4 Hafta)","enTitle":"U10 Monthly Core Fundamentals, Balance & Game Decisions (4 Weeks)","trNotes":"1. Hafta: 1-2 ritim stopları ve uçak dengesi pivotları. 2. Hafta: Trafik lambası dripling ve üçgen yerden pas. 3. Hafta: Dirsek adım-şut ve yüzücü ribaund sıyrılması. 4. Hafta: 4-Out pas çarkı ve 2 paslı boyalı alan kapısı SSG.","enNotes":"Week 1: 1-2 rhythm stops & airplane balance pivots. Week 2: Traffic-light dribbling & triangle bounce passing. Week 3: Elbow step-in shooting & swim-move rebounding. Week 4: 4-Out pass carousel & 2-pass paint-gate SSG.","items":[{"drillId":"wu-8e","duration":8},{"drillId":"ap-saq-8f","duration":8},{"drillId":"fw-8e","duration":10},{"drillId":"bh-8e","duration":8},{"drillId":"ps-8e","duration":8},{"drillId":"sh-8e","duration":10},{"drillId":"of-8e","duration":8},{"drillId":"rb-8e","duration":8},{"drillId":"ssg-8e","duration":8},{"drillId":"gm-45","duration":8},{"drillId":"gm-48","duration":8},{"drillId":"ap-str-8f","duration":8},{"drillId":"ap-mob-8a","duration":6}]},
+      {"id":"tpl-u10-game-day-prep","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 Haftalık Maç Hazırlığı: V-Kat, Panyalı Şut & 2v2 Ver-Git (60 dk)","enTitle":"U10 Weekly Game-Day Prep: V-Cuts, Bank Shots & 2v2 Give-and-Go (60 min)","trNotes":"Parlak parmak ucu ısınması, yakala-çeneye al dengesi, V-kat boşa çıkma ve 2v2 dirsek hunili ver-git maç hazırlığı.","enNotes":"Fingertip warm-up, catch-and-chin balance, V-cut separation, and 2v2 elbow-cone give-and-go game preparation.","items":[{"drillId":"wu-8f","duration":8},{"drillId":"ap-plyo-8f","duration":8},{"drillId":"fw-8f","duration":8},{"drillId":"ps-8f","duration":8},{"drillId":"sh-8f","duration":7},{"drillId":"ct-8f","duration":7},{"drillId":"ssg-8f","duration":8},{"drillId":"ap-mob-8a","duration":6}]},
+      {"id":"tpl-u14-transition-press-break","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Haftalık Hızlı Hücum, 4-Out Flash & Topsuz Perde Seansı (70 dk)","enTitle":"U14 Weekly Fast Break, 4-Out Flash & Off-Ball Screen Session (70 min)","trNotes":"Eşli çift top ısınma, elmas çeviklik, spin-seal ayak oyunu, 3 koridor hızlı hücum ve topsuz perde zorunluluklu 3v3 SSG.","enNotes":"Two-ball partner warm-up, diamond agility, spin-seal footwork, 3-lane transition, and mandatory off-ball screen 3v3 SSG.","items":[{"drillId":"wu-12f","duration":8},{"drillId":"ap-plyo-12g","duration":8},{"drillId":"ath-12f","duration":9},{"drillId":"fw-12f","duration":9},{"drillId":"ps-12f","duration":9},{"drillId":"df-12f","duration":7},{"drillId":"ssg-12f","duration":7},{"drillId":"tr-12f","duration":7},{"drillId":"ap-mob-12a","duration":6}]},
+      {"id":"tpl-u12-defensive-wall","team":"U12 (10-12 Yaş)","period":"weekly","trTitle":"U12 Haftalık Savunma Duvarı, Kapatma & Hızlı Hücum Seansı (65 dk)","enTitle":"U12 Weekly Defensive Wall, Closeout & Fast-Break Session (65 min)","trNotes":"Kalça açma ısınması, şerit kapatma ve sahipsiz top kapma, kanat pasını kapatma, dirsek box-out ve 2v1 bırakma paslı hızlı hücum.","enNotes":"Hip-gate warm-up, lane closeout & loose-ball scoop, wing denial into help drop, elbow box-out, and 2v1 drop-pass transition.","items":[{"drillId":"wu-10f","duration":8},{"drillId":"ap-saq-10g","duration":8},{"drillId":"ath-10f","duration":9},{"drillId":"df-10f","duration":10},{"drillId":"rb-10f","duration":7},{"drillId":"ssg-10f","duration":9},{"drillId":"tr-10f","duration":8},{"drillId":"ap-mob-10a","duration":6}]},
+      {"id":"tpl-mobility-recovery","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Eklem Mobilizasyonu, Sakatlık Önleme & Toparlanma Seansı (45 dk)","enTitle":"U14 Joint Mobility, Injury Prevention & Recovery Session (45 min)","trNotes":"Yüksek maç/idman haftalarında eklem sağlığını koruyan dinamik mobilizasyon, 90/90 kalça açılışı, kasık esnekliği ve hafif tempo şut/pas toparlanma akışı.","enNotes":"Active recovery and joint-prep session for heavy game weeks: dynamic mobility, 90/90 hips, adductor glides, and low-impact shooting/passing rhythm.","items":[{"drillId":"wu-12","duration":8},{"drillId":"sh-12g","duration":10},{"drillId":"ap-mob-12a","duration":8},{"drillId":"ap-mob-12b","duration":8},{"drillId":"ap-mob-12c","duration":8},{"drillId":"ap-mob-12d","duration":8}]},
+      {"id":"tpl-u16-clutch-endgame","team":"U16 (14-16 Yaş)","period":"weekly","trTitle":"U16 Haftalık Maç Sonu, Double-Drag & Blitz Kısa Devrilme Seansı (75 dk)","enTitle":"U16 Weekly Endgame, Double-Drag & Blitz Short-Roll Session (75 min)","trNotes":"CARs eklem hazırlığı, perde reddi veer-step bitiriş, Double-Drag throwback okuması, Next savunma rotasyonu ve blitz short-roll 3v3 SSG.","enNotes":"CARs joint prep, screen-reject veer finishes, Double-Drag throwback reads, Next defensive rotation, and blitz short-roll 3v3 SSG.","items":[{"drillId":"wu-14g","duration":9},{"drillId":"bh-14g","duration":10},{"drillId":"ps-14g","duration":10},{"drillId":"sh-14g","duration":10},{"drillId":"df-14g","duration":10},{"drillId":"ssg-14g","duration":10},{"drillId":"ap-mob-14d","duration":8},{"drillId":"ap-mob-14e","duration":8}]},
+      {"id":"tpl-u10-ball-security-vision","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 Haftalık Top Koruma, Saha Görüşü & Eklem Mobilitesi Seansı (60 dk)","enTitle":"U10 Weekly Ball Security, Court Vision & Joint Mobility Session (60 min)","trNotes":"Baş üstü yüksek sekme ısınması, fok-yavru köpek omurga mobilitesi, yakala-çeneye al-alçak süpür, asansör dripling, gülen yüz şut yayı ve Hazine Karesi 2v2 SSG.","enNotes":"Overhead high-skip warm-up, seal-to-puppy mobility, catch-chin-sweep footwork, elevator dribbling, smiling-arc shooting, and Treasure Box 2v2 SSG.","items":[{"drillId":"wu-8h","duration":8},{"drillId":"fw-8h","duration":8},{"drillId":"bh-8h","duration":8},{"drillId":"ps-8h","duration":8},{"drillId":"sh-8h","duration":8},{"drillId":"ssg-8h","duration":8},{"drillId":"ap-mob-8f","duration":6},{"drillId":"ap-mob-8g","duration":6}]},
+      {"id":"tpl-u14-two-way-spacing-mobility","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Çift Yönlü Spacing, Paint-Touch Ekstra Pas & Eklem Mobilitesi Seansı (75 dk)","enTitle":"U14 Two-Way Spacing, Paint-Touch Extra Pass & Joint Mobility Session (75 min)","trNotes":"Üç koridor kalça açma ısınması, combat-base ayak bileği mobilitesi, cep çekişi dripling, flare-out şut, boyalı alan teması + ekstra pas hücumu, X-out savunma rotasyonu ve Dirsek Kapısı 3v3 SSG.","enNotes":"Three-lane hip-gate warm-up, combat-base ankle mobility, pocket-pull dribbling, flare-out shooting, paint-touch extra-pass offense, X-out defensive rotation, and Elbow-Gate 3v3 SSG.","items":[{"drillId":"wu-12h","duration":8},{"drillId":"bh-12h","duration":10},{"drillId":"ps-12h","duration":10},{"drillId":"sh-12h","duration":10},{"drillId":"off-12h","duration":10},{"drillId":"df-12h","duration":10},{"drillId":"ssg-12h","duration":10},{"drillId":"ap-mob-12g","duration":7}]},
+      {"id":"tpl-u12-agility-finishing-flow","team":"U12 (10-12 Yaş)","period":"daily","trTitle":"U12 Çeviklik, Euro-Adım Bitiriş & Backdoor Kesme Akışı (60 dk)","enTitle":"U12 Agility, Euro-Step Finishing & Backdoor Cut Flow (60 min)","trNotes":"Çapraz koridor iki toplu ısınma, derin squat kalça mobilitesi, kanat jab + Euro-adım bitirişi, üçgen in-and-out dripling, nail flaş pas aktarımı, arka kapı kesmesi ve İki Köşe Dokunuşu 3v3 SSG.","enNotes":"Diagonal two-ball warm-up, deep-squat mobility, wing jab into Euro-step finish, triangle in-and-out dribble, nail flash ball reversal, backdoor cut, and Dual-Block Touch 3v3 SSG.","items":[{"drillId":"wu-10i","duration":8},{"drillId":"fw-10i","duration":8},{"drillId":"bh-10i","duration":8},{"drillId":"ps-10i","duration":8},{"drillId":"ct-10i","duration":10},{"drillId":"ssg-10i","duration":12},{"drillId":"ap-mob-10h","duration":6}]},
+      {"id":"tpl-u16-read-react-endgame","team":"U16 (14-16 Yaş)","period":"weekly","trTitle":"U16 Çift Yönlü Read & React, İkiz Perde & Drop-Tag Savunma Seansı (75 dk)","enTitle":"U16 Two-Way Read & React, Double-Drag & Drop-Tag Defense Session (75 min)","trNotes":"Çift kanat split-step ısınması, adduktor + açık kitap torasik mobilitesi, retreat-behind 1v1 dripling, sol PnR short-roll okuması, sol DHO şut, sol ikiz perde hücumu, drop & low-tag savunma ve 4v4 Hockey-Assist SSG.","enNotes":"Dual-wing split-step warm-up, adductor open-book mobility, retreat-behind 1v1, left PnR short-roll reads, left DHO shooting, left double-drag offense, drop & low-tag defense, and 4v4 Hockey-Assist SSG.","items":[{"drillId":"wu-14i","duration":8},{"drillId":"bh-14i","duration":10},{"drillId":"ps-14i","duration":10},{"drillId":"sh-14i","duration":10},{"drillId":"off-14i","duration":10},{"drillId":"df-14i","duration":10},{"drillId":"ssg-14i","duration":10},{"drillId":"ap-mob-14h","duration":7}]},
+      {"id":"tpl-u10-footwork-balance-joy","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 Ayak İşi, Denge & Oyun Neşesi (60 dk)","enTitle":"U10 Footwork, Balance & Game Joy (60 min)","trNotes":"8–10 yaş için 4 temel beceri, mobilizasyon ve sıfır beklemeli Şifre Kırıcı Dripling oyunuyla dengeli 60 dakikalık akış.","enNotes":"Balanced 60-minute flow for ages 8–10 combining fundamentals, mobility, and the zero-wait Code-Breaker Dribble Bridge game.","items":[{"drillId":"wu-8j","duration":7},{"drillId":"bh-8j","duration":8},{"drillId":"ps-8j","duration":8},{"drillId":"ft-8j","duration":8},{"drillId":"sh-8j","duration":8},{"drillId":"df-8j","duration":7},{"drillId":"gm-81","duration":8},{"drillId":"ap-mob-8i","duration":6}]},
+      {"id":"tpl-u14-spacing-pick-defense","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 İkili Oyun, Alan Paylaşımı & Savunma Akışı (75 dk)","enTitle":"U14 Pick-and-Roll, Spacing & Defense Flow (75 min)","trNotes":"12–14 yaş için 5-out yerleşim, ikili oyun hücum/savunma okumaları, ekstra pas 3v3 ve yüksek tempolu ısınma içeren 75 dakikalık komple plan.","enNotes":"Complete 75-minute session for ages 12–14 blending 5-out spacing, pick-and-roll reads, drop defense, and extra-pass 3v3.","items":[{"drillId":"wu-12j","duration":8},{"drillId":"bh-12j","duration":9},{"drillId":"sh-12j","duration":10},{"drillId":"off-12j","duration":10},{"drillId":"df-12j","duration":10},{"drillId":"sp-12j","duration":10},{"drillId":"ssg-12j","duration":11},{"drillId":"ap-mob-12i","duration":7}]},
+      {"id":"tpl-u12-transition-defense-flow","team":"U12 (10-12 Yaş)","period":"weekly","trTitle":"U12 Hızlı Hücum, Kapatma Savunması & Zincir Pas (60 dk)","enTitle":"U12 Transition, Closeout Defense & Chain Pass (60 min)","trNotes":"10–12 yaş için 2v1 hızlı hücum kararları, kanat kapatma savunması, mobilizasyon ve Yıldırım Zincir Pas oyunuyla dengeli 60 dakikalık akış.","enNotes":"Balanced 60-minute session for ages 10–12 combining 2v1 transition reads, wing closeouts, mobility, and the Lightning Chain Pass game.","items":[{"drillId":"wu-10k","duration":8},{"drillId":"bh-10k","duration":8},{"drillId":"ps-10k","duration":8},{"drillId":"df-10k","duration":9},{"drillId":"gm-91","duration":10},{"drillId":"tr-10k","duration":10},{"drillId":"ap-mob-10j","duration":7}]},
+      {"id":"tpl-u16-halfcourt-execution-lab","team":"U16 (14-16 Yaş)","period":"weekly","trTitle":"U16 Yarı Saha Uygulama, X-Out Savunma & 0.5 Sn Karar (75 dk)","enTitle":"U16 Half-Court Execution, X-Out Defense & 0.5s Trigger (75 min)","trNotes":"14–16 yaş için yüksek post pasörlüğü, 5-out perde/slip akışı, X-out yardım savunması ve 0.5 sn karar 4v4 oyunuyla 75 dakikalık maç temposu planı.","enNotes":"Game-speed 75-minute session for ages 14–16 combining high-post playmaking, 5-out pin-down/slip, X-out defense, and 0.5s trigger 4v4.","items":[{"drillId":"wu-14k","duration":9},{"drillId":"ps-14k","duration":10},{"drillId":"sh-14k","duration":10},{"drillId":"off-14k","duration":11},{"drillId":"df-14k","duration":11},{"drillId":"ssg-14k","duration":16},{"drillId":"ap-mob-14j","duration":8}]},
+      {"id":"tpl-u10-golden-100-games-fest","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 100. Oyun Festivali: Temel Beceri & Altın Panya (60 dk)","enTitle":"U10 100th Game Festival: Fundamentals & Golden Bank (60 min)","trNotes":"8–10 yaş için 100. spor okulu oyunu (Altın Panya Şampiyonluk Turu), vitesli dripling, üçgen pas ve çocuk duruşu soğumasıyla dengeli 60 dakikalık şenlik planı.","enNotes":"Celebratory 60-minute flow for ages 8–10 featuring the 100th sports-school game (Golden Bank Championship), gear-shift dribbling, triangle passing, and child-pose cooldown.","items":[{"drillId":"wu-8l","duration":7},{"drillId":"bh-8l","duration":8},{"drillId":"ps-8l","duration":8},{"drillId":"ft-8l","duration":8},{"drillId":"sh-8l","duration":9},{"drillId":"gm-100","duration":13},{"drillId":"ap-mob-8k","duration":7}]},
+      {"id":"tpl-u14-defense-transition-mastery","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Savunma, Ribaund & 3v2 Geçiş Ustalığı (75 dk)","enTitle":"U14 Defense, Rebounding & 3v2 Transition Mastery (75 min)","trNotes":"12–14 yaş için ikili oyun drop savunması, kanat box-out ribaund, 3v2 hızlı hücum, 5-out dönüş ve boyalı alan ekstra pas 3v3 oyunuyla 75 dakikalık akış.","enNotes":"75-minute flow for ages 12–14 blending ball-screen drop defense, wing box-outs, 3v2 fast breaks, 5-out circle motion, and paint-touch extra-pass 3v3.","items":[{"drillId":"wu-12l","duration":8},{"drillId":"bh-12l","duration":9},{"drillId":"df-12l","duration":10},{"drillId":"rb-12l","duration":9},{"drillId":"sp-12l","duration":11},{"drillId":"ssg-12l","duration":11},{"drillId":"tr-12l","duration":10},{"drillId":"ap-mob-12k","duration":7}]},
+      {"id":"tpl-u12-900-milestone-complete","team":"U12 (10-12 Yaş)","period":"weekly","trTitle":"U12 900. Çalışma Özel: Tam Saha Beceri & Oyun Akışı (70 dk)","enTitle":"U12 900-Module Milestone: Complete Skill & Game Flow (70 min)","trNotes":"10–12 yaş için dinamik paslı ısınma, üçgen hesitation dripling, elmas pas ağı, dirsek şutu, 2v2 yardım savunması, boyalı alan 3v3 oyunu ve Köprü Pas Ekspresi ile 70 dakikalık komple antrenman.","enNotes":"Complete 70-minute U12 session combining dynamic pass warm-up, triangle hesitation dribbling, diamond passing, elbow shooting, 2v2 help defense, 3v3 paint-touch game, and Bridge Pass Express.","items":[{"drillId":"wu-10m","duration":8},{"drillId":"bh-10m","duration":9},{"drillId":"ps-10m","duration":8},{"drillId":"sh-10m","duration":9},{"drillId":"df-10m","duration":9},{"drillId":"ssg-10m","duration":10},{"drillId":"gm-106","duration":10},{"drillId":"ap-mob-10l","duration":7}]},
+      {"id":"tpl-u16-match-tempo-execution","team":"U16 (14-16 Yaş)","period":"weekly","trTitle":"U16 Maç Temposu Karar, Kısa Devrilme & 4v4 Rotasyon (80 dk)","enTitle":"U16 Match-Tempo Execution, Short-Roll & 4v4 Rotation (80 min)","trNotes":"14–16 yaş için üç koridor tempo ısınması, baskıda geri çekilme, closeout okumalı şut, ikili oyun kısa devrilme, 4v4 yardım-rotasyon savunması, 4v3 erken hücum ve 12 sn avantaj 4v4 oyunu.","enNotes":"80-minute U16 session blending three-lane tempo warm-up, retreat-dribble pressure relief, live closeout shooting, short-roll playmaking, 4v4 help-rotate defense, 4v3 early offense, and 12s advantage 4v4.","items":[{"drillId":"wu-14m","duration":9},{"drillId":"bh-14m","duration":10},{"drillId":"sh-14m","duration":10},{"drillId":"off-14m","duration":11},{"drillId":"df-14m","duration":10},{"drillId":"ssg-14m","duration":12},{"drillId":"tr-14m","duration":10},{"drillId":"ap-mob-14l","duration":8}]},
+      {"id":"tpl-u10-joyful-complete-session","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 Neşeli Temel Beceri, Denge & Oyun Akışı (65 dk)","enTitle":"U10 Joyful Fundamentals, Balance & Game Flow (65 min)","trNotes":"8–10 yaş için renkli huni ısınması, iki el koridor driplingi, üçgen pas, yakın açı panya şutu, pas-kes temeli, 2v2 mini maç, Korsan Hazinesi oyunu ve kedi-inek soğumasıyla 65 dakikalık neşeli akış.","enNotes":"Joyful 65-minute U10 flow blending color-cone warm-up, two-hand corridor dribbling, triangle passing, close bank shooting, give-and-go basics, 2v2 mini game, Pirate Treasure game, and cat-cow cool-down.","items":[{"drillId":"wu-8n","duration":8},{"drillId":"bh-8n","duration":9},{"drillId":"ps-8n","duration":8},{"drillId":"sh-8n","duration":9},{"drillId":"off-8n","duration":8},{"drillId":"ssg-8n","duration":9},{"drillId":"gm-113","duration":8},{"drillId":"ap-mob-8m","duration":6}]},
+      {"id":"tpl-u14-1000-grand-milestone","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 1.000 Çalışma Özel: Komple Hücum, Savunma & Geçiş (75 dk)","enTitle":"U14 1,000-Module Milestone: Complete Offense, Defense & Transition (75 min)","trNotes":"1.000 çalışmalık kütüphane dönüm noktası için 12–14 yaş komple antrenman: çift top üçgen ısınma, çapraz geçiş, dirsek şutu, ikili oyun cep pası, 3v3 yardım savunması, 3v2 hızlı hücum, 1 sn karar 3v3 oyunu ve torasik mobilite soğuması.","enNotes":"1,000-module milestone U14 session combining two-ball triangle warm-up, double-cross kick-out, elbow shooting, 2v2 ball-screen pocket pass, 3v3 shell defense, 3v2 fast break, 1-second 3v3 game, and thoracic mobility cool-down.","items":[{"drillId":"wu-12n","duration":8},{"drillId":"bh-12n","duration":9},{"drillId":"sh-12n","duration":10},{"drillId":"off-12n","duration":10},{"drillId":"df-12n","duration":10},{"drillId":"ssg-12n","duration":10},{"drillId":"tr-12n","duration":10},{"drillId":"ap-mob-12m","duration":8}]}
     ];
 
     function renderPresetSelect() {
@@ -5265,7 +4654,12 @@
       }
       const teamVal = document.getElementById('lab-team-select')?.value || '';
       if (hintEl) {
-        if (period !== 'daily' && teamVal.includes('6-8') && dCount >= 4) {
+        if (period !== 'daily' && dCount >= 6) {
+          hintEl.classList.remove('hidden');
+          hintEl.textContent = isTr
+            ? '⚠️ Spor Bilimi Kuralı (F2): Genç sporcularda haftada en az 2 tam dinlenme günü zorunludur (en fazla 5 gün önerilir).'
+            : '⚠️ Training Science Rule (F2): Youth athletes require at least 2 full rest days per week (max 5 days recommended).';
+        } else if (period !== 'daily' && teamVal.includes('6-8') && dCount >= 4) {
           hintEl.classList.remove('hidden');
           hintEl.textContent = isTr
             ? '💡 Pedagoji Notu (LTAD): 6–8 yaş spor okulunda haftada 2–3 gün oyun ağırlıklı tempo önerilir.'
@@ -5346,8 +4740,10 @@
     }
 
     function buildAutoSessionItems(teamVal, targetAge, targetMins, catSeq, usedIds, rosterCount) {
-      const slotCount = targetMins <= 45 ? 5 : (targetMins >= 90 ? 8 : (targetMins >= 75 ? 7 : 6));
-      const desiredSeq = catSeq.slice(0, slotCount);
+      const safeMins = teamVal.includes('6-8') ? Math.min(60, Number(targetMins || 60)) : Number(targetMins || 60);
+      const slotCount = safeMins <= 45 ? 5 : (safeMins >= 90 ? 8 : (safeMins >= 75 ? 7 : 6));
+      const mainPool = catSeq.filter(s => s !== 'mobility_cool').slice(0, Math.max(2, slotCount - 1));
+      const desiredSeq = [...mainPool, 'mobility_cool'];
       const isCompatible = d => {
         if (!rosterCount || rosterCount <= 0) return true;
         if (typeof isItemCompatibleWithRoster === 'function') return isItemCompatibleWithRoster(d, rosterCount);
@@ -5372,8 +4768,11 @@
           const gAge = teamVal.includes('6-8') ? '6-8' : (targetAge === '8-10' ? '8-10' : '10-12');
           pool = GAMES.filter(g => g.ages.includes(gAge) && !dayLocalUsed.has(g.id));
           if (!pool.length) pool = GAMES.filter(g => !dayLocalUsed.has(g.id));
+        } else if (slotSpec === 'mobility_cool') {
+          pool = ATHLETIC_WORKOUTS.filter(a => a.pillar === 'mobility' && a.age === targetAge && !dayLocalUsed.has(a.id));
+          if (!pool.length) pool = ATHLETIC_WORKOUTS.filter(a => a.pillar === 'mobility' && !dayLocalUsed.has(a.id));
         } else if (slotSpec === 'athletic_mod') {
-          pool = ATHLETIC_WORKOUTS.filter(a => a.age === targetAge && !dayLocalUsed.has(a.id));
+          pool = ATHLETIC_WORKOUTS.filter(a => (a.pillar === 'saq' || a.pillar === 'plyo') && a.age === targetAge && !dayLocalUsed.has(a.id));
           if (!pool.length) pool = DRILLS.filter(d => d.cat === 'athletic' && d.age === targetAge && !dayLocalUsed.has(d.id));
         } else {
           pool = DRILLS.filter(d => d.cat === slotSpec && d.age === targetAge && !dayLocalUsed.has(d.id));
@@ -5392,8 +4791,8 @@
         const id = pickOne(spec);
         if (id) seqIds.push(id);
       });
-      const basePerSlot = Math.floor(targetMins / Math.max(1, seqIds.length));
-      const remainder = targetMins - basePerSlot * seqIds.length;
+      const basePerSlot = Math.floor(safeMins / Math.max(1, seqIds.length));
+      const remainder = safeMins - basePerSlot * seqIds.length;
       return seqIds.map((id, idx) => ({
         drillId: id,
         duration: basePerSlot + (idx >= seqIds.length - remainder ? 1 : 0)
@@ -8801,8 +8200,7 @@
         addItem(randPick(u8Games.filter(g => g.cat === 'pass' || g.cat === 'team'), usedIds) || randPick(u8Games, usedIds));
         addItem(randPick(u8Games.filter(g => g.cat === 'shoot' || g.cat === 'relay'), usedIds) || randPick(u8Games, usedIds));
         addItem(randPick(u8Games, usedIds));
-        addItem(randPick(u8Ath.filter(a => a.pillar === 'saq' || a.pillar === 'mobility'), usedIds) || randPick(u8Ath, usedIds));
-        addItem(randPick(u8Drills, usedIds) || randPick(u8Games, usedIds));
+        addItem(randPick(u8Ath.filter(a => a.pillar === 'mobility'), usedIds) || randPick(ATHLETIC_WORKOUTS.filter(a => a.pillar === 'mobility'), usedIds));
       } else {
         const ageDrills = DRILLS.filter(d => d.age === selAge);
         const pick = (cat) => {
@@ -9946,7 +9344,7 @@
         const cat = d.cat || d.category || '';
         if (cat === 'warmup') return 10;
         if (d.pillar === 'mobility') return 90;
-        if (d.pillar === 'strength' || d.pillar === 'plyo') return 80;
+        if (d.pillar === 'plyo') return 18;
         if (d.pillar === 'saq' || cat === 'athletic') return 20;
         if (cat === 'footwork') return 25;
         if (cat === 'ballhandling') return 30;
@@ -9954,9 +9352,10 @@
         if (cat === 'shooting') return 40;
         if (cat === 'cutting' || cat === 'offense') return 50;
         if (cat === 'defense' || cat === 'rebounding') return 55;
-        if (cat === 'transition') return 60;
-        if (d.kind === 'game' || d.type === 'game' || String(item.drillId).startsWith('gm-')) return 75;
-        if (cat === 'ssg') return 70;
+        if (cat === 'ssg') return 65;
+        if (d.kind === 'game' || d.type === 'game' || String(item.drillId).startsWith('gm-')) return 70;
+        if (cat === 'transition') return 75;
+        if (d.pillar === 'strength') return 80;
         return 65;
       };
       if (typeof pushLabUndoSnapshot === 'function') pushLabUndoSnapshot();
@@ -10320,17 +9719,17 @@
       const usedIds = new Set();
 
       const DAY_THEMES = isU8 ? [
-        { tr: 'Top Sevgisi & Denge Oyunları', en: 'Ball Joy & Balance Games', seq: ['warmup', 'game', 'ballhandling', 'game', 'shooting', 'game', 'footwork', 'game'] },
-        { tr: 'Pas, Koordinasyon & Eğlence', en: 'Passing, Coordination & Play', seq: ['warmup', 'game', 'passing', 'footwork', 'game', 'shooting', 'game', 'athletic'] },
-        { tr: 'Şut, Hareket & Mini Maç', en: 'Shooting, Movement & Mini Play', seq: ['warmup', 'athletic', 'game', 'ballhandling', 'shooting', 'game', 'passing', 'game'] },
-        { tr: 'Hızlı Tepki & Takım Oyunları', en: 'Quick Reaction & Team Games', seq: ['warmup', 'game', 'footwork', 'passing', 'game', 'ssg', 'shooting', 'game'] }
+        { tr: 'Top Sevgisi & Denge Oyunları', en: 'Ball Joy & Balance Games', seq: ['warmup', 'footwork', 'ballhandling', 'shooting', 'game', 'game', 'mobility_cool'] },
+        { tr: 'Pas, Koordinasyon & Eğlence', en: 'Passing, Coordination & Play', seq: ['warmup', 'athletic_mod', 'footwork', 'passing', 'game', 'game', 'mobility_cool'] },
+        { tr: 'Şut, Hareket & Mini Maç', en: 'Shooting, Movement & Mini Play', seq: ['warmup', 'athletic_mod', 'ballhandling', 'shooting', 'game', 'game', 'mobility_cool'] },
+        { tr: 'Hızlı Tepki & Takım Oyunları', en: 'Quick Reaction & Team Games', seq: ['warmup', 'footwork', 'passing', 'shooting', 'game', 'ssg', 'mobility_cool'] }
       ] : [
-        { tr: 'Top Hakimiyeti, Ayak & Hız', en: 'Ball-Handling, Footwork & Speed', seq: ['warmup', 'athletic_mod', 'footwork', 'ballhandling', 'shooting', 'ssg', 'passing', 'transition'] },
-        { tr: 'Pas, Katlar & Hücum Akışı', en: 'Passing, Cuts & Offense Flow', seq: ['warmup', 'passing', 'cutting', 'offense', 'shooting', 'ssg', 'footwork', 'transition'] },
-        { tr: 'Şut, Savunma & Ribaunt', en: 'Shooting, Defense & Rebounding', seq: ['warmup', 'footwork', 'shooting', 'defense', 'rebounding', 'ssg', 'athletic_mod', 'transition'] },
-        { tr: 'Geçiş Oyunu & Maç Tempo', en: 'Transition & Game Tempo', seq: ['warmup', 'ballhandling', 'passing', 'transition', 'offense', 'ssg', 'defense', 'rebounding'] },
-        { tr: 'Atletik Güç, Perdeleme & Karar', en: 'Athletic Power, Screens & Reads', seq: ['warmup', 'athletic_mod', 'cutting', 'offense', 'defense', 'shooting', 'rebounding', 'ssg'] },
-        { tr: 'Şut Yarışması & Aktif Oyun', en: 'Shooting Challenge & Play Day', seq: ['warmup', 'ballhandling', 'shooting', 'passing', 'ssg', 'transition', 'footwork', 'offense'] }
+        { tr: 'Top Hakimiyeti, Ayak & Hız', en: 'Ball-Handling, Footwork & Speed', seq: ['warmup', 'athletic_mod', 'footwork', 'ballhandling', 'shooting', 'ssg', 'transition', 'mobility_cool'] },
+        { tr: 'Pas, Katlar & Hücum Akışı', en: 'Passing, Cuts & Offense Flow', seq: ['warmup', 'footwork', 'passing', 'shooting', 'cutting', 'offense', 'ssg', 'mobility_cool'] },
+        { tr: 'Şut, Savunma & Ribaunt', en: 'Shooting, Defense & Rebounding', seq: ['warmup', 'athletic_mod', 'footwork', 'shooting', 'defense', 'rebounding', 'ssg', 'mobility_cool'] },
+        { tr: 'Geçiş Oyunu & Maç Tempo', en: 'Transition & Game Tempo', seq: ['warmup', 'ballhandling', 'passing', 'offense', 'defense', 'ssg', 'transition', 'mobility_cool'] },
+        { tr: 'Atletik Güç, Perdeleme & Karar', en: 'Athletic Power, Screens & Reads', seq: ['warmup', 'athletic_mod', 'shooting', 'cutting', 'offense', 'defense', 'ssg', 'mobility_cool'] },
+        { tr: 'Şut Yarışması & Aktif Oyun', en: 'Shooting Challenge & Play Day', seq: ['warmup', 'footwork', 'ballhandling', 'passing', 'shooting', 'offense', 'ssg', 'mobility_cool'] }
       ];
 
       if (period === 'daily') {

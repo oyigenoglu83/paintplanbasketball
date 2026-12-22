@@ -45,8 +45,8 @@
       "en": "Grip with finger pads instead of slapping • Keep eyes forward and chest tall • Increase tempo gradually only without losing control"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top",
@@ -72,7 +72,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-6-shot",
@@ -146,7 +166,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "L-şekli dirsek hizasına odaklanarak 8 temiz tekrarla başla.",
+    "progression": "Kuğu boynu bilek bitirişini 2 saniye tut ve üst üste 12 düz geri dönüşlü yakalama yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-6-footwork",
@@ -194,8 +234,8 @@
       "en": "Land both feet in one quiet sound • Soft bent knees, chest tall and balanced"
     },
     "prog": {
-      "tr": "Zorluk artışı: Topu iki elle göğüste tutarak koş, jump stop anında üçlü tehdit duruşuna yerleşip 1 saniye don.",
-      "en": "Progression: Jog holding a ball at chest height, land in a balanced jump stop straight into triple-threat, and hold for 1s."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Topu iki elle göğüste tutarak koş, jump stop anında üçlü tehdit duruşuna yerleşip 1 saniye don.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Jog holding a ball at chest height, land in a balanced jump stop straight into triple-threat, and hold for 1s."
     },
     "equip": {
       "tr": "1 Top, 2 Huni/Ayakkabı",
@@ -230,7 +270,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Topu iki elle göğüste tutarak koş, jump stop anında üçlü tehdit duruşuna yerleşip 1 saniye don.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-6-wall",
@@ -278,8 +338,8 @@
       "en": "Keep elbows tucked and finish thumbs down, palms out • Pass with two hands, catch with two hands"
     },
     "prog": {
-      "tr": "Zorluk artışı: Kontrol oturduğunda duvardan yarım adım geriye çık ve pas hızını artır.",
-      "en": "Progression: Step half a meter farther from the wall once crisp and increase pass zip."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Kontrol oturduğunda duvardan yarım adım geriye çık ve pas hızını artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Step half a meter farther from the wall once crisp and increase pass zip."
     },
     "equip": {
       "tr": "1 Top, Duvar",
@@ -304,7 +364,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Kontrol oturduğunda duvardan yarım adım geriye çık ve pas hızını artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-8-handle",
@@ -352,8 +432,8 @@
       "en": "No slapping—push through elbow and snap wrist • Maximize hand-on-ball time with low hips"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top",
@@ -379,7 +459,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-8-shot",
@@ -453,7 +553,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "L-şekli dirsek hizasına odaklanarak 8 temiz tekrarla başla.",
+    "progression": "Kuğu boynu bilek bitirişini 2 saniye tut ve üst üste 12 düz geri dönüşlü yakalama yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-8-footwork",
@@ -501,8 +621,8 @@
       "en": "Push wide without clicking feet together • Keep hips low, chest tall, and hands active"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her uçta kalçayı hafif açıp aktif elleri değiştirerek (sağ el yukarı ↔ sol el yukarı) yön değiştir.",
-      "en": "Progression: Slightly open the hip and mirror-switch active hands at every direction change."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her uçta kalçayı hafif açıp aktif elleri değiştirerek (sağ el yukarı ↔ sol el yukarı) yön değiştir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Slightly open the hip and mirror-switch active hands at every direction change."
     },
     "equip": {
       "tr": "2 Huni/Bant",
@@ -536,7 +656,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her uçta kalçayı hafif açıp aktif elleri değiştirerek (sağ el yukarı ↔ sol el yukarı) yön değiştir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-8-wall",
@@ -584,8 +724,8 @@
       "en": "Keep the pivot foot glued to the floor • Protect with two hands and tucked elbows"
     },
     "prog": {
-      "tr": "Zorluk artışı: Duvara baş üstü iki el pas (yine tam kol uzanışı ve başparmaklar yere) ekleyip pivotla birleştir.",
-      "en": "Progression: Mix in crisp two-hand overhead passes (full extension, thumbs down) paired with reverse pivots."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Duvara baş üstü iki el pas (yine tam kol uzanışı ve başparmaklar yere) ekleyip pivotla birleştir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Mix in crisp two-hand overhead passes (full extension, thumbs down) paired with reverse pivots."
     },
     "equip": {
       "tr": "1 Top, Duvar",
@@ -617,7 +757,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Duvara baş üstü iki el pas (yine tam kol uzanışı ve başparmaklar yere) ekleyip pivotla birleştir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-10-handle",
@@ -665,8 +825,8 @@
       "en": "Keep crossovers wider than your knees and below knee height • Shift weight side-to-side with the ball"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top",
@@ -699,7 +859,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-10-shot",
@@ -781,7 +961,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "L-şekli dirsek hizasına odaklanarak 8 temiz tekrarla başla.",
+    "progression": "Kuğu boynu bilek bitirişini 2 saniye tut ve üst üste 12 düz geri dönüşlü yakalama yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-10-footwork",
@@ -829,8 +1029,8 @@
       "en": "Right hand with right knee, left hand with left knee • Turn the final step upward, not flat and long"
     },
     "prog": {
-      "tr": "Zorluk artışı: Huniye gelmeden 1 sert crossover veya duraksama ekleyip iki tarafa turnike adımlaması yap.",
-      "en": "Progression: Add a sharp crossover or hesitation before the cone, then explode into right and left layup footwork."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Huniye gelmeden 1 sert crossover veya duraksama ekleyip iki tarafa turnike adımlaması yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a sharp crossover or hesitation before the cone, then explode into right and left layup footwork."
     },
     "equip": {
       "tr": "1 Top, 1 Huni",
@@ -868,7 +1068,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Huniye gelmeden 1 sert crossover veya duraksama ekleyip iki tarafa turnike adımlaması yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-10-wall",
@@ -916,8 +1136,8 @@
       "en": "Keep two hands on the ball as you step out • Extend elbow straight to target with a crisp wrist snap"
     },
     "prog": {
-      "tr": "Zorluk artışı: 20 saniyelik zamanlı setlerde (en az 10 temiz hedef isabeti) hem sağ hem sol elle hızını ölç.",
-      "en": "Progression: Run 20-second timed sets (aiming for 10+ clean target hits) on both right and left hands."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 20 saniyelik zamanlı setlerde (en az 10 temiz hedef isabeti) hem sağ hem sol elle hızını ölç.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Run 20-second timed sets (aiming for 10+ clean target hits) on both right and left hands."
     },
     "equip": {
       "tr": "1 Top, Duvar",
@@ -950,7 +1170,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 20 saniyelik zamanlı setlerde (en az 10 temiz hedef isabeti) hem sağ hem sol elle hızını ölç.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-12-handle",
@@ -998,8 +1238,8 @@
       "en": "Keep hand on top/side during in-and-out • Keep your off-hand protection arm up on changes"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top, 1 Huni",
@@ -1037,7 +1277,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-12-shot",
@@ -1119,7 +1379,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "L-şekli dirsek hizasına odaklanarak 8 temiz tekrarla başla.",
+    "progression": "Kuğu boynu bilek bitirişini 2 saniye tut ve üst üste 12 düz geri dönüşlü yakalama yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-12-footwork",
@@ -1167,8 +1447,8 @@
       "en": "Keep jab steps short and sharp with low hips • Dribble hits the floor before the pivot foot lifts"
     },
     "prog": {
-      "tr": "Zorluk artışı: Jab step sonrası çapraz çıkış ve ters pivot sonrası 1 dripling geri çekilme ekle.",
-      "en": "Progression: Alternate jab-and-go crossover drives with reverse-pivot 1-dribble pull-ups."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Jab step sonrası çapraz çıkış ve ters pivot sonrası 1 dripling geri çekilme ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Alternate jab-and-go crossover drives with reverse-pivot 1-dribble pull-ups."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -1210,7 +1490,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Jab step sonrası çapraz çıkış ve ters pivot sonrası 1 dripling geri çekilme ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-12-wall",
@@ -1258,8 +1558,8 @@
       "en": "Keep elbows tucked and wrists snapping fast • Stay light on the balls of your feet, chest tall"
     },
     "prog": {
-      "tr": "Zorluk artışı: 30 saniyede 20+ hedef isabetini yakala, ardından 2 m mesafeye çıkıp aynı tempoyu koru.",
-      "en": "Progression: Hit 20+ clean target strikes in 30s, then step back to 2m and hold the same pace."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 30 saniyede 20+ hedef isabetini yakala, ardından 2 m mesafeye çıkıp aynı tempoyu koru.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hit 20+ clean target strikes in 30s, then step back to 2m and hold the same pace."
     },
     "equip": {
       "tr": "1 Top, Duvar",
@@ -1284,7 +1584,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 30 saniyede 20+ hedef isabetini yakala, ardından 2 m mesafeye çıkıp aynı tempoyu koru.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-14-handle",
@@ -1332,8 +1652,8 @@
       "en": "Keep ball placement tight beside your big toe • Hold steady hip height without bobbing"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -1375,7 +1695,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-14-shot",
@@ -1476,7 +1816,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "L-şekli dirsek hizasına odaklanarak 8 temiz tekrarla başla.",
+    "progression": "Kuğu boynu bilek bitirişini 2 saniye tut ve üst üste 12 düz geri dönüşlü yakalama yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-14-footwork",
@@ -1524,8 +1884,8 @@
       "en": "Sweep the ball cleanly away from the defender • Keep the landing knee stacked over the foot with no inward collapse"
     },
     "prog": {
-      "tr": "Zorluk artışı: İkinci adımı bitirirken zayıf el uzanışı ve hemen ardından 1 saniyelik dengeli iniş ekle.",
-      "en": "Progression: Add a weak-hand extension finish off the second step followed by a quiet, balanced landing."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: İkinci adımı bitirirken zayıf el uzanışı ve hemen ardından 1 saniyelik dengeli iniş ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a weak-hand extension finish off the second step followed by a quiet, balanced landing."
     },
     "equip": {
       "tr": "1 Top, 1 Huni",
@@ -1563,7 +1923,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: İkinci adımı bitirirken zayıf el uzanışı ve hemen ardından 1 saniyelik dengeli iniş ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-h-14-wall",
@@ -1611,8 +1991,8 @@
       "en": "Get behind the rising dribble and snap straight to target • Eyes on target, always catch with two hands"
     },
     "prog": {
-      "tr": "Zorluk artışı: Huni önünde bacak arası veya arkadan geçiş sonrası anında zayıf el yerden duvar pası ekle.",
-      "en": "Progression: Chain a between-the-legs or behind-the-back move at the cone straight into a weak-hand bounce pass."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Huni önünde bacak arası veya arkadan geçiş sonrası anında zayıf el yerden duvar pası ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Chain a between-the-legs or behind-the-back move at the cone straight into a weak-hand bounce pass."
     },
     "equip": {
       "tr": "1 Top, Duvar, 1 Huni",
@@ -1650,7 +2030,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Huni önünde bacak arası veya arkadan geçiş sonrası anında zayıf el yerden duvar pası ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-6-shot",
@@ -1698,8 +2098,8 @@
       "en": "Stay close to build clean mechanics • Hold the wrist snap for 1 second"
     },
     "prog": {
-      "tr": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
-      "en": "Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -1725,7 +2125,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-6-finish",
@@ -1773,8 +2193,8 @@
       "en": "Place the ball softly on the square • Eyes on the backboard box"
     },
     "prog": {
-      "tr": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
-      "en": "Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -1806,7 +2226,28 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-c-6-handle",
@@ -1854,8 +2295,8 @@
       "en": "Push with finger pads instead of slapping • Plant the outside foot firmly around every cone"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top, 2 Huni, 1 Pota",
@@ -1904,7 +2345,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-6-footwork",
@@ -1952,8 +2413,8 @@
       "en": "Full balance first, then shoot at every corner • Always secure your own rebound with two hands"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her köşeye girmeden 1 kez topu yere vurup jump stop ile toplayarak şuta kalk.",
-      "en": "Progression: Add 1 dribble into each corner before landing in a jump stop and rising smoothly into the shot."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her köşeye girmeden 1 kez topu yere vurup jump stop ile toplayarak şuta kalk.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add 1 dribble into each corner before landing in a jump stop and rising smoothly into the shot."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -1986,7 +2447,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her köşeye girmeden 1 kez topu yere vurup jump stop ile toplayarak şuta kalk.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-8-shot",
@@ -2034,8 +2515,8 @@
       "en": "Keep form identical on misses and makes • Use legs and keep elbow aligned"
     },
     "prog": {
-      "tr": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
-      "en": "Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -2061,7 +2542,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-8-finish",
@@ -2109,8 +2610,8 @@
       "en": "Keep the ball high above chin level • Eyes locked on the backboard square"
     },
     "prog": {
-      "tr": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
-      "en": "Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -2143,7 +2644,28 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-c-8-handle",
@@ -2191,8 +2713,8 @@
       "en": "Push off outside foot and turn hips together • Clearly change pace out of the crossover"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top, 1 Huni, 1 Pota",
@@ -2237,7 +2759,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-8-footwork",
@@ -2285,8 +2827,8 @@
       "en": "Hands ready before the catch, knees loaded early • Square toes directly to the rim"
     },
     "prog": {
-      "tr": "Zorluk artışı: 1-2 adımlama yerine çift ayak sıçramalı yakalama ile dönüşümlü çalış.",
-      "en": "Progression: Alternate 1-2 footwork catches with two-foot hop catches from both elbows."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 1-2 adımlama yerine çift ayak sıçramalı yakalama ile dönüşümlü çalış.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Alternate 1-2 footwork catches with two-foot hop catches from both elbows."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -2326,7 +2868,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 1-2 adımlama yerine çift ayak sıçramalı yakalama ile dönüşümlü çalış.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-10-shot",
@@ -2374,8 +2936,8 @@
       "en": "Pound the dribble hard into your pocket • Jump straight up without drifting"
     },
     "prog": {
-      "tr": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
-      "en": "Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -2408,7 +2970,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-10-finish",
@@ -2456,8 +3038,8 @@
       "en": "Leave half a step of space from the rim • Kiss the ball gently off the glass"
     },
     "prog": {
-      "tr": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
-      "en": "Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -2490,7 +3072,28 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-c-10-handle",
@@ -2538,8 +3141,8 @@
       "en": "Short, sharp below-knee moves at each cone • Turn hips with the ball and keep protection arm up"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top, 2 Huni, 1 Pota",
@@ -2588,7 +3191,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-10-footwork",
@@ -2636,8 +3259,8 @@
       "en": "Eyes on rim and feet grounded during the fake • Ball hits the floor before the pivot foot lifts"
     },
     "prog": {
-      "tr": "Zorluk artışı: Hem sağ el hem sol el yönüne 1 dripling çıkış yap ve zayıf el yönünde de aynı dengeyi koru.",
-      "en": "Progression: Attack both strong-hand and weak-hand lanes off the fake with equal stop balance."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Hem sağ el hem sol el yönüne 1 dripling çıkış yap ve zayıf el yönünde de aynı dengeyi koru.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Attack both strong-hand and weak-hand lanes off the fake with equal stop balance."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -2677,7 +3300,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Hem sağ el hem sol el yönüne 1 dripling çıkış yap ve zayıf el yönünde de aynı dengeyi koru.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-12-shot",
@@ -2725,8 +3368,8 @@
       "en": "Same shot pocket from every spot • Toss straight into your shooting line"
     },
     "prog": {
-      "tr": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
-      "en": "Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -2766,7 +3409,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-12-finish",
@@ -2814,8 +3477,8 @@
       "en": "Soft fingertip push upward, not a flat throw • Rise vertically without leaning forward"
     },
     "prog": {
-      "tr": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
-      "en": "Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
     },
     "equip": {
       "tr": "1 Top, 1 Huni, 1 Pota",
@@ -2853,7 +3516,28 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-c-12-handle",
@@ -2901,8 +3585,8 @@
       "en": "Sell the first step toward the screen • Push off the outside foot to explode baseline"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top, 1 Huni/Sandalye, 1 Pota",
@@ -2954,7 +3638,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-12-footwork",
@@ -3002,8 +3706,8 @@
       "en": "Keep the exact same routine and breath even when tired • Bend knees and hold your wrist follow-through"
     },
     "prog": {
-      "tr": "Zorluk artışı: 2/2 isabet bulamadığın turda ek 1 kısa sprint ekleyerek maç sonu baskısını simüle et.",
-      "en": "Progression: Add 1 extra short shuttle on any round below 2/2 to simulate late-game pressure."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 2/2 isabet bulamadığın turda ek 1 kısa sprint ekleyerek maç sonu baskısını simüle et.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add 1 extra short shuttle on any round below 2/2 to simulate late-game pressure."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -3043,7 +3747,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 2/2 isabet bulamadığın turda ek 1 kısa sprint ekleyerek maç sonu baskısını simüle et.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-14-shot",
@@ -3091,8 +3815,8 @@
       "en": "Never fade backward; land balanced then rise straight • Land with feet shoulder-width"
     },
     "prog": {
-      "tr": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
-      "en": "Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hold the follow-through for 2 seconds, raise your make target by 2, and take one step back."
     },
     "equip": {
       "tr": "1 Top, 1 Huni, 1 Pota",
@@ -3137,7 +3861,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Bırakış sonrası bileği 2 sn çemberde tut, seri isabet hedefini 2 artır ve bir adım geriden uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-14-finish",
@@ -3185,8 +3929,8 @@
       "en": "Keep the ball tight on the spin • Spot the rim before elevating"
     },
     "prog": {
-      "tr": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
-      "en": "Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add extra weak-hand glass finishes with explosive final two steps and a balanced landing."
     },
     "equip": {
       "tr": "1 Top, 1 Huni/Sandalye, 1 Pota",
@@ -3231,7 +3975,28 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Zayıf elle panya temasını artır, son iki adımı patlayıcı hızda ve dengeli inişle tamamla.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-c-14-handle",
@@ -3279,8 +4044,8 @@
       "en": "Rub shoulder-tight off the screen • Keep hips low and protection arm active through the snake"
     },
     "prog": {
-      "tr": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
-      "en": "Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep eyes fully up, pound the dribble harder, and add 50% more weak-hand reps."
     },
     "equip": {
       "tr": "1 Top, 2 Huni, 1 Pota",
@@ -3336,7 +4101,27 @@
         }
       ]
     },
-    "equipType": "cones"
+    "equipType": "cones",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Başın tamamen karşıda olsun, topu daha sert vur ve zayıf el tekrarını %50 artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-c-14-footwork",
@@ -3384,8 +4169,8 @@
       "en": "Don't straighten your legs as fatigue sets in • Square toes to the rim on every catch"
     },
     "prog": {
-      "tr": "Zorluk artışı: İkinci turda her noktada şut fake + 1 dripling pull-up kullanarak 14 isabet hedefle.",
-      "en": "Progression: On round 2, use a shot fake + 1-dribble pull-up at every spot for 14 makes."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: İkinci turda her noktada şut fake + 1 dripling pull-up kullanarak 14 isabet hedefle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: On round 2, use a shot fake + 1-dribble pull-up at every spot for 14 makes."
     },
     "equip": {
       "tr": "1 Top, 1 Pota",
@@ -3425,7 +4210,27 @@
         }
       ]
     },
-    "equipType": "none"
+    "equipType": "none",
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: İkinci turda her noktada şut fake + 1 dripling pull-up kullanarak 14 isabet hedefle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-01",
@@ -3474,8 +4279,8 @@
       "en": "Outside hand dribbles, inside arm protects • Master half-pace cleanly before speeding up"
     },
     "prog": {
-      "tr": "Zorluk artışı: Önce %50 hız, sonra %75, son turda tam oyun hızında (hata yapma sınırında) uygula.",
-      "en": "Progression: Run rep 1 at 50% pace, rep 2 at 75%, and finish at full game speed outside your comfort zone."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Önce %50 hız, sonra %75, son turda tam oyun hızında (hata yapma sınırında) uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Run rep 1 at 50% pace, rep 2 at 75%, and finish at full game speed outside your comfort zone."
     },
     "equip": {
       "tr": "1 Top, 4 Huni",
@@ -3527,7 +4332,27 @@
           "y2": 72
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Önce %50 hız, sonra %75, son turda tam oyun hızında (hata yapma sınırında) uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-02",
@@ -3576,8 +4401,8 @@
       "en": "Short, sharp below-knee crossover in the middle • Push off the outside foot and turn hips with the ball"
     },
     "prog": {
-      "tr": "Zorluk artışı: Ortada bacak arası geçiş yap ve 45 sn'de topu kaybetmeden hızını kademeli artır.",
-      "en": "Progression: Switch to between-the-legs through the center and build pace gradually over 45s."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Ortada bacak arası geçiş yap ve 45 sn'de topu kaybetmeden hızını kademeli artır.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Switch to between-the-legs through the center and build pace gradually over 45s."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -3625,7 +4450,27 @@
           "y2": 164
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Ortada bacak arası geçiş yap ve 45 sn'de topu kaybetmeden hızını kademeli artır.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-03",
@@ -3674,8 +4519,8 @@
       "en": "Push firmly with finger pads, no slapping • Drop hips instead of bending at the waist when reaching"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her 3 dokunuşta bir crossover ile el değiştir.",
-      "en": "Progression: Add a crisp crossover every 3 cone taps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her 3 dokunuşta bir crossover ile el değiştir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a crisp crossover every 3 cone taps."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -3716,7 +4561,27 @@
           "y2": 92
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her 3 dokunuşta bir crossover ile el değiştir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-04",
@@ -3765,8 +4630,8 @@
       "en": "Protection arm up on every move • Change pace explosively coming out of each direction change"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her hunide çift kombo (ör. in-and-out + crossover) uygula.",
-      "en": "Progression: Execute a double combo (e.g. in-and-out + crossover) at each cone."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her hunide çift kombo (ör. in-and-out + crossover) uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Execute a double combo (e.g. in-and-out + crossover) at each cone."
     },
     "equip": {
       "tr": "1 Top, 4 Huni",
@@ -3818,7 +4683,27 @@
           "y2": 72
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her hunide çift kombo (ör. in-and-out + crossover) uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-05",
@@ -3867,8 +4752,8 @@
       "en": "Stay low through every turn—never pop upright • Drive off the outside foot and protect the ball outside"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her huni dönüşünde alçak crossover veya ters dönüş (retreat + cross) ekle ve kronometreyle süreni iyileştir.",
-      "en": "Progression: Add a low crossover at each cone turn and time yourself to shave off 1 second cleanly."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her huni dönüşünde alçak crossover veya ters dönüş (retreat + cross) ekle ve kronometreyle süreni iyileştir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a low crossover at each cone turn and time yourself to shave off 1 second cleanly."
     },
     "equip": {
       "tr": "1 Top, 3 Huni",
@@ -3916,7 +4801,27 @@
           "y2": 156
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her huni dönüşünde alçak crossover veya ters dönüş (retreat + cross) ekle ve kronometreyle süreni iyileştir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-06",
@@ -3965,8 +4870,8 @@
       "en": "Land wide outside shoulders on the split, then replace feet under hips • Keep hip height steady"
     },
     "prog": {
-      "tr": "Zorluk artışı: Yarma anında arkadan geçiş ekle.",
-      "en": "Progression: Use a behind-the-back move on the split burst."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Yarma anında arkadan geçiş ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Use a behind-the-back move on the split burst."
     },
     "equip": {
       "tr": "1 Top, 4 Huni",
@@ -4018,7 +4923,27 @@
           "y2": 154
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Yarma anında arkadan geçiş ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-07",
@@ -4067,8 +4992,8 @@
       "en": "Chop feet with one hand high on closeouts • Keep chest square and avoid clicking feet on slides"
     },
     "prog": {
-      "tr": "Zorluk artışı: 12+ yaş için üst kenarda ilk 2 adımı göğsü karşıya paralel tutarak geniş çapraz kayma (crossover slide) + klasik kayma kombinasyonuyla yap.",
-      "en": "Progression: For ages 12+, combine a chest-square crossover slide for ground coverage into a classic containment slide along the top edge."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 12+ yaş için üst kenarda ilk 2 adımı göğsü karşıya paralel tutarak geniş çapraz kayma (crossover slide) + klasik kayma kombinasyonuyla yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: For ages 12+, combine a chest-square crossover slide for ground coverage into a classic containment slide along the top edge."
     },
     "equip": {
       "tr": "4 Huni (Opsiyonel 1 Top)",
@@ -4120,7 +5045,27 @@
           "y2": 154
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 12+ yaş için üst kenarda ilk 2 adımı göğsü karşıya paralel tutarak geniş çapraz kayma (crossover slide) + klasik kayma kombinasyonuyla yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-cone-08",
@@ -4169,8 +5114,8 @@
       "en": "Ball hits floor hard before pivot foot lifts • Sweep below knees and shield with the off arm"
     },
     "prog": {
-      "tr": "Zorluk artışı: Jab sonrası çapraz adım ile ters huniden çık.",
-      "en": "Progression: Add a crossover step after the jab to attack the opposite cone."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Jab sonrası çapraz adım ile ters huniden çık.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a crossover step after the jab to attack the opposite cone."
     },
     "equip": {
       "tr": "1 Top, 3 Huni",
@@ -4222,7 +5167,27 @@
           "y2": 72
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Jab sonrası çapraz adım ile ters huniden çık.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-01",
@@ -4271,8 +5236,8 @@
       "en": "Stay light and quiet on the balls of your feet • Drive arm swing to lead foot speed"
     },
     "prog": {
-      "tr": "Zorluk artışı: Elinde basketbol topunu göğüste sabit tutarak geç veya 2. turda merdiven çıkışına 2 m savunma kayması ekle.",
-      "en": "Progression: Hold a basketball tightly at chest height or finish each ladder pass with a 2m defensive slide."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Elinde basketbol topunu göğüste sabit tutarak geç veya 2. turda merdiven çıkışına 2 m savunma kayması ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hold a basketball tightly at chest height or finish each ladder pass with a 2m defensive slide."
     },
     "equip": {
       "tr": "İp Merdiven (veya Yer Bandı)",
@@ -4321,7 +5286,27 @@
           "y2": 130
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Elinde basketbol topunu göğüste sabit tutarak geç veya 2. turda merdiven çıkışına 2 m savunma kayması ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-02",
@@ -4370,8 +5355,8 @@
       "en": "Push firmly with finger pads, no slapping • Light toes with hands independent from foot speed"
     },
     "prog": {
-      "tr": "Zorluk artışı: Merdiven ortasında durmadan el değiştirip diğer tarafa geç.",
-      "en": "Progression: Cross over mid-ladder without stopping your feet."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Merdiven ortasında durmadan el değiştirip diğer tarafa geç.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Cross over mid-ladder without stopping your feet."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -4420,7 +5405,27 @@
           "y2": 130
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Merdiven ortasında durmadan el değiştirip diğer tarafa geç.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-03",
@@ -4469,8 +5474,8 @@
       "en": "Keep torso tall and centered • Use short, crisp, quiet lateral steps"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her dışarı çıkış anında elindeki topu bir kez sert yere vurup iki elle yakala.",
-      "en": "Progression: Add 1 sharp pound dribble and two-hand catch each time both feet step out."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her dışarı çıkış anında elindeki topu bir kez sert yere vurup iki elle yakala.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add 1 sharp pound dribble and two-hand catch each time both feet step out."
     },
     "equip": {
       "tr": "İp Merdiven (Opsiyonel 1 Top)",
@@ -4519,7 +5524,27 @@
           "y2": 152
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her dışarı çıkış anında elindeki topu bir kez sert yere vurup iki elle yakala.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-04",
@@ -4568,8 +5593,8 @@
       "en": "Snap the short below-knee crossover as the outside foot plants • Turn hips with the ball"
     },
     "prog": {
-      "tr": "Zorluk artışı: Crossover yerine bacak arası geçiş kullan.",
-      "en": "Progression: Replace crossovers with between-the-legs transfers."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Crossover yerine bacak arası geçiş kullan.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Replace crossovers with between-the-legs transfers."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -4618,7 +5643,27 @@
           "y2": 130
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Crossover yerine bacak arası geçiş kullan.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-05",
@@ -4667,8 +5712,8 @@
       "en": "Keep single-leg landing knees stacked straight • Land both feet together in one quiet beat on jump stops"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her jump stop anında 1 sert pound dribble + dengeli şut tutuşu ekle.",
-      "en": "Progression: Add 1 hard pound dribble into a balanced triple-threat catch at every jump stop."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her jump stop anında 1 sert pound dribble + dengeli şut tutuşu ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add 1 hard pound dribble into a balanced triple-threat catch at every jump stop."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -4717,7 +5762,27 @@
           "y2": 130
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her jump stop anında 1 sert pound dribble + dengeli şut tutuşu ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-06",
@@ -4766,8 +5831,8 @@
       "en": "Hand stays on top/side (no carry) with long ball-in-hand time • Keep hip level steady"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her 3 makasta bir bacak arası yön değiştir.",
-      "en": "Progression: Add a between-the-legs switch every 3 scissor steps."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her 3 makasta bir bacak arası yön değiştir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a between-the-legs switch every 3 scissor steps."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -4816,7 +5881,27 @@
           "y2": 152
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her 3 makasta bir bacak arası yön değiştir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-07",
@@ -4865,8 +5950,8 @@
       "en": "Keep the ball tucked by hip/big-toe line while retreating • Mid-ladder sharp crossover with protection arm"
     },
     "prog": {
-      "tr": "Zorluk artışı: Merdiven bitiminde anında öne patlayıcı çıkış yap.",
-      "en": "Progression: Burst forward immediately upon clearing the final box."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Merdiven bitiminde anında öne patlayıcı çıkış yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Burst forward immediately upon clearing the final box."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -4915,7 +6000,27 @@
           "y2": 130
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Merdiven bitiminde anında öne patlayıcı çıkış yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-lad-08",
@@ -4964,8 +6069,8 @@
       "en": "Keep dribble speed steady even as foot speed changes • Stay low with a long first burst step"
     },
     "prog": {
-      "tr": "Zorluk artışı: Son kutudan çıkarken 1 hazırlık vuruşu yerine kesintisiz bacak arası + arkadan geçiş kombosuyla çık.",
-      "en": "Progression: Exit the final square with a continuous between-the-legs into behind-the-back combo with zero setup dribble."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Son kutudan çıkarken 1 hazırlık vuruşu yerine kesintisiz bacak arası + arkadan geçiş kombosuyla çık.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Exit the final square with a continuous between-the-legs into behind-the-back combo with zero setup dribble."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven, 2 Huni",
@@ -5014,7 +6119,27 @@
           "y2": 130
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Son kutudan çıkarken 1 hazırlık vuruşu yerine kesintisiz bacak arası + arkadan geçiş kombosuyla çık.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-ten-01",
@@ -5063,8 +6188,8 @@
       "en": "Never slow the basketball to match the tennis ball • Keep tosses out in front and breathe steadily"
     },
     "prog": {
-      "tr": "Zorluk artışı: Alttan yakalama yerine tenis topunu yukarıdan avuç aşağı bakacak şekilde kapma (overhand snatch) tekniğine geç.",
-      "en": "Progression: Switch from underhand catches to overhand snatches (palm down) while keeping knee-high pounds."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Alttan yakalama yerine tenis topunu yukarıdan avuç aşağı bakacak şekilde kapma (overhand snatch) tekniğine geç.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Switch from underhand catches to overhand snatches (palm down) while keeping knee-high pounds."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu",
@@ -5105,7 +6230,27 @@
           "y2": 92
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Alttan yakalama yerine tenis topunu yukarıdan avuç aşağı bakacak şekilde kapma (overhand snatch) tekniğine geç.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-ten-02",
@@ -5154,8 +6299,8 @@
       "en": "Progress 2-dribble → 1-dribble → continuous • Pound low at knee level rather than soft waist taps"
     },
     "prog": {
-      "tr": "Zorluk artışı: Tenis topu havadayken tek crossover yerine çift crossover veya bacak arası geçişle yakala.",
-      "en": "Progression: Execute a double crossover or between-the-legs exchange before catching the tennis ball."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Tenis topu havadayken tek crossover yerine çift crossover veya bacak arası geçişle yakala.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Execute a double crossover or between-the-legs exchange before catching the tennis ball."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu",
@@ -5196,7 +6341,27 @@
           "y2": 92
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Tenis topu havadayken tek crossover yerine çift crossover veya bacak arası geçişle yakala.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-ten-03",
@@ -5245,8 +6410,8 @@
       "en": "Breathe steadily with a tight core • Keep the basketball rhythm smooth as the tennis ball rebounds"
     },
     "prog": {
-      "tr": "Zorluk artışı: Duvar atışı sonrası tenis topu dönmeden önce çift hamle (crossover + bacak arası veya çift arkadan) tamamla.",
-      "en": "Progression: Complete a double move (cross + between-the-legs or double behind-the-back) before catching off the wall."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Duvar atışı sonrası tenis topu dönmeden önce çift hamle (crossover + bacak arası veya çift arkadan) tamamla.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Complete a double move (cross + between-the-legs or double behind-the-back) before catching off the wall."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu, Duvar",
@@ -5287,7 +6452,27 @@
           "y2": 132
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Duvar atışı sonrası tenis topu dönmeden önce çift hamle (crossover + bacak arası veya çift arkadan) tamamla.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-ten-04",
@@ -5336,8 +6521,8 @@
       "en": "Prioritize clean snatch accuracy over rush • Keep shoulders level and drive from the wrist"
     },
     "prog": {
-      "tr": "Zorluk artışı: Tenis topunu atıp önünde tek sekme yaptıktan sonra el değiştirerek üstten kap.",
-      "en": "Progression: Let the tennis ball take one bounce in front, cross the basketball, and snatch overhand with the new free hand."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Tenis topunu atıp önünde tek sekme yaptıktan sonra el değiştirerek üstten kap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Let the tennis ball take one bounce in front, cross the basketball, and snatch overhand with the new free hand."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu, Mat",
@@ -5378,7 +6563,27 @@
           "y2": 92
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Tenis topunu atıp önünde tek sekme yaptıktan sonra el değiştirerek üstten kap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-ten-05",
@@ -5427,8 +6632,8 @@
       "en": "Finish the between-the-legs snap first, then reach • Drop back to 2 bounces briefly if form slips, then tighten to 1"
     },
     "prog": {
-      "tr": "Zorluk artışı: Bırakma yerine kısa yukarı atış + çift hamle (crossover + bacak arası) yapıp tek sekmeden kap.",
-      "en": "Progression: Toss up slightly, chain a double move (cross + between-the-legs), and catch off 1 bounce."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Bırakma yerine kısa yukarı atış + çift hamle (crossover + bacak arası) yapıp tek sekmeden kap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Toss up slightly, chain a double move (cross + between-the-legs), and catch off 1 bounce."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu",
@@ -5469,7 +6674,27 @@
           "y2": 92
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Bırakma yerine kısa yukarı atış + çift hamle (crossover + bacak arası) yapıp tek sekmeden kap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-ten-06",
@@ -5518,8 +6743,8 @@
       "en": "Keep basketball speed consistent on the move • Eyes up on the next cone, hips low"
     },
     "prog": {
-      "tr": "Zorluk artışı: Yürüyüş temposundan kontrollü koşu temposuna çık ve her hunide bacak arası geçiş kullan.",
-      "en": "Progression: Progress from walking speed to a controlled jog using between-the-legs at every cone."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Yürüyüş temposundan kontrollü koşu temposuna çık ve her hunide bacak arası geçiş kullan.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Progress from walking speed to a controlled jog using between-the-legs at every cone."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu, 3 Huni",
@@ -5571,7 +6796,27 @@
           "y2": 72
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Yürüyüş temposundan kontrollü koşu temposuna çık ve her hunide bacak arası geçiş kullan.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-2b-01",
@@ -5620,8 +6865,8 @@
       "en": "Make both balls hit as one crisp sound • Match weak-hand force to strong hand and breathe"
     },
     "prog": {
-      "tr": "Zorluk artışı: Asimetrik görev ver — bir topu diz altında çok alçak ve hızlı, diğerini omuz hizasında yüksek ve güçlü vur.",
-      "en": "Progression: Split assignments—pound one ball ultra-low below the knee while pounding the other high at shoulder level."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Asimetrik görev ver — bir topu diz altında çok alçak ve hızlı, diğerini omuz hizasında yüksek ve güçlü vur.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Split assignments—pound one ball ultra-low below the knee while pounding the other high at shoulder level."
     },
     "equip": {
       "tr": "2 Basketbol Topu",
@@ -5662,7 +6907,27 @@
           "y2": 94
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Asimetrik görev ver — bir topu diz altında çok alçak ve hızlı, diğerini omuz hizasında yüksek ve güçlü vur.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-2b-02",
@@ -5711,8 +6976,8 @@
       "en": "Drive from elbows and wrists, not bouncing shoulders • Keep speed and force identical in both hands"
     },
     "prog": {
-      "tr": "Zorluk artışı: Piston ritmini hiç bozmadan 3 adım öne yürü, 3 adım geriye çekil ve başını hep yukarıda tut.",
-      "en": "Progression: Walk 3 steps forward and 3 steps backward (retreat) without breaking the alternating piston beat."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Piston ritmini hiç bozmadan 3 adım öne yürü, 3 adım geriye çekil ve başını hep yukarıda tut.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Walk 3 steps forward and 3 steps backward (retreat) without breaking the alternating piston beat."
     },
     "equip": {
       "tr": "2 Basketbol Topu",
@@ -5753,7 +7018,27 @@
           "y2": 94
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Piston ritmini hiç bozmadan 3 adım öne yürü, 3 adım geriye çekil ve başını hep yukarıda tut.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-2b-03",
@@ -5802,8 +7087,8 @@
       "en": "Steer with finger pads, not palms • Keep torso steady while arms and wrists drive the arcs"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her ele ayrı görev ver — bir elle öne-arkaya it-çek yaparken diğer elle sağa-sola silecek sür.",
-      "en": "Progression: Split tasks—push-pull front-to-back with one hand while doing side-to-side wipers with the other."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her ele ayrı görev ver — bir elle öne-arkaya it-çek yaparken diğer elle sağa-sola silecek sür.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Split tasks—push-pull front-to-back with one hand while doing side-to-side wipers with the other."
     },
     "equip": {
       "tr": "2 Basketbol Topu",
@@ -5844,7 +7129,27 @@
           "y2": 94
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her ele ayrı görev ver — bir elle öne-arkaya it-çek yaparken diğer elle sağa-sola silecek sür.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-2b-04",
@@ -5893,8 +7198,8 @@
       "en": "Stagger front-and-back lanes so balls never collide • Master 2-dribble swaps before speeding to 1-dribble"
     },
     "prog": {
-      "tr": "Zorluk artışı: Ara vuruşsuz art arda 5 kesintisiz değişim dene, ardından bir eli crossover diğer eli bacak arası yap.",
-      "en": "Progression: Chain 5 continuous zero-setup swaps, then pair one crossover hand with a between-the-legs hand."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Ara vuruşsuz art arda 5 kesintisiz değişim dene, ardından bir eli crossover diğer eli bacak arası yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Chain 5 continuous zero-setup swaps, then pair one crossover hand with a between-the-legs hand."
     },
     "equip": {
       "tr": "2 Basketbol Topu",
@@ -5935,7 +7240,27 @@
           "y2": 94
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Ara vuruşsuz art arda 5 kesintisiz değişim dene, ardından bir eli crossover diğer eli bacak arası yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-2b-05",
@@ -5984,8 +7309,8 @@
       "en": "Eyes locked on the next cone, hips low • Keep bounce force crisp through every turn"
     },
     "prog": {
-      "tr": "Zorluk artışı: Son hunide iki topu aynı anda alçaltıp 3 adım geriye retreat + tekrar öne hızlanma ekle.",
-      "en": "Progression: Drop both balls low at the final cone, retreat 3 steps backward, then re-accelerate forward."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Son hunide iki topu aynı anda alçaltıp 3 adım geriye retreat + tekrar öne hızlanma ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Drop both balls low at the final cone, retreat 3 steps backward, then re-accelerate forward."
     },
     "equip": {
       "tr": "2 Basketbol Topu, 4 Huni",
@@ -6037,7 +7362,27 @@
           "y2": 72
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Son hunide iki topu aynı anda alçaltıp 3 adım geriye retreat + tekrar öne hızlanma ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-bnd-01",
@@ -6086,8 +7431,8 @@
       "en": "Press knees outward against the band—zero inward cave • Keep head level and chest tall"
     },
     "prog": {
-      "tr": "Zorluk artışı: Huniye gelince alçak bacak arası geçiş yapıp kesintisiz geri kay.",
-      "en": "Progression: Snap a low between-the-legs exchange at each cone and immediately slide back."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Huniye gelince alçak bacak arası geçiş yapıp kesintisiz geri kay.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Snap a low between-the-legs exchange at each cone and immediately slide back."
     },
     "equip": {
       "tr": "1 Top, Mini Direnç Bandı, 2 Huni",
@@ -6135,7 +7480,27 @@
           "y2": 156
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Huniye gelince alçak bacak arası geçiş yapıp kesintisiz geri kay.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-bnd-02",
@@ -6184,8 +7549,8 @@
       "en": "Keep rope hops low and wrist-driven • Drop hips immediately and lift eyes when switching to the ball"
     },
     "prog": {
-      "tr": "Zorluk artışı: İpte yan-yan (side-to-side) sıçrama yap ve topa geçince crossover + bacak arası kombosu uygula.",
-      "en": "Progression: Use side-to-side rope hops and transition straight into crossover + between-the-legs combos."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: İpte yan-yan (side-to-side) sıçrama yap ve topa geçince crossover + bacak arası kombosu uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Use side-to-side rope hops and transition straight into crossover + between-the-legs combos."
     },
     "equip": {
       "tr": "1 Atlama İpi, 1 Top",
@@ -6226,7 +7591,27 @@
           "y2": 92
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: İpte yan-yan (side-to-side) sıçrama yap ve topa geçince crossover + bacak arası kombosu uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-h-bnd-03",
@@ -6275,8 +7660,8 @@
       "en": "Extend elbow straight and finish thumb down • Meet every rebound with two hands while staying low"
     },
     "prog": {
-      "tr": "Zorluk artışı: 2 pound yerine 1 pound + bacak arası yapıp anında tek el yerden duvar pasına geç.",
-      "en": "Progression: Replace 2 pounds with 1 pound + between-the-legs straight into a one-hand bounce pass."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 2 pound yerine 1 pound + bacak arası yapıp anında tek el yerden duvar pasına geç.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Replace 2 pounds with 1 pound + between-the-legs straight into a one-hand bounce pass."
     },
     "equip": {
       "tr": "1 Top, Duvar, 2 Huni",
@@ -6317,7 +7702,27 @@
           "y2": 132
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 2 pound yerine 1 pound + bacak arası yapıp anında tek el yerden duvar pasına geç.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-cone-01",
@@ -6366,8 +7771,8 @@
       "en": "Drive right knee up on right layups • Aim for the top corner of the square"
     },
     "prog": {
-      "tr": "Zorluk artışı: Hunide crossover yapıp ters kanada geç.",
-      "en": "Progression: Cross over at the second cone to attack the opposite side."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Hunide crossover yapıp ters kanada geç.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Cross over at the second cone to attack the opposite side."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -6415,7 +7820,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Hunide crossover yapıp ters kanada geç.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-cone-02",
@@ -6464,8 +7890,8 @@
       "en": "Square shoulders to rim after crossing • Jump up, not far forward"
     },
     "prog": {
-      "tr": "Zorluk artışı: Crossover yerine arkadan geçişle huniyi geç.",
-      "en": "Progression: Use a behind-the-back move at cone 1."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Crossover yerine arkadan geçişle huniyi geç.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Use a behind-the-back move at cone 1."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -6513,7 +7939,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Crossover yerine arkadan geçişle huniyi geç.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-cone-03",
@@ -6562,8 +8009,8 @@
       "en": "Jump straight up without drifting • Pound the last dribble hard into your pocket"
     },
     "prog": {
-      "tr": "Zorluk artışı: 1-2 adım yerine çift ayak duruşla pull-up at.",
-      "en": "Progression: Use a compact two-foot hop stop into the pull-up."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 1-2 adım yerine çift ayak duruşla pull-up at.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Use a compact two-foot hop stop into the pull-up."
     },
     "equip": {
       "tr": "1 Top, 3 Huni",
@@ -6611,7 +8058,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 1-2 adım yerine çift ayak duruşla pull-up at.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-cone-04",
@@ -6660,8 +8127,8 @@
       "en": "Keep the ball high/tight during the gather • Wide lateral steps with balance"
     },
     "prog": {
-      "tr": "Zorluk artışı: Topu alçak karın hizasında süpürerek (low gather) Euro-Step yap.",
-      "en": "Progression: Sweep the ball low across the hips during the Euro-Step."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Topu alçak karın hizasında süpürerek (low gather) Euro-Step yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Sweep the ball low across the hips during the Euro-Step."
     },
     "equip": {
       "tr": "1 Top, 1 Huni",
@@ -6705,7 +8172,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Topu alçak karın hizasında süpürerek (low gather) Euro-Step yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-cone-05",
@@ -6754,8 +8242,8 @@
       "en": "Float it high with touch, don't push • Eyes on the rim"
     },
     "prog": {
-      "tr": "Zorluk artışı: Zayıf elle (sol el) 5 floater isabeti ekle.",
-      "en": "Progression: Add 5 weak-hand floater makes."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Zayıf elle (sol el) 5 floater isabeti ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add 5 weak-hand floater makes."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -6803,7 +8291,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Zayıf elle (sol el) 5 floater isabeti ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-cone-06",
@@ -6852,8 +8361,8 @@
       "en": "Drop shoulders splitting the cones • Use outside hand with gentle spin on glass"
     },
     "prog": {
-      "tr": "Zorluk artışı: Yarma öncesi 1 geri çekilme adımı ekle.",
-      "en": "Progression: Add 1 retreat dribble before splitting the cones."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Yarma öncesi 1 geri çekilme adımı ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add 1 retreat dribble before splitting the cones."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -6897,7 +8406,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Yarma öncesi 1 geri çekilme adımı ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-cone-07",
@@ -6946,8 +8476,8 @@
       "en": "Don't fade backward; keep chest balanced • Shoot in one smooth motion"
     },
     "prog": {
-      "tr": "Zorluk artışı: Saldırı öncesi bacak arası + step-back kombosu uygula.",
-      "en": "Progression: Hit a between-the-legs move before the step-back."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Saldırı öncesi bacak arası + step-back kombosu uygula.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Hit a between-the-legs move before the step-back."
     },
     "equip": {
       "tr": "1 Top, 1 Huni",
@@ -6991,7 +8521,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Saldırı öncesi bacak arası + step-back kombosu uygula.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-cone-08",
@@ -7040,8 +8590,8 @@
       "en": "Chin the ball tightly on landing • Explode up right after the fake"
     },
     "prog": {
-      "tr": "Zorluk artışı: Fake sonrası pivot adımıyla diğer taraftan bitir.",
-      "en": "Progression: Add a legal step-through finish after the shot fake."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Fake sonrası pivot adımıyla diğer taraftan bitir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a legal step-through finish after the shot fake."
     },
     "equip": {
       "tr": "1 Top, 1 Huni",
@@ -7085,7 +8635,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Fake sonrası pivot adımıyla diğer taraftan bitir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-cone-09",
@@ -7134,8 +8705,8 @@
       "en": "Load knees while the ball is in the air • Stay behind the sideline"
     },
     "prog": {
-      "tr": "Zorluk artışı: Köşe fakesi + tek dribling orta mesafe pull-up ekle.",
-      "en": "Progression: Add a shot fake + 1-dribble mid-range pull-up."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Köşe fakesi + tek dribling orta mesafe pull-up ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a shot fake + 1-dribble mid-range pull-up."
     },
     "equip": {
       "tr": "1 Top, 1 Huni",
@@ -7179,7 +8750,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Köşe fakesi + tek dribling orta mesafe pull-up ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-cone-10",
@@ -7228,8 +8819,8 @@
       "en": "Use legs when tired so arc stays high • Stay calm on release"
     },
     "prog": {
-      "tr": "Zorluk artışı: 90 saniye içinde 10 isabet hedefi koy.",
-      "en": "Progression: Challenge yourself to hit 10 makes inside 90 seconds."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: 90 saniye içinde 10 isabet hedefi koy.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Challenge yourself to hit 10 makes inside 90 seconds."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -7277,7 +8868,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: 90 saniye içinde 10 isabet hedefi koy.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-chr-01",
@@ -7326,8 +8937,8 @@
       "en": "Curl tight shoulder-to-chair • Plant the inside foot first"
     },
     "prog": {
-      "tr": "Zorluk artışı: Topu sandalyeden almadan kendi driblinginle perde etrafından dön.",
-      "en": "Progression: Dribble tightly off the chair screen into a pull-up."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Topu sandalyeden almadan kendi driblinginle perde etrafından dön.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Dribble tightly off the chair screen into a pull-up."
     },
     "equip": {
       "tr": "1 Top, 1 Sandalye (veya Yüksek Huni)",
@@ -7378,7 +8989,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Topu sandalyeden almadan kendi driblinginle perde etrafından dön.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-chr-02",
@@ -7427,8 +9058,8 @@
       "en": "Sell the screen with eyes first • Stay clean inside the baseline"
     },
     "prog": {
-      "tr": "Zorluk artışı: Dip çizgiden ters turnike ile bitir.",
-      "en": "Progression: Finish the baseline drive with a reverse layup."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Dip çizgiden ters turnike ile bitir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Finish the baseline drive with a reverse layup."
     },
     "equip": {
       "tr": "1 Top, 1 Sandalye (veya Huni)",
@@ -7479,7 +9110,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Dip çizgiden ters turnike ile bitir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-chr-03",
@@ -7528,8 +9180,8 @@
       "en": "Arrive low with hands ready • Rise straight into the shot on the grab"
     },
     "prog": {
-      "tr": "Zorluk artışı: Topu sandalyeden aldıktan sonra 1 dribling yana kayıp şut at.",
-      "en": "Progression: Add 1 relocation dribble after grabbing the ball."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Topu sandalyeden aldıktan sonra 1 dribling yana kayıp şut at.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add 1 relocation dribble after grabbing the ball."
     },
     "equip": {
       "tr": "1 Top, 1 Sandalye, 1 Huni",
@@ -7573,7 +9225,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Topu sandalyeden aldıktan sonra 1 dribling yana kayıp şut at.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-chr-04",
@@ -7622,8 +9294,8 @@
       "en": "Rub shoulder-tight past the chair • Elevate vertically at the elbow"
     },
     "prog": {
-      "tr": "Zorluk artışı: Perde çıkışında yılan driblingi (snake dribble) ile diğer dirseğe geç.",
-      "en": "Progression: Snake across the lane to the opposite elbow before pulling up."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Perde çıkışında yılan driblingi (snake dribble) ile diğer dirseğe geç.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Snake across the lane to the opposite elbow before pulling up."
     },
     "equip": {
       "tr": "1 Top, 1 Sandalye",
@@ -7674,7 +9346,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Perde çıkışında yılan driblingi (snake dribble) ile diğer dirseğe geç.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-chr-05",
@@ -7723,8 +9415,8 @@
       "en": "Set the ball calmly on the chair • Square cleanly on the reverse pivot"
     },
     "prog": {
-      "tr": "Zorluk artışı: Turnike sonrası 5 saniye içinde ikinci şutu tamamlamaya çalış.",
-      "en": "Progression: Complete the second jumper within 5 seconds of the layup."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Turnike sonrası 5 saniye içinde ikinci şutu tamamlamaya çalış.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Complete the second jumper within 5 seconds of the layup."
     },
     "equip": {
       "tr": "2 Basketbol Topu, 1 Sandalye",
@@ -7768,7 +9460,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Turnike sonrası 5 saniye içinde ikinci şutu tamamlamaya çalış.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-chr-06",
@@ -7817,8 +9530,8 @@
       "en": "Keep clean foot order fading out • Find the rim before catching"
     },
     "prog": {
-      "tr": "Zorluk artışı: Şut fakesi + 1 dribling içeri pull-up ekle.",
-      "en": "Progression: Add a shot fake + 1-dribble pull-up inside the arc."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Şut fakesi + 1 dribling içeri pull-up ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a shot fake + 1-dribble pull-up inside the arc."
     },
     "equip": {
       "tr": "1 Top, 1 Sandalye",
@@ -7869,7 +9582,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Şut fakesi + 1 dribling içeri pull-up ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-chr-07",
@@ -7918,8 +9651,8 @@
       "en": "Keep the pivot foot nailed down • Protect the ball at chin height"
     },
     "prog": {
-      "tr": "Zorluk artışı: Ters pivot sonrası jab step + 1 dribling potaya güç bitirişi ekle.",
-      "en": "Progression: Follow the reverse pivot with a jab and 1-dribble power finish."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Ters pivot sonrası jab step + 1 dribling potaya güç bitirişi ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Follow the reverse pivot with a jab and 1-dribble power finish."
     },
     "equip": {
       "tr": "1 Top, 1 Sandalye",
@@ -7963,7 +9696,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Ters pivot sonrası jab step + 1 dribling potaya güç bitirişi ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-lad-01",
@@ -8012,8 +9765,8 @@
       "en": "Lean forward exploding out of the ladder • Carry speed up into the layup"
     },
     "prog": {
-      "tr": "Zorluk artışı: Merdiven boyunca kesintisiz dribling yap.",
-      "en": "Progression: Dribble continuously through every rung of the ladder."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Merdiven boyunca kesintisiz dribling yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Dribble continuously through every rung of the ladder."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -8058,7 +9811,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Merdiven boyunca kesintisiz dribling yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-lad-02",
@@ -8107,8 +9881,8 @@
       "en": "Square feet to the rim on the stop • Stay smooth on release"
     },
     "prog": {
-      "tr": "Zorluk artışı: Merdiven çıkışında ters falsolu kendi pasınla yakala-at yap.",
-      "en": "Progression: Exit into a self-toss catch-and-shoot jumper."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Merdiven çıkışında ters falsolu kendi pasınla yakala-at yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Exit into a self-toss catch-and-shoot jumper."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -8153,7 +9927,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Merdiven çıkışında ters falsolu kendi pasınla yakala-at yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-lad-03",
@@ -8202,8 +9996,8 @@
       "en": "Secure the ball with two hands on the Euro-Step • Keep steps crisp"
     },
     "prog": {
-      "tr": "Zorluk artışı: Euro-Step yerine floater bitirişi ekle.",
-      "en": "Progression: Alternate Euro-Step and floater finishes."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Euro-Step yerine floater bitirişi ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Alternate Euro-Step and floater finishes."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven, 1 Huni",
@@ -8248,7 +10042,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Euro-Step yerine floater bitirişi ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-lad-04",
@@ -8297,8 +10112,8 @@
       "en": "Load knees before catching • Keep shot tempo smooth despite speed"
     },
     "prog": {
-      "tr": "Zorluk artışı: Mesafeyi 3 sayı çizgisine taşı.",
-      "en": "Progression: Move the catch-and-shoot spot out to three-point range."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Mesafeyi 3 sayı çizgisine taşı.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Move the catch-and-shoot spot out to three-point range."
     },
     "equip": {
       "tr": "1 Top, İp Merdiven",
@@ -8357,7 +10172,27 @@
           "y2": 102
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Mesafeyi 3 sayı çizgisine taşı.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-ten-01",
@@ -8406,8 +10241,8 @@
       "en": "Launch toward the rim the instant you snatch the tennis ball • Eyes on rim"
     },
     "prog": {
-      "tr": "Zorluk artışı: Turnikeyi tenis topu serbest eldeyken tek elle bitir.",
-      "en": "Progression: Keep the tennis ball in your off hand all the way through the finish."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Turnikeyi tenis topu serbest eldeyken tek elle bitir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Keep the tennis ball in your off hand all the way through the finish."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu",
@@ -8455,7 +10290,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Turnikeyi tenis topu serbest eldeyken tek elle bitir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-ten-02",
@@ -8504,8 +10360,8 @@
       "en": "Soft wrist on the floater • Lock eyes on the rim"
     },
     "prog": {
-      "tr": "Zorluk artışı: Tenis topu havadayken bacak arası yapıp floater'a gir.",
-      "en": "Progression: Add a between-the-legs exchange while the tennis ball is up."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Tenis topu havadayken bacak arası yapıp floater'a gir.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add a between-the-legs exchange while the tennis ball is up."
     },
     "equip": {
       "tr": "1 Basketbol Topu, 1 Tenis Topu",
@@ -8549,7 +10405,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Tenis topu havadayken bacak arası yapıp floater'a gir.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-2b-01",
@@ -8598,8 +10475,8 @@
       "en": "Transition smoothly to one ball without stalling • Finish with outside hand"
     },
     "prog": {
-      "tr": "Zorluk artışı: Dirsek hunisinden sonra Euro-Step turnike yap.",
-      "en": "Progression: Finish with a Euro-Step after leaving the second ball."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Dirsek hunisinden sonra Euro-Step turnike yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Finish with a Euro-Step after leaving the second ball."
     },
     "equip": {
       "tr": "2 Basketbol Topu, 1 Huni",
@@ -8647,7 +10524,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Dirsek hunisinden sonra Euro-Step turnike yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-2b-02",
@@ -8696,8 +10594,8 @@
       "en": "Set feet quickly at the last cone • Hold your follow-through"
     },
     "prog": {
-      "tr": "Zorluk artışı: Pull-up yerine step-back şut ekle.",
-      "en": "Progression: Replace the pull-up with a step-back jumper."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Pull-up yerine step-back şut ekle.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Replace the pull-up with a step-back jumper."
     },
     "equip": {
       "tr": "2 Basketbol Topu, 3 Huni",
@@ -8745,7 +10643,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Pull-up yerine step-back şut ekle.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-2b-03",
@@ -8794,8 +10712,8 @@
       "en": "Eyes on the backboard square • Keep releases high without dipping"
     },
     "prog": {
-      "tr": "Zorluk artışı: Sırt dönük ters panya dokunuşu olarak dene.",
-      "en": "Progression: Try back-to-rim reverse glass touches."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Sırt dönük ters panya dokunuşu olarak dene.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Try back-to-rim reverse glass touches."
     },
     "equip": {
       "tr": "2 Basketbol Topu",
@@ -8839,7 +10757,28 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Sırt dönük ters panya dokunuşu olarak dene.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   },
   {
     "id": "solo-eq-p-fnd-01",
@@ -8888,8 +10827,8 @@
       "en": "Ball in the air, feet ready • Keep the hop low and compact"
     },
     "prog": {
-      "tr": "Zorluk artışı: Her isabet sonrası bir adım geriye çekil.",
-      "en": "Progression: Step back one pace after every make."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Her isabet sonrası bir adım geriye çekil.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Step back one pace after every make."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -8933,7 +10872,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Her isabet sonrası bir adım geriye çekil.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-fnd-02",
@@ -8982,8 +10941,8 @@
       "en": "Cover ground with 1 long decisive dribble • Ball touches the floor before the pivot foot lifts"
     },
     "prog": {
-      "tr": "Zorluk artışı: İkinci sette rip-through sonrası 1 dripling orta mesafe pull-up şutla dönüşümlü çalış.",
-      "en": "Progression: On set 2, alternate rim finishes with 1-dribble midrange pull-ups off the rip-through."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: İkinci sette rip-through sonrası 1 dripling orta mesafe pull-up şutla dönüşümlü çalış.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: On set 2, alternate rim finishes with 1-dribble midrange pull-ups off the rip-through."
     },
     "equip": {
       "tr": "1 Top, 2 Huni",
@@ -9031,7 +10990,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: İkinci sette rip-through sonrası 1 dripling orta mesafe pull-up şutla dönüşümlü çalış.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-fnd-03",
@@ -9080,8 +11059,8 @@
       "en": "Keep knees tracking outward • Drive leg energy straight up into the shot"
     },
     "prog": {
-      "tr": "Zorluk artışı: Bandı çıkarıp aynı seriyi tam oyun hızında 6 isabet yap.",
-      "en": "Progression: Remove the band and hit 6 makes at full game speed."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Bandı çıkarıp aynı seriyi tam oyun hızında 6 isabet yap.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Remove the band and hit 6 makes at full game speed."
     },
     "equip": {
       "tr": "1 Top, Mini Direnç Bandı, 1 Huni",
@@ -9125,7 +11104,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.5–6) ve uygun pota yüksekliği (2,44–2,74 m)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Bandı çıkarıp aynı seriyi tam oyun hızında 6 isabet yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN"
+    ]
   },
   {
     "id": "solo-eq-p-fnd-04",
@@ -9174,8 +11173,8 @@
       "en": "Never dip the ball low after rebounding • Land balanced on two feet"
     },
     "prog": {
-      "tr": "Zorluk artışı: Topu yere inmeden havada tek dokunuşla (tip-in) bırak.",
-      "en": "Progression: Add controlled mid-air tip-ins before landing."
+      "tr": "Kolay: Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar). Zor: Zorluk artışı: Topu yere inmeden havada tek dokunuşla (tip-in) bırak.",
+      "en": "Easier: Slow the tempo down and groove clean form for 5–6 controlled reps first. Harder: Progression: Add controlled mid-air tip-ins before landing."
     },
     "equip": {
       "tr": "1 Top",
@@ -9214,6 +11213,27 @@
           "y2": 42
         }
       ]
-    }
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 6,
+      "max": 8
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
+    ],
+    "regression": "Yavaş tempoda ve duraksayarak temel hareket formunu oturt (5–6 temiz tekrar).",
+    "progression": "Zorluk artışı: Topu yere inmeden havada tek dokunuşla (tip-in) bırak.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "MISSING_WARMUP"
+    ]
   }
 ]
