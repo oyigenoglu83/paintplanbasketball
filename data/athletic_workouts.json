@@ -10990,5 +10990,173 @@
       "tr": "Kolay: Hamlede arka dizi yumuşakça yere koyup göğüs dönüş açısını ağrısız aralıkta tut. Zor: Her hamle rotasyonu tepesinde basketbol topuyla 2 sn kontrollü baş üstü uzanış ekle.",
       "en": "Easier: Rest the back knee lightly on the floor during the lunge reach and keep rotation within a comfortable range. Harder: Add a 2-second overhead basketball reach at the top of each lunge rotation."
     }
+  },
+  {
+    "id": "ap-mob-8y",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 8,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Örümcek Adımı Kalça Açıcı & Huni Koridoru Bilek-Gövde Mobilite Dalgası",
+      "en": "Spider-Step Hip Opener & Cone-Lane Ankle-Torso Mobility Wave"
+    },
+    "equip": {
+      "tr": "6 düz yer hunisi (3 paralel 6 metrelik koridor), eş başına 1 hafif basketbol topu (No.5), sıfır ek ağırlık",
+      "en": "6 flat floor cones (3 parallel 6-meter lanes), 1 light basketball (Size 5) per pair, zero external weight"
+    },
+    "setup": {
+      "tr": "Yarı sahada bekleme sırasını önlemek için 6 düz huni ile 3 paralel 6 metrelik mobilite koridoru kurulur. 1, 2 ve 3 numaralı sporcular başlangıç hunilerinin arkasında birer basketbol topuyla hazır bekler; koç (C) karşı tarafta akıcı tempo ve postür kontrolü yapar.",
+      "en": "Set 6 flat floor cones into 3 parallel 6-meter mobility lanes on the half court so no one waits idle. Athletes 1, 2, and 3 line up at the start cones with a basketball each while Coach (C) faces them to cue smooth tempo and posture."
+    },
+    "rules": {
+      "tr": "Sporcular her koridorda 2 set x 2 geçiş (her geçiş 25–30 sn akıcı hareket) uygular. İlk 3 metrede yavaş örümcek hamlesi (Spider-Step) yaparak ön ayağın dışına elini koyup üst kolu tavana doğru açarak göğüs kafesini çevirir; sonraki 3 metrede basketbol topunu önünde tutarak derin çömelme pozisyonunda topukları yerden kaldırmadan dizleri öne-yana nazikçe yaylandırıp ayak bileği açıklığını artırır. Zorlama veya keskin ağrı olmadan burundan sakin nefes verilir; geçiş arası 20 sn rahat yürüyüş ve set arası 35 sn dinlenme verilir. Dönüş & Rotasyon: Koridor sonuna ulaşan sporcular dış kenardan yürüyerek başlangıç çizgisine dönüp sıranın sonuna geçerken sonraki dalga hemen başlar.",
+      "en": "Athletes complete 2 sets x 2 smooth passes per lane (25–30s controlled flow per pass). Over the first 3 meters, step into a slow Spider-Step lunge and reach the top arm toward the ceiling to open the hips and torso; over the final 3 meters, hold the basketball in front in a comfortable squat and gently rock knees forward over toes with heels flat to mobilize the ankles. Breathe calmly with zero forced range or pain; allow 20s easy walk-back between passes and 35s rest between sets. Return & Rotation: Walk back outside the lane cones to the end of the line as the next wave starts right away."
+    },
+    "outcomes": {
+      "tr": "Kalça fleksör esnekliği, ayak bileği dorsifleksiyon açıklığı ve genç sporcularda güvenli dinamik ısınma/soğuma alışkanlığı.",
+      "en": "Hip-flexor mobility, ankle dorsiflexion range, and safe dynamic movement quality for youth athletes."
+    },
+    "cues": {
+      "tr": "\"Tavana uzanırken göğsünü aç, çömelmede topuklarını yere yapıştır ve nefesini hiç tutmadan akıcı ilerle!\"",
+      "en": "\"Reach your fingers to the ceiling to open your chest, keep heels glued to the floor, and breathe smoothly!\""
+    },
+    "prog": {
+      "tr": "Kolay: Hamlede arka dizi yumuşakça yere koyup gövde dönüşünü daha küçük açıda uygula. Zor: Her hamle sonunda tek ayak dengede 2 sn durup basketbol topunu baş üstünden uzatarak geçiş yap.",
+      "en": "Easier: Rest the back knee gently on the floor during the lunge rotation. Harder: Rise into a 2-second single-leg balance with an overhead basketball reach between steps."
+    }
+  },
+  {
+    "id": "ap-saq-10y",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 9,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Eşli Yüz Yüze Ayna Kayması & Düdükle Çift Huni Kapısı Fren Patlaması",
+      "en": "Partner Face-to-Face Mirror Shuffle & Whistle Cone-Gate Brake Burst"
+    },
+    "equip": {
+      "tr": "8 renkli yer hunisi (2 paralel 4x4 metrelik ayna karesi + 2 çıkış kapısı), sıfır ek ağırlık",
+      "en": "8 colored floor cones (2 parallel 4x4m mirror grids + 2 exit gates), zero external weight"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki paralel 4x4 metrelik huni karesi ve her karenin 3 metre ilerisine 2 çıkış kapısı hunisi yerleştirilir. Her karede 1 (Lider) ve 2 (Ayna) numaralı eşler 2 metre mesafeyle yüz yüze alçak atletik duruşta başlar; koç (C) ortada süre ve görsel yön işareti yönetir.",
+      "en": "Set two parallel 4x4-meter cone squares on the half court with a 2-cone exit gate 3 meters past each square. In each square, Leader (1) and Mirror (2) face each other 2 meters apart in a low athletic stance while Coach (C) controls timing and exit-gate signals."
+    },
+    "rules": {
+      "tr": "Eşler 3 set x 4 tekrar (her tekrar 5–6 sn yüksek kalite çalışma) uygular. İlk 4 saniyede Lider (1) kare içinde yanal savunma kayması, kısa geri adım ve alçak yön değişimleri yapar; Ayna (2) ayaklarını çaprazlamadan anlık tepkiyle onu takip eder. 4. saniyede koç (C) düdük çalıp sağ veya sol çıkış kapısını gösterir; iki sporcu da dış ayağıyla yeri güçlü itip gösterilen huni kapısından sprintle geçer ve kapı çıkışında kalçayı alçaltıp dizleri ayak parmakları hizasında tutarak 1 sn dengeli fren duruşu kilitler. Tekrar arası 25–30 sn aktif yürüyüş, set arası 60 sn tam dinlenme verilir. Dönüş & Rotasyon: Her tekrar sonunda Lider ve Ayna rolleri yer değiştirir; 2 tekrar bitiminde eşler dış koridordan yürüyerek sıranın sonuna döner ve sonraki dalga hemen başlar.",
+      "en": "Pairs complete 3 sets x 4 reps (5–6s high-quality bursts). For the first 4 seconds, Leader (1) mixes lateral shuffles, short backpedals, and low direction changes inside the grid while Mirror (2) reacts instantly without crossing feet. At 4 seconds, Coach (C) blows the whistle and points to the left or right exit gate; both athletes push forcefully off the outside foot to burst through the signaled cone gate and stick a 1s low brake stance with knees aligned over toes. Give 25–30s walk-back recovery between reps and 60s full rest between sets. Return & Rotation: Swap Leader and Mirror roles after each rep; after 2 reps, walk back outside the cones to the end of the line as the next wave launches."
+    },
+    "outcomes": {
+      "tr": "Görsel-reaktif yön değiştirme hızı, savunma kaymasında ayak disiplini ve yüksek hızdan güvenli frenleme.",
+      "en": "Reactive visual-cue agility, clean lateral shuffle footwork, and balanced high-speed deceleration."
+    },
+    "cues": {
+      "tr": "\"Yeri dış ayağınla it, ayaklarını hiç çaprazlama ve düdükte kapıyı geçip kalçanı alçaltarak sessizce frenle!\"",
+      "en": "\"Push the floor away with your outside foot, never cross your feet, and brake low and quiet past the gate!\""
+    },
+    "prog": {
+      "tr": "Kolay: Kare içindeki hareketleri yalnızca sağ-sol yanal kaymayla sınırla ve çıkışı önceden belirle. Zor: Çıkış kapısı kararını koç yerine Lider’in omuz yönüne bağla ve 1,5 metre ek hızlanma ekle.",
+      "en": "Easier: Limit grid movement to pure left-right shuffles with a pre-announced exit gate. Harder: Have Mirror read Leader's shoulder break directly instead of coach's whistle and extend the burst by 1.5 meters."
+    }
+  },
+  {
+    "id": "ap-plyo-12y",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 10,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "15 cm Alçak Mini-Engel Yanal Çift Sekme & 2 Sn Diz-Hizalı Fren Kilidi",
+      "en": "15 cm Low Mini-Hurdle Lateral Double-Hop & 2s Knee-Over-Toe Stick"
+    },
+    "equip": {
+      "tr": "6 adet alçak 15 cm mini-engel (veya düz huni, 3 paralel kulvar; yüksek kasa/düşüş yok), 3 hedef diski",
+      "en": "6 low 15 cm mini-hurdles (or flat cones in 3 parallel lanes; zero high boxes or depth drops), 3 landing discs"
+    },
+    "setup": {
+      "tr": "Yarı sahada 3 paralel kulvar kurulur; her kulvarda 70 cm aralıklı 2 adet 15 cm alçak mini-engel ve son engelin 90 cm dışına 1 iniş hedef diski yerleştirilir. 1, 2 ve 3 numaralı sporcular engellerin yan tarafında hazır bekler; koç (C) karşıdan diz-ayak parmağı hizasını ve sessiz inişi denetler.",
+      "en": "Build 3 parallel lanes on the half court, each with two 15 cm low mini-hurdles spaced 70 cm apart and 1 flat landing disc 90 cm past the second hurdle. Athletes 1, 2, and 3 stand sideways beside their lane hurdles while Coach (C) monitors knee-over-toe alignment and quiet landings."
+    },
+    "rules": {
+      "tr": "Sporcular 3 set x 4 tekrar (2 sağa + 2 sola, toplam düşük temas hacmi) uygular. Her tekrarda sporcu iki ayağıyla 1. ve 2. mini-engelin üzerinden ayak uçlarında hızlı ve elastik çift sekme ile geçer, 2. engelden sonra hedef diskin üzerine yumuşakça inerek çeyrek-squat pozisyonunda 2 tam saniye sabit kilitlenir. İniş anında dizler kesinlikle içe çökmeden ayak parmakları hizasında kalır, kollar denge için öne uzanır ve ses neredeyse duyulmaz; form bozulursa tekrar hemen durdurulur. Tekrar arası 35–40 sn yürüyüş, set arası 75 sn tam sinirsel dinlenme verilir. Dönüş & Rotasyon: Kilidi tamamlayan sporcular yürüyerek kulvar dışından sıranın sonuna döner, sonraki dalga koç onayıyla başlar.",
+      "en": "Athletes perform 3 sets x 4 reps (2 right + 2 left, low-contact volume). On each rep, bounce laterally with two feet over both 15 cm mini-hurdles with crisp forefoot elasticity, then stick the final landing softly on the target disc in an athletic quarter-squat for 2 full seconds. Knees must track strictly over toes (zero inward collapse) with quiet foot contact; stop the set immediately if form fades. Give 35–40s walk-back rest between reps and 75s full neural recovery between sets. Return & Rotation: After holding the 2s stick, walk outside the lane back to the end of the line as the next wave starts on coach's cue."
+    },
+    "outcomes": {
+      "tr": "Yanal ayak bileği elastikiyeti, diz valgusu önleyici yumuşak iniş kontrolü ve savunma/ribaund sonrası patlayıcı kuvvet aktarımı.",
+      "en": "Lateral ankle elasticity, ACL-protective knee-over-toe landing mechanics, and safe horizontal force absorption."
+    },
+    "cues": {
+      "tr": "\"Engellerin üstünden sıcak zemine dokunur gibi sek, son inişte kedi gibi sessiz kon ve dizlerini parmak uçlarının üstünde kilitle!\"",
+      "en": "\"Bounce off the floor like it is hot, land as quietly as a cat on the disc, and lock your knees over your toes!\""
+    },
+    "prog": {
+      "tr": "Kolay: 15 cm mini-engeller yerine düz yer çizgisi veya yassı disk kullan ve her sekme arasında 1 sn durarak iniş kontrolünü pekiştir. Zor: İkinci engelden sonra hedef diske tek ayak (dış ayak) üzerinde 2 sn diz-hizalı fren kilidi ekle.",
+      "en": "Easier: Swap the 15 cm hurdles for flat floor lines and pause 1 second after each hop to groove landing posture. Harder: Stick the final landing on the outside single leg for 2 seconds with strict knee-over-toe alignment."
+    }
+  },
+  {
+    "id": "ap-str-14y",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 11,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "title": {
+      "tr": "Ters Hamle Diz-Çekiş Dengesi & 2–3 kg Sağlık Topu Rotasyonel Eşli Pas İstasyonu",
+      "en": "Reverse-Lunge Knee-Drive Balance & 2–3 kg Med-Ball Rotational Partner Pass"
+    },
+    "equip": {
+      "tr": "2 adet 2–3 kg hafif sağlık topu (ağır ağırlık yok), 6 yer hunisi (2 istasyon bölgesi), yalnızca vücut ağırlığı ve hafif sağlık topu",
+      "en": "2 light 2–3 kg medicine balls (zero heavy weights), 6 floor cones (2 station zones), bodyweight plus light med-ball"
+    },
+    "setup": {
+      "tr": "Yarı sahada bekleme olmadan döngüsel çalışan 2 istasyon kurulur: A İstasyonu’nda (vücut ağırlığı) 2 huni arasında denge bölgesi, B İstasyonu’nda (güç aktarımı) 3 metre karşılıklı 4 huni arasında eşli sağlık topu pas bölgesi yer alır. 1 numara A İstasyonu’nda, 2 ve 3 numaralı eşler B İstasyonu’nda başlar; koç (C) omurga nötr duruşunu ve diz hizasını izler.",
+      "en": "Set up 2 continuous stations on the half court: Station A (bodyweight balance zone between 2 cones) and Station B (3-meter partner med-ball pass zone marked by 4 cones). Athlete 1 starts at Station A while partners 2 and 3 work at Station B; Coach (C) checks neutral spine posture and knee alignment."
+    },
+    "rules": {
+      "tr": "Sporcular 3 tur döngü uygular. A İstasyonu’nda sporcu her bacak için 6 tekrar kontrollü ters hamle yapar (3 sn yavaş iniş, ön diz ayak parmağı hizasında, göğüs dik) ve ön ayağıyla yeri güçlü itip arka dizini kalça hizasına çekerek 1 sn tek ayak dengede sabit kalır. B İstasyonu’nda eşler yan duruşta 2–3 kg hafif sağlık topunu kalça hizasından yükleyip arka ayağı çevirerek gövde-kalça senkronuyla karşı eşe 6 sağ + 6 sol patlayıcı rotasyonel pas atar (belden bükülme yok, güç yerden ve kalçadan çıkar). Her istasyon sonrası 45 sn tam dinlenme verilir; teknik bozulursa yük azaltılır veya set durdurulur. Dönüş & Rotasyon: 45 sn dinlenme sonunda sporcular ok yönünde A ve B istasyonları arasında yer değiştirerek sonraki tura geçer.",
+      "en": "Athletes complete 3 circuit rounds. At Station A, perform 6 controlled bodyweight reverse lunges per leg (3s slow descent, front knee tracking over toe, tall chest), then push forcefully through the front foot to drive the back knee to hip height and hold a 1s single-leg balance. At Station B, partners stand sideways 3 meters apart and fire 6 right + 6 left crisp rotational hip-snap passes with a 2–3 kg medicine ball—pivoting the back foot and transferring power from the floor through the hips with a braced core. Allow 45s full recovery between stations; stop or regress immediately if posture breaks. Return & Rotation: After the 45s rest, athletes rotate cleanly between Stations A and B to start the next round."
+    },
+    "outcomes": {
+      "tr": "Tek bacak yavaşlama kuvveti, kalça-gövde rotasyonel güç aktarımı ve maç içi temas dayanıklılığı.",
+      "en": "Single-leg deceleration strength, hip-to-core rotational power transfer, and balanced on-court contact stability."
+    },
+    "cues": {
+      "tr": "\"Ters hamlede ön ayağınla yeri itip dizini tavana çek; sağlık topunda topu kolla değil kalça dönüşüyle eşinin göğsüne fırlat!\"",
+      "en": "\"Push the floor away on the lunge to drive your knee tall; snap the med-ball with your hips, not just your arms!\""
+    },
+    "prog": {
+      "tr": "Kolay: Ters hamlede diz çekişi yerine iki ayak yan yana toparla; sağlık topunu 2 kg seçip mesafeyi 2 metreye indir. Zor: Ters hamlede 2 sn dip izometrik bekleme ekle ve sağlık topunu yakalarken tek adımlı frenle karşılık ver.",
+      "en": "Easier: Step feet together instead of the single-leg knee drive; use a 2 kg ball at 2 meters. Harder: Add a 2-second bottom isometric pause on the lunge and catch the med-ball with a quick athletic deceleration step."
+    }
   }
 ]
