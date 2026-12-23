@@ -47780,5 +47780,767 @@
       "FORM_BREAKDOWN",
       "EXCESSIVE_FATIGUE"
     ]
+  },
+  {
+    "id": "of-10z",
+    "kind": "drill",
+    "cat": "offense",
+    "format": "5v5",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 12,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "of-10z",
+    "title": {
+      "tr": "Kenar Çıkışı (SLOB) Kutu Yayılımı ve Güvenli Giriş",
+      "en": "SLOB Box Spread & Safe Inbound Entry"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.5–6), 4 yer hunisi (kutu köşe işaretleri), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 5–6), 4 floor cones (box corner markers), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada boyalı alanın iki dirseğine ve iki alt bloğuna 4 yer hunisi yerleştirilir. 1 numaralı oyuncu kenar çizgi dışında topla bekler; 2, 3, 4 ve 5 kutu hunilerinde, 5 yelekli savunmacı (X1–X5) adam-adama karşılarında konumlanır; koç (C) 5 saniye kenar çıkışı süresini sayar.",
+      "en": "Place 4 floor cones at both elbows and both low blocks. Inbounder 1 holds the ball on the sideline while 2–5 form a box at the cones against 5 bibbed man-to-man defenders (X1–X5); Coach (C) runs the 5-second inbound count."
+    },
+    "rules": {
+      "tr": "1 topu havaya kaldırdığı an (sinyal), alt bloktaki 4 ve 5 üst dirsekteki 2 ve 3’e sabit dikey perde kurar; 2 ve 3 ters yöne kısa V-katı yapıp tepeye ve kanada açılır. 1, 5 saniye dolmadan baskısız açılan oyuncuya güvenli göğüs veya yer pası verir ve hemen sahaya girip boş kanada yerleşir. İlk pas güvenle alındıktan sonra 5v5 canlı hücum en fazla 12 saniye içinde dengeli şut veya turnike ile biter. Rotasyon: 3 kenar çıkışı sonunda hücum ve savunma takımları rollerini değiştirir.",
+      "en": "On 1’s ball-slap signal, low-block players 4 and 5 set stationary vertical screens for 2 and 3, who V-cut open to the top and wing. Inbounder 1 delivers a crisp chest or bounce pass within 5 seconds and steps into open spacing. Play continues live 5v5 for 12 seconds to a balanced shot or layup. Rotation: Offense and defense swap roles every 3 inbound reps."
+    },
+    "outcomes": {
+      "tr": "5 saniye baskısı altında panik yapmadan kenar topu (SLOB) oyuna sokma, V-katı ile pas açısı açma ve top kaybını azaltma.",
+      "en": "Poised 5-second sideline inbound (SLOB) execution, V-cut separation, and turnover-free ball entry."
+    },
+    "cues": {
+      "tr": "Topu oyuna sokarken acele etme: önce V-katını gör, hedef el gösteren güvenli opsiyona pası ver ve sahaya hemen gir!",
+      "en": "Stay poised on the sideline: read the V-cut, hit the safe target hand, and step right back into spacing!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 4 dakikada yarı aktif (gölge) adam-adama savunma ile kutu çıkışını oturt. Zor: Kenar çıkışı sonrası ilk 4 saniye içinde boyalı alana pas veya şut bulan hücuma +1 bonus puan ver.",
+      "en": "Easier: Run semi-active shadow man-to-man defense for 4 minutes to lock timing. Harder: Award +1 bonus point for a paint touch or open shot within 4 seconds of the inbound."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Sabit perde duruşu ve baskı altında temel pas tekniği"
+    ],
+    "regression": "İlk 4 dakikada yarı aktif (gölge) adam-adama savunma ile kutu çıkışını oturt.",
+    "progression": "Kenar çıkışı sonrası ilk 4 saniye içinde boyalı alana pas veya şut bulan hücuma +1 bonus puan ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "of-12z",
+    "kind": "drill",
+    "cat": "offense",
+    "format": "5v5",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 12,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "of-12z",
+    "title": {
+      "tr": "Kenar Çıkışı (SLOB) Çift Perde ve Köşe Şutörü Akışı",
+      "en": "SLOB Double-Screen & Corner Shooter Action"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6), 3 yer hunisi (tepe çıkış, çift perde hattı ve köşe şut işareti), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6), 3 floor cones (top safety outlet, double-screen lane, corner shot spot), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Tepe, serbest atış çizgisi ve uzak köşeye 3 yer hunisi yerleştirilir. 3 kenar çizgide topla, 1 tepe güvenlik hunisinde, 4 ve 5 serbest atış hattında yan yana, 2 ise yakın dip köşede başlar; 5 yelekli savunmacı (X1–X5) adam-adama eşleşir; koç (C) 5 sn süresini tutar.",
+      "en": "Place 3 cones at the top outlet, free-throw line, and far corner. Inbounder 3 starts on the sideline, 1 at the top safety cone, 4 and 5 side-by-side along the free-throw line, and 2 in the near corner against 5 bibbed defenders (X1–X5); Coach (C) tracks the 5-second count."
+    },
+    "rules": {
+      "tr": "3 topu vurduğu an 2, 4 ve 5’in kurduğu çift perdeden (stagger) sıyrılarak uzak kanat/köşe hunisine çıkar. 3 ilk okuma olarak 2’ye pası arar; savunma X2 sıkı takip edip pası kapatırsa 3 topu tepe güvenlik hunisindeki 1’e verir. 1 topu alır almaz 5’in yüksek perdesiyle veya ters kanat pasıyla boşalan şutörü (2) yakala-at şutla ya da devrilen 5’i turnike ile buluşturur. Rotasyon: Her 3 kenar çıkışından sonra hücum ve savunma rolleri yer değiştirir.",
+      "en": "On 3’s cue, shooter 2 curls off a staggered double screen set by 4 and 5 toward the far wing/corner cone. Inbounder 3 looks first for 2; if X2 denies, 3 hits safety outlet 1 at the top cone, who immediately swings to 2 for a catch-and-shoot jumper or feeds rolling 5 for a layup. Rotation: Swap offense and defense every 3 inbound reps."
+    },
+    "outcomes": {
+      "tr": "Kenar çıkışında (SLOB) birinci ve ikinci opsiyon okuma, çift perde çıkışı ve savunmada perde iletişimi.",
+      "en": "SLOB first-and-second option reads, staggered screen exits, and defensive screen communication."
+    },
+    "cues": {
+      "tr": "İlk seçenek kapalıysa zorlama: tepe güvenlik pasını kullanıp topu tek ritimde ters köşeye çevir!",
+      "en": "Never force a denied first look: use the top safety outlet and swing immediately to the open shooter!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 3 dakikada 5v0 şablon koşusuyla perde zamanlamasını oturt. Zor: Hücum saatini kenar çıkışı sonrası 10 saniyeyle sınırla.",
+      "en": "Easier: Walk through 5v0 for 3 minutes to sync screen timing. Harder: Cap the live possession at 10 seconds after the inbound."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "4v4 perde okuması ve baskı altında kenar pası"
+    ],
+    "regression": "İlk 3 dakikada 5v0 şablon koşusuyla perde zamanlamasını oturt.",
+    "progression": "Hücum saatini kenar çıkışı sonrası 10 saniyeyle sınırla.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "of-14z",
+    "kind": "drill",
+    "cat": "offense",
+    "format": "5v5",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "of-14z",
+    "title": {
+      "tr": "Kenar Çıkışı (SLOB) İkili Perde Devrilme & Ters Kanat Okuması",
+      "en": "SLOB Stagger-to-Roll & Weak-Side Read"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6–7), 2 yer hunisi (tepe ve ters köşe yerleşim işaretleri), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6–7), 2 floor cones (top and weak-side corner markers), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Tepe ve ters köşe dışına 2 yerleşim hunisi konur. 3 kenar çizgide topla, 1 tepe hunisinde, 2 uzak kanatta, 4 dirsekte, 5 alçak postta başlar; 5 yelekli savunmacı (X1–X5) canlı savunma kurar; koç (C) 8 sn son saniye hücum senaryosu verir.",
+      "en": "Place 2 cones at the top and weak-side corner. Inbounder 3 starts on the sideline with 1 at the top, 2 on the far wing, 4 at the elbow, and 5 on the low block against 5 bibbed defenders (X1–X5); Coach (C) runs an 8-second late-clock scenario."
+    },
+    "rules": {
+      "tr": "3 topu tepeye açılan 1’e güvenli şekilde sokar ve hemen sahaya girip 4’ün kurduğu perdeyle kendi köşesine açılır. 1 topu yakaladığı an 5’in getirdiği hızlı top perdesini (ball screen) kullanır: savunma adam değişirse (switch) 5 çembere devrilip kısa pasla turnike arar, yardım zayıf köşeden gelirse 1 tek pasla köşe hunisindeki 2 veya 3’e yakala-at üçlük/şut çıkarır. Savunma ise perdeyi erken duyurup yardım-toparlanma (tag & recover) ile 8 saniyede durdurma arar. Rotasyon: 3 pozisyon sonunda savunma ve hücum rolleri değişir.",
+      "en": "Inbounder 3 enters safely to 1 at the top cone and steps inbounds off a screen from 4. Player 1 immediately flows into a high ball screen from 5: read switch/hedge to feed rolling 5 for a layup or kick to the weak-side corner cone (2 or 3) for a catch-and-shoot jumper. Defense communicates coverage and tags the roller for an 8-second stop. Rotation: Swap offense and defense every 3 possessions."
+    },
+    "outcomes": {
+      "tr": "Son saniye kenar çıkışı (SLOB) akışından doğrudan ikili oyun ve zayıf taraf köşe pası karar verme.",
+      "en": "Flowing seamlessly from late-clock SLOB entry into ball-screen and weak-side corner reads."
+    },
+    "cues": {
+      "tr": "Kenar topunu soktuğun an oyundan kopma; top perdesi geldiğinde yardım savunmacısının gözünü okuyup devrileni veya köşeyi bul!",
+      "en": "Stay active after inbounding; on the ball screen, read the low helper’s eyes to hit the roller or the corner!"
+    },
+    "prog": {
+      "tr": "Kolay: Hücum süresini 12 saniye yap. Zor: Süreyi 6 saniyeye indirip tek pasla şut veya turnike bitirişi iste.",
+      "en": "Easier: Extend the clock to 12 seconds. Harder: Shorten the clock to 6 seconds requiring a single-read finish."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "4v4 perde okuması ve 5v5 yarı saha kısıtlı oyun deneyimi"
+    ],
+    "regression": "Hücum süresini 12 saniye yap.",
+    "progression": "Süreyi 6 saniyeye indirip tek pasla şut veya turnike bitirişi iste.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "ct-10z",
+    "kind": "drill",
+    "cat": "cutting",
+    "format": "5v5",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 12,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ct-10z",
+    "title": {
+      "tr": "Dip Çizgi (BLOB) Dörtlü Sıra ve Çapraz Kat Çıkışı",
+      "en": "BLOB Four-Line Stack & Cross-Cut Entry"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.5–6), 3 yer hunisi (serbest atış hattı ve iki kanat açılım noktası), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 5–6), 3 floor cones (free-throw line and both wing release spots), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Serbest atış çizgisi hizasına ve iki kanat dışına 3 yer hunisi yerleştirilir. 3 numaralı oyuncu pota yanındaki dip çizgi dışında topla bekler; 1, 2, 4 ve 5 serbest atış çizgisi boyunca yan yana dizilir; 5 yelekli savunmacı (X1–X5) adam-adama eşleşir; koç (C) 5 sn sayımını yönetir.",
+      "en": "Place 3 cones along the free-throw line and both wings. Inbounder 3 stands on the baseline with the ball while 1, 2, 4, and 5 line up across the free-throw line against 5 bibbed man-to-man defenders (X1–X5); Coach (C) counts 5 seconds."
+    },
+    "rules": {
+      "tr": "3 topa vurduğu an en dıştaki 2 yakın köşeye açılır, 4 ve 5 içten çapraz perde kurarak 1’in çember önüne hızlı kat yapmasını sağlar, 4 ise perde sonrası tepe güvenlik noktasına çıkar. 3 ilk olarak çembere kesen 1’i turnike için, kapalıysa yakın köşedeki 2’yi veya tepedeki 4’ü güvenli pasla bulur. Pozisyon tek şut/turnike veya savunma ribaunduyla biter. Rotasyon: 3 dip çizgi çıkışından sonra takımlar hücum ve savunma rollerini değiştirir.",
+      "en": "On 3’s ball slap, outside player 2 pops to the near corner while 4 and 5 screen inside for 1’s quick rim cut, with 4 releasing to the top safety cone. Inbounder 3 looks first for cutter 1 for a layup, then 2 in the corner or 4 at the top. Play ends on one shot/layup or defensive rebound. Rotation: Swap offense and defense every 3 baseline inbound reps."
+    },
+    "outcomes": {
+      "tr": "Dip çizgi (BLOB) çıkışında 4 oyuncunun çarpışmadan dağılması, çember katı ve güvenli çıkış pası.",
+      "en": "Collision-free 4-line baseline inbound (BLOB) spacing, rim-cut timing, and safe outlet passing."
+    },
+    "cues": {
+      "tr": "Dip çizgide önce pota altına keseni gör, sonra köşeye bak; pası attığın an sahaya girip boş köşeyi doldur!",
+      "en": "Check the rim cutter first, then the corner; step inbounds immediately after passing!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 4 dakikada pasif savunmaya karşı 4 oyuncunun kat yollarını netleştir. Zor: Dip çizgi pasından sonraki 6 saniyede bitiriş zorunluluğu getir.",
+      "en": "Easier: Run against passive defense for 4 minutes to lock cutting lanes. Harder: Require a finish within 6 seconds of the baseline inbound."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "2v0 al-ver katı ve sabit perde duruşu"
+    ],
+    "regression": "İlk 4 dakikada pasif savunmaya karşı 4 oyuncunun kat yollarını netleştir.",
+    "progression": "Dip çizgi pasından sonraki 6 saniyede bitiriş zorunluluğu getir.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "AGE_EQUIPMENT_MISMATCH",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "ct-12z",
+    "kind": "drill",
+    "cat": "cutting",
+    "format": "5v5",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 12,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ct-12z",
+    "title": {
+      "tr": "Dip Çizgi (BLOB) Kutu Çapraz Perde ve Yüksek Post Pası",
+      "en": "BLOB Box Cross-Screen & High-Post Seal"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6), 4 yer hunisi (kutu dirsek ve blok noktaları), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6), 4 floor cones (box elbow and block spots), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Boyalı alanın iki dirseğine ve iki alt bloğuna 4 kutu hunisi yerleştirilir. 3 dip çizgide topla, 1 ve 2 dirsek hunilerinde, 4 ve 5 alt blok hunilerinde durur; 5 yelekli savunmacı (X1–X5) adam-adama savunma yapar; koç (C) kenardan akışı izler.",
+      "en": "Mark the 4 box spots with cones at both elbows and low blocks. Inbounder 3 holds the ball on the baseline with 1 and 2 on the elbows and 4 and 5 on the low blocks against 5 bibbed defenders (X1–X5); Coach (C) monitors spacing."
+    },
+    "rules": {
+      "tr": "4, alçak bloktaki 5’e güçlü bir çapraz perde (cross-screen) kurar; 5 top tarafındaki bloğa kesip hedef el göstererek pota altı turnikesi arar. Aynı anda üst dirsekteki 2, 1’in perdesiyle uzak kanada açılıp şut tehdidi yaratır; 4 ise perde sonrası yüksek posta (serbest atış çizgisine) çıkıp ikinci pas opsiyonu olur. 3, savunmanın tepkisine göre pota altı turnike, yüksek post şutu veya ters kanat yakala-at şutunu seçer. Rotasyon: 3 dip çizgi hücumu sonrası hücum ve savunma rolleri değişir.",
+      "en": "Player 4 sets a strong cross-screen for 5, who seals on the ball-side block for a quick layup look. Simultaneously, 1 screens for 2 popping to the far wing while 4 flashes to the high post after screening. Inbounder 3 reads the defense to hit 5 inside, 4 at the high post, or 2 for a rhythm jumper. Rotation: Swap offense and defense every 3 baseline reps."
+    },
+    "outcomes": {
+      "tr": "Dip çizgi (BLOB) kutu diziliminde çapraz perde sonrası pota altı mühürleme (seal) ve perdeleyenin yüksek posta açılması.",
+      "en": "BLOB box cross-screen sealing at the rim paired with the screener flashing to the high post."
+    },
+    "cues": {
+      "tr": "Perdeyi kurduktan sonra durma: yüksek posta açıl! Pota altına kesen ise sırtıyla savunmacıyı arkasına alıp iki hedef el göstersin!",
+      "en": "Flash to the high post right after screening; the rim cutter seals the defender on their back with both hands ready!"
+    },
+    "prog": {
+      "tr": "Kolay: Savunma perde değişimi (switch) yapmadan düz takip etsin. Zor: Savunmaya switch serbestliği verip perdeleyen 4’ün ters eşleşmede (mismatch) pas almasını iste.",
+      "en": "Easier: Defense trails screens without switching. Harder: Allow defensive switching so 4 seals and punishes the mismatch."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "10–12 yaş dip çizgi dizilimi ve temel perde açıları"
+    ],
+    "regression": "Savunma perde değişimi (switch) yapmadan düz takip etsin.",
+    "progression": "Savunmaya switch serbestliği verip perdeleyen 4’ün ters eşleşmede pas almasını iste.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "ct-14z",
+    "kind": "drill",
+    "cat": "cutting",
+    "format": "5v5",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ct-14z",
+    "title": {
+      "tr": "Dip Çizgi (BLOB) Asansör Kapı Şutörü ve Arka Kapı Seçeneği",
+      "en": "BLOB Elevator-Door Shooter & Backdoor Counter"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6–7), 3 yer hunisi (tepe şut noktası ve iki asansör perde işareti), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6–7), 3 floor cones (top shot spot and two elevator-screen markers), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Serbest atış dirseklerine 2 asansör perde hunisi ve tepe dışına 1 şut hunisi konur. 3 dip çizgide topla, 2 alçak blokta, 4 ve 5 dirsek hunilerinde, 1 ise uzak köşede başlar; 5 yelekli savunmacı (X1–X5) canlı savunma kurar; koç (C) 7 sn hücum süresini tutar.",
+      "en": "Place 2 elevator-screen cones at the elbows and 1 shot cone at the top of the arc. Inbounder 3 starts on the baseline with shooter 2 low, screeners 4 and 5 at the elbow cones, and 1 in the far corner against 5 bibbed defenders (X1–X5); Coach (C) runs a 7-second clock."
+    },
+    "rules": {
+      "tr": "2, 4 ve 5’in arasından tepe şut hunisine doğru sprint atar; 2 geçer geçmez 4 ve 5 omuz omuza kapanarak savunmacı X2’nin yolunu kapatan \"asansör kapı\" perdesi kurar. 3 topu tepeye açılan 2’ye atıp dengeli yakala-at şut arar. Savunma X2 kapının üstünden erken atlayıp tepeyi kapatırsa 2 ani yön değişimiyle arka kapıdan (backdoor) potaya kesip turnike bitirir veya 4/5’ten biri çembere devrilir. Rotasyon: 3 dip çizgi senaryosu sonunda takımlar rol değiştirir.",
+      "en": "Shooter 2 sprints between 4 and 5 toward the top cone; the instant 2 clears, 4 and 5 close shoulder-to-shoulder (\"elevator doors\") to screen off X2 for a rhythm top jumper. If X2 jumps early over the top, 2 plants and cuts backdoor for a layup or one screener slips to the rim. Rotation: Swap offense and defense every 3 baseline scenarios."
+    },
+    "outcomes": {
+      "tr": "Dip çizgi (BLOB) özel oyununda asansör perde zamanlaması, tepe şutu ve savunma tahminine karşı arka kapı (backdoor) karşı hamlesi.",
+      "en": "BLOB elevator-door screen timing, top-of-key shooting, and reading defender anticipation for a backdoor counter."
+    },
+    "cues": {
+      "tr": "4 ve 5 şutör geçene kadar kapıyı açık tut, geçtiği an hareketsiz kapan! Şutör ise savunmacı tepeye koştuysa arka kapıyı oku!",
+      "en": "Hold the gate open until the shooter clears, then close legally! Shooter, read the defender’s chest for the backdoor!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 3 dakikada 5v0 asansör kapı zamanlamasını oturt. Zor: Son 5 saniye maç sonu senaryosu olarak oyna ve tek şut hakkı ver.",
+      "en": "Easier: Walk through 5v0 elevator timing for 3 minutes. Harder: Run as a 5-second end-of-game scenario with one shot."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "12–14 yaş dip çizgi perde kurulumu ve yasal sabit perde tekniği"
+    ],
+    "regression": "İlk 3 dakikada 5v0 asansör kapı zamanlamasını oturt.",
+    "progression": "Son 5 saniye maç sonu senaryosu olarak oyna ve tek şut hakkı ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "df-12z",
+    "kind": "drill",
+    "cat": "defense",
+    "format": "5v5",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 14,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "df-12z",
+    "title": {
+      "tr": "2-3 Alan Savunması Top Kayması, Kısa Köşe ve Box-Out",
+      "en": "2-3 Zone Defense Ball-Shift, Short-Corner & Box-Out"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6), 5 yer hunisi (2-3 alan savunma başlangıç noktaları), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6), 5 floor cones (2-3 zone starting spots), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "İki serbest atış dirseğine ve boyalı alan alt çizgisine 5 alan savunması hunisi yerleştirilir. 5 yelekli savunmacı (X1, X2 üstte; X3, X4, X5 altta) 2-3 alan düzeninde, 5 hücumcu (1–5) dış yayda ve kısa köşede konumlanır; koç (C) pas temposunu yönetir.",
+      "en": "Place 5 cones at both elbows and across the lower paint to frame a 2-3 zone. Five bibbed defenders (X1, X2 high; X3, X4, X5 low) guard 5 attackers (1–5) spaced around the arc and short corner; Coach (C) cues ball movement."
+    },
+    "rules": {
+      "tr": "1. Aşama (Pas Kayması): Hücum topu tepe→kanat→köşe→ters kanat hattında çevirirken 5 savunmacı top havadayken birlikte kayar: top kanattayken yakın üst savunmacı topa çıkar, diğer üst savunmacı yüksek postu kapatır, orta uzun (X5) boyalı alanı korur, yakın alt savunmacı köşeye hazırlanır, uzak alt savunmacı arka kapıyı kollar. 2. Aşama (Canlı): Koç \"Canlı!\" dediğinde hücum boşluktan şut veya kısa köşe bitirişi arar; şut kalktığı an 5 savunmacı \"Kimi görüyorsan kapat (find a body)\" kuralıyla box-out yapıp ribaundu alır. Rotasyon: 3 savunma durdurması (ribaund dahil) alan takım hücuma geçer.",
+      "en": "Phase 1 (Pass Shifts): As offense swings top→wing→corner→reversal, all 5 defenders slide in unison while the ball is in flight: ball-side guard closes out, weak-side guard seals the high post, center (X5) anchors the paint, ball-side wing covers the corner, and weak-side wing protects the backdoor. Phase 2 (Live): On Coach’s cue, offense attacks gaps for a shot or short-corner finish; on any shot, all 5 defenders find a body to box out and rebound. Rotation: Defense flips to offense after 3 stops including clean rebounds."
+    },
+    "outcomes": {
+      "tr": "12–14 yaş için 2-3 alan savunması toplu kayma geometrisi, yüksek post koruması ve alan savunmasında box-out sorumluluğu.",
+      "en": "2-3 zone collective ball-shift geometry, high-post protection, and zone box-out accountability for ages 12–14."
+    },
+    "cues": {
+      "tr": "Alan savunması izleme savunması değildir: top havadayken 5 kişi birlikte kay, yüksek postu açık bırakma ve şutta en yakın rakibe box-out yap!",
+      "en": "Zone is active, not passive: all 5 move on the flight of the pass, protect the high post, and find a body on every shot!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 4 dakikada sadece çevre pas kaymalarını driplingsiz çalış. Zor: Hücuma yüksek post flaş ve köşe penetresi serbestliği ver.",
+      "en": "Easier: Rehearse perimeter pass shifts with zero dribbling for 4 minutes. Harder: Allow high-post flashes and gap drives."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "4v4 adam-adama kabuk savunması ve temel box-out alışkanlığı"
+    ],
+    "regression": "İlk 4 dakikada sadece çevre pas kaymalarını driplingsiz çalış.",
+    "progression": "Hücuma yüksek post flaş ve köşe penetresi serbestliği ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE"
+    ]
+  },
+  {
+    "id": "of-12z2",
+    "kind": "drill",
+    "cat": "offense",
+    "format": "5v5",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 14,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "of-12z2",
+    "title": {
+      "tr": "2-3 Alan Savunmasına Karşı Yüksek Post Flaş ve Köşe Aşırı Yükleme",
+      "en": "High-Post Flash & Corner Overload vs. 2-3 Zone"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6), 4 yer hunisi (boşluk/gap ve yüksek post işaretleri), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6), 4 floor cones (zone gap and high-post markers), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "2-3 alan savunmasının boşluklarına (iki üst gap, yüksek post ve kısa köşe) 4 yer hunisi konur. 5 hücumcu (1–5) 1-3-1 veya 2-1-2 yerleşimde, 5 yelekli savunmacı (X1–X5) 2-3 alan düzeninde bekler; koç (C) yan çizgiden hücum kararlarını gözlemler.",
+      "en": "Place 4 cones in the 2-3 zone gaps (upper gaps, high post, short corner). Attackers 1–5 space in a 1-3-1 / 2-1-2 attack against 5 bibbed defenders (X1–X5) in a 2-3 zone; Coach (C) cues offensive patience from the sideline."
+    },
+    "rules": {
+      "tr": "Hücum topu driplingle alanın içine zorlamak yerine iki savunmacı arasındaki boşluğa (gap) pas ve kısa penetre-pas ile saldırır: 1 topu sağ kanattaki 2’ye verirken 4 numaralı oyuncu serbest atış çizgisindeki yüksek post hunisine flaş yapar. 2 topu yüksek posttaki 4’e indirdiği an 5 numaralı oyuncu kısa köşeden çember arkasına dalar (hi-lo). 4, orta savunmacı X5’i okuyarak ya 5’e kısa pasla turnike attırır, ya köşeye açılan 3’e yakala-at şut çıkarır, ya da kendisi dengeli serbest atış şutu kullanır. Rotasyon: 3 hücum sonunda savunma ve hücum grupları yer değiştirir.",
+      "en": "Instead of dribbling into traffic, offense attacks zone seams with crisp passes: as 1 passes to 2 on the right wing, 4 flashes to the high-post cone. When 2 enters to 4, player 5 dives behind the center from the short corner (hi-lo). Player 4 reads X5 to feed 5 for a layup, kick to corner shooter 3 for a jumper, or shoot the open high-post jumper. Rotation: Swap offense and defense every 3 possessions."
+    },
+    "outcomes": {
+      "tr": "2-3 alan savunmasına karşı yüksek post dokunuşu, kısa köşe hi-lo bağlantısı ve alan boşluklarını (gap) pasla açma.",
+      "en": "Attacking a 2-3 zone via high-post touches, short-corner hi-lo reads, and seam passing."
+    },
+    "cues": {
+      "tr": "Alanı driplingle değil pasla kır: top yüksek posta girdiği an tüm savunma içeri çöker, o an köşe ve pota altı açılır!",
+      "en": "Break the zone with passes, not over-dribbling: once the ball hits the high post, the defense collapses and opens the rim or corner!"
+    },
+    "prog": {
+      "tr": "Kolay: Yüksek post pası sonrası bitirişe +1 bonus puan ver. Zor: Şut öncesi en az bir kez ters kanat çevirme (ball reversal) + yüksek post dokunuşu şart koş.",
+      "en": "Easier: Award +1 bonus point for scores initiated from a high-post touch. Harder: Require one ball reversal plus a high-post touch before shooting."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "2-3 alan savunması yerleşimini tanıma ve yüksek post pasörlüğü"
+    ],
+    "regression": "Yüksek post pası sonrası bitirişe +1 bonus puan ver.",
+    "progression": "Şut öncesi en az bir kez ters kanat çevirme + yüksek post dokunuşu şart koş.",
+    "safety_flags": [
+      "MISSING_WARMUP"
+    ]
+  },
+  {
+    "id": "df-14z",
+    "kind": "drill",
+    "cat": "defense",
+    "format": "5v5",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "10–15",
+    "court": "half",
+    "pro": false,
+    "diagramId": "df-14z",
+    "title": {
+      "tr": "3-2 / 1-2-2 Alan Savunması Kanat Tuzağı ve Rotasyon",
+      "en": "3-2 / 1-2-2 Zone Wing Trap & Paint Rotation"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6–7), 4 yer hunisi (kanat tuzak bölgesi ve boyalı alan rotasyon işaretleri), 5 savunma yeleği, 1 pota",
+      "en": "2 basketballs (Size 6–7), 4 floor cones (wing trap zone and paint rotation markers), 5 colored bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "İki kanat kenar çizgisine tuzak hunileri, yüksek post ve boyalı alan önüne 2 rotasyon hunisi yerleştirilir. 5 yelekli savunmacı (X1 tepede, X2 ve X3 kanatlarda, X4 ve X5 altta) 3-2 / 1-2-2 düzeninde, 5 hücumcu (1–5) 5-dış dizilimde başlar; koç (C) tuzak sinyalini yönetir.",
+      "en": "Place 2 trap cones on the wing sidelines and 2 rotation cones at the high post and paint. Five bibbed defenders (X1 point, X2/X3 wings, X4/X5 low) line up in a 3-2 / 1-2-2 zone against 5 attackers (1–5); Coach (C) cues trap triggers."
+    },
+    "rules": {
+      "tr": "Top kanat hunisine paslandığı an üst nokta savunmacısı X1 ve top tarafındaki kanat savunmacısı X2 el-göğüs disipliniyle faulsüz kanat tuzağı (trap) kurar. Aynı anda arkadaki 3 savunmacı pas yollarını okur: zayıf kanat X3 tepe geri pasını kesmeye yaklaşır, top tarafı alt uzun X4 köşe pasını ve orta flaşı kapatır, zayıf alt uzun X5 ise pota altını korur. Hücum tuzağı hızlı pivot pasıyla kırıp boş şut veya turnike ararken, savunma top çalma veya 14 sn sonunda zor şutla +2 puan kazanır. Rotasyon: 3 pozisyon sonunda savunma ve hücum takımları yer değiştirir.",
+      "en": "The instant the ball hits the wing cone, point defender X1 and ball-side wing X2 execute a foul-free sideline trap with active high hands. Behind the trap, weak wing X3 anticipates the top reversal, ball-side low X4 covers the corner/high-post flash, and weak low X5 protects the rim. Offense reads the trap with crisp pivot passes to find an open jumper or layup; defense earns +2 for a steal or contested late-clock stop. Rotation: Swap offense and defense every 3 possessions."
+    },
+    "outcomes": {
+      "tr": "14–16 yaş için 3-2 / 1-2-2 aktif alan savunması, faulsüz kenar çizgi tuzağı ve arkadaki 3 savunmacının pas kanalı okuması.",
+      "en": "Active 3-2 / 1-2-2 zone trapping without fouling and 3-player back-line pass-lane anticipation for ages 14–16."
+    },
+    "cues": {
+      "tr": "Tuzakta uzanıp faul yapma, göğsünle kenar çizgiyi üçüncü savunmacı gibi kullan! Arkadaki üçlü pas havadayken topa sıçrasın!",
+      "en": "Trap with chest and active hands without reaching; back-three defenders anticipate and jump the pass out of the trap!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 4 dakikada tuzak sonrası yalnızca 1 pas çıkışını çalışıp rotasyonu netleştir. Zor: Tuzaktan çıkan ilk ters kanat pasına ikinci hızlı kapanma (closeout) ekle.",
+      "en": "Easier: Freeze after the first pass out of the trap for 4 minutes to lock rotations. Harder: Play live through the skip-pass closeout and rebound."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "2-3 alan savunması ve 4v3 eksik savunma X-rotasyonu temelleri"
+    ],
+    "regression": "İlk 4 dakikada tuzak sonrası yalnızca 1 pas çıkışını çalışıp rotasyonu netleştir.",
+    "progression": "Tuzaktan çıkan ilk ters kanat pasına ikinci hızlı kapanma ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "tr-12z",
+    "kind": "drill",
+    "cat": "transition",
+    "format": "5v5",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 14,
+    "players": "10–15",
+    "court": "full",
+    "pro": false,
+    "diagramId": "tr-12z",
+    "title": {
+      "tr": "Tam Saha Adam-Adama Baskı Kırma: Orta Flaş ve Güvenli Çıkış",
+      "en": "Full-Court Man Press Break: Middle Flash & Safe Outlet"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6), 4 yer hunisi (iki güvenli çıkış kanadı ve orta flaş noktaları), 5 savunma yeleği, 2 pota",
+      "en": "2 basketballs (Size 6), 4 floor cones (two outlet lanes and middle flash spots), 5 colored bibs, 2 hoops"
+    },
+    "setup": {
+      "tr": "Savunma yarı sahasındaki iki serbest atış dirseğine ve orta koridora 4 yer hunisi yerleştirilir. 4 numaralı oyuncu dip çizgi dışında topla, 1 ve 2 serbest atış hunilerinde, 3 orta saha yakınında, 5 derin kulvarda bekler; 5 yelekli savunmacı (X1–X5) tam saha adam-adama baskı uygular; koç (C) 8 saniye yarı saha geçiş süresini tutar.",
+      "en": "Place 4 cones at both backcourt elbows and the middle lane. Inbounder 4 starts on the baseline with 1 and 2 at the elbows, 3 near midcourt, and 5 deep against 5 bibbed full-court man defenders (X1–X5); Coach (C) tracks the 8-second count."
+    },
+    "rules": {
+      "tr": "4 topu oyuna sokarken 1 ve 2 çapraz perde (cross-screen) veya keskin V-katı ile baskıdan sıyrılır; top güvenli şekilde 1’e girer girmez 4 hemen sahaya girip geri güvenlik pası (safety valve) olur. 2 ve 3 kenar çizgide sıkışmak yerine orta koridor hunisine flaş yaparak pas açısı açar. Hücum, 8 saniye içinde orta sahayı geçip sayısal üstünlük yakalarsa hızlı hücum turnikesi veya dengeli şut ile bitirir. Savunma ise 8 saniye ihlali veya top çalma ile +2 puan kazanır. Rotasyon: 2 tam saha baskı kırma turundan sonra takımlar hücum ve savunma rollerini değiştirir.",
+      "en": "As 4 inbounds, 1 and 2 cross-screen or V-cut to get open; once 1 catches safely, 4 steps inbounds as a trailing safety valve. Instead of hugging the sideline traps, 2 and 3 flash to the middle lane cone to create passing angles. Offense must cross half-court within 8 seconds and finish any advantage with a layup or rhythm shot; defense earns +2 for a steal or 8-second violation. Rotation: Swap offense and defense every 2 full-court reps."
+    },
+    "outcomes": {
+      "tr": "Tam saha adam-adama baskıya karşı 8 saniye soğukkanlılığı, kenar tuzağından kaçınma ve orta koridor flaş pası.",
+      "en": "8-second poise against full-court man pressure, avoiding sideline traps, and flashing to the middle lane."
+    },
+    "cues": {
+      "tr": "Kenar çizgide driplingi öldürme: başın yukarıda olsun, orta koridora flaş yapan arkadaşını veya gerideki güvenli pası kullan!",
+      "en": "Never pick up your dribble on the sideline: keep your head up and hit the middle flash or trailing safety outlet!"
+    },
+    "prog": {
+      "tr": "Kolay: Savunma yalnızca ilk pası engellesin, orta sahaya kadar gölge baskı uygulasın. Zor: Hücumun orta sahayı en fazla 3 pasla ve 6 saniyede geçmesini iste.",
+      "en": "Easier: Defense denies the first pass then applies shadow pressure to midcourt. Harder: Cross half-court in 6 seconds with at most 3 passes."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "10–12 yaş kenar/dip çıkışı ve baskı altında pivot koruma"
+    ],
+    "regression": "Savunma yalnızca ilk pası engellesin, orta sahaya kadar gölge baskı uygulasın.",
+    "progression": "Hücumun orta sahayı en fazla 3 pasla ve 6 saniyede geçmesini iste.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "tr-14z",
+    "kind": "drill",
+    "cat": "transition",
+    "format": "5v5",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "10–15",
+    "court": "full",
+    "pro": false,
+    "diagramId": "tr-14z",
+    "title": {
+      "tr": "1-2-1-1 Elmas Alan Presi Kırma: Orta Göbek ve Çapraz Pas",
+      "en": "1-2-1-1 Diamond Press Break: Middle Flash & Diagonal Skip"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6–7), 4 yer hunisi (serbest atış orta göbeği, iki kanat ve orta saha hedefi), 5 savunma yeleği, 2 pota",
+      "en": "2 basketballs (Size 6–7), 4 floor cones (free-throw middle, two wings, midcourt target), 5 colored bibs, 2 hoops"
+    },
+    "setup": {
+      "tr": "Savunma serbest atış çizgisinin ortasına, iki kanada ve orta saha çemberine 4 yer hunisi konur. 5 yelekli savunmacı 1-2-1-1 tam saha elmas alan presi (X1 topun üzerinde, X2–X3 tuzak kanatları, X4 orta kesici, X5 son çember koruyucusu) kurar; 5 hücumcu (1–5) 2-1-2 pres kırma diziliminde başlar; koç (C) 8 sn süresini yönetir.",
+      "en": "Place 4 cones at the backcourt free-throw middle, both wings, and center circle. Five bibbed defenders set a 1-2-1-1 diamond zone press (X1 on ball, X2–X3 wing trappers, X4 interceptor, X5 deep safety) against 5 attackers (1–5) in a 2-1-2 press break; Coach (C) runs the 8-second count."
+    },
+    "rules": {
+      "tr": "4 topu köşedeki 1’e verdiğinde X1 ve X2 ilk kanat tuzağına gelir. 1 tuzak kapanmadan topu serbest atış orta göbek hunisine flaş yapan 3’e (veya geri pasla dip çizgiye giren 4’e → ters kanat 2’ye) aktarır. Top orta göbekteki 3’e geldiği an pres kırılmış olur: 3 yüzünü hemen rakip potaya döner (pivot), derin koşan 5’e ya da ters kanattan sprint atan 2’ye çapraz pasla 3v2 / 2v1 sayısal üstünlük yaratır ve turnike veya dengeli şutla bitirir. Rotasyon: Her 2 tam saha turunda hücum ve savunma rolleri değişir.",
+      "en": "When 4 inbounds to 1 on the wing, X1 and X2 converge to trap. Before the trap seals, 1 hits 3 flashing into the free-throw middle cone (or reverses through trailing 4 to opposite wing 2). Once 3 catches in the middle, the press is broken: 3 pivots immediately to face the frontcourt and fires a diagonal pass to deep runner 5 or streaking wing 2 to finish a 3v2 / 2v1 layup or jumper. Rotation: Swap offense and defense every 2 full-court reps."
+    },
+    "outcomes": {
+      "tr": "1-2-1-1 tam saha alan presini orta göbek dokunuşuyla kırma, tuzak öncesi pas hızı ve pres sonrası hızlı hücum bitirişi.",
+      "en": "Breaking a 1-2-1-1 diamond zone press via the middle flash, pre-trap pass speed, and converting into a numbers-up finish."
+    },
+    "cues": {
+      "tr": "Tuzak gelmeden orta göbeğe veya ters kanada pası çıkar; orta göbekte topu alan oyuncu anında yüzünü potaya dönüp derin pası görsün!",
+      "en": "Pass to the middle or reverse before the trap closes; the middle receiver pivots instantly to attack the open frontcourt!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 4 dakikada savunma orta sahada dursun, yalnızca yarı saha geçişine kadar çalış. Zor: Pres kırıldıktan sonraki 6 saniye içinde skor bulan hücuma +2 bonus puan ver.",
+      "en": "Easier: Stop play once offense cleanly crosses half-court for the first 4 minutes. Harder: Award +2 bonus points for scoring within 6 seconds of breaking the press."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Tam saha adam-adama pres kırma ve 3v2/2v1 geçiş bitirişi"
+    ],
+    "regression": "İlk 4 dakikada savunma orta sahada dursun, yalnızca yarı saha geçişine kadar çalış.",
+    "progression": "Pres kırıldıktan sonraki 6 saniye içinde skor bulan hücuma +2 bonus puan ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "ssg-14z",
+    "kind": "drill",
+    "cat": "ssg",
+    "format": "5v5",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 15,
+    "players": "10–15",
+    "court": "full",
+    "pro": false,
+    "diagramId": "ssg-14z",
+    "title": {
+      "tr": "5v5 Son 10 Saniye SLOB/BLOB & Pres Dönüşüm Senaryosu",
+      "en": "5v5 Late-Clock SLOB/BLOB & Press Conversion Scenario"
+    },
+    "equip": {
+      "tr": "2 basketbol topu (No.6–7), 5 savunma yeleği, kronometre/düdük, 2 pota",
+      "en": "2 basketballs (Size 6–7), 5 colored bibs, stopwatch/whistle, 2 hoops"
+    },
+    "setup": {
+      "tr": "Tam sahada 5 hücumcu (1–5) ve 5 yelekli savunmacı (X1–X5) koçun (C) belirlediği kenar (SLOB) veya dip çizgi (BLOB) özel durum pozisyonunda dizilir; koç skor ve kalan süre (10 sn) senaryosunu anons eder.",
+      "en": "Five attackers (1–5) and five bibbed defenders (X1–X5) line up in a Coach-called SLOB or BLOB special situation on a full court; Coach (C) announces the score and 10-second game clock."
+    },
+    "rules": {
+      "tr": "Hücum takımı koçun anons ettiği kenar veya dip çizgi oyununu 10 saniye içinde uygulayıp şut ya da turnike ile bitirmeye çalışır. Sayı olursa savunma takımı hemen tam saha baskı altında dip çizgiden topu oyuna sokup kalan/ek 8 saniyede karşı potaya geçiş yapar; savunma ribaundu veya top çalma olursa yine anında tam saha geçiş hücumuna çıkar. Her özel durum bloğu 2 gidiş-gelişten oluşur ve gerçek maç baskısı altında sesli iletişim, faul kontrolü ve zaman yönetimi puanlanır. Rotasyon: 2 senaryo sonunda 45 sn toparlanma molası verilir, hücum-savunma rolleri değişir ve kenardaki oyuncular oyuna girer.",
+      "en": "Offense executes the called SLOB or BLOB action within 10 seconds for a jumper or layup. On a make, the defending team immediately inbounds against a full-court press with 8 seconds to advance; on a rebound or steal, they explode into full-court transition. Each block runs 2 trips scoring communication, foul discipline, and clock execution. Rotation: Take a 45-second recovery break every 2 scenarios, swap roles, and sub bench players in."
+    },
+    "outcomes": {
+      "tr": "Maç sonu özel durumlarda (SLOB/BLOB) soğukkanlı uygulama, anlık pres geçişi ve takım liderliği iletişimi.",
+      "en": "Late-game special-situation (SLOB/BLOB) poise, instant press conversion, and on-court leadership communication."
+    },
+    "cues": {
+      "tr": "Düzen başlamadan önce 5 kişi göz teması kurup süreyi paylaşsın; şut veya sayı anında durmadan tam saha geçişe dön!",
+      "en": "Lock eye contact and confirm the clock before the inbound; convert immediately into press or transition on the result!"
+    },
+    "prog": {
+      "tr": "Kolay: İlk 5 dakikada yalnızca tek yönlü SLOB/BLOB son 10 sn senaryosu oyna. Zor: Süreyi 7 saniyeye indir ve faul yapan savunmaya -1 puan uygula.",
+      "en": "Easier: Run one-way 10-second SLOB/BLOB scenarios for the first 5 minutes. Harder: Cut the clock to 7 seconds and penalize defensive fouls -1 point."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "SLOB/BLOB temel çıkışları ve tam saha pres kırma deneyimi"
+    ],
+    "regression": "İlk 5 dakikada yalnızca tek yönlü SLOB/BLOB son 10 sn senaryosu oyna.",
+    "progression": "Süreyi 7 saniyeye indir ve faul yapan savunmaya -1 puan uygula.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "COLLISION_RISK"
+    ]
   }
 ]

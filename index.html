@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=52" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=53" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1009,6 +1009,11 @@
               <option value="10">👥 Bugün 10 Oyuncu Var</option>
               <option value="12">👥 Bugün 12+ Oyuncu Var</option>
             </select>
+            <select id="hoop-count-select" aria-label="Pota sayısı filtresi" class="min-h-[44px] px-2.5 py-1.5 rounded-xl border border-sky-300 bg-white hover:border-sky-400 text-xs font-bold text-sky-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600 cursor-pointer" title="Salondaki Pota Sayısına Göre Filtrele">
+              <option value="all">🏀 Pota: Tümü</option>
+              <option value="1">🏀 Tek Pota (Kalabalık/Yarı Saha)</option>
+              <option value="2">🏀 Çift Pota (Tam Saha)</option>
+            </select>
             <button id="btn-free-only" type="button" hidden aria-pressed="false" class="min-h-[44px] px-3 py-2 rounded-xl border border-sky-300 bg-white hover:bg-emerald-50 hover:border-emerald-400 hover:text-emerald-950 text-xs font-bold text-sky-950 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-600">
               🔓 Sadece Açık
             </button>
@@ -1594,6 +1599,29 @@
               <button id="btn-clear-lab" type="button" class="no-print min-h-[44px] px-3 py-1.5 rounded-xl border border-rose-200 bg-white hover:bg-rose-50 text-xs font-semibold text-rose-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="btn_clear">
                 Temizle
               </button>
+                </div>
+              </details>
+              <!-- P3: Yoklama, Otomatik Takım Gruplama & Antrenman Sonrası Not -->
+              <details id="lab-attendance-drawer" class="no-print w-full rounded-xl border border-emerald-200/90 bg-emerald-50/60 px-3 py-1">
+                <summary class="cursor-pointer select-none min-h-[44px] flex items-center justify-between gap-2 text-xs font-extrabold text-emerald-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 rounded-lg px-1">
+                  <span><span aria-hidden="true">📋</span> <span id="lbl-lab-attendance">Yoklama, Takım Gruplama &amp; Seans Sonu Notu</span></span>
+                  <span class="text-[11px] font-bold text-emerald-800" aria-hidden="true">▾</span>
+                </summary>
+                <div class="pt-2 pb-2 space-y-2.5 text-xs">
+                  <div class="space-y-1.5">
+                    <label for="att-player-names" class="block font-bold text-slate-800">Salona Gelen Oyuncular (virgül veya satır ile yaz)</label>
+                    <textarea id="att-player-names" rows="2" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-emerald-200 bg-white text-xs font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" placeholder="Örn: Ali, Mehmet, Can, Efe, Mert, Arda, Demir, Kerem"></textarea>
+                    <div class="flex flex-wrap items-center gap-1.5">
+                      <button id="btn-att-split-2" type="button" class="min-h-[44px] px-3 py-1.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">🎲 2 Takım Kur</button>
+                      <button id="btn-att-split-3" type="button" class="min-h-[44px] px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-extrabold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-600">🎲 3 Takım Kur</button>
+                      <span id="att-present-badge" class="text-[11px] font-bold text-emerald-900"></span>
+                    </div>
+                    <div id="att-teams-output" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1"></div>
+                  </div>
+                  <div class="pt-2 border-t border-emerald-200/70 space-y-1">
+                    <label for="lab-post-review-note" class="block font-bold text-slate-800">📝 Antrenman Sonrası Not (“Bugün ne işe yaradı / sonraki seans odağı?”)</label>
+                    <textarea id="lab-post-review-note" rows="2" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-emerald-200 bg-white text-xs font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" placeholder="Örn: 3v2 tandem dönüşümü iyi oturdu; sonraki seansta zayıf el turnike tekrarı artırılacak."></textarea>
+                  </div>
                 </div>
               </details>
 
@@ -3214,6 +3242,7 @@
       catFilter: 'all',
       formatFilter: 'all',
       courtFilter: 'all',
+      hoopFilter: 'all',
       drillViewMode: 'grid',
       drillVisibleLimit: 24,
       gamesVisibleLimit: 24,
@@ -4015,6 +4044,7 @@
       if (state.formatFilter && state.formatFilter!== 'all') activeCount++;
       if (state.activeGroupFilter && state.activeGroupFilter!== 'all') activeCount++;
       if (state.courtFilter && state.courtFilter!== 'all') activeCount++;
+      if (state.hoopFilter && state.hoopFilter!== 'all') activeCount++;
       if (state.rosterCount && Number(state.rosterCount) > 0) activeCount++;
       if (state.freeOnly) activeCount++;
       if (state.favOnly) activeCount++;
@@ -4383,6 +4413,11 @@
         if (state.rosterCount > 0 && parseMinPlayers(d.players) > state.rosterCount) return false;
         if (state.ageFilter!== 'all' && d.age!== state.ageFilter) return false;
         if (state.courtFilter!== 'all' && d.court!== state.courtFilter) return false;
+        if (state.hoopFilter && state.hoopFilter !== 'all') {
+          const eq = `${d.equip?.tr || ''} ${d.equip?.en || ''}`;
+          if (state.hoopFilter === '1' && d.court === 'full' && !/1\s*(pota|hoop)|1–2\s*(pota|hoop)/i.test(eq)) return false;
+          if (state.hoopFilter === '2' && d.court !== 'full' && !/2\s*(pota|hoop)/i.test(eq)) return false;
+        }
         if (state.catFilter!== 'all' && d.cat!== state.catFilter) return false;
         if (state.formatFilter && state.formatFilter!== 'all' && !matchesFormatFilter(d, state.formatFilter)) return false;
         if (state.catFilter === 'all' && state.activeGroupFilter!== 'all') {
@@ -4412,7 +4447,7 @@
 
       const resetBtn = document.getElementById('btn-reset-all-filters');
       if (resetBtn) {
-        const hasActiveFilter = state.ageFilter!== 'all' || state.catFilter!== 'all' || (state.formatFilter && state.formatFilter!== 'all') || state.courtFilter!== 'all' || state.activeGroupFilter!== 'all' || state.favOnly || state.searchQuery.trim()!== '';
+        const hasActiveFilter = state.ageFilter!== 'all' || state.catFilter!== 'all' || (state.formatFilter && state.formatFilter!== 'all') || state.courtFilter!== 'all' || (state.hoopFilter && state.hoopFilter!== 'all') || state.activeGroupFilter!== 'all' || state.favOnly || state.searchQuery.trim()!== '';
         resetBtn.textContent = state.lang === 'tr'? '✕ Filtreleri Sıfırla': '✕ Clear Filters';
         if (hasActiveFilter) resetBtn.classList.remove('hidden');
         else resetBtn.classList.add('hidden');
@@ -8685,6 +8720,9 @@
         state.catFilter = 'all';
         state.formatFilter = 'all';
         state.courtFilter = 'all';
+        state.hoopFilter = 'all';
+        const hSel = document.getElementById('hoop-count-select');
+        if (hSel) hSel.value = 'all';
         state.activeGroupFilter = 'all';
         state.favOnly = false;
         state.searchQuery = '';
@@ -10467,6 +10505,59 @@
         : '🔗 Shared practice plan loaded! View, print, or run it in Live Court Mode without signing in.');
     }
 
+    // P3 Phase 2: Hoop-Count Filter + Attendance Team Splitter + Post-Session Note
+    document.getElementById('hoop-count-select')?.addEventListener('change', (e) => {
+      state.hoopFilter = e.target.value || 'all';
+      state.drillVisibleLimit = 24;
+      renderDrillsGrid();
+      if (typeof syncMobileFilterBadge === 'function') syncMobileFilterBadge();
+    });
+
+    function runAttendanceTeamSplit(teamCount) {
+      const inp = document.getElementById('att-player-names');
+      const out = document.getElementById('att-teams-output');
+      const badge = document.getElementById('att-present-badge');
+      if (!inp || !out) return;
+      const names = inp.value.split(/[\n,;]+/).map(s => s.trim()).filter(Boolean);
+      if (names.length < teamCount) {
+        showToast(state.lang === 'tr' ? `En az ${teamCount} oyuncu adı yazmalısın.` : `Enter at least ${teamCount} player names.`);
+        return;
+      }
+      const shuffled = [...names];
+      for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
+      const teams = Array.from({ length: teamCount }, () => []);
+      shuffled.forEach((n, idx) => teams[idx % teamCount].push(n));
+      const palette = [
+        { tr: 'Turuncu Takım', en: 'Orange Team', cls: 'bg-orange-50 border-orange-200 text-orange-950' },
+        { tr: 'Lacivert Takım', en: 'Navy Team', cls: 'bg-sky-50 border-sky-200 text-sky-950' },
+        { tr: 'Yeşil Takım', en: 'Green Team', cls: 'bg-emerald-50 border-emerald-200 text-emerald-950' }
+      ];
+      out.innerHTML = teams.map((members, idx) => `
+        <div class="rounded-xl border p-2.5 ${palette[idx].cls}">
+          <div class="font-extrabold text-[11px] mb-1">${palette[idx][state.lang]} (${members.length})</div>
+          <div class="text-[11px] font-medium leading-relaxed">${members.map(m => escHTML(m)).join(', ')}</div>
+        </div>
+      `).join('');
+      out.classList.remove('hidden');
+      if (badge) badge.textContent = state.lang === 'tr' ? `✅ ${names.length} oyuncu hazır` : `✅ ${names.length} players ready`;
+      state.rosterCount = names.length;
+      const rc = document.getElementById('lab-roster-count');
+      if (rc) rc.value = names.length >= 12 ? '12' : (names.length >= 10 ? '10' : (names.length >= 8 ? '8' : (names.length >= 6 ? '6' : '4')));
+      persistState();
+    }
+    document.getElementById('btn-att-split-2')?.addEventListener('click', () => runAttendanceTeamSplit(2));
+    document.getElementById('btn-att-split-3')?.addEventListener('click', () => runAttendanceTeamSplit(3));
+    const _postNoteEl = document.getElementById('lab-post-review-note');
+    if (_postNoteEl) {
+      try { _postNoteEl.value = localStorage.getItem('paintplan_post_review_note_v1') || ''; } catch (e) {}
+      _postNoteEl.addEventListener('input', () => {
+        try { localStorage.setItem('paintplan_post_review_note_v1', _postNoteEl.value); } catch (e) {}
+      });
+    }
+
     // Live Court-Side Runner (Web Audio Whistle + Countdown)
     let activeWakeLock = null;
     let _courtAudioCtx = null;
@@ -11380,6 +11471,9 @@
       state.formatFilter = 'all';
       state.activeGroupFilter = 'all';
       state.courtFilter = 'all';
+      state.hoopFilter = 'all';
+      const hSelMob = document.getElementById('hoop-count-select');
+      if (hSelMob) hSelMob.value = 'all';
       state.rosterCount = 0;
       state.freeOnly = false;
       state.favOnly = false;

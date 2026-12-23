@@ -207,6 +207,9 @@ test('P1/P2 audit regressions: email domain, player min bounds, tablet nav, smar
   assert.ok(html.includes('id="btn-lab-add-water"'), 'Water break quick-add button must exist in Atölye');
   assert.ok(html.includes('id="btn-share-plan-link"'), 'Shareable plan link button must exist in Atölye');
   assert.ok(html.includes('function checkSharedPlanHash('), 'Shared plan URL hash loader must exist');
+  assert.ok(html.includes('id="hoop-count-select"'), 'Hoop count filter must exist in Drills Library');
+  assert.ok(html.includes('id="lab-attendance-drawer"'), 'Attendance & team splitter drawer must exist in Atölye');
+  assert.ok(html.includes('id="lab-post-review-note"'), 'Post-session review note must exist in Atölye');
   assert.ok(html.includes('class="hidden xl:flex items-center gap-0.5 2xl:gap-1 bg-slate-800/80'), 'Desktop nav must switch at xl to prevent 1024px overflow');
   assert.ok(diagrams['off-14b'].defenders.some((d) => d.l === 'X2'), 'Spain PnR off-14b must include X2');
 
