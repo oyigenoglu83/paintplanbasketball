@@ -194,6 +194,27 @@ test('All PRESET_TEMPLATES enforce KB v1.1.0 Phase 1->5 order, U8 <= 60m gate, a
   }
 });
 
+test('P1/P2 audit regressions: email domain, player min bounds, tablet nav, smart search, Spain PnR X2', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const drills = readJson('data/drills.json');
+  const diagrams = readJson('data/diagrams.json');
+
+  assert.equal(html.includes('paintplanbasketbol.com'), false, 'Legacy typo email domain must not appear');
+  assert.ok(html.includes('mailto:info@paintplan-basketball.com'), 'Official contact email must be present');
+  assert.ok(html.includes('function normalizeSearchText('), 'Turkish/synonym search normalizer must exist');
+  assert.ok(html.includes('id="lab-u8-cap-notice"'), 'U8 60-min cap notice must exist in Atölye');
+  assert.ok(html.includes('class="hidden xl:flex items-center gap-0.5 2xl:gap-1 bg-slate-800/80'), 'Desktop nav must switch at xl to prevent 1024px overflow');
+  assert.ok(diagrams['off-14b'].defenders.some((d) => d.l === 'X2'), 'Spain PnR off-14b must include X2');
+
+  for (const d of drills) {
+    const diag = diagrams[d.diagramId || d.id] || {};
+    const diagCount = (diag.players?.length || 0) + (diag.defenders?.length || 0);
+    const m = String(d.players || '').match(/(\d+)/);
+    const minP = m ? Number(m[1]) : 1;
+    assert.ok(minP >= diagCount, `Drill ${d.id} players min (${minP}) < diagram count (${diagCount})`);
+  }
+});
+
 test('Game format filter ignores court dimensions such as "4x4 metre"', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const block = html.match(/const FORMAT_PATTERNS = (\{[\s\S]*?\r?\n    \});/);

@@ -8,13 +8,13 @@
   <link rel="apple-touch-icon" href="./icon-192.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%209H23M14%209V55H24V41%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%223.6%22%2F%3E%3Cpath%20d%3D%22M14%2015H18.5A12%2012%200%200%201%2018.5%2037H14%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M14%2021H25.5V31H14%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M22%209C43%209%2053%2016%2053%2026.5C53%2036.5%2044%2043%2031.5%2043%22%20stroke%3D%22%23ea580c%22%20stroke-width%3D%223.8%22%2F%3E%3Cpolygon%20points%3D%2234%2C38.5%2025.5%2C43%2034%2C47.5%22%20fill%3D%22%23ea580c%22%2F%3E%3Cpath%20d%3D%22M33.5%2026.5H52%22%20stroke%3D%22%23ea580c%22%20stroke-width%3D%222.5%22%2F%3E%3Cpath%20d%3D%22M41.5%2012C46%2019.5%2046%2032.5%2040.5%2041%22%20stroke%3D%22%23ea580c%22%20stroke-width%3D%222.4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" />
   <title>PaintPlan Basketball — Basketbol Dril &amp; Antrenman Planlayıcı</title>
-  <meta name="description" content="6–16 yaş basketbol antrenörleri ve sporcuları için 1.000+ diyagramlı dril, oyun atölyesi, Canlı Saha Modu, A4 PDF planlayıcı ve Solo mod." />
+  <meta name="description" content="6–16 yaş basketbol antrenörleri ve sporcuları için 1.232 diyagramlı dril, oyun atölyesi, Canlı Saha Modu, A4 PDF planlayıcı ve Solo mod." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PaintPlan Basketball" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:title" content="PaintPlan Basketball — Basketbol Antrenman Planlayıcı ve Saha Kütüphanesi" />
-  <meta property="og:description" content="6–16 yaş için 1.000+ basketbol drili, spor okulu oyunu, atletik performans çalışması, Canlı Saha Modu ve A4 PDF planlayıcı." />
+  <meta property="og:description" content="6–16 yaş için 1.232 basketbol drili, spor okulu oyunu, atletik performans çalışması, Canlı Saha Modu ve A4 PDF planlayıcı." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PaintPlan Basketball — Basketbol Antrenman Planlayıcı" />
   <meta name="twitter:description" content="6–16 yaş basketbol antrenörleri ve sporcuları için etkileşimli saha kütüphanesi ve 60 dk antrenman planlayıcı." />
@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=50" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=51" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -479,12 +479,12 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 overflow-x-clip">
   <!-- Skip to Main Content (Keyboard & Screen Reader Accessibility) -->
   <a id="pp-skip-link" href="#main-content" class="no-print sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-xl focus:bg-orange-700 focus:text-white focus:font-extrabold focus:text-xs focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-white">Ana içeriğe atla</a>
 
   <!-- Top App Bar -->
-  <header class="no-print pp-header sticky top-0 z-30 bg-slate-900 text-white border-b border-slate-800 shadow-sm">
+  <header class="no-print pp-header sticky top-0 z-30 bg-slate-900 text-white border-b border-slate-800 shadow-sm overflow-x-clip">
     <div class="max-w-7xl mx-auto px-2 sm:px-6 h-16 flex items-center justify-between gap-1 sm:gap-2">
       <!-- Brand (Taktik P Monogramı v1) -->
       <button id="btn-brand-home" type="button" aria-label="PaintPlan Basketball — Ana Sayfa" title="Ana Sayfa" class="flex items-center justify-center sm:justify-start gap-1.5 sm:gap-2.5 shrink-0 min-w-[44px] min-h-[44px] text-left rounded-xl cursor-pointer transition hover:opacity-90 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
@@ -517,8 +517,8 @@
         </div>
       </button>
 
-      <!-- Desktop Navigation (5 Tabs) -->
-      <nav class="hidden lg:flex items-center gap-0.5 2xl:gap-1 bg-slate-800/80 p-1 rounded-xl border border-slate-700/70" id="desktop-nav">
+      <!-- Desktop Navigation (6 Tabs, xl+ to prevent 1024px tablet overflow) -->
+      <nav class="hidden xl:flex items-center gap-0.5 2xl:gap-1 bg-slate-800/80 p-1 rounded-xl border border-slate-700/70 min-w-0" id="desktop-nav">
         <button type="button" data-tab="drills" class="nav-btn min-h-[44px] whitespace-nowrap px-1.5 2xl:px-2.5 py-1.5 rounded-lg text-xs 2xl:text-sm font-semibold transition flex items-center gap-1 2xl:gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
           <i data-lucide="layout-grid" class="w-4 h-4"></i>
           <span data-i18n="nav_drills">Driller</span>
@@ -597,7 +597,7 @@
   </div>
 
   <!-- Main Content Container -->
-  <main id="main-content" tabindex="-1" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 pt-2.5 sm:pt-4 pb-24 lg:pb-10 focus:outline-none">
+  <main id="main-content" tabindex="-1" class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 pt-2.5 sm:pt-4 pb-24 xl:pb-10 focus:outline-none">
     <!-- TAB 1: DRILLS LIBRARY (48 AGE-DISTINCT DRILLS) -->
     <section id="view-drills" class="space-y-2.5 sm:space-y-4">
       <!-- PaintPlan Clean Coach Entry Hub -->
@@ -614,11 +614,11 @@
           <div class="space-y-1.5">
             <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-700">
               <span id="mbh-lbl-modules">1. Ne Çalışmak İstiyorsun?</span>
-              <span id="mbh-total-badge" class="normal-case text-slate-600">1.100 Çalışma</span>
+              <span id="mbh-total-badge" class="normal-case text-slate-600">1.232 Çalışma</span>
             </div>
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 lg:gap-3">
               <button type="button" data-mbh-action="drills" style="background:linear-gradient(135deg,#c2410c,#9a3412);color:#ffffff;" class="min-h-[92px] rounded-2xl p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">🏀</span><span id="mbh-cnt-drills" class="px-2 py-0.5 rounded-full bg-slate-950/30 text-[10px] font-extrabold tabular-nums">672</span></div>
+                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">🏀</span><span id="mbh-cnt-drills" class="px-2 py-0.5 rounded-full bg-slate-950/30 text-[10px] font-extrabold tabular-nums">748</span></div>
                 <div class="mt-2"><div id="mbh-mod-drills" class="text-xs font-black leading-tight text-white">Basketbol Drilleri</div><div id="mbh-mod-drills-sub" class="text-[10px] text-orange-50 font-semibold mt-0.5">Diyagramlı 12 kategori</div></div>
               </button>
               <button type="button" data-mbh-action="games" style="background:linear-gradient(135deg,#6d28d9,#4c1d95);color:#ffffff;" class="min-h-[92px] rounded-2xl p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500">
@@ -626,7 +626,7 @@
                 <div class="mt-2"><div id="mbh-mod-games" class="text-xs font-black leading-tight text-white">Oyun Atölyesi</div><div id="mbh-mod-games-sub" class="text-[10px] text-violet-50 font-semibold mt-0.5">6–12 Yaş spor okulu</div></div>
               </button>
               <button type="button" data-mbh-action="athletic" style="background:linear-gradient(135deg,#047857,#065f46);color:#ffffff;" class="min-h-[92px] rounded-2xl p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
-                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">⚡</span><span id="mbh-cnt-ath" class="px-2 py-0.5 rounded-full bg-slate-950/30 text-[10px] font-extrabold tabular-nums">208</span></div>
+                <div class="flex items-center justify-between w-full"><span class="text-lg leading-none" aria-hidden="true">⚡</span><span id="mbh-cnt-ath" class="px-2 py-0.5 rounded-full bg-slate-950/30 text-[10px] font-extrabold tabular-nums">264</span></div>
                 <div class="mt-2"><div id="mbh-mod-ath" class="text-xs font-black leading-tight text-white">Atletik Performans</div><div id="mbh-mod-ath-sub" class="text-[10px] text-emerald-50 font-semibold mt-0.5">Çeviklik &amp; koruma</div></div>
               </button>
               <button type="button" data-mbh-action="solo" style="background:linear-gradient(135deg,#0f766e,#115e59);color:#ffffff;" class="min-h-[92px] rounded-2xl p-3 text-left flex flex-col justify-between shadow-md active:scale-[0.98] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500">
@@ -1028,7 +1028,7 @@
         <!-- Active Filter Summary -->
         <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-slate-100 text-xs text-slate-500">
           <div class="flex items-center gap-2">
-            <span id="drill-count-label" aria-live="polite" aria-atomic="true" class="font-bold text-slate-800">1.000 çalışma gösteriliyor</span>
+            <span id="drill-count-label" aria-live="polite" aria-atomic="true" class="font-bold text-slate-800">748 çalışma gösteriliyor</span>
             <button id="btn-reset-all-filters" type="button" class="hidden min-h-[44px] px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
               ✕ Filtreleri Sıfırla
             </button>
@@ -1466,6 +1466,7 @@
                       <option value="">✨ Hazır Şablon Seç...</option>
                     </select>
                   </div>
+                  <p id="lab-u8-cap-notice" class="hidden no-print text-[11px] font-bold text-violet-900 bg-violet-50 border border-violet-200 rounded-lg px-2.5 py-1.5">ℹ️ LTAD U8 (6–8 yaş) güvenlik kuralı gereği maksimum antrenman süresi 60 dk ile sınırlıdır.</p>
 
                   <!-- Step 4: Title & Notes -->
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 border-t border-slate-100">
@@ -1858,17 +1859,17 @@
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="waiver">Sorumluluk Reddi</button>
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="privacy">Gizlilik &amp; Veri İşleme</button>
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="copyright">Telif, DMCA &amp; İçerik Sahipliği</button>
-        <a id="link-legal-contact" href="mailto:info@paintplanbasketbol.com" class="min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-orange-50 border border-orange-200 hover:border-orange-400 hover:bg-orange-100 font-extrabold text-[11px] text-orange-900 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+        <a id="link-legal-contact" href="mailto:info@paintplan-basketball.com" class="min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-orange-50 border border-orange-200 hover:border-orange-400 hover:bg-orange-100 font-extrabold text-[11px] text-orange-900 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
           <span aria-hidden="true">✉️</span>
           <span id="lbl-legal-contact">İletişim:</span>
-          <span>info@paintplanbasketbol.com</span>
+          <span>info@paintplan-basketball.com</span>
         </a>
       </div>
     </div>
   </footer>
 
   <!-- Mobile Bottom Navigation (Solo Mode - 3 Clean Buttons) -->
-  <nav id="solo-mobile-nav" aria-label="Bireysel Mobil Navigasyon" class="no-print pp-mobile-nav hidden lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-teal-200 shadow-lg">
+  <nav id="solo-mobile-nav" aria-label="Bireysel Mobil Navigasyon" class="no-print pp-mobile-nav hidden xl:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-teal-200 shadow-lg">
     <div class="grid grid-cols-3 h-16">
       <button type="button" id="btn-solo-mob-routines" class="min-h-[44px] flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold text-teal-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-teal-500">
         <span aria-hidden="true" class="text-base">⚡</span>
@@ -1885,8 +1886,8 @@
     </div>
   </nav>
 
-  <!-- Mobile Bottom Navigation (5 Tabs) -->
-  <nav id="coach-mobile-nav" aria-label="Mobil Navigasyon" class="no-print pp-mobile-nav lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 shadow-lg">
+  <!-- Mobile Bottom Navigation (6 Tabs, < 1280px including landscape tablet) -->
+  <nav id="coach-mobile-nav" aria-label="Mobil Navigasyon" class="no-print pp-mobile-nav xl:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 shadow-lg">
     <div class="grid grid-cols-6 h-16">
       <button type="button" data-tab="drills" class="mobile-nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold">
         <i data-lucide="layout-grid" class="w-5 h-5"></i>
@@ -2427,9 +2428,9 @@
         nav_plans: 'Programlarım',
         nav_curriculum: 'Müfredat',
         drills_title: 'Basketbol Drill & Çalışma Kütüphanesi',
-        drills_subtitle: '6–16 yaş grupları için özgün açıklamalı, kademeli ve saha diyagramlı 1.000 çalışma.',
+        drills_subtitle: '6–16 yaş grupları için özgün açıklamalı, kademeli ve saha diyagramlı 1.232 çalışma.',
         search_placeholder: 'Drill veya beceri ara...',
-        scale_badge: '672 Drill + 208 Atletik Performans + 120 Oyun = 1.000 Özgün Çalışma',
+        scale_badge: '748 Drill + 264 Atletik + 120 Oyun + 100 Solo = 1.232 Özgün Çalışma',
         all_ages: 'Tüm Yaşlar (8–16)',
         all_cats: 'Tüm Kategoriler',
         drills_shown: 'çalışma gösteriliyor',
@@ -3278,16 +3279,16 @@
       } else if (!isFull) {
         courtMarkings = `
           <rect x="12" y="12" width="296" height="216" fill="none" stroke="${lineStroke}" stroke-width="2.2" />
-          <rect x="112" y="12" width="96" height="122" fill="${paintFill}" stroke="${lineStroke}" stroke-width="2" />
-          <line x1="107" y1="48" x2="112" y2="48" stroke="${lineStroke}" stroke-width="1.8" />
-          <line x1="107" y1="72" x2="112" y2="72" stroke="${lineStroke}" stroke-width="1.8" />
-          <line x1="107" y1="96" x2="112" y2="96" stroke="${lineStroke}" stroke-width="1.8" />
-          <line x1="208" y1="48" x2="213" y2="48" stroke="${lineStroke}" stroke-width="1.8" />
-          <line x1="208" y1="72" x2="213" y2="72" stroke="${lineStroke}" stroke-width="1.8" />
-          <line x1="208" y1="96" x2="213" y2="96" stroke="${lineStroke}" stroke-width="1.8" />
-          <path d="M 126 134 A 34 34 0 0 0 194 134" fill="none" stroke="${lineStroke}" stroke-width="1.8" />
-          <path d="M 126 134 A 34 34 0 0 1 194 134" fill="none" stroke="${lineStroke}" stroke-width="1.4" stroke-dasharray="4 4" />
-          <path d="M 34 12 L 34 66 A 129.3 129.3 0 0 0 286 66 L 286 12" fill="none" stroke="${lineStroke}" stroke-width="2.2" />
+          <rect x="112" y="12" width="96" height="112" fill="${paintFill}" stroke="${lineStroke}" stroke-width="2" />
+          <line x1="107" y1="44" x2="112" y2="44" stroke="${lineStroke}" stroke-width="1.8" />
+          <line x1="107" y1="68" x2="112" y2="68" stroke="${lineStroke}" stroke-width="1.8" />
+          <line x1="107" y1="92" x2="112" y2="92" stroke="${lineStroke}" stroke-width="1.8" />
+          <line x1="208" y1="44" x2="213" y2="44" stroke="${lineStroke}" stroke-width="1.8" />
+          <line x1="208" y1="68" x2="213" y2="68" stroke="${lineStroke}" stroke-width="1.8" />
+          <line x1="208" y1="92" x2="213" y2="92" stroke="${lineStroke}" stroke-width="1.8" />
+          <path d="M 129 124 A 31 31 0 0 0 191 124" fill="none" stroke="${lineStroke}" stroke-width="1.8" />
+          <path d="M 129 124 A 31 31 0 0 1 191 124" fill="none" stroke="${lineStroke}" stroke-width="1.4" stroke-dasharray="4 4" />
+          <path d="M 34 12 L 34 74 A 131 131 0 0 0 286 74 L 286 12" fill="none" stroke="${lineStroke}" stroke-width="2.2" />
           <path d="M 140 28 L 140 37 A 20 20 0 0 0 180 37 L 180 28" fill="none" stroke="${lineStroke}" stroke-width="1.5" />
           <path d="M 126 228 A 34 34 0 0 1 194 228" fill="${paintFill}" stroke="${lineStroke}" stroke-width="1.8" />
           <line x1="160" y1="12" x2="160" y2="28" stroke="#0f172a" stroke-width="2" />
@@ -4263,6 +4264,47 @@
       return fmts.includes(filter);
     }
 
+    function normalizeSearchText(str) {
+      return String(str || '')
+        .replace(/İ/g, 'i').replace(/I/g, 'i').replace(/ı/g, 'i')
+        .toLowerCase()
+        .replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u')
+        .replace(/&/g, ' ')
+        .replace(/\b(and|ve)\b/g, ' ')
+        .replace(/[-_/+.,:;()'"!?]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+    const SEARCH_SYNONYM_GROUPS = [
+      ['pick roll', 'pnr', 'ikili oyun', 'perde devrilme', 'ball screen', 'top perdesi'],
+      ['kenar cikis', 'kenar topu', 'slob', 'sideline out', 'kenar oyunu'],
+      ['dip cizgi', 'dip topu', 'blob', 'baseline out', 'dip oyunu'],
+      ['sut', 'atis', 'shooting', 'jumper', 'jump shot', 'uclusu', 'ucluk'],
+      ['turnike', 'layup', 'bitiris', 'finishing', 'floater'],
+      ['ribaund', 'ribaunt', 'rebound', 'box out', 'boxout'],
+      ['dripling', 'dribbling', 'top hakimiyeti', 'ballhandling', 'ball handling', 'handle'],
+      ['savunma', 'defense', 'closeout', 'kabuk', 'shell'],
+      ['gecis', 'transition', 'fast break', 'hizli hucum'],
+      ['pas', 'passing', 'al ver', 'give go', 'give and go'],
+      ['perde', 'screen', 'kat', 'cut', 'cutting'],
+      ['alan savunmasi', 'zone defense', 'zone'],
+      ['pres', 'press', 'tam saha baski']
+    ];
+    function matchesSmartSearch(rawHaystack, rawQuery) {
+      const nq = normalizeSearchText(rawQuery);
+      if (!nq) return true;
+      const nh = normalizeSearchText(rawHaystack);
+      if (nh.includes(nq)) return true;
+      const tokens = nq.split(' ').filter(Boolean);
+      if (tokens.length > 1 && tokens.every(tk => nh.includes(tk))) return true;
+      for (const grp of SEARCH_SYNONYM_GROUPS) {
+        if (grp.some(term => nq === term || nq.includes(term) || term.includes(nq))) {
+          if (grp.some(term => nh.includes(term))) return true;
+        }
+      }
+      return false;
+    }
+
     function parseMinPlayers(pStr) {
       const m = String(pStr || '').match(/\d+/);
       return m? Number(m[0]): 1;
@@ -4287,11 +4329,12 @@
           const hay = [
             d.title.tr, d.title.en,
             d.outcomes.tr, d.outcomes.en,
+            d.setup?.tr || '', d.setup?.en || '',
             d.rules.tr, d.rules.en,
             getCat(d.cat).tr, getCat(d.cat).en,
             getDrillFormats(d).join(' ')
-          ].join(' ').toLowerCase();
-          if (!hay.includes(q)) return false;
+          ].join(' ');
+          if (!matchesSmartSearch(hay, q)) return false;
         }
         return true;
       });
@@ -4473,8 +4516,8 @@
         if (state.gameAgeFilter!== 'all' &&!g.ages.includes(state.gameAgeFilter)) return false;
         if (state.gameFocusFilter!== 'all' && g.focus!== state.gameFocusFilter) return false;
         if (gq) {
-          const hay = `${g.title[state.lang]} ${g.rules[state.lang]} ${g.outcomes[state.lang]} ${g.cues[state.lang]}`.toLowerCase();
-          if (!hay.includes(gq)) return false;
+          const hay = `${g.title.tr} ${g.title.en} ${g.rules.tr} ${g.rules.en} ${g.outcomes.tr} ${g.outcomes.en} ${g.cues.tr} ${g.cues.en}`;
+          if (!matchesSmartSearch(hay, gq)) return false;
         }
         return true;
       });
@@ -4594,12 +4637,12 @@
       {"id":"tpl-u14-spacing-pick-defense","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 İkili Oyun, Alan Paylaşımı & Savunma Akışı (75 dk)","enTitle":"U14 Pick-and-Roll, Spacing & Defense Flow (75 min)","trNotes":"12–14 yaş için 5-out yerleşim, ikili oyun hücum/savunma okumaları, ekstra pas 3v3 ve yüksek tempolu ısınma içeren 75 dakikalık komple plan.","enNotes":"Complete 75-minute session for ages 12–14 blending 5-out spacing, pick-and-roll reads, drop defense, and extra-pass 3v3.","items":[{"drillId":"wu-12j","duration":8},{"drillId":"bh-12j","duration":9},{"drillId":"sh-12j","duration":10},{"drillId":"off-12j","duration":10},{"drillId":"df-12j","duration":10},{"drillId":"sp-12j","duration":10},{"drillId":"ssg-12j","duration":11},{"drillId":"ap-mob-12i","duration":7}]},
       {"id":"tpl-u12-transition-defense-flow","team":"U12 (10-12 Yaş)","period":"weekly","trTitle":"U12 Hızlı Hücum, Kapatma Savunması & Zincir Pas (60 dk)","enTitle":"U12 Transition, Closeout Defense & Chain Pass (60 min)","trNotes":"10–12 yaş için 2v1 hızlı hücum kararları, kanat kapatma savunması, mobilizasyon ve Yıldırım Zincir Pas oyunuyla dengeli 60 dakikalık akış.","enNotes":"Balanced 60-minute session for ages 10–12 combining 2v1 transition reads, wing closeouts, mobility, and the Lightning Chain Pass game.","items":[{"drillId":"wu-10k","duration":8},{"drillId":"bh-10k","duration":8},{"drillId":"ps-10k","duration":8},{"drillId":"df-10k","duration":9},{"drillId":"gm-91","duration":10},{"drillId":"tr-10k","duration":10},{"drillId":"ap-mob-10j","duration":7}]},
       {"id":"tpl-u16-halfcourt-execution-lab","team":"U16 (14-16 Yaş)","period":"weekly","trTitle":"U16 Yarı Saha Uygulama, X-Out Savunma & 0.5 Sn Karar (75 dk)","enTitle":"U16 Half-Court Execution, X-Out Defense & 0.5s Trigger (75 min)","trNotes":"14–16 yaş için yüksek post pasörlüğü, 5-out perde/slip akışı, X-out yardım savunması ve 0.5 sn karar 4v4 oyunuyla 75 dakikalık maç temposu planı.","enNotes":"Game-speed 75-minute session for ages 14–16 combining high-post playmaking, 5-out pin-down/slip, X-out defense, and 0.5s trigger 4v4.","items":[{"drillId":"wu-14k","duration":9},{"drillId":"ps-14k","duration":10},{"drillId":"sh-14k","duration":10},{"drillId":"off-14k","duration":11},{"drillId":"df-14k","duration":11},{"drillId":"ssg-14k","duration":16},{"drillId":"ap-mob-14j","duration":8}]},
-      {"id":"tpl-u10-golden-100-games-fest","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 100. Oyun Festivali: Temel Beceri & Altın Panya (60 dk)","enTitle":"U10 100th Game Festival: Fundamentals & Golden Bank (60 min)","trNotes":"8–10 yaş için 100. spor okulu oyunu (Altın Panya Şampiyonluk Turu), vitesli dripling, üçgen pas ve çocuk duruşu soğumasıyla dengeli 60 dakikalık şenlik planı.","enNotes":"Celebratory 60-minute flow for ages 8–10 featuring the 100th sports-school game (Golden Bank Championship), gear-shift dribbling, triangle passing, and child-pose cooldown.","items":[{"drillId":"wu-8l","duration":7},{"drillId":"bh-8l","duration":8},{"drillId":"ps-8l","duration":8},{"drillId":"ft-8l","duration":8},{"drillId":"sh-8l","duration":9},{"drillId":"gm-100","duration":13},{"drillId":"ap-mob-8k","duration":7}]},
+      {"id":"tpl-u10-golden-100-games-fest","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 Temel Beceri & Altın Panya Şenliği (60 dk)","enTitle":"U10 Fundamentals & Golden Bank Festival (60 min)","trNotes":"8–10 yaş için Altın Panya Şampiyonluk Turu oyunu, vitesli dripling, üçgen pas ve çocuk duruşu soğumasıyla dengeli 60 dakikalık şenlik planı.","enNotes":"Fun 60-minute flow for ages 8–10 featuring Golden Bank Championship, gear-shift dribbling, triangle passing, and child-pose cooldown.","items":[{"drillId":"wu-8l","duration":7},{"drillId":"bh-8l","duration":8},{"drillId":"ps-8l","duration":8},{"drillId":"ft-8l","duration":8},{"drillId":"sh-8l","duration":9},{"drillId":"gm-100","duration":13},{"drillId":"ap-mob-8k","duration":7}]},
       {"id":"tpl-u14-defense-transition-mastery","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Savunma, Ribaund & 3v2 Geçiş Ustalığı (75 dk)","enTitle":"U14 Defense, Rebounding & 3v2 Transition Mastery (75 min)","trNotes":"12–14 yaş için ikili oyun drop savunması, kanat box-out ribaund, 3v2 hızlı hücum, 5-out dönüş ve boyalı alan ekstra pas 3v3 oyunuyla 75 dakikalık akış.","enNotes":"75-minute flow for ages 12–14 blending ball-screen drop defense, wing box-outs, 3v2 fast breaks, 5-out circle motion, and paint-touch extra-pass 3v3.","items":[{"drillId":"wu-12l","duration":8},{"drillId":"bh-12l","duration":9},{"drillId":"df-12l","duration":10},{"drillId":"rb-12l","duration":9},{"drillId":"sp-12l","duration":11},{"drillId":"ssg-12l","duration":11},{"drillId":"tr-12l","duration":10},{"drillId":"ap-mob-12k","duration":7}]},
-      {"id":"tpl-u12-900-milestone-complete","team":"U12 (10-12 Yaş)","period":"weekly","trTitle":"U12 900. Çalışma Özel: Tam Saha Beceri & Oyun Akışı (70 dk)","enTitle":"U12 900-Module Milestone: Complete Skill & Game Flow (70 min)","trNotes":"10–12 yaş için dinamik paslı ısınma, üçgen hesitation dripling, elmas pas ağı, dirsek şutu, 2v2 yardım savunması, boyalı alan 3v3 oyunu ve Köprü Pas Ekspresi ile 70 dakikalık komple antrenman.","enNotes":"Complete 70-minute U12 session combining dynamic pass warm-up, triangle hesitation dribbling, diamond passing, elbow shooting, 2v2 help defense, 3v3 paint-touch game, and Bridge Pass Express.","items":[{"drillId":"wu-10m","duration":8},{"drillId":"bh-10m","duration":9},{"drillId":"ps-10m","duration":8},{"drillId":"sh-10m","duration":9},{"drillId":"df-10m","duration":9},{"drillId":"ssg-10m","duration":10},{"drillId":"gm-106","duration":10},{"drillId":"ap-mob-10l","duration":7}]},
+      {"id":"tpl-u12-900-milestone-complete","team":"U12 (10-12 Yaş)","period":"weekly","trTitle":"U12 Tam Saha Beceri, Savunma & Oyun Akışı (70 dk)","enTitle":"U12 Complete Skill, Defense & Game Flow (70 min)","trNotes":"10–12 yaş için dinamik paslı ısınma, üçgen hesitation dripling, elmas pas ağı, dirsek şutu, 2v2 yardım savunması, boyalı alan 3v3 oyunu ve Köprü Pas Ekspresi ile 70 dakikalık komple antrenman.","enNotes":"Complete 70-minute U12 session combining dynamic pass warm-up, triangle hesitation dribbling, diamond passing, elbow shooting, 2v2 help defense, 3v3 paint-touch game, and Bridge Pass Express.","items":[{"drillId":"wu-10m","duration":8},{"drillId":"bh-10m","duration":9},{"drillId":"ps-10m","duration":8},{"drillId":"sh-10m","duration":9},{"drillId":"df-10m","duration":9},{"drillId":"ssg-10m","duration":10},{"drillId":"gm-106","duration":10},{"drillId":"ap-mob-10l","duration":7}]},
       {"id":"tpl-u16-match-tempo-execution","team":"U16 (14-16 Yaş)","period":"weekly","trTitle":"U16 Maç Temposu Karar, Kısa Devrilme & 4v4 Rotasyon (80 dk)","enTitle":"U16 Match-Tempo Execution, Short-Roll & 4v4 Rotation (80 min)","trNotes":"14–16 yaş için üç koridor tempo ısınması, baskıda geri çekilme, closeout okumalı şut, ikili oyun kısa devrilme, 4v4 yardım-rotasyon savunması, 4v3 erken hücum ve 12 sn avantaj 4v4 oyunu.","enNotes":"80-minute U16 session blending three-lane tempo warm-up, retreat-dribble pressure relief, live closeout shooting, short-roll playmaking, 4v4 help-rotate defense, 4v3 early offense, and 12s advantage 4v4.","items":[{"drillId":"wu-14m","duration":9},{"drillId":"bh-14m","duration":10},{"drillId":"sh-14m","duration":10},{"drillId":"off-14m","duration":11},{"drillId":"df-14m","duration":10},{"drillId":"ssg-14m","duration":12},{"drillId":"tr-14m","duration":10},{"drillId":"ap-mob-14l","duration":8}]},
       {"id":"tpl-u10-joyful-complete-session","team":"U10 (8-10 Yaş)","period":"weekly","trTitle":"U10 Neşeli Temel Beceri, Denge & Oyun Akışı (65 dk)","enTitle":"U10 Joyful Fundamentals, Balance & Game Flow (65 min)","trNotes":"8–10 yaş için renkli huni ısınması, iki el koridor driplingi, üçgen pas, yakın açı panya şutu, pas-kes temeli, 2v2 mini maç, Korsan Hazinesi oyunu ve kedi-inek soğumasıyla 65 dakikalık neşeli akış.","enNotes":"Joyful 65-minute U10 flow blending color-cone warm-up, two-hand corridor dribbling, triangle passing, close bank shooting, give-and-go basics, 2v2 mini game, Pirate Treasure game, and cat-cow cool-down.","items":[{"drillId":"wu-8n","duration":8},{"drillId":"bh-8n","duration":9},{"drillId":"ps-8n","duration":8},{"drillId":"sh-8n","duration":9},{"drillId":"off-8n","duration":8},{"drillId":"ssg-8n","duration":9},{"drillId":"gm-113","duration":8},{"drillId":"ap-mob-8m","duration":6}]},
-      {"id":"tpl-u14-1000-grand-milestone","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 1.000 Çalışma Özel: Komple Hücum, Savunma & Geçiş (75 dk)","enTitle":"U14 1,000-Module Milestone: Complete Offense, Defense & Transition (75 min)","trNotes":"1.000 çalışmalık kütüphane dönüm noktası için 12–14 yaş komple antrenman: çift top üçgen ısınma, çapraz geçiş, dirsek şutu, ikili oyun cep pası, 3v3 yardım savunması, 3v2 hızlı hücum, 1 sn karar 3v3 oyunu ve torasik mobilite soğuması.","enNotes":"1,000-module milestone U14 session combining two-ball triangle warm-up, double-cross kick-out, elbow shooting, 2v2 ball-screen pocket pass, 3v3 shell defense, 3v2 fast break, 1-second 3v3 game, and thoracic mobility cool-down.","items":[{"drillId":"wu-12n","duration":8},{"drillId":"bh-12n","duration":9},{"drillId":"sh-12n","duration":10},{"drillId":"off-12n","duration":10},{"drillId":"df-12n","duration":10},{"drillId":"ssg-12n","duration":10},{"drillId":"tr-12n","duration":10},{"drillId":"ap-mob-12m","duration":8}]}
+      {"id":"tpl-u14-1000-grand-milestone","team":"U14 (12-14 Yaş)","period":"weekly","trTitle":"U14 Komple Hücum, Savunma & Geçiş Akışı (75 dk)","enTitle":"U14 Complete Offense, Defense & Transition Flow (75 min)","trNotes":"12–14 yaş komple antrenman: çift top üçgen ısınma, çapraz geçiş, dirsek şutu, ikili oyun cep pası, 3v3 yardım savunması, 3v2 hızlı hücum, 1 sn karar 3v3 oyunu ve torasik mobilite soğuması.","enNotes":"Complete 75-minute U14 session combining two-ball triangle warm-up, double-cross kick-out, elbow shooting, 2v2 ball-screen pocket pass, 3v3 shell defense, 3v2 fast break, 1-second 3v3 game, and thoracic mobility cool-down.","items":[{"drillId":"wu-12n","duration":8},{"drillId":"bh-12n","duration":9},{"drillId":"sh-12n","duration":10},{"drillId":"off-12n","duration":10},{"drillId":"df-12n","duration":10},{"drillId":"ssg-12n","duration":10},{"drillId":"tr-12n","duration":10},{"drillId":"ap-mob-12m","duration":8}]}
     ];
 
     function renderPresetSelect() {
@@ -4877,10 +4920,37 @@
     }
 
     function buildAutoSessionItems(teamVal, targetAge, targetMins, catSeq, usedIds, rosterCount) {
-      const safeMins = teamVal.includes('6-8') ? Math.min(60, Number(targetMins || 60)) : Number(targetMins || 60);
+      const isU8 = String(teamVal || '').includes('6-8');
+      const safeMins = isU8 ? Math.min(60, Number(targetMins || 60)) : Number(targetMins || 60);
       const slotCount = safeMins <= 45 ? 5 : (safeMins >= 90 ? 8 : (safeMins >= 75 ? 7 : 6));
-      const mainPool = catSeq.filter(s => s !== 'mobility_cool').slice(0, Math.max(2, slotCount - 1));
-      const desiredSeq = [...mainPool, 'mobility_cool'];
+      let desiredSeq = [];
+      if (isU8) {
+        const u8Pool = (catSeq || []).filter(s => s !== 'mobility_cool').slice(0, Math.max(3, slotCount - 1));
+        desiredSeq = [...u8Pool, 'mobility_cool'];
+      } else {
+        const SKILL_CATS = ['footwork', 'ballhandling', 'passing', 'shooting'];
+        const TACTIC_CATS = ['cutting', 'offense', 'defense', 'rebounding'];
+        const GAME_CATS = ['ssg', 'transition'];
+        const raw = (catSeq || []).filter(s => s !== 'mobility_cool');
+        const pickPref = (list, fallback) => {
+          const found = raw.filter(c => list.includes(c));
+          return found.length ? found : fallback;
+        };
+        const skills = pickPref(SKILL_CATS, ['ballhandling', 'shooting']);
+        const tactics = pickPref(TACTIC_CATS, ['offense', 'defense']);
+        const games = pickPref(GAME_CATS, ['ssg', 'transition']);
+        if (slotCount <= 5) {
+          desiredSeq = ['warmup', skills[0], tactics[0], games[0], 'mobility_cool'];
+        } else if (slotCount === 6) {
+          desiredSeq = ['warmup', skills[0], skills[1] || 'shooting', tactics[0], games[0], 'mobility_cool'];
+        } else if (slotCount === 7) {
+          desiredSeq = ['warmup', skills[0], skills[1] || 'shooting', tactics[0], tactics[1] || 'defense', games[0], 'mobility_cool'];
+        } else {
+          desiredSeq = targetAge === '14-16'
+            ? ['warmup', skills[0], skills[1] || 'shooting', tactics[0], tactics[1] || 'defense', games[0], games[1] || 'transition', 'mobility_cool']
+            : ['warmup', 'athletic_mod', skills[0], skills[1] || 'shooting', tactics[0], tactics[1] || 'defense', games[0], 'mobility_cool'];
+        }
+      }
       const isCompatible = d => {
         if (!rosterCount || rosterCount <= 0) return true;
         if (typeof isItemCompatibleWithRoster === 'function') return isItemCompatibleWithRoster(d, rosterCount);
@@ -4902,7 +4972,7 @@
       const pickOne = (slotSpec) => {
         let pool = [];
         if (slotSpec === 'game') {
-          const gAge = teamVal.includes('6-8') ? '6-8' : (targetAge === '8-10' ? '8-10' : '10-12');
+          const gAge = isU8 ? '6-8' : (targetAge === '8-10' ? '8-10' : '10-12');
           pool = GAMES.filter(g => g.ages.includes(gAge) && !dayLocalUsed.has(g.id));
           if (!pool.length) pool = GAMES.filter(g => !dayLocalUsed.has(g.id));
         } else if (slotSpec === 'mobility_cool') {
@@ -4924,16 +4994,29 @@
         return null;
       };
 
+      const pickedSpecs = [];
       desiredSeq.forEach(spec => {
         const id = pickOne(spec);
-        if (id) seqIds.push(id);
+        if (id) {
+          seqIds.push(id);
+          pickedSpecs.push(spec);
+        }
       });
-      const basePerSlot = Math.floor(safeMins / Math.max(1, seqIds.length));
-      const remainder = safeMins - basePerSlot * seqIds.length;
-      return seqIds.map((id, idx) => ({
-        drillId: id,
-        duration: basePerSlot + (idx >= seqIds.length - remainder ? 1 : 0)
-      }));
+      const weights = pickedSpecs.map(sp => {
+        if (sp === 'mobility_cool') return 0.55;
+        if (sp === 'warmup') return 0.85;
+        if (sp === 'ssg' || sp === 'transition' || sp === 'game') return targetAge === '14-16' ? 1.45 : 1.15;
+        if (sp === 'offense' || sp === 'defense' || sp === 'cutting') return 1.15;
+        return 1.0;
+      });
+      const wSum = weights.reduce((a, b) => a + b, 0) || 1;
+      const durs = weights.map(w => Math.max(5, Math.round((w / wSum) * safeMins)));
+      let diff = safeMins - durs.reduce((a, b) => a + b, 0);
+      if (diff !== 0 && durs.length) {
+        const adjIdx = Math.max(0, durs.length - 2);
+        durs[adjIdx] = Math.max(5, durs[adjIdx] + diff);
+      }
+      return seqIds.map((id, idx) => ({ drillId: id, duration: durs[idx] }));
     }
 
     function renderPracticeLab() {
@@ -4943,6 +5026,15 @@
         periodEl.value = state.labPeriod;
       }
       renderLabWeekdaysControl();
+      const u8CapNotice = document.getElementById('lab-u8-cap-notice');
+      if (u8CapNotice) {
+        const tv = String(document.getElementById('lab-team-select')?.value || '');
+        const isU8Sel = tv.includes('6-8');
+        u8CapNotice.classList.toggle('hidden', !isU8Sel);
+        u8CapNotice.textContent = state.lang === 'tr'
+          ? 'ℹ️ LTAD U8 (6–8 yaş) güvenlik kuralı gereği maksimum antrenman süresi 60 dk ile sınırlıdır.'
+          : 'ℹ️ Per LTAD U8 (ages 6–8) safety guidelines, session duration is capped at 60 min.';
+      }
       syncActiveLabSession();
       renderLabSessionSwitcher();
       const queueEl = document.getElementById('lab-queue');
@@ -5061,10 +5153,38 @@
       const equipBox = document.getElementById('lab-equipment-box');
       const equipList = document.getElementById('lab-equipment-list');
       if (state.labItems.length) {
-        const equips = [...new Set(state.labItems.map(it => {
+        const isTrEq = state.lang === 'tr';
+        const mergedMap = new Map();
+        const EQUIP_BUCKETS = [
+          { key: 'ball', rx: /basketbol top|topu|basketball/i, tr: 'Basketbol Topu', en: 'Basketballs' },
+          { key: 'cone', rx: /huni|koni|cone/i, tr: 'Yer Hunisi', en: 'Floor Cones' },
+          { key: 'bib', rx: /yelek|bib|jersey|pinnie/i, tr: 'Savunma Yeleği', en: 'Colored Bibs' },
+          { key: 'hoop', rx: /pota|çember|hoop|basket/i, tr: 'Pota', en: 'Hoops' },
+          { key: 'ladder', rx: /merdiven|ladder/i, tr: 'Çeviklik Merdiveni', en: 'Agility Ladder' },
+          { key: 'tennis', rx: /tenis top|tennis ball/i, tr: 'Tenis Topu', en: 'Tennis Balls' },
+          { key: 'mat', rx: /mat|minder/i, tr: 'Egzersiz Matı', en: 'Exercise Mat' },
+          { key: 'timer', rx: /kronometre|düdük|stopwatch|whistle/i, tr: 'Düdük / Kronometre', en: 'Whistle / Stopwatch' },
+          { key: 'medball', rx: /sağlık top|medicine ball/i, tr: 'Hafif Sağlık Topu', en: 'Light Medicine Ball' },
+          { key: 'band', rx: /direnç band|resistance band|mini band/i, tr: 'Direnç Bandı', en: 'Resistance Band' }
+        ];
+        state.labItems.forEach(it => {
           const item = getItemById(it.drillId);
-          return item? item.equip[state.lang]: '';
-        }).filter(Boolean))];
+          const raw = item?.equip?.[state.lang] || '';
+          raw.split(/[,;+]+/).map(s => s.trim()).filter(Boolean).forEach(part => {
+            const numMatch = part.match(/(\d+)/);
+            const qty = numMatch ? Number(numMatch[1]) : 0;
+            const bucket = EQUIP_BUCKETS.find(b => b.rx.test(part));
+            if (bucket) {
+              const prev = mergedMap.get(bucket.key) || { label: isTrEq ? bucket.tr : bucket.en, qty: 0 };
+              prev.qty = Math.max(prev.qty, qty);
+              mergedMap.set(bucket.key, prev);
+            } else {
+              const cleanKey = part.toLowerCase().slice(0, 32);
+              if (!mergedMap.has(cleanKey)) mergedMap.set(cleanKey, { label: part, qty: 0 });
+            }
+          });
+        });
+        const equips = [...mergedMap.values()].map(v => v.qty > 0 ? `${v.qty}+ ${v.label}` : v.label);
         equipList.textContent = equips.join(' • ');
         const equipCnt = document.getElementById('lab-equipment-count');
         if (equipCnt) equipCnt.textContent = String(equips.length);
@@ -5364,10 +5484,9 @@
 ? `Aktif Hesap: ${state.account.name} (${state.account.club}) • Günlük, haftalık ve aylık programların kayıtlı.`
 : `Active Account: ${state.account.name} (${state.account.club}) • Daily, weekly & monthly plans synced.`;
       } else {
-        const cnt = state.savedPlans.length;
         statusEl.textContent = state.lang === 'tr'
-? `💾 Misafir modundasın — kayıtlı ${cnt} planın bu cihazda yerel olarak saklanıyor. Bulut yedeği için dilediğin zaman giriş yapabilirsin.`
-: `💾 Guest mode — your ${cnt} saved plan(s) are stored locally on this device. Sign in anytime for cloud sync.`;
+          ? '🔒 Programlarını kaydetmek ve tüm cihazlarından erişmek için ücretsiz giriş yap. Hazırladığın taslak giriş sonrası hesabına kaydedilir.'
+          : '🔒 Sign in for free to save your practice plans and access them from any device. Your draft plan is saved once you sign in.';
       }
 
       const calTabBtn = document.getElementById('tab-plans-calendar');
@@ -5708,9 +5827,10 @@
 
       const matBadge = document.getElementById('matrix-summary-badge');
       if (matBadge) {
+        const grandTotal = getAllItems().length + (Array.isArray(SOLO_DRILLS) ? SOLO_DRILLS.length : 0);
         matBadge.textContent = state.lang === 'tr'
-? `Toplam Kütüphane: ${getAllItems().length} / 1.000 Çalışma (Hücreye Tıkla → Filtrele)`
-: `Total Library: ${getAllItems().length} / 1,000 Modules (Tap Any Cell → Filter)`;
+          ? `Toplam Kütüphane: ${grandTotal.toLocaleString('tr-TR')} Çalışma (Hücreye Tıkla → Filtrele)`
+          : `Total Library: ${grandTotal.toLocaleString('en-US')} Modules (Tap Any Cell → Filter)`;
       }
 
       document.getElementById('curriculum-categories-list').innerHTML = CATEGORIES.map(c => {
@@ -6972,8 +7092,8 @@
         if (state.athAgeFilter!== 'all' && w.age!== state.athAgeFilter) return false;
         if (state.athPillarFilter!== 'all' && w.pillar!== state.athPillarFilter) return false;
         if (aq) {
-          const hay = `${w.title[state.lang]} ${w.rules[state.lang]} ${w.outcomes[state.lang]} ${w.cues[state.lang]}`.toLowerCase();
-          if (!hay.includes(aq)) return false;
+          const hay = `${w.title.tr} ${w.title.en} ${w.rules.tr} ${w.rules.en} ${w.outcomes.tr} ${w.outcomes.en} ${w.cues.tr} ${w.cues.en}`;
+          if (!matchesSmartSearch(hay, aq)) return false;
         }
         return true;
       });
@@ -7744,7 +7864,7 @@
                 ${a.phone? `<a href="tel:${a.phone.replace(/[^0-9+]/g, '')}" class="text-blue-700 font-semibold hover:underline">📞 ${escHTML(a.phone)}</a>`: ''}
                 ${a.height? `<span class="tabular-nums">📏 <strong>${a.height}</strong> cm</span>`: ''}
                 ${a.weight? `<span class="tabular-nums">⚖ <strong>${a.weight}</strong> kg</span>`: ''}
-                ${bmi? `<span class="text-[11px] text-slate-600 tabular-nums">${state.lang === 'tr'? 'VKİ': 'BMI'}: ${bmi}</span>`: ''}
+                ${bmi? `<details class="inline-block"><summary class="cursor-pointer text-[11px] font-semibold text-slate-500 hover:text-slate-700 select-none">${state.lang === 'tr'? 'VKİ (Gizli)': 'BMI (Hidden)'}</summary><span class="ml-1 text-[11px] font-bold text-slate-700 tabular-nums">${bmi}</span></details>`: ''}
               </div>
               ${a.notes? `<p class="text-xs text-slate-600 italic">${escHTML(a.notes)}</p>`: ''}
 
@@ -8314,65 +8434,33 @@
       if (state.openItemId === itemId) openDrillModal(itemId);
     }
 
-    // Entry Hub Controls (Clean Launchpad — Zero 3D Overhead)
+    // Entry Hub Controls (Unified with Atölye Balanced 4-Pillar Engine)
     document.getElementById('btn-hub-quick-plan')?.addEventListener('click', () => {
       const isTr = state.lang === 'tr';
       const selAge = document.getElementById('hub-quick-age')?.value || '10-12';
-      const targetDur = Number(document.getElementById('hub-quick-dur')?.value || 60);
-      let picked = [];
-      if (selAge === '6-8') {
-        const randPick = (arr, excludeIds) => {
-          const pool = arr.filter(item =>!excludeIds.has(item.id));
-          return pool.length? pool[Math.floor(Math.random() * pool.length)]: null;
-        };
-        const usedIds = new Set();
-        const addItem = (item) => { if (item) { picked.push(item); usedIds.add(item.id); } };
-        const u8Games = (typeof GAMES!== 'undefined'? GAMES: []).filter(g => Array.isArray(g.ages)? g.ages.includes('6-8'): g.age === '6-8');
-        const u8Ath = (typeof ATHLETIC_WORKOUTS!== 'undefined'? ATHLETIC_WORKOUTS: []).filter(a => a.age === '6-8' || (Array.isArray(a.ages) && a.ages.includes('6-8')));
-        const u8Drills = DRILLS.filter(d => d.age === '6-8' || (Array.isArray(d.ages) && d.ages.includes('6-8')));
-        addItem(randPick(u8Games.filter(g => g.cat === 'movement' || g.cat === 'tag' || g.cat === 'warmup'), usedIds) || randPick(u8Games, usedIds));
-        addItem(randPick(u8Games.filter(g => g.cat === 'dribble' || g.cat === 'ball'), usedIds) || randPick(u8Games, usedIds));
-        addItem(randPick(u8Games.filter(g => g.cat === 'pass' || g.cat === 'team'), usedIds) || randPick(u8Games, usedIds));
-        addItem(randPick(u8Games.filter(g => g.cat === 'shoot' || g.cat === 'relay'), usedIds) || randPick(u8Games, usedIds));
-        addItem(randPick(u8Games, usedIds));
-        addItem(randPick(u8Ath.filter(a => a.pillar === 'mobility'), usedIds) || randPick(ATHLETIC_WORKOUTS.filter(a => a.pillar === 'mobility'), usedIds));
-      } else {
-        const ageDrills = DRILLS.filter(d => d.age === selAge);
-        const pick = (cat) => {
-          const pool = ageDrills.filter(d => d.cat === cat);
-          return pool.length? pool[Math.floor(Math.random() * pool.length)]: null;
-        };
-        picked = [
-          pick('warmup'),
-          pick('ballhandling'),
-          pick('passing'),
-          pick('shooting'),
-          pick('offense'),
-          pick('defense'),
-          pick('ssg')
-        ].filter(Boolean);
-        const mobPool = ATHLETIC_WORKOUTS.filter(a => a.age === selAge && a.pillar === 'mobility');
-        if (mobPool.length) picked.push(mobPool[Math.floor(Math.random() * mobPool.length)]);
-      }
-      if (!picked.length) {
+      const rawDur = Number(document.getElementById('hub-quick-dur')?.value || 60);
+      const isU8 = selAge === '6-8';
+      const targetDur = isU8 ? Math.min(60, rawDur) : rawDur;
+      const teamLabel = isU8 ? 'Spor Okulu (6-8 Yaş)' : (selAge === '8-10' ? 'U10 (8-10 Yaş)' : (selAge === '10-12' ? 'U12 (10-12 Yaş)' : (selAge === '12-14' ? 'U14 (12-14 Yaş)' : 'U16 (14-16 Yaş)')));
+      const targetAge = isU8 ? '8-10' : selAge;
+      const seq = isU8
+        ? ['warmup', 'game', 'game', 'game', 'game', 'mobility_cool']
+        : ['warmup', 'athletic_mod', 'ballhandling', 'shooting', 'offense', 'defense', 'ssg', 'transition', 'mobility_cool'];
+      if (typeof pushLabUndoSnapshot === 'function') pushLabUndoSnapshot();
+      const built = buildAutoSessionItems(teamLabel, targetAge, targetDur, seq, new Set(), state.rosterCount);
+      if (!built.length) {
         document.getElementById('btn-build-from-filter')?.click();
         return;
       }
-      if (typeof pushLabUndoSnapshot === 'function') pushLabUndoSnapshot();
-      const rawTotal = picked.reduce((s, d) => s + Number(d.duration || 8), 0) || 60;
-      const ratio = targetDur / rawTotal;
-      state.labItems = picked.map(d => ({
-        drillId: d.id,
-        duration: Math.max(5, Math.min(20, Math.round(Number(d.duration || 8) * ratio)))
-      }));
-      const diff = targetDur - state.labItems.reduce((s, it) => s + it.duration, 0);
-      if (diff!== 0 && state.labItems.length) {
-        const mid = Math.min(state.labItems.length - 1, 3);
-        state.labItems[mid].duration = Math.max(5, state.labItems[mid].duration + diff);
-      }
-      state.ageFilter = selAge === '6-8'? 'all': selAge;
+      state.labItems = built;
+      state.labPeriod = 'daily';
+      state.labSessions = [];
+      state.labActiveSessionIdx = 0;
+      const labDurEl = document.getElementById('lab-target-mins');
+      if (labDurEl) labDurEl.value = String(targetDur);
+      state.ageFilter = isU8 ? 'all' : selAge;
       const ageLabels = isTr
-? { '6-8': 'U8 (6–8 Yaş)', '8-10': 'U10 (8–10 Yaş)', '10-12': 'U12 (10–12 Yaş)', '12-14': 'U14 (12–14 Yaş)', '14-16': 'U16 (14–16 Yaş)' }
+        ? { '6-8': 'U8 (6–8 Yaş)', '8-10': 'U10 (8–10 Yaş)', '10-12': 'U12 (10–12 Yaş)', '12-14': 'U14 (12–14 Yaş)', '14-16': 'U16 (14–16 Yaş)' }
 : { '6-8': 'U8 (Ages 6–8)', '8-10': 'U10 (Ages 8–10)', '10-12': 'U12 (Ages 10–12)', '12-14': 'U14 (Ages 12–14)', '14-16': 'U16 (Ages 14–16)' };
       const ageLabel = ageLabels[selAge] || ageLabels['10-12'];
       const teamSelectEl = document.getElementById('lab-team-select');
@@ -9852,7 +9940,7 @@
         { tr: 'Şut, Hareket & Mini Maç', en: 'Shooting, Movement & Mini Play', seq: ['warmup', 'athletic_mod', 'ballhandling', 'shooting', 'game', 'game', 'mobility_cool'] },
         { tr: 'Hızlı Tepki & Takım Oyunları', en: 'Quick Reaction & Team Games', seq: ['warmup', 'footwork', 'passing', 'shooting', 'game', 'ssg', 'mobility_cool'] }
       ] : [
-        { tr: 'Top Hakimiyeti, Ayak & Hız', en: 'Ball-Handling, Footwork & Speed', seq: ['warmup', 'athletic_mod', 'footwork', 'ballhandling', 'shooting', 'ssg', 'transition', 'mobility_cool'] },
+        { tr: 'Dengeli Gelişim: Beceri, Taktik & Oyun', en: 'Balanced Session: Skill, Tactics & Play', seq: ['warmup', 'athletic_mod', 'ballhandling', 'shooting', 'offense', 'defense', 'ssg', 'transition', 'mobility_cool'] },
         { tr: 'Pas, Katlar & Hücum Akışı', en: 'Passing, Cuts & Offense Flow', seq: ['warmup', 'footwork', 'passing', 'shooting', 'cutting', 'offense', 'ssg', 'mobility_cool'] },
         { tr: 'Şut, Savunma & Ribaunt', en: 'Shooting, Defense & Rebounding', seq: ['warmup', 'athletic_mod', 'footwork', 'shooting', 'defense', 'rebounding', 'ssg', 'mobility_cool'] },
         { tr: 'Geçiş Oyunu & Maç Tempo', en: 'Transition & Game Tempo', seq: ['warmup', 'ballhandling', 'passing', 'offense', 'defense', 'ssg', 'transition', 'mobility_cool'] },
@@ -9860,17 +9948,26 @@
         { tr: 'Şut Yarışması & Aktif Oyun', en: 'Shooting Challenge & Play Day', seq: ['warmup', 'footwork', 'ballhandling', 'passing', 'shooting', 'offense', 'ssg', 'mobility_cool'] }
       ];
 
+      const effectiveMins = isU8 ? Math.min(60, targetMins) : targetMins;
+      const u8Capped = isU8 && targetMins > 60;
+      if (u8Capped) {
+        const minSel = document.getElementById('lab-target-mins');
+        if (minSel) minSel.value = '60';
+      }
+
       if (period === 'daily') {
         state.labPeriod = 'daily';
         state.labSessions = [];
         state.labActiveSessionIdx = 0;
         state.labEditingPlanId = null;
         const theme0 = DAY_THEMES[0];
-        state.labItems = buildAutoSessionItems(teamVal, targetAge, targetMins, theme0.seq, usedIds, state.rosterCount);
-        document.getElementById('lab-plan-title').value = `${_teamDisp} — ${targetMins} ${t('unit_min')} ${isTr ? 'Dengeli Antrenman' : 'Balanced Practice'}`;
+        state.labItems = buildAutoSessionItems(teamVal, targetAge, effectiveMins, theme0.seq, usedIds, state.rosterCount);
+        document.getElementById('lab-plan-title').value = `${_teamDisp} — ${effectiveMins} ${t('unit_min')} ${isTr ? 'Dengeli Antrenman' : 'Balanced Practice'}`;
         persistState();
         renderAll();
-        showToast(isTr ? `⚡ ${targetMins} dakikalık dengeli antrenman oluşturuldu!` : `⚡ ${targetMins}-min balanced practice built!`);
+        showToast(u8Capped
+          ? (isTr ? 'ℹ️ U8 güvenlik sınırı gereği plan 60 dk olarak dengeli oluşturuldu.' : 'ℹ️ Per U8 safety limit, a balanced 60-min plan was built.')
+          : (isTr ? `⚡ ${effectiveMins} dakikalık 4 bloklu dengeli antrenman oluşturuldu!` : `⚡ ${effectiveMins}-min 4-pillar balanced practice built!`));
         return;
       }
 
@@ -11144,11 +11241,7 @@
       persistState();
       showToast(existingIdx >= 0
         ? (state.lang === 'tr' ? '✅ Kayıtlı program güncellendi!' : '✅ Saved plan updated!')
-        : (isGuestSave
-          ? (state.lang === 'tr'
-            ? '💾 Plan bu cihaza yerel olarak kaydedildi! Dilediğin zaman hesap açarak buluta yedekleyebilirsin.'
-            : '💾 Plan saved locally on this device! Sign in anytime to back up to your account.')
-          : t('toast_saved')));
+        : t('toast_saved'));
       switchTab('plans');
     });
 
@@ -11286,10 +11379,23 @@
     document.addEventListener('click', e => {
       const ageBtn = e.target.closest('.age-chip');
       if (ageBtn) {
-        state.ageFilter = ageBtn.dataset.age;
-        state.athAgeFilter = ageBtn.dataset.age;
-        if (['all', '8-10', '10-12'].includes(ageBtn.dataset.age)) {
-          state.gameAgeFilter = ageBtn.dataset.age;
+        const pickedAge = ageBtn.dataset.age;
+        if (pickedAge === '6-8') {
+          state.gameAgeFilter = '6-8';
+          state.athAgeFilter = '6-8';
+          state.ageFilter = 'all';
+          renderFilters();
+          renderGamesView();
+          switchTab('games');
+          showToast(state.lang === 'tr'
+            ? '🎮 U8 (6–8 Yaş) için Oyun Atölyesi açıldı!'
+            : '🎮 Opened Game Lab for U8 (Ages 6–8)!');
+          return;
+        }
+        state.ageFilter = pickedAge;
+        state.athAgeFilter = pickedAge;
+        if (['all', '8-10', '10-12'].includes(pickedAge)) {
+          state.gameAgeFilter = pickedAge;
         }
         state.drillVisibleLimit = 24;
         renderFilters();
@@ -12569,21 +12675,11 @@
         };
       }
 
-      // Coach mode
+      // Coach mode: fixed daily drill across all tabs for the whole day (deterministic by dateKey)
       const allowItem = d => d && (!d.pro || hasFullAccess());
-      let basePool = [];
-      if (state.activeTab === 'games') basePool = GAMES.filter(allowItem);
-      else if (state.activeTab === 'athletic') basePool = ATHLETIC_WORKOUTS.filter(allowItem);
-      else basePool = DRILLS.filter(allowItem);
-
-      let pool = age !== 'all' ? basePool.filter(d => matchesAgeValue(d, age)) : basePool;
-      if (!pool.length && age !== 'all') {
-        pool = GAMES.filter(d => allowItem(d) && matchesAgeValue(d, age));
-      }
-      if (!pool.length && age !== 'all') {
-        pool = ATHLETIC_WORKOUTS.filter(d => allowItem(d) && matchesAgeValue(d, age));
-      }
-      if (!pool.length) pool = basePool.length ? basePool : DRILLS.filter(allowItem);
+      const basePool = DRILLS.filter(allowItem);
+      let pool = age !== 'all' && age !== '6-8' ? basePool.filter(d => matchesAgeValue(d, age)) : basePool;
+      if (!pool.length) pool = basePool;
       if (!pool.length) return null;
 
       const pick = pool[idxHash % pool.length];

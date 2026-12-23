@@ -11064,7 +11064,7 @@
       "12-14"
     ],
     "duration": 10,
-    "players": "4–12",
+    "players": "5–12",
     "court": "half",
     "pro": false,
     "diagramId": "ps-12d",
@@ -11505,7 +11505,7 @@
       "12-14"
     ],
     "duration": 12,
-    "players": "4–12",
+    "players": "6–12",
     "court": "half",
     "pro": true,
     "diagramId": "of-12d",
@@ -14143,7 +14143,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "6–12",
+    "players": "7–12",
     "court": "half",
     "pro": true,
     "diagramId": "ps-14e",
@@ -14521,7 +14521,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "4–15",
+    "players": "6–15",
     "court": "half",
     "pro": true,
     "diagramId": "of-14e",
@@ -17159,7 +17159,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "4–12",
+    "players": "6–12",
     "court": "half",
     "pro": true,
     "diagramId": "ps-14f",
@@ -17285,7 +17285,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "4–12",
+    "players": "5–12",
     "court": "half",
     "pro": true,
     "diagramId": "sh-14f",
@@ -18667,7 +18667,7 @@
       "12-14"
     ],
     "duration": 10,
-    "players": "4–12",
+    "players": "6–12",
     "court": "half",
     "pro": false,
     "diagramId": "ps-12g",
@@ -20301,7 +20301,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "3–12",
+    "players": "6–12",
     "court": "half",
     "pro": true,
     "diagramId": "sh-14g",
@@ -20553,7 +20553,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "4–15",
+    "players": "6–15",
     "court": "half",
     "pro": true,
     "diagramId": "of-14g",
@@ -23443,7 +23443,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "6–16",
+    "players": "7–16",
     "court": "half",
     "pro": true,
     "diagramId": "off-14h",
@@ -26459,7 +26459,7 @@
       "14-16"
     ],
     "duration": 12,
-    "players": "6–16",
+    "players": "7–16",
     "court": "half",
     "pro": true,
     "diagramId": "off-14i",
@@ -30870,7 +30870,7 @@
       "en": "2 basketballs, 1 center cone"
     },
     "setup": {
-      "tr": "Hücumcular (1, 2) iki kanatta, pasif savunmacılar (X1, X2) önlerinde durur; merkez hunisi hedeftir ve koç (C) tepededir.",
+      "tr": "Hücumcular (1, 2) iki kanatta, pasif savunmacılar (X1, X2) önlerinde durur; her iki kanat için ayrı iki dirsek hedef hunisi konur (çakışmasız sıralı çıkış) ve koç (C) tepededir.",
       "en": "Ball-handlers (1, 2) face passive defenders (X1, X2) on both wings with a center target cone; coach (C) observes."
     },
     "rules": {
@@ -33886,8 +33886,8 @@
       "en": "2 basketballs, 1 center cone"
     },
     "setup": {
-      "tr": "Hücumcular (1, 2) iki kanatta, pasif savunmacılar (X1, X2) önlerinde, merkez hunisi hedefte ve koç (C) tepededir.",
-      "en": "Ball-handlers (1, 2) face passive defenders (X1, X2) on both wings with a center cone; coach (C) watches."
+      "tr": "Hücumcular (1, 2) iki kanatta, pasif savunmacılar (X1, X2) önlerinde, her iki kanat için ayrı iki dirsek hedef hunisi konur (çakışmasız sıralı çıkış) ve koç (C) tepededir.",
+      "en": "Ball-handlers (1, 2) face passive defenders (X1, X2) on both wings with a two separate elbow target cones (staggered, collision-free exits); coach (C) watches."
     },
     "rules": {
       "tr": "Oyuncu üçlü tehdit duruşundan kısa jab-step atar, topu diz altından sert süpürerek tek driplingle merkez hunisine patlayıcı saldırır. Rotasyon: Hücum ve savunma rolleri her tekrar sonrası yer değiştirir (hücum → savunma → sıranın sonu); bir sonraki eşleşme koç işaretiyle hemen başlar.",
@@ -41791,7 +41791,7 @@
       "14-16"
     ],
     "duration": 10,
-    "players": "6–18",
+    "players": "7–18",
     "court": "half",
     "pro": true,
     "diagramId": "rb-14n",
