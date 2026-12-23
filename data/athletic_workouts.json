@@ -17490,5 +17490,257 @@
     "safety_flags": [
       "FORM_BREAKDOWN"
     ]
+  },
+  {
+    "id": "ap-saq-8ac",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 8,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Renkli Zemin Halkaları Tek-Çift Ritmik Sekme & Eşin Gösterdiği Huniye Yönelme",
+      "en": "Colored Floor Rings Hop-Switch & Partner-Pointed Cone Gate Burst"
+    },
+    "equip": {
+      "tr": "2 esnek yer halkası (çeviklik halkası), 4 renkli huni (mavi ve sarı kapı), kronometre",
+      "en": "2 flexible agility floor rings, 4 colored cones (blue & yellow gates), stopwatch"
+    },
+    "setup": {
+      "tr": "Yarı sahada paralel iki istasyonda başlangıç halkaları ve önlerinde 4 metre sağa-sola açılan mavi-sarı huni kapıları kurulur; eşler (1–2 ve 3–4) karşılıklı durur, koç (C) merkezden tempoyu ve güvenliği denetler.",
+      "en": "Set two parallel lanes with starting floor rings and left/right blue and yellow cone gates 4 meters ahead; pairs (1–2 and 3–4) face each other while Coach (C) supervises pace and alignment from center court."
+    },
+    "rules": {
+      "tr": "Halkadaki sporcular (1 ve 3) dizlerini yumuşak tutarak 3–4 saniye boyunca ritmik tek-çift veya sağ-sol hafif ayak sekmesi yapar. Önlerindeki eşleri (2 ve 4) aniden sağdaki ya da soldaki renkli huniyi işaret ettiği anda halkadaki sporcu ayak tabanıyla itiş yapıp seçilen huniye doğru 4 metre patlayıcı koşuyla çıkar ve huni önünde dizleri ayak parmağı hizasında tutarak sessiz çift ayak frenle (jump-stop) donar. Her tekrar arası 20 saniye tam dinlenme verilir; her sporcu 4 çıkışlık 3 set uygular. Rotasyon: 4 çıkış tamamlandığında eşler görev değiştirir ve hunilerin dışından yürüyerek başlangıç çizgisine döner.",
+      "en": "Athletes inside the rings (1, 3) perform 3–4 seconds of soft, rhythmic single-to-double hops. The instant their facing partner (2, 4) points to the blue or yellow cone, the mover pushes off cleanly, sprints 4 meters to the called cone, and locks a quiet two-foot jump-stop with knees aligned over toes. Take 20 seconds of full recovery rest between bursts across 3 sets of 4 reps. Rotation: Swap mover/cue roles every 4 bursts and walk calmly outside the cones back to the start line."
+    },
+    "outcomes": {
+      "tr": "Görsel işarete anında reaksiyon, çift ayak frenleme dengesi ve diz-ayak bileği hizalanması.",
+      "en": "Instant visual-cue reaction, balanced two-foot deceleration, and knee-over-toe joint control."
+    },
+    "cues": {
+      "tr": "\"Halkada parmak ucunda hafif sek, eşinin elini gördüğün an fırla ve huni önünde sessizce don!\"",
+      "en": "\"Stay light on your toes in the ring, burst the instant your partner points, and freeze quietly at the cone!\""
+    },
+    "prog": {
+      "tr": "Kolay: Önce eşin yön işaretini yavaş verip yalnızca 3 metrelik yürüyüş-koşu geçişiyle frenleme yap. Zor: Çift renk komutu verip (ör. önce sarı huniyi gösterip yarım saniyede maviye çevirme) anlık yön düzeltmesi iste.",
+      "en": "Easier: Give slower directional cues over 3 meters to groove quiet two-foot landings first. Harder: Flash a fake first cue before switching colors mid-step to train late reaction adjustment."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) dinamik ısınması tamamlanmış olmalı",
+      "Ağrısız temel çift ayak duruş ve yön algısı"
+    ],
+    "regression": "3 metrelik daha kısa mesafede yavaş görsel işaretle yalnız temel iki ayak freni uygula.",
+    "progression": "İkinci görsel düzeltme işareti ekleyerek 4 metre sonunda tek ayak denge freni iste.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN"
+    ]
+  },
+  {
+    "id": "ap-plyo-10ac",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 9,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Alçak Zemin Çubuğu Çapraz Makas Sekme, Havadan Top Kavrama & 2 Sn İniş Kilidi",
+      "en": "Low-Bar Diagonal Hop-Over, Airborne Ball Catch & 2s Stick Landing"
+    },
+    "equip": {
+      "tr": "2 alçak düz zemin çubuğu (veya 4 düz sınır hunisi), 2 basketbol topu (No.5), kronometre",
+      "en": "2 flat floor bars (or 4 low marker cones), 2 basketballs (Size 5), stopwatch"
+    },
+    "setup": {
+      "tr": "Yarı sahada 4 huni ile çerçevelenmiş iki paralel atlama koridoru ve merkezde alçak düz zemin çizgisi/çubuğu kurulur; atlayıcılar (1, 3) geride, toplu pasörler (2, 4) daire önünde bekler, koç (C) iniş açısını üstten izler.",
+      "en": "Set two parallel jumping lanes framed by 4 cones with a flat floor bar across each lane; jumpers (1, 3) start behind the line facing passers (2, 4) with Size 5 balls while Coach (C) monitors landing mechanics from top court."
+    },
+    "rules": {
+      "tr": "Sporcular (1 ve 3) alçak zemin çubuğunun üzerinden çapraz makas sekmesiyle ilerleyip iniş dairene sıçrarken karşıdaki eşleri (2 ve 4) göğüs hizasından yumuşak bir havadan pas atar. Atlayıcı topu havada iki elle kavrayıp daire içine sessizce iner ve dizleri kesinlikle ayak parmağı hizasında tutarak (dizler içe çökmeden) tam 2 saniye dengeli heykel duruşunda kalır. Hacim ve Dinlenme: Toplam 3 set × 6 tekrar (set arası 45–60 sn tam dinlenme; seans başı maks. 18–24 düşük yer teması). Rotasyon: 6 tekrar bitince pasör ve atlayıcı görev değiştirip hunilerin dışından yürüyerek sıraya döner.",
+      "en": "Jumpers (1, 3) bound diagonally over the low floor bar toward the landing circle while partners (2, 4) toss a soft chest-level pass in mid-air. The jumper catches the ball cleanly before touching down silently inside the circle, freezing for a strict 2-second stick with knees aligned over toes and zero inward knee collapse. Dosage & Rest: Complete 3 sets × 6 reps with 45–60 s full recovery rest between sets (18–24 controlled low-impact contacts total). Rotation: Switch jumper/passer roles every 6 reps and walk back outside the cones."
+    },
+    "outcomes": {
+      "tr": "Havada top kontrolü sonrası yumuşak kuvvet emilimi, diz-ayak hizalı iniş ve ÖÇB koruyucu stabilite.",
+      "en": "Mid-air ball security into soft force absorption, knee-over-toe landing alignment, and ACL-protective stability."
+    },
+    "cues": {
+      "tr": "\"Topu havada yakala, yere kedi gibi sessiz kon ve dizlerini ayak ucunun hizasında 2 saniye kilitle!\"",
+      "en": "\"Catch the ball cleanly in the air, land as quietly as a cat, and lock knees over toes for 2 full seconds!\""
+    },
+    "prog": {
+      "tr": "Kolay: Başlangıçta top atmadan iki el belde alçak çizgi üzerinden çift ayak ileri sekme ve 2 sn iniş kilidi uygula. Zor: Pasın yönünü hafif sağa veya sola değiştirerek iniş anında denge düzeltmesi ekle.",
+      "en": "Easier: Perform low two-foot line hops without a ball catch until quiet 2-second knee-over-toe landings are consistent. Harder: Vary the toss slightly left or right to challenge mid-air trunk control."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Önceki pliometrik yükten en az 48 saat toparlanma ve temiz çift ayak squat formu"
+    ],
+    "regression": "Topsuz olarak yalnız düz zemin çizgisi üzerinden alçak çift ayak sekme ve 2 sn kilit uygula.",
+    "progression": "Eşin pasını hafif sağa-sola yönlendirerek inişte gövde merkezleme kontrolünü artır.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "OVERUSE_LOAD_SPIKE"
+    ]
+  },
+  {
+    "id": "ap-str-12ac",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 10,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Yüksek Plank 2 kg Top Yan Sürükleme (Pull-Through) & Tek Bacak Y-Denge Huni Dokunuşu",
+      "en": "High-Plank 2 kg Ball Pull-Through & Single-Leg Y-Balance Cone Tap Pair"
+    },
+    "equip": {
+      "tr": "1 hafif 2 kg sağlık topu, 5 yer hunisi (plank sınırları ve 3'lü Y-denge üçgeni), mat/ped",
+      "en": "1 light 2 kg medicine ball, 5 floor cones (plank frame & 3-cone Y-balance arc), exercise mat"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki eşli kuvvet istasyonu kurulur: Sol istasyonda sporcu (1) iki huni arasındaki dikdörtgende 2 kg hafif sağlık topuyla yüksek plank pozisyonunda, sağ istasyonda sporcu (2) ön-yan-çapraz 3 huni önünde tek bacak dengede başlar; koç (C) bel-diz hizasını üstten kontrol eder.",
+      "en": "Set two paired strength stations: at the left box, athlete (1) holds a high plank beside a light 2 kg medicine ball between 2 cones; at the right arc, athlete (2) balances on one leg facing 3 Y-pattern cones while Coach (C) checks spine and knee alignment."
+    },
+    "rules": {
+      "tr": "İki istasyon eş zamanlı 30 saniye çalışır: (1) Planktaki sporcu kalçasını sağa-sola sallamadan ve belini çökertmeden ters eliyle gövde altından uzanıp 2 kg topu diğer yanına kontrollü sürükler (her kol 6–8 yavaş tekrar). (2) Y-denge istasyonundaki sporcu destek dizini hafif bükülü ve ayak parmağı hizasında sabit tutarak serbest ayak ucuyla ön ve iki çapraz huninin üstüne nazikçe dokunur (her bacak 3 yavaş tur). Set arası 45 saniye tam dinlenme verilir (toplam 3 tur). Rotasyon: Her 30 saniyelik çalışma sonunda eşler istasyon değiştirip sonraki ikiliye yer açarak sıranın sonuna geçer.",
+      "en": "Both stations work simultaneously for 30 seconds: (1) In high plank with feet shoulder-width apart and hips level, athlete (1) reaches under the torso with the opposite hand to drag the 2 kg ball smoothly across (6–8 controlled reps per side). (2) Athlete (2) maintains a steady single-leg stance (knee aligned over 2nd toe, zero inward collapse) while tapping each of the 3 Y-cones lightly with the free toe (3 slow rounds per leg). Rest 45 seconds between rounds across 3 rounds. Rotation: Swap stations after each 30-second work interval and rotate to the back of the line."
+    },
+    "outcomes": {
+      "tr": "Anti-rotasyon gövde stabilitesi, tek bacak kalça-diz hizalanması ve temas altında omuz dayanıklılığı.",
+      "en": "Anti-rotation core stability, single-leg hip-knee control, and shoulder-girdle endurance under control."
+    },
+    "cues": {
+      "tr": "\"Plankta sırtının üstünde su bardağı varmış gibi kalçanı kilitle; tek ayakta dizin hep ayak ucuna baksın!\"",
+      "en": "\"Keep your hips level as if balancing a cup on your back; keep your stance knee tracking over your toes!\""
+    },
+    "prog": {
+      "tr": "Kolay: Plank sürüklemeyi dizler minderde uygulayıp Y-denge hunilerini ayağa daha yakın yerleştir. Zor: Tek bacak Y-dokunuşunda her huni temasında 2 saniye yavaş duraklama ekleyip kontrolü derinleştir.",
+      "en": "Easier: Perform plank pull-throughs from the knees and bring the 3 Y-cones slightly closer to the stance foot. Harder: Pause 2 seconds at the farthest reach over each cone without touching the heel down."
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Nötr omurga yüksek plank tutuşu ve ağrısız tek ayak denge"
+    ],
+    "regression": "Diz üstü plank pozisyonunda hafif topla sürükleme ve daha dar açılı huni dokunuşu yap.",
+    "progression": "Her huni uzanışında 2 saniyelik kontrollü asılı tutuş ekleyerek kalça stabilizatörlerini zorla.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "GROWTH_SPURT_PHV"
+    ]
+  },
+  {
+    "id": "ap-mob-14ac",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 8,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Ters Masa (Reverse Tabletop) Omuz Açışı, Derin Çömelme Bilek Yaylanması & Yanal Kalça Nefesi",
+      "en": "Reverse Tabletop Shoulder Open, Deep-Squat Ankle Pry & Wide-Knee Hip Breath"
+    },
+    "equip": {
+      "tr": "3 yumuşak mat/havlu, 6 yer hunisi (3 soğuma istasyonu), 3 basketbol topu (No.6–7, denge karşı ağırlığı)",
+      "en": "3 soft mats/towels, 6 floor cones (3 cool-down zones), 3 basketballs (Size 6–7, squat counterbalance)"
+    },
+    "setup": {
+      "tr": "Yarı sahada 6 huni ile çerçevelenmiş 3 paralel soğuma istasyonu kurulur; sporcular (1, 2, 3) mat üzerinde birer No.6–7 topla yerleşir, koç (C) üst hattan yavaş nefes ve kapanış temposunu yönetir.",
+      "en": "Set 3 parallel recovery zones framed by 6 cones on the half court; athletes (1, 2, 3) position themselves on mats with a Size 6–7 ball while Coach (C) guides the slow cool-down breathing cadence from the front."
+    },
+    "rules": {
+      "tr": "Faz 5 seans kapanışında yavaş ve ağrısız akışla uygulanır: (1) Oturur pozisyonda eller kalça gerisinde yere basılıyken kalçayı nazikçe yerden kaldırıp Ters Masa (Reverse Tabletop) konumunda göğüs ve ön omuzları aç (4 tekrar × 3 sn tutuş). (2) Ayağa kalkıp No.6–7 topu karşı ağırlık olarak öne uzatarak rahat derin çömelmeye in ve ağırlığı yavaşça bir dizden diğerine kaydırarak ayak bileklerini yumuşakça esnet (her bilek 6 yaylanma; topuklar yerde, dizler ayak parmağı hizasında). (3) Son bölümde mat üzerinde dizler yana açık rahat kalça dinlenme pozisyonunda 4 saniye burundan nefes alıp 6 saniye yavaşça vererek nabzı düşür (4 derin nefes). Bölümler arasında 15 sn soluklan ve toparlan. Rotasyon: 1. tur tamamlandığında sporcular yürüyerek bir sağ huni istasyonuna geçer.",
+      "en": "Perform smoothly as a Phase 5 cool-down sequence: (1) From seated with hands planted behind hips, gently lift hips into a comfortable Reverse Tabletop to decompress anterior shoulders and chest (4 reps × 3 s hold). (2) Stand and hold the Size 6–7 ball out front as a counterbalance into a comfortable deep squat, gently shifting weight side to side to mobilize ankles (6 slow rocks per side, heels down and knees over toes). (3) Finish in a comfortable wide-knee floor rest taking 4 deep nasal inhales (4 s) and slow exhales (6 s) to down-regulate heart rate. Rest 15 s calmly between movements. Rotation: Walk one cone station to the right after Round 1."
+    },
+    "outcomes": {
+      "tr": "Şut sonrası ön omuz-göğüs rahatlaması, ayak bileği dorsifleksiyonu ve parasempatik nabız toparlanması.",
+      "en": "Post-shooting anterior shoulder decompression, ankle dorsiflexion mobility, and parasympathetic recovery."
+    },
+    "cues": {
+      "tr": "\"Omuzlarını açarken boynunu sıkıştırma, çömelmede topukların yere kök salıp 6 saniyede nefesini boşalt!\"",
+      "en": "\"Keep your neck relaxed as your chest opens, root your heels in the squat, and empty a calm 6-second exhale!\""
+    },
+    "prog": {
+      "tr": "Kolay: Derin çömelmede topuk altına katlanmış havlu koyup kalçayı daha yüksekte tut. Zor: Ters masa üst noktasında kalçayı sıkarak 4 saniyelik yavaş burun nefesiyle göğüs açıklığını derinleştir.",
+      "en": "Easier: Slide a folded towel under the heels during the squat pry and keep hips slightly higher. Harder: Hold the Reverse Tabletop peak for a full 4-second nasal inhale while keeping ribs stacked."
+    },
+    "phase": 5,
+    "load_types": [
+      "technical"
+    ],
+    "intensity": "low",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Ana antrenman bloğu tamamlanmış olmalı (Faz 5 kapanış/mobilite)",
+      "Omuz, kalça ve ayak bileğinde ağrısız hareket açıklığı"
+    ],
+    "regression": "Çömelme bilek yaylanmasında topuk altına katlı havlu yerleştirip hareket derinliğini azalt.",
+    "progression": "Ters masa tepe noktasında kontrollü 4 saniyelik yavaş diyafram nefesiyle tutuş süresini uzat.",
+    "safety_flags": [
+      "FORM_BREAKDOWN"
+    ]
   }
 ]

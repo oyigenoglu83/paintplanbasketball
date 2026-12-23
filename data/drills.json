@@ -48542,5 +48542,259 @@
       "EXCESSIVE_FATIGUE",
       "COLLISION_RISK"
     ]
+  },
+  {
+    "id": "fw-8ac",
+    "kind": "drill",
+    "cat": "footwork",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 10,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "fw-8ac",
+    "title": {
+      "tr": "İki Huni Kapısı 1-2 Adım Fren (Stride-Stop), Omuzda Koruma & Panya Bırakışı",
+      "en": "Twin-Gate 1-2 Stride-Stop, High-Shoulder Shield & Glass Finish"
+    },
+    "equip": {
+      "tr": "4 yer hunisi (2 dirsek kapısı), 4 basketbol topu (No.5), 1 pota",
+      "en": "4 floor cones (2 elbow gates), 4 basketballs (Size 5), 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada sol ve sağ dirsek girişlerine 4 huni ile iki paralel kapı kurulur; sporcular (1, 2) iki kanatta topla, pas ortağı (3) tepede, koç (C) boyalı alan önünden el işareti verecek noktada bekler.",
+      "en": "Set two parallel cone gates at the left and right elbows on a half court; players (1, 2) start on opposite wings with balls, partner (3) stands at the top arc, and Coach (C) faces them from the mid-paint to flash visual cues."
+    },
+    "rules": {
+      "tr": "Her iki kanattaki sporcular (1, 2) uzun sıra beklemeden eş zamanlı olarak 2–3 kontrollü driplingle önlerindeki huni kapısına atak edip 1-2 adım frenle (stride-stop) dengeli biçimde durur ve topu omuz hizasında iki elle çene altında korur. Durak anında başlarını kaldırıp koçun (C) el işaretini okurlar: (1) Açık el işareti gelirse ön ayak üzerine adımlayarak panya köşesine yumuşak turnike bırakırlar; (2) Yumruk işareti gelirse topu koruyarak geri pivotla tepedeki ortağa (3) güvenli göğüs pası verip potaya kat ederek geri pasla bitirirler. Rotasyon: Her atış sonrası sporcu kendi ribaundunu alıp karşı kanada geçer, tepedeki pasörle (3) roller değişir.",
+      "en": "Wings (1, 2) attack their elbow cone gate simultaneously with 2–3 controlled dribbles—keeping line waits near zero—and brake into a balanced 1-2 stride-stop, chinning the ball tight at shoulder height. Lifting their eyes immediately to read Coach (C)'s hand cue: (1) an open palm triggers a controlled step-through glass layup; (2) a closed fist triggers a reverse pivot into a crisp chest pass to top partner (3) followed by a give-and-go layup cut. Rotation: Rebound your own shot, switch to the opposite wing, and rotate roles with top passer (3)."
+    },
+    "outcomes": {
+      "tr": "1-2 adım frenle dengeli duruş, başı kaldırıp görsel işaret okuma ve panya açısıyla yumuşak bitiriş.",
+      "en": "Balanced 1-2 stride-stop deceleration, eyes-up visual cue reading, and soft glass-angle finishing."
+    },
+    "cues": {
+      "tr": "\"Topu çenene kilitle, huni kapısında kalçanı alçalt ve başınla koçun elini yakala!\"",
+      "en": "\"Chin the ball tight, sink your hips inside the cone gate, and spot the coach's hand early!\""
+    },
+    "prog": {
+      "tr": "Kolay: Başlangıçta yürüyüşten yavaş koşuya geçip koç işaretini tek seçenekle (yalnızca panya bırakışı) uygula. Zor: Kapı çıkışına hafif pasif kol uzatan bir takipçi ekleyip ters el bırakışını seçtir.",
+      "en": "Easier: Start from a jog with a single cue (glass layup only) before adding the pivot read. Harder: Add a light chasing hand outside the gate to force an off-hand finish."
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "cognitive"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel çift elle top kavrama ve alçak dripling kontrolü"
+    ],
+    "regression": "Yavaş tempoda yalnızca tek kapı işaretiyle 1-2 adım duruş ve panya bırakışı uygula.",
+    "progression": "Kapı çıkışına pasif takipçi ekleyerek karar sonrası ters el panya bitirişi iste.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN"
+    ]
+  },
+  {
+    "id": "sh-10ac",
+    "kind": "drill",
+    "cat": "shooting",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 12,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "sh-10ac",
+    "title": {
+      "tr": "2v1 Yönlendirici Kapanma Okumalı Kanat Flare Çıkışı, Tek Dripling Çekme-Şut & Panya Bitirişi",
+      "en": "2v1 Guided-Closeout Read Wing Flare, One-Dribble Pull-Up & Glass Finish"
+    },
+    "equip": {
+      "tr": "3 yer hunisi (flare dönüşü ve sürüş kapısı), 3 basketbol topu (No.5–6), 1 pota",
+      "en": "3 floor cones (flare marker and drive gate), 3 basketballs (Size 5–6), 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada sağ köşeden başlayan hücumcu (1), sol forvet üstünde toplu pasör (2), sol kanatta bekleyen sıradaki oyuncu (3) ve boyalı alan kenarından çıkan yönlendirici savunmacı (X1) dizilir; 3 huni kanat flare noktasını ve tek dripling şut kapısını belirler.",
+      "en": "Set attacker (1) in the right corner, passer (2) at the left slot with a ball, next player (3) on the left wing, and guided defender (X1) near the right lane; 3 cones mark the wing flare spot and the one-dribble pull-up gate."
+    },
+    "rules": {
+      "tr": "Hücumcu (1) köşeden dışarıdaki flare hunisine doğru patlayıcı açılım yaparken pasör (2) havada ellerini hedefe uzatan arkadaşının önüne dengeli pas atar. Top havadayken yönlendirici savunmacı (X1) iki karardan birini uygular: (a) İçeride kalıp şut mesafesi verirse (1) ayaklarını omuz genişliğinde potaya dönük hazırlayarak tek ritimde yakala-at şutu kullanır; (b) Hızlı kapanma yaparsa (1) tek bir kararlı süpürme driplingiyle yan huni kapısından geçip dengeli dur-kalk orta mesafe şutu ya da panya turnikesiyle bitirir. Rotasyon: Şutör (1) kendi ribaundunu alıp pasör (2) yerine geçer, pasör savunmaya (X1), savunmacı kanat sırasına (3) döner.",
+      "en": "Attacker (1) flares sharply from the corner around the outer cone while passer (2) delivers an on-time chest pass to the outside target hand. While the pass is in flight, guided defender (X1) gives one of two reads: (a) stays tucked in the gap → (1) catches with feet squared to the hoop for a balanced catch-and-shoot jumper; (b) sprints out on a high closeout → (1) rips through the side cone gate with one decisive dribble into a balanced pull-up jumper or glass layup. Rotation: Shooter (1) rebounds and becomes passer (2), passer rotates to guided defense (X1), and X1 rotates to wing queue (3)."
+    },
+    "outcomes": {
+      "tr": "Kapanma mesafesini havada okuma, tek driplingle alan yaratma ve dengeli şut mekaniği.",
+      "en": "In-flight closeout distance reading, single-dribble space creation, and balanced pull-up mechanics."
+    },
+    "cues": {
+      "tr": "\"Top gelmeden kalçanı alçaltıp potayı gör; el yüzündeyse huni kapısından tek driplingle sıyrıl!\"",
+      "en": "\"Sink low and square your eyes before the catch; if a hand flies high, slice through the cone gate in one dribble!\""
+    },
+    "prog": {
+      "tr": "Kolay: Savunmacıyı (X1) yarı hızda yönlendirici tutarak önce yalnızca yakala-at ve tek dripling şutu arasında seçim yap. Zor: Şut sonrası ikinci topu koçtan alıp hemen ters kanada ekstra pas veya canlı 1v1 bitiriş ekle.",
+      "en": "Easier: Keep guided defender (X1) at half-speed to groove clean footwork before speeding up the read. Harder: Transition immediately into live 1v1 play out of the cone gate with a 4-second finish clock."
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "cognitive"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Tek elle dengeli şut bırakışı ve triple-threat duruşu"
+    ],
+    "regression": "Yönlendirici savunmacıyı sabit yarı-hız hedefinde tutup önce ayak yerleştirme ritmini oturt.",
+    "progression": "Huni kapısından geçiş sonrası savunmacının canlı takibine izin vererek 4 saniyede bitiriş iste.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "AGE_EQUIPMENT_MISMATCH"
+    ]
+  },
+  {
+    "id": "rb-12ac",
+    "kind": "drill",
+    "cat": "rebounding",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 12,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "rb-12ac",
+    "title": {
+      "tr": "3v3 Blok Pedi Temaslı Kutulama (Box-Out), Çift El Çene Kilidi & Renkli Huni Çıkış Kapısı",
+      "en": "3v3 Pad-Contact Seal Box-Out, Two-Hand Chin-Lock & Color-Gate Outlet"
+    },
+    "equip": {
+      "tr": "4 renkli huni (2 kanat çıkış kapısı), 2 basketbol topu (No.6), 3 savunma yeleği, 1 yumuşak blok pedi (opsiyonel), 1 pota",
+      "en": "4 colored cones (2 wing outlet gates), 2 basketballs (Size 6), 3 defensive bibs, 1 soft contact pad (optional), 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada üç hücumcu (1, 2, 3) ile üç yelekli savunmacı (X1, X2, X3) boyalı alan çevresinde eşleşir; koç (C) elindeki topla serbest atış yayı gerisinde yer alır, sol ve sağ kanatlarda 4 huni iki renkli çıkış kapısı oluşturur.",
+      "en": "Three attackers (1, 2, 3) and three bibbed defenders (X1, X2, X3) match up around the paint; Coach (C) holds the ball at the top arc while 4 colored cones frame left and right wing outlet gates."
+    },
+    "rules": {
+      "tr": "Koç (C) kontrollü bir şut atışı (veya panya sekmesi) bıraktığı anda savunmacılar yüksek sesle \"ŞUT!\" diye iletişim kurup hücumcuyu ön kol-kalça temasıyla (itme yapmadan, alçak ağırlık merkeziyle) boyalı alan dışında mühürler (box-out). Hücumcu dönüp kaçmaya (swim) çalışırsa savunmacı alçak ters adımla çizgiyi korur. Topu iki elle havada kapıp çene altına kilitleyen savunmacı koçun anons ettiği kanattaki renkli huni kapısına koşan arkadaşına güvenli ve keskin bir ilk çıkış pası atar. Hücum ribaundu alınırsa canlı panya altı şutu/turnikesiyle bitirilir. Rotasyon: Her 3 ribaund mücadelesinde hücum ve savunma rolleri değişir, kenardaki üçlü grup sahaya girer.",
+      "en": "As Coach (C) releases a controlled arc shot, defenders yell \"SHOT!\", locate their matchup, and seal them outside the paint with a low-center-of-gravity hip-and-forearm bar (no shoving). If an attacker attempts a swim bypass, the defender slides laterally to hold inside position. The rebounder secures the ball with two hands, chin-locks it, and fires an immediate outlet pass to a teammate sprinting through the Coach-called colored cone gate. On an offensive board, offense attacks live for a putback layup or close jumper. Rotation: Swap offense/defense roles and sub the next trio in every 3 rebound reps."
+    },
+    "outcomes": {
+      "tr": "Şut anında sesli iletişim, temaslı pozisyon mühürleme ve yön okumalı hızlı ilk çıkış pası.",
+      "en": "Shot-release communication, low-post contact sealing, and cue-read fast-break outlet passing."
+    },
+    "cues": {
+      "tr": "\"Önce rakibi bul ve temasla mühürle, topu iki elle çenene kilitleyip renkli kapıya ilk pası çıkar!\"",
+      "en": "\"Find and seal your matchup first, lock the board under your chin, and hit the called cone gate immediately!\""
+    },
+    "prog": {
+      "tr": "Kolay: Başlangıçta şut öncesi koç (C) yumuşak blok pediyle ilk teması hissettirip 2v2 tempoda uygula. Zor: Savunma ribaundu çıkış pası sonrası karşı kanattaki huniye 3v2 hızlı hücum devamı ekle.",
+      "en": "Easier: Use a soft pad nudge at 2v2 pace first to reinforce low hip-seal balance before live 3v3 boards. Harder: Convert every clean outlet pass into a live 3v2 fast break toward the opposite wing cone."
+    },
+    "phase": 3,
+    "load_types": [
+      "technical",
+      "cognitive",
+      "metabolic"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel ters pivot kutulama ve çift elle top koruma"
+    ],
+    "regression": "2v2 yarım hızda yalnız temiz temas mührü ve çene altı yakalama ritmi üzerine çalış.",
+    "progression": "Çıkış pası sonrası savunmayı takipçi bırakıp karşı kanada 3v2 hızlı geçiş hücumu oynat.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "ssg-14ac",
+    "kind": "drill",
+    "cat": "ssg",
+    "format": "3v3",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ssg-14ac",
+    "title": {
+      "tr": "3v3 Sıfır-Dripling Huni Değişimi & Avantajda Çift Dripling Kısıtlı Karar Oyunu",
+      "en": "3v3 Zero-Dribble Cone-Replace & 2-Dribble Advantage Game"
+    },
+    "equip": {
+      "tr": "4 yerleşim hunisi (forvet ve köşe noktaları), 2 basketbol topu (No.6–7), 3 savunma yeleği, süre sayacı, 1 pota",
+      "en": "4 spacing cones (slots and corners), 2 basketballs (Size 6–7), 3 bibs, shot clock/timer, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada 3 hücumcu (1, 2, 3) ve 3 yelekli savunmacı (X1, X2, X3) yerleşim hunilerinin belirlediği 4 dış koridor çevresinde dizilir; koç (C) orta çizgi kenarından 12 saniyelik hücum süresini takip eder.",
+      "en": "Half-court 3v3 with attackers (1, 2, 3) and bibbed defenders (X1, X2, X3) spaced around 4 outer slot/corner cones; Coach (C) runs a 12-second shot clock from the top sideline."
+    },
+    "rules": {
+      "tr": "Her hücum iki aşamalı kısıtla oynanır: Top boyalı alana pas veya arka kapı katıyla girene kadar dripling tamamen yasaktır (sıfır dripling); pas veren oyuncu mutlaka potaya keskin kat yapar ve boşalan forvet-köşe hunisi diğer takım arkadaşı tarafından hızla doldurulur. Boyalı alan içi pas yakalandığında veya kapanma geciktiğinde avantaj başlar ve hücumcu bitiriş için en fazla 2 dripling hakkı kazanır (turnike ya da dengeli şut). Topu 2 saniyeden fazla elinde tutmak veya 2 dripling sınırını aşmak top kaybı sayılır. Rotasyon: 3 savunma durdurması veya 2 dakikalık blok sonunda hücum-savunma rolleri değişir ve bekleyen üçlü oyuna girer.",
+      "en": "Each possession runs under a two-stage constraint: zero dribbles are allowed until the ball penetrates the paint via a pass or backdoor cut—every passer must cut hard to the rim while teammates rotate immediately to fill open spacing cones. Once a paint touch or closeout advantage is created, the offense unlocks up to 2 dribbles maximum to finish with a rim layup or balanced jumper. Holding the ball >2 seconds or taking a third dribble is an instant turnover. Rotation: Swap offense/defense roles and rotate the waiting trio in every 3 stops or 2 minutes."
+    },
+    "outcomes": {
+      "tr": "Topsuz sürekli hareket, erken pas-kat uyumu ve yaratılan avantajda minimum driplingle etkili bitiriş.",
+      "en": "Continuous off-ball spacing, decisive pass-and-cut timing, and efficient low-dribble advantage finishing."
+    },
+    "cues": {
+      "tr": "\"Pas attığın an potaya kes, boş kalan huniyi hızla doldur ve avantaj yakalayınca en fazla 2 driplingle bitir!\"",
+      "en": "\"Cut the instant you pass, sprint to refill open cones, and attack any closeout advantage in 2 dribbles or fewer!\""
+    },
+    "prog": {
+      "tr": "Kolay: Boyalı alan teması sonrası 3 dripling izni ver ve hücum süresini 16 saniye tut. Zor: Dripling kısıtını boyalı alan sonrası 1 driplinge indirip zayıf taraf köşe pasına ekstra +1 puan ekle.",
+      "en": "Easier: Allow 3 dribbles after a paint touch and extend the possession clock to 16 seconds. Harder: Cut the advantage allowance to 1 dribble and award +1 bonus point for weak-side corner kick-out scores."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "metabolic",
+      "technical"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "3-out spacing, arka kapı katı ve 0.5 saniye karar temelleri"
+    ],
+    "regression": "Avantaj sonrası dripling limitini 3'e çıkar ve hücum süresini 16 saniye olarak uygula.",
+    "progression": "Avantaj bitirişini tek driplingle sınırla ve ters köşe ekstra pasından gelen sayıya +1 puan ver.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "COLLISION_RISK"
+    ]
   }
 ]
