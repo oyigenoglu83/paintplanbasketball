@@ -203,6 +203,10 @@ test('P1/P2 audit regressions: email domain, player min bounds, tablet nav, smar
   assert.ok(html.includes('mailto:info@paintplan-basketball.com'), 'Official contact email must be present');
   assert.ok(html.includes('function normalizeSearchText('), 'Turkish/synonym search normalizer must exist');
   assert.ok(html.includes('id="lab-u8-cap-notice"'), 'U8 60-min cap notice must exist in Atölye');
+  assert.ok(html.includes('id="cd-tactical-board"'), 'Interactive tactical drawing board must exist in custom drill modal');
+  assert.ok(html.includes('id="btn-lab-add-water"'), 'Water break quick-add button must exist in Atölye');
+  assert.ok(html.includes('id="btn-share-plan-link"'), 'Shareable plan link button must exist in Atölye');
+  assert.ok(html.includes('function checkSharedPlanHash('), 'Shared plan URL hash loader must exist');
   assert.ok(html.includes('class="hidden xl:flex items-center gap-0.5 2xl:gap-1 bg-slate-800/80'), 'Desktop nav must switch at xl to prevent 1024px overflow');
   assert.ok(diagrams['off-14b'].defenders.some((d) => d.l === 'X2'), 'Spain PnR off-14b must include X2');
 

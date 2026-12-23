@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=51" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=52" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1548,6 +1548,10 @@
                       <i data-lucide="copy" class="w-4 h-4 text-slate-500 shrink-0"></i>
                       <span id="lbl-copy-summary" class="truncate">Özeti Kopyala</span>
                     </button>
+                    <button id="btn-share-plan-link" type="button" class="w-full min-h-[44px] py-2 px-3 rounded-xl border border-sky-200 bg-sky-50 hover:bg-sky-100 text-sky-900 font-extrabold text-xs transition flex items-center justify-start gap-2 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500">
+                      <span aria-hidden="true">🔗</span>
+                      <span id="lbl-share-plan-link" class="truncate">Paylaşım Linki Kopyala</span>
+                    </button>
                     <button id="btn-lab-parent-wa" type="button" class="w-full min-h-[44px] py-2 px-3 rounded-xl bg-green-700 hover:bg-green-800 text-white font-extrabold text-xs transition flex items-center justify-start gap-2 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-500">
                       <span aria-hidden="true">💬</span>
                       <span id="lbl-parent-wa" class="truncate">Veli Özeti &amp; Ödev</span>
@@ -1574,6 +1578,14 @@
               <button id="btn-lab-auto-order" type="button" class="no-print min-h-[44px] px-2.5 py-1.5 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 text-[11px] font-extrabold text-emerald-950 transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" title="Antrenman Planındaki Çalışmaları Spor Bilimi Sırasına Göre Otomatik Diz (Isınma → Teknik → Taktik → Oyun → Soğuma)">
                 <span aria-hidden="true">🧭</span>
                 <span id="lbl-lab-auto-order">Pedagojik Sırala</span>
+              </button>
+              <button id="btn-lab-add-water" type="button" class="no-print min-h-[44px] px-2.5 py-1.5 rounded-xl border border-cyan-300 bg-cyan-50 hover:bg-cyan-100 text-[11px] font-extrabold text-cyan-950 transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500" title="Plana 3 dakikalık Su Molası & Toparlanma satırı ekle">
+                <span aria-hidden="true">💧</span>
+                <span id="lbl-lab-add-water">+ Su Molası</span>
+              </button>
+              <button id="btn-lab-add-transition" type="button" class="no-print min-h-[44px] px-2.5 py-1.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-[11px] font-extrabold text-amber-950 transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500" title="Plana 2 dakikalık Saha Geçişi & İstasyon Kurulumu satırı ekle">
+                <span aria-hidden="true">🔄</span>
+                <span id="lbl-lab-add-transition">+ Geçiş Süresi</span>
               </button>
               <button id="btn-lab-undo" type="button" class="no-print min-h-[44px] px-2.5 py-1.5 rounded-xl border border-slate-300 bg-slate-100 hover:bg-slate-200 text-[11px] font-extrabold text-slate-800 transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" title="Antrenman Planlayıcıdaki Son Toplu Değişikliği Geri Al">
                 <span aria-hidden="true">↩️</span>
@@ -2201,6 +2213,30 @@
               <option value="full">Tam Saha / Full</option>
             </select>
           </div>
+        </div>
+        <!-- Interactive Half-Court / Full-Court Tactical Drawing Board -->
+        <div id="cd-tactical-board" class="rounded-2xl border border-orange-200 bg-orange-50/50 p-3 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-1.5">
+            <span class="text-xs font-extrabold text-slate-900">🏀 <span id="lbl-tb-title">Saha Çizim Tahtası (Dokun / Sürükle)</span></span>
+            <div class="flex items-center gap-1">
+              <button id="btn-tb-undo" type="button" class="min-h-[44px] px-2.5 py-1 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-[11px] font-bold text-slate-800 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">↩ Geri Al</button>
+              <button id="btn-tb-clear" type="button" class="min-h-[44px] px-2.5 py-1 rounded-xl border border-rose-200 bg-white hover:bg-rose-50 text-[11px] font-bold text-rose-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500">Temizle</button>
+            </div>
+          </div>
+          <div id="cd-tb-toolbar" class="flex flex-wrap items-center gap-1" role="toolbar" aria-label="Saha çizim araçları">
+            <button type="button" data-tb-tool="move" aria-pressed="true" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-extrabold border bg-slate-900 text-white border-slate-900">✋ Taşı</button>
+            <button type="button" data-tb-tool="player" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">+ Hücum (1–5)</button>
+            <button type="button" data-tb-tool="defender" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">+ Savunma (X)</button>
+            <button type="button" data-tb-tool="cone" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">+ Huni</button>
+            <button type="button" data-tb-tool="coach" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">+ Koç</button>
+            <button type="button" data-tb-tool="run" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">→ Koşu</button>
+            <button type="button" data-tb-tool="pass" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">⇢ Pas</button>
+            <button type="button" data-tb-tool="dribble" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">〰 Dripling</button>
+            <button type="button" data-tb-tool="screen" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">⊥ Perde</button>
+            <button type="button" data-tb-tool="shot" aria-pressed="false" class="tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-white text-slate-800 border-slate-200">◎ Şut</button>
+          </div>
+          <div id="cd-board-svg-wrap" class="relative w-full max-w-[440px] mx-auto rounded-xl overflow-hidden border border-slate-300 bg-white shadow-inner select-none touch-none cursor-crosshair"></div>
+          <p id="cd-tb-hint" class="text-[11px] text-slate-600 font-medium">İpucu: Oyuncu/huni eklemek için araca basıp sahaya dokunun; ok çizmek için sahada basılı tutup sürükleyin.</p>
         </div>
         <div>
           <label for="cd-equip" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_equip">Ekipman</label>
@@ -3082,7 +3118,35 @@
       return _cachedAllItems;
     }
 
+    const BUILTIN_BREAK_ITEMS = {
+      'break-water': {
+        id: 'break-water', kind: 'break', cat: 'warmup', age: '8-10', ages: ['6-8', '8-10', '10-12', '12-14', '14-16'],
+        duration: 3, players: '1–24', court: 'half', pro: false,
+        diagram: { players: [], defenders: [], cones: [], actions: [] },
+        title: { tr: '💧 Su Molası & Toparlanma', en: '💧 Water Break & Hydration' },
+        equip: { tr: 'Su matarası', en: 'Water bottles' },
+        setup: { tr: 'Tüm oyuncular kenar çizgide kısa su molası ve nefes toparlanması yapar.', en: 'All players take a quick sideline hydration and breathing break.' },
+        rules: { tr: '2–3 dakika su tüketimi ve bir sonraki bloğun kısa sözlü hatırlatması. Süre bitiminde düdükle sahaya dönülür.', en: '2–3 min hydration and quick cue for the next block; return to court on whistle.' },
+        outcomes: { tr: 'Sıvı dengesi (<%2 kayıp) ve yüksek odakla sonraki bloğa geçiş.', en: 'Hydration maintenance and refreshed focus for the next block.' },
+        cues: { tr: 'Küçük yudumlarla su iç, derin nefes al ve sonraki istasyonun yerleşimini dinle.', en: 'Sip water steadily, catch your breath, and listen for the next station setup.' },
+        prog: { tr: 'Sıcak/nemli salonda süreyi 4–5 dakikaya çıkar.', en: 'Extend to 4–5 min in warm/humid gyms.' }
+      },
+      'break-transition': {
+        id: 'break-transition', kind: 'break', cat: 'warmup', age: '8-10', ages: ['6-8', '8-10', '10-12', '12-14', '14-16'],
+        duration: 2, players: '1–24', court: 'half', pro: false,
+        diagram: { players: [], defenders: [], cones: [], actions: [] },
+        title: { tr: '🔄 Saha Geçişi & İstasyon Kurulumu', en: '🔄 Court Transition & Station Setup' },
+        equip: { tr: 'Yer hunileri, yelekler', en: 'Floor cones, colored bibs' },
+        setup: { tr: 'Bir sonraki çalışma için huniler yerleştirilir, yelekler dağıtılır ve gruplar ayrılır.', en: 'Set cones, hand out bibs, and split groups for the upcoming drill.' },
+        rules: { tr: '1–2 dakika içinde hızlı ekipman yerleşimi ve kısa saha tahtası anlatımı tamamlanır.', en: 'Complete equipment setup and quick whiteboard cue within 1–2 minutes.' },
+        outcomes: { tr: 'Ölü süreyi azaltma ve antrenman akış hızını koruma.', en: 'Minimizing dead time and maintaining crisp practice tempo.' },
+        cues: { tr: 'Koşarak yerleş, yelekleri 15 saniyede dağıt!', en: 'Jog to stations and hand out bibs in 15 seconds!' },
+        prog: { tr: 'Yardımcı antrenör veya takım kaptanlarına huni dizilim görevi ver.', en: 'Assign assistant coaches or captains to set cones.' }
+      }
+    };
+
     function getItemById(id) {
+      if (BUILTIN_BREAK_ITEMS[id]) return BUILTIN_BREAK_ITEMS[id];
       _syncItemCache();
       return _cachedItemMap.get(id) || _soloItemMap.get(id) || null;
     }
@@ -9707,6 +9771,7 @@
       renderAll();
     });
 
+
     function formatTeamLabelForLang(rawTeam, lang = state.lang) {
       const s = String(rawTeam || '').trim();
       if (lang === 'tr') return s;
@@ -10067,11 +10132,13 @@
         document.getElementById('cd-cues').value = existing.cues[state.lang] || existing.cues.tr || '';
         if (titleEl) titleEl.textContent = state.lang === 'tr'? 'Özel Çalışmayı Düzenle': 'Edit Custom Drill';
         if (saveBtn) saveBtn.textContent = state.lang === 'tr'? 'Değişiklikleri Kaydet': 'Save Changes';
+        if (typeof loadTacticalBoardDiagram === 'function') loadTacticalBoardDiagram(existing.diagram);
       } else {
         form.reset();
         editInput.value = '';
         if (titleEl) titleEl.textContent = t('custom_modal_title');
         if (saveBtn) saveBtn.textContent = t('btn_save_custom');
+        if (typeof loadTacticalBoardDiagram === 'function') loadTacticalBoardDiagram(null);
       }
       openDialogWithFocus('modal-custom');
     }
@@ -10115,6 +10182,7 @@
       showToast(state.lang === 'tr'? 'Özel çalışma silindi.': 'Custom drill deleted.');
       renderAll();
     });
+
     document.getElementById('btn-close-custom-modal').addEventListener('click', () => {
       closeDialogAndRestoreFocus('modal-custom');
     });
@@ -10136,9 +10204,11 @@
       const cues = document.getElementById('cd-cues').value.trim();
       const id = editId || ('custom-' + Date.now());
 
+      const boardDiag = (typeof getTacticalBoardDiagram === 'function') ? getTacticalBoardDiagram() : null;
+      const hasBoardContent = boardDiag && ((boardDiag.players?.length || 0) + (boardDiag.defenders?.length || 0) + (boardDiag.cones?.length || 0) + (boardDiag.coach?.length || 0) + (boardDiag.actions?.length || 0)) > 0;
       const customItem = {
         id, kind: 'drill', cat, age, ages: [age], duration: dur, players, court, pro: false,
-        diagram: court === 'full'? DIAGRAMS['tr-10']: DIAGRAMS['off-10'],
+        diagram: hasBoardContent ? boardDiag : (court === 'full'? DIAGRAMS['tr-10']: DIAGRAMS['off-10']),
         title: { tr: title, en: title },
         equip: { tr: equip, en: equip },
         setup: { tr: `${players} oyuncu, ${court === 'full'? 'tam saha': 'yarı saha'} kurulumu.`, en: `${players} players, ${court === 'full'? 'full-court': 'half-court'} setup.` },
@@ -10164,6 +10234,238 @@
       showToast(existingIdx >= 0? (state.lang === 'tr'? 'Özel çalışma güncellendi.': 'Custom drill updated.'): t('toast_custom_added'));
       renderAll();
     });
+
+    // =========================================================================
+    // P3: INTERACTIVE TACTICAL DRAWING BOARD + WATER BREAKS + SHAREABLE PLAN LINK
+    // =========================================================================
+    let _tbTool = 'move';
+    let _tbState = { players: [], defenders: [], cones: [], coach: [], actions: [] };
+    let _tbUndoStack = [];
+    let _tbDrag = null;
+
+    function cloneTbState(st) {
+      return JSON.parse(JSON.stringify({
+        players: st?.players || [],
+        defenders: st?.defenders || [],
+        cones: st?.cones || [],
+        coach: st?.coach || [],
+        actions: st?.actions || []
+      }));
+    }
+    function pushTbUndo() {
+      _tbUndoStack.push(cloneTbState(_tbState));
+      if (_tbUndoStack.length > 30) _tbUndoStack.shift();
+    }
+    function loadTacticalBoardDiagram(diag) {
+      _tbUndoStack = [];
+      _tbState = diag ? cloneTbState(diag) : {
+        players: [{ l: '1', x: 160, y: 190, ball: true }],
+        defenders: [],
+        cones: [],
+        coach: [],
+        actions: []
+      };
+      renderTacticalBoard();
+    }
+    function getTacticalBoardDiagram() {
+      return cloneTbState(_tbState);
+    }
+    function renderTacticalBoard(ghostArrow) {
+      const wrap = document.getElementById('cd-board-svg-wrap');
+      if (!wrap) return;
+      const courtVal = document.getElementById('cd-court')?.value || 'half';
+      const diag = cloneTbState(_tbState);
+      if (ghostArrow) diag.actions.push(ghostArrow);
+      wrap.innerHTML = renderCourtSVG({ id: 'custom-board-preview', kind: 'drill', court: courtVal, diagram: diag }, 'tb');
+    }
+    function getTbSvgPoint(e) {
+      const wrap = document.getElementById('cd-board-svg-wrap');
+      const svg = wrap?.querySelector('svg');
+      if (!svg) return null;
+      const rect = svg.getBoundingClientRect();
+      if (!rect.width || !rect.height) return null;
+      const x = Math.round(Math.max(14, Math.min(306, ((e.clientX - rect.left) / rect.width) * 320)));
+      const y = Math.round(Math.max(14, Math.min(226, ((e.clientY - rect.top) / rect.height) * 240)));
+      return { x, y };
+    }
+    function findNearestTbEntity(pt) {
+      let best = null;
+      let bestDist = 20;
+      for (const grp of ['players', 'defenders', 'cones', 'coach']) {
+        (_tbState[grp] || []).forEach((ent, idx) => {
+          const dist = Math.hypot(ent.x - pt.x, ent.y - pt.y);
+          if (dist < bestDist) { bestDist = dist; best = { grp, idx }; }
+        });
+      }
+      return best;
+    }
+    document.getElementById('cd-tb-toolbar')?.addEventListener('click', (e) => {
+      const btn = e.target.closest('.tb-tool-btn');
+      if (!btn) return;
+      _tbTool = btn.dataset.tbTool || 'move';
+      document.querySelectorAll('#cd-tb-toolbar .tb-tool-btn').forEach(b => {
+        const act = b.dataset.tbTool === _tbTool;
+        b.setAttribute('aria-pressed', act ? 'true' : 'false');
+        b.className = `tb-tool-btn min-h-[44px] px-2.5 py-1 rounded-xl text-[11px] border transition ${
+          act ? 'font-extrabold bg-slate-900 text-white border-slate-900' : 'font-bold bg-white text-slate-800 border-slate-200 hover:bg-orange-50'
+        }`;
+      });
+    });
+    document.getElementById('btn-tb-undo')?.addEventListener('click', () => {
+      if (!_tbUndoStack.length) return;
+      _tbState = _tbUndoStack.pop();
+      renderTacticalBoard();
+    });
+    document.getElementById('btn-tb-clear')?.addEventListener('click', () => {
+      pushTbUndo();
+      _tbState = { players: [], defenders: [], cones: [], coach: [], actions: [] };
+      renderTacticalBoard();
+    });
+    document.getElementById('cd-court')?.addEventListener('change', () => renderTacticalBoard());
+    const _tbWrap = document.getElementById('cd-board-svg-wrap');
+    if (_tbWrap) {
+      _tbWrap.addEventListener('pointerdown', (e) => {
+        const pt = getTbSvgPoint(e);
+        if (!pt) return;
+        e.preventDefault();
+        if (_tbTool === 'move') {
+          const hit = findNearestTbEntity(pt);
+          if (hit) {
+            pushTbUndo();
+            _tbDrag = { kind: 'move', grp: hit.grp, idx: hit.idx };
+            _tbWrap.setPointerCapture?.(e.pointerId);
+          }
+          return;
+        }
+        if (['player', 'defender', 'cone', 'coach'].includes(_tbTool)) {
+          pushTbUndo();
+          if (_tbTool === 'player') {
+            const n = (_tbState.players.length % 5) + 1;
+            _tbState.players.push({ l: String(n), x: pt.x, y: pt.y, ball: _tbState.players.length === 0 });
+          } else if (_tbTool === 'defender') {
+            const n = (_tbState.defenders.length % 5) + 1;
+            _tbState.defenders.push({ l: 'X' + n, x: pt.x, y: pt.y });
+          } else if (_tbTool === 'cone') {
+            _tbState.cones.push({ x: pt.x, y: pt.y });
+          } else if (_tbTool === 'coach') {
+            _tbState.coach.push({ l: 'C', x: pt.x, y: pt.y });
+          }
+          renderTacticalBoard();
+          return;
+        }
+        if (['run', 'pass', 'dribble', 'screen', 'shot'].includes(_tbTool)) {
+          _tbDrag = { kind: 'arrow', type: _tbTool, x1: pt.x, y1: pt.y };
+          _tbWrap.setPointerCapture?.(e.pointerId);
+        }
+      });
+      _tbWrap.addEventListener('pointermove', (e) => {
+        if (!_tbDrag) return;
+        const pt = getTbSvgPoint(e);
+        if (!pt) return;
+        if (_tbDrag.kind === 'move') {
+          const ent = _tbState[_tbDrag.grp]?.[_tbDrag.idx];
+          if (ent) { ent.x = pt.x; ent.y = pt.y; renderTacticalBoard(); }
+        } else if (_tbDrag.kind === 'arrow') {
+          if (Math.hypot(pt.x - _tbDrag.x1, pt.y - _tbDrag.y1) >= 12) {
+            renderTacticalBoard({ type: _tbDrag.type, x1: _tbDrag.x1, y1: _tbDrag.y1, x2: pt.x, y2: pt.y });
+          }
+        }
+      });
+      const finishTbDrag = (e) => {
+        if (!_tbDrag) return;
+        const pt = getTbSvgPoint(e);
+        if (_tbDrag.kind === 'arrow' && pt && Math.hypot(pt.x - _tbDrag.x1, pt.y - _tbDrag.y1) >= 14) {
+          pushTbUndo();
+          _tbState.actions.push({ type: _tbDrag.type, x1: _tbDrag.x1, y1: _tbDrag.y1, x2: pt.x, y2: pt.y });
+        }
+        _tbDrag = null;
+        renderTacticalBoard();
+      };
+      _tbWrap.addEventListener('pointerup', finishTbDrag);
+      _tbWrap.addEventListener('pointercancel', () => { _tbDrag = null; renderTacticalBoard(); });
+    }
+
+    // Water Break & Court Transition quick-add buttons in Atölye
+    function addLabBreakItem(breakId, durMins) {
+      if (typeof pushLabUndoSnapshot === 'function') pushLabUndoSnapshot();
+      state.labItems.push({ drillId: breakId, duration: durMins });
+      persistState();
+      renderPracticeLab();
+      const it = BUILTIN_BREAK_ITEMS[breakId];
+      showToast(state.lang === 'tr' ? `${it.title.tr} (+${durMins} dk) eklendi.` : `${it.title.en} (+${durMins} min) added.`);
+    }
+    document.getElementById('btn-lab-add-water')?.addEventListener('click', () => addLabBreakItem('break-water', 3));
+    document.getElementById('btn-lab-add-transition')?.addEventListener('click', () => addLabBreakItem('break-transition', 2));
+
+    // Shareable Plan Link (No-Login Assistant Coach View via URL Hash)
+    function encodeSharePlanPayload(obj) {
+      const json = JSON.stringify(obj);
+      const bytes = new TextEncoder().encode(json);
+      let bin = '';
+      bytes.forEach(b => { bin += String.fromCharCode(b); });
+      return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    }
+    function decodeSharePlanPayload(hashStr) {
+      try {
+        const b64 = hashStr.replace(/-/g, '+').replace(/_/g, '/');
+        const pad = b64 + '='.repeat((4 - (b64.length % 4)) % 4);
+        const bin = atob(pad);
+        const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+        return JSON.parse(new TextDecoder().decode(bytes));
+      } catch (e) {
+        return null;
+      }
+    }
+    document.getElementById('btn-share-plan-link')?.addEventListener('click', async () => {
+      syncActiveLabSession();
+      if (!state.labItems.length) {
+        showToast(t('toast_need_drills'));
+        return;
+      }
+      const payload = {
+        t: (document.getElementById('lab-plan-title')?.value || '').trim().slice(0, 120),
+        tm: document.getElementById('lab-team-select')?.value || 'U12 (10-12 Yaş)',
+        n: (document.getElementById('lab-plan-notes')?.value || '').trim().slice(0, 240),
+        it: state.labItems.map(x => [x.drillId, Number(x.duration || 8)])
+      };
+      const encoded = encodeSharePlanPayload(payload);
+      const url = `${window.location.origin}${window.location.pathname}#plan=${encoded}`;
+      const drawer = document.getElementById('lab-share-drawer');
+      if (drawer) drawer.open = false;
+      try {
+        await navigator.clipboard.writeText(url);
+        showToast(state.lang === 'tr'
+          ? '🔗 Paylaşım linki kopyalandı! Yardımcı antrenör üye olmadan planı açabilir.'
+          : '🔗 Shareable plan link copied! Assistant coaches can open it without signing in.');
+      } catch (e) {
+        window.prompt(state.lang === 'tr' ? 'Paylaşım linkini kopyalayın:' : 'Copy shareable plan link:', url);
+      }
+    });
+    function checkSharedPlanHash() {
+      const h = String(window.location.hash || '');
+      if (!h.startsWith('#plan=')) return;
+      const decoded = decodeSharePlanPayload(h.slice(6));
+      if (!decoded || !Array.isArray(decoded.it) || !decoded.it.length) return;
+      const validItems = decoded.it
+        .map(pair => Array.isArray(pair) ? { drillId: String(pair[0]), duration: Math.max(1, Math.min(60, Number(pair[1]) || 8)) } : null)
+        .filter(x => x && getItemById(x.drillId));
+      if (!validItems.length) return;
+      state.labItems = validItems;
+      state.labPeriod = 'daily';
+      state.labSessions = [];
+      state.labActiveSessionIdx = 0;
+      const titleEl = document.getElementById('lab-plan-title');
+      const teamEl = document.getElementById('lab-team-select');
+      const notesEl = document.getElementById('lab-plan-notes');
+      if (titleEl && decoded.t) titleEl.value = decoded.t;
+      if (teamEl && decoded.tm) teamEl.value = decoded.tm;
+      if (notesEl && decoded.n) notesEl.value = decoded.n;
+      switchTab('lab');
+      renderPracticeLab();
+      showToast(state.lang === 'tr'
+        ? '🔗 Paylaşılan antrenman planı yüklendi! Üye olmadan inceleyebilir veya Canlı Saha Modu’nda başlatabilirsin.'
+        : '🔗 Shared practice plan loaded! View, print, or run it in Live Court Mode without signing in.');
+    }
 
     // Live Court-Side Runner (Web Audio Whistle + Countdown)
     let activeWakeLock = null;
@@ -12858,6 +13160,7 @@
         _appDataLoaded = true;
         setDataStatusBanner('hidden');
         renderAll();
+        if (typeof checkSharedPlanHash === 'function') checkSharedPlanHash();
         scheduleDailyMidnightRefresh();
         if (typeof initSupabaseIntegration === 'function') initSupabaseIntegration();
       } catch (err) {
