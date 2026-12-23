@@ -84,3 +84,24 @@ test('I18N.tr and I18N.en in index.html have matching keys', () => {
   assert.deepEqual(missingInEn, [], `Keys present in I18N.tr but missing in I18N.en: ${missingInEn.join(', ')}`);
   assert.deepEqual(missingInTr, [], `Keys present in I18N.en but missing in I18N.tr: ${missingInTr.join(', ')}`);
 });
+
+test('Analytics heartbeat is registered once at boot, never per tab switch or dialog', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const heartbeats = html.match(/setInterval\([^\n]*sendSessionDurationPing/g) || [];
+  assert.equal(heartbeats.length, 1, 'A second heartbeat leaks a timer on every navigation');
+});
+
+test('Every live session launch goes through the resumable openLiveSession path', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const opens = html.match(/openDialogWithFocus\('modal-live'\)/g) || [];
+  assert.equal(opens.length, 1, 'modal-live must only be opened by openLiveSession()');
+});
+
+test('Stylesheet version matches between index.html and sw.js, and sw.js honours it', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+  const version = (src) => src.match(/tailwind\.min\.css\?v=(\d+)/)?.[1];
+  assert.ok(version(html), 'index.html stylesheet has no version');
+  assert.equal(version(html), version(sw));
+  assert.match(sw, /caches\.match\(req\)\.then/, 'Cache-first lookup must not ignore the ?v= query');
+});

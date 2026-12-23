@@ -193,3 +193,19 @@ test('All PRESET_TEMPLATES enforce KB v1.1.0 Phase 1->5 order, U8 <= 60m gate, a
     }
   }
 });
+
+test('Game format filter ignores court dimensions such as "4x4 metre"', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const block = html.match(/const FORMAT_PATTERNS = (\{[\s\S]*?\r?\n    \});/);
+  assert.ok(block, 'FORMAT_PATTERNS not found');
+  const patterns = new Function(`return ${block[1]}`)();
+
+  assert.ok(!patterns['4v4'].test('4x4 metrelik karede'));
+  assert.ok(!patterns['5v5'].test('5x5 m alan'));
+  assert.ok(patterns['4v4'].test('Yarı sahada 4v4 canlı'));
+  assert.ok(patterns['5v5'].test('5x5 maç'));
+
+  for (const drill of readJson('data/drills.json').filter((d) => d.format)) {
+    assert.ok(patterns[drill.format], `${drill.id}: unknown format ${drill.format}`);
+  }
+});

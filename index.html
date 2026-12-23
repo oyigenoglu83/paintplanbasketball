@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=46" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=47" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -4212,19 +4212,19 @@
     }
 
     const FORMAT_PATTERNS = {
-      '1v0': /\b1\s*[vx]\s*0\b|1'e\s*0|bire\s*sıfır/i,
-      '2v0': /\b2\s*[vx]\s*0\b|2'ye\s*0|ikiye\s*sıfır/i,
-      '3v0': /\b3\s*[vx]\s*0\b|3'e\s*0|üçe\s*sıfır/i,
-      '4v0': /\b4\s*[vx]\s*0\b|4'e\s*0|dörde\s*sıfır/i,
-      '5v0': /\b5\s*[vx]\s*0\b|5'e\s*0|beşe\s*sıfır/i,
-      '1v1': /\b1\s*[vx]\s*1\b|1'e\s*1|bire\s*bir/i,
-      '2v2': /\b2\s*[vx]\s*2\b|2'ye\s*2|ikiye\s*iki/i,
-      '3v3': /\b3\s*[vx]\s*3\b|3'e\s*3|üçe\s*üç/i,
-      '4v4': /\b4\s*[vx]\s*4\b|4'e\s*4|dörde\s*dört/i,
-      '5v5': /\b5\s*[vx]\s*5\b|5'e\s*5|beşe\s*beş/i,
-      '2v1': /\b2\s*[vx]\s*1\b|2'ye\s*1|ikiye\s*bir/i,
-      '3v2': /\b3\s*[vx]\s*2\b|3'e\s*2|üçe\s*iki/i,
-      '4v3': /\b4\s*[vx]\s*3\b|4'e\s*3|dörde\s*üç/i
+      '1v0': /\b1\s*[vx]\s*0\b(?!\s*(?:m\b|met))|1'e\s*0|bire\s*sıfır/i,
+      '2v0': /\b2\s*[vx]\s*0\b(?!\s*(?:m\b|met))|2'ye\s*0|ikiye\s*sıfır/i,
+      '3v0': /\b3\s*[vx]\s*0\b(?!\s*(?:m\b|met))|3'e\s*0|üçe\s*sıfır/i,
+      '4v0': /\b4\s*[vx]\s*0\b(?!\s*(?:m\b|met))|4'e\s*0|dörde\s*sıfır/i,
+      '5v0': /\b5\s*[vx]\s*0\b(?!\s*(?:m\b|met))|5'e\s*0|beşe\s*sıfır/i,
+      '1v1': /\b1\s*[vx]\s*1\b(?!\s*(?:m\b|met))|1'e\s*1|bire\s*bir/i,
+      '2v2': /\b2\s*[vx]\s*2\b(?!\s*(?:m\b|met))|2'ye\s*2|ikiye\s*iki/i,
+      '3v3': /\b3\s*[vx]\s*3\b(?!\s*(?:m\b|met))|3'e\s*3|üçe\s*üç/i,
+      '4v4': /\b4\s*[vx]\s*4\b(?!\s*(?:m\b|met))|4'e\s*4|dörde\s*dört/i,
+      '5v5': /\b5\s*[vx]\s*5\b(?!\s*(?:m\b|met))|5'e\s*5|beşe\s*beş/i,
+      '2v1': /\b2\s*[vx]\s*1\b(?!\s*(?:m\b|met))|2'ye\s*1|ikiye\s*bir/i,
+      '3v2': /\b3\s*[vx]\s*2\b(?!\s*(?:m\b|met))|3'e\s*2|üçe\s*iki/i,
+      '4v3': /\b4\s*[vx]\s*3\b(?!\s*(?:m\b|met))|4'e\s*3|dörde\s*üç/i
     };
     const FORMAT_GROUP_MAP = {
       vs0: ['1v0', '2v0', '3v0', '4v0', '5v0'],
@@ -5464,7 +5464,7 @@
             `;
 
           calEl.innerHTML = `
-            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-3 sm:p-4 space-y-2.5">
+            <div class="sm:rounded-2xl sm:border sm:border-slate-200 sm:bg-slate-50/70 sm:p-4 space-y-2.5">
               <div class="flex items-center justify-between gap-2">
                 <button type="button" data-cal-nav="-1" aria-label="${isTr ? 'Önceki Ay' : 'Previous Month'}" class="min-w-[44px] min-h-[44px] rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-sm font-extrabold text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">◀</button>
                 <div class="flex items-center gap-2">
@@ -5473,10 +5473,10 @@
                 </div>
                 <button type="button" data-cal-nav="1" aria-label="${isTr ? 'Sonraki Ay' : 'Next Month'}" class="min-w-[44px] min-h-[44px] rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-sm font-extrabold text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">▶</button>
               </div>
-              <div class="grid grid-cols-7 gap-1 text-center text-[10px] font-extrabold uppercase tracking-wider text-slate-500">
+              <div class="grid grid-cols-7 gap-px sm:gap-1 text-center text-[10px] font-extrabold uppercase tracking-wider text-slate-500">
                 ${PP_WEEKDAY_ORDER.map(wd => `<div>${PP_WEEKDAY_LABELS[state.lang][wd]}</div>`).join('')}
               </div>
-              <div class="grid grid-cols-7 gap-1">${cells.join('')}</div>
+              <div class="grid grid-cols-7 gap-px sm:gap-1">${cells.join('')}</div>
               <div class="flex items-center justify-center gap-4 pt-1 text-[10px] font-bold text-slate-500">
                 <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>${isTr ? 'Geçmiş Antrenman' : 'Past Session'}</span>
                 <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-orange-500"></span>${isTr ? 'Bugün / Planlı' : 'Today / Planned'}</span>
@@ -8253,9 +8253,7 @@
         state.soloLiveBackup = state.labItems.map(i => ({...i }));
       }
       state.labItems = items.map(i => ({ drillId: i.drillId, duration: Number(i.duration || 5) }));
-      loadLiveStep(0, { resetSession: true });
-      requestCourtWakeLock();
-      openDialogWithFocus('modal-live');
+      openLiveSession();
       if (toastLabel) showToast(toastLabel);
     }
 
@@ -8554,10 +8552,6 @@
       if (!opts.fromPopstate && !_ppHandlingPopstate && tab && tab !== prevTab) {
         try {
           ensureInitialHistoryState();
-    setTimeout(() => { if (typeof trackSiteAnalytics === 'function') trackSiteAnalytics('session_visit'); }, 1500);
-    setInterval(() => { if (document.visibilityState === 'visible' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); }, 60000);
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
-    window.addEventListener('pagehide', () => { if (typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
           window.history.pushState({ ppNav: true, kind: 'tab', tab }, '');
         } catch (e) {}
       }
@@ -8769,10 +8763,6 @@
         if (!_ppHandlingPopstate) {
           try {
             ensureInitialHistoryState();
-    setTimeout(() => { if (typeof trackSiteAnalytics === 'function') trackSiteAnalytics('session_visit'); }, 1500);
-    setInterval(() => { if (document.visibilityState === 'visible' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); }, 60000);
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
-    window.addEventListener('pagehide', () => { if (typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
             window.history.pushState({ ppNav: true, kind: 'modal', modalId, tab: state.activeTab || 'drills' }, '');
             _ppHistoryModalDepth += 1;
           } catch (e) {}
@@ -10112,12 +10102,16 @@
       } catch (_) {}
     }
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden) return;
+      if (document.hidden) {
+        saveLiveResume();
+        return;
+      }
       const liveModal = document.getElementById('modal-live');
       if (liveModal && !liveModal.classList.contains('hidden')) {
         requestCourtWakeLock();
       }
     });
+    window.addEventListener('pagehide', () => saveLiveResume());
     function playCountdownTick() {
       if (!state.liveSound) return;
       try {
@@ -10139,23 +10133,38 @@
       } catch (_) {}
     }
 
-    function playWhistle() {
+    function playWhistle(blasts = 1) {
       if (!state.liveSound) return;
       try {
         const ctx = getCourtAudioContext();
         if (!ctx) return;
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(2400, ctx.currentTime);
-        osc.frequency.exponentialRampToValueAtTime(2650, ctx.currentTime + 0.12);
-        gain.gain.setValueAtTime(0.18, ctx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.35);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start();
-        osc.stop(ctx.currentTime + 0.36);
+        // Two detuned tones beat against each other like a pea whistle, so it carries in a loud gym
+        for (let i = 0; i < blasts; i++) {
+          const start = ctx.currentTime + i * 0.5;
+          const gain = ctx.createGain();
+          gain.gain.setValueAtTime(0.0001, start);
+          gain.gain.exponentialRampToValueAtTime(0.3, start + 0.02);
+          gain.gain.setValueAtTime(0.3, start + 0.3);
+          gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.4);
+          gain.connect(ctx.destination);
+          [2600, 2640].forEach(freq => {
+            const osc = ctx.createOscillator();
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(freq, start);
+            osc.connect(gain);
+            osc.start(start);
+            osc.stop(start + 0.42);
+          });
+        }
       } catch (e) {}
+    }
+
+    // Time is up: vibrate even when muted, so a silenced phone still signals the coach
+    function signalLiveTimeUp() {
+      playWhistle(2);
+      try {
+        if (navigator.vibrate) navigator.vibrate([400, 150, 400]);
+      } catch (_) {}
     }
 
     function getLiveStepDefaultSec(idx) {
@@ -10182,11 +10191,70 @@
       stopLiveTimer();
       if (state.liveStepPlayTimer) { clearInterval(state.liveStepPlayTimer); state.liveStepPlayTimer = null; }
       state.liveStepSecs = {};
+      state.liveResumed = false;
       state.liveWaterBreak = false;
       state.liveWaterSecLeft = 20;
       state.livePausedDrillSecLeft = null;
       const wb = document.getElementById('btn-live-water');
       if (wb) wb.textContent = state.lang === 'tr'? '💧 20sn Su': '💧 20s Water';
+    }
+
+    // An accidental close, back swipe or reload must not wipe a running practice
+    const LIVE_RESUME_KEY = 'paintplan_live_resume_v1';
+    const LIVE_RESUME_MAX_AGE_MS = 3 * 60 * 60 * 1000;
+
+    function getLiveSessionSignature() {
+      return state.labItems.map(i => `${i.drillId}:${i.duration}`).join('|');
+    }
+
+    function clearLiveResume() {
+      try { localStorage.removeItem(LIVE_RESUME_KEY); } catch (_) {}
+    }
+
+    function saveLiveResume() {
+      const liveModal = document.getElementById('modal-live');
+      if (!liveModal || liveModal.classList.contains('hidden') || state.labItems.length < 2) return false;
+      const lastIdx = state.labItems.length - 1;
+      if (getLiveStepSecLeft(lastIdx) <= 0) {
+        clearLiveResume();
+        return false;
+      }
+      const hasProgress = state.labItems.some((_, i) => getLiveStepSecLeft(i) < getLiveStepDefaultSec(i));
+      if (!hasProgress) return false;
+      try {
+        localStorage.setItem(LIVE_RESUME_KEY, JSON.stringify({
+          sig: getLiveSessionSignature(),
+          idx: state.liveRunningIdx ?? state.liveIdx,
+          secs: state.liveStepSecs,
+          savedAt: Date.now()
+        }));
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function readLiveResume() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(LIVE_RESUME_KEY) || 'null');
+        if (!saved || saved.sig !== getLiveSessionSignature() || !saved.secs || !state.labItems[saved.idx]) return null;
+        if (Date.now() - saved.savedAt > LIVE_RESUME_MAX_AGE_MS) return null;
+        return saved;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function openLiveSession(startIdx = null) {
+      const saved = readLiveResume();
+      loadLiveStep(startIdx ?? 0, { resetSession: true });
+      if (saved) {
+        state.liveStepSecs = saved.secs;
+        state.liveResumed = true;
+        loadLiveStep(startIdx ?? saved.idx);
+      }
+      requestCourtWakeLock();
+      openDialogWithFocus('modal-live');
     }
 
     function fmtMMSS(sec) {
@@ -10257,7 +10325,11 @@
         p30Btn.title = isTrLive? 'Süreyi 30 Saniye Uzat': 'Add 30 Seconds';
       }
       const moreSum = document.querySelector('#live-more-controls > summary');
-      if (moreSum) moreSum.textContent = isTrLive? '⚙️ Süre & Oto-Geçiş ▾': '⚙️ Time & Auto-Next ▾';
+      if (moreSum) {
+        const moreLbl = isTrLive? 'Süre ve Oto-Geçiş': 'Time and Auto-Next';
+        moreSum.innerHTML = `<span aria-hidden="true">⚙️</span> <span class="sr-only sm:not-sr-only">${moreLbl}</span> <span aria-hidden="true">▾</span>`;
+        moreSum.title = moreLbl;
+      }
       const m1Btn = document.getElementById('btn-live-minus1');
       if (m1Btn) {
         m1Btn.textContent = isTrLive? '−1 dk': '−1 min';
@@ -10326,10 +10398,15 @@
       document.getElementById('live-body').innerHTML = `
         <div class="hidden sm:block">${timelineHTML}</div>
         ${bgRunningBannerHTML}
+        ${state.liveResumed? `
+        <div class="rounded-xl bg-sky-500/15 border border-sky-400/40 pl-3.5 pr-2 py-1.5 flex items-center justify-between gap-2 text-xs">
+          <span class="text-sky-100 font-bold">${state.lang === 'tr'? 'Kaldığın yerden devam ediyorsun': 'Resuming where you left off'}</span>
+          <button type="button" id="btn-live-restart" class="min-h-[44px] px-3 py-2 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-extrabold transition shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400">${state.lang === 'tr'? 'Baştan Başla': 'Start Over'}</button>
+        </div>`: ''}
         <div class="bg-slate-800/85 rounded-2xl p-2.5 sm:p-4 border border-slate-700 space-y-1.5">
-          <div class="flex items-center justify-between gap-2.5">
+          <div class="flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-2.5">
             <div class="min-w-0">
-              <div class="text-[10px] sm:text-[11px] font-bold ${d.kind === 'solo'? 'text-teal-300': 'text-orange-400'} uppercase leading-snug">${
+              <div class="text-[11px] truncate sm:whitespace-normal font-bold ${d.kind === 'solo'? 'text-teal-300': 'text-orange-400'} uppercase leading-snug">${
                 d.kind === 'solo'
 ? (state.lang === 'tr'
 ? `${d.ages.join(', ')} Yaş • 👤 1 Kişi${d.reps? ' • 🎯 ' + escHTML(d.reps.tr): ''}${d.ballSize? ' • 🏀 ' + escHTML(d.ballSize.tr): ''}`
@@ -10340,8 +10417,8 @@
               }</div>
               <h3 class="text-sm sm:text-xl font-extrabold text-white mt-0.5 leading-tight line-clamp-2">${escHTML(d.title[state.lang])}</h3>
             </div>
-            <div class="text-right shrink-0">
-              <div id="live-clock-readout" role="timer" class="text-2xl sm:text-4xl font-extrabold tracking-tight font-mono tabular-nums leading-none ${isWaterVisibleHere? 'text-sky-300': (displaySec <= 15? 'text-rose-400': (isPeekingWhileRunning? 'text-slate-200': 'text-emerald-400'))}">${fmtMMSS(displaySec)}</div>
+            <div class="flex items-end justify-between gap-2 sm:block sm:text-right shrink-0">
+              <div id="live-clock-readout" role="timer" class="text-6xl sm:text-5xl font-extrabold tracking-tight font-mono tabular-nums leading-none ${isWaterVisibleHere? 'text-sky-300': (displaySec <= 15? 'text-rose-400': (isPeekingWhileRunning? 'text-slate-200': 'text-emerald-400'))}">${fmtMMSS(displaySec)}</div>
               <div class="text-[10px] sm:text-[11px] mt-0.5 ${isWaterVisibleHere? 'text-sky-300 font-bold': 'text-slate-400'}">${isWaterVisibleHere? (state.lang === 'tr'? `💧 Su Molası (${fmtMMSS(stepSecLeft)})`: `💧 Water Break (${fmtMMSS(stepSecLeft)})`): (isPeekingWhileRunning? (state.lang === 'tr'? `Önizleme • ${itemRef.duration} ${t('unit_min')}`: `Preview • ${itemRef.duration} ${t('unit_min')}`): `${itemRef.duration} ${t('unit_min')}`)}</div>
             </div>
           </div>
@@ -10466,14 +10543,15 @@
         showToast(t('toast_need_drills'));
         return;
       }
-      loadLiveStep(0, { resetSession: true });
-      requestCourtWakeLock();
-      openDialogWithFocus('modal-live');
+      openLiveSession();
     });
-    function closeLiveModalAndRestore() {
+    function closeLiveModalAndRestore(opts = {}) {
+      if (saveLiveResume()) {
+        showToast(state.lang === 'tr'? '⏸ Antrenman duraklatıldı. Tekrar başlatınca kaldığın yerden devam eder.': '⏸ Practice paused. Start it again to pick up where you left off.');
+      }
       resetLiveSessionState();
       releaseCourtWakeLock();
-      closeDialogAndRestoreFocus('modal-live');
+      closeDialogAndRestoreFocus('modal-live', opts);
       if (state.soloLiveBackup) {
         state.labItems = state.soloLiveBackup;
         state.soloLiveBackup = null;
@@ -10493,14 +10571,12 @@
       const existingIdx = state.labItems.findIndex(x => x.drillId === d.id);
       if (existingIdx >= 0) {
         state.soloLiveBackup = null;
-        loadLiveStep(existingIdx, { resetSession: true });
+        openLiveSession(existingIdx);
       } else {
         state.soloLiveBackup = state.labItems.map(i => ({...i }));
         state.labItems = [{ drillId: d.id, duration: Number(d.duration || 10) }];
-        loadLiveStep(0, { resetSession: true });
+        openLiveSession();
       }
-      requestCourtWakeLock();
-      openDialogWithFocus('modal-live');
       showToast(state.lang === 'tr'? `⏱ "${d.title.tr}" canlı saha kronometresiyle başlatıldı!`: `⏱ "${d.title.en}" launched in Live Court Timer!`);
     });
 
@@ -10660,6 +10736,12 @@
     }
 
     document.getElementById('live-body').addEventListener('click', e => {
+      if (e.target.closest('#btn-live-restart')) {
+        clearLiveResume();
+        loadLiveStep(0, { resetSession: true });
+        document.getElementById('btn-live-toggle')?.focus();
+        return;
+      }
       const stepBtn = e.target.closest('.live-step-filter-btn');
       if (stepBtn) {
         if (state.liveStepPlayTimer) {
@@ -10774,6 +10856,7 @@
       const curStepSec = getLiveStepSecLeft(state.liveIdx);
       state.liveStepSecs[state.liveIdx] = (!state.liveWaterBreak && curStepSec <= 0)? getLiveStepDefaultSec(state.liveIdx): curStepSec;
       state.liveSecLeft = state.liveStepSecs[state.liveIdx];
+      state.liveResumed = false;
       state.liveRunning = true;
       state.liveRunningIdx = state.liveIdx;
       getCourtAudioContext();
@@ -10822,7 +10905,7 @@
             playCountdownTick();
           }
         } else {
-          playWhistle();
+          signalLiveTimeUp();
           if (state.liveWaterBreak) {
             stopLiveTimer();
             state.liveWaterBreak = false;
@@ -11620,9 +11703,7 @@
             const dayLbl = sessions.length > 1 ? ` — ${formatShortDateLabel(sess.date, state.lang)} (${PP_WEEKDAY_LABELS[state.lang][sess.weekday]})` : '';
             const titleEl = document.getElementById('live-session-title');
             if (titleEl) titleEl.textContent = `${plan.title}${dayLbl}`;
-            loadLiveStep(0, { resetSession: true });
-            requestCourtWakeLock();
-            openDialogWithFocus('modal-live');
+            openLiveSession();
           }
         }
         return;
@@ -14100,14 +14181,7 @@
         if (topModalId) {
           _ppHistoryModalDepth = Math.max(0, _ppHistoryModalDepth - 1);
           if (topModalId === 'modal-live') {
-            if (typeof resetLiveSessionState === 'function') resetLiveSessionState();
-            if (typeof releaseCourtWakeLock === 'function') releaseCourtWakeLock();
-            closeDialogAndRestoreFocus('modal-live', { fromPopstate: true });
-            if (state.soloLiveBackup) {
-              state.labItems = state.soloLiveBackup;
-              state.soloLiveBackup = null;
-              if (typeof renderPracticeLab === 'function') renderPracticeLab();
-            }
+            closeLiveModalAndRestore({ fromPopstate: true });
           } else {
             closeDialogAndRestoreFocus(topModalId, { fromPopstate: true });
           }

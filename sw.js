@@ -1,4 +1,4 @@
-const CACHE_NAME = 'paintplan-v46';
+const CACHE_NAME = 'paintplan-v47';
 
 const CORE_ASSETS = [
   './',
@@ -8,7 +8,7 @@ const CORE_ASSETS = [
   './icon.svg',
   './icon-192.png',
   './icon-512.png',
-  './vendor/tailwind.min.css?v=46',
+  './vendor/tailwind.min.css?v=47',
   './vendor/lucide.min.js',
   './data/diagrams.json',
   './data/drills.json',
@@ -77,8 +77,9 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Match the full URL so a bumped ?v= fetches the new file; ignore the query only as an offline fallback
   event.respondWith(
-    caches.match(req, { ignoreSearch: url.origin === self.location.origin }).then((cached) => {
+    caches.match(req).then((cached) => {
       if (cached) return cached;
       return fetch(req)
         .then((res) => {
@@ -88,11 +89,9 @@ self.addEventListener('fetch', (event) => {
           }
           return res;
         })
-        .catch(() => {
-          if (req.mode === 'navigate') {
-            return caches.match('./index.html');
-          }
-          return new Response('Offline', { status: 503, statusText: 'Offline' });
+        .catch(async () => {
+          const fallback = url.origin === self.location.origin && await caches.match(req, { ignoreSearch: true });
+          return fallback || new Response('Offline', { status: 503, statusText: 'Offline' });
         });
     })
   );
