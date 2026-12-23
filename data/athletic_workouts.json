@@ -17237,5 +17237,258 @@
     "safety_flags": [
       "FORM_BREAKDOWN"
     ]
+  },
+  {
+    "id": "ap-saq-10ab",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 10,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Merdiven Çapraz Giriş-Çıkış (Icky Shuffle) & Renkli Koni Reaksiyon Çıkışı",
+      "en": "Agility Ladder Lateral In-Out Shuffle & Visual Cone-Gate Reaction Burst"
+    },
+    "equip": {
+      "tr": "2 düz çeviklik merdiveni (veya 8’er bant şerit), 4 renkli yer hunisi (sağ/sol çıkış ve fren kapıları), 2 basketbol topu (isteğe bağlı göğüs tutuşu)",
+      "en": "2 flat agility ladders (or 8 floor strips each), 4 colored cones (left/right exit & brake gates), 2 basketballs (optional chest hold)"
+    },
+    "setup": {
+      "tr": "Yarı sahada paralel iki kulvara düz çeviklik merdivenleri serilir ve her merdivenin çıkışına 2,5 metre ileride sağ ve sol olmak üzere iki renkli huni kapısı yerleştirilir. Oyuncular (1, 2) başlangıç çizgisinde hazır bekler; koç (C) karşı çizgiden canlı el/renk işareti verir.",
+      "en": "Lay two parallel agility ladders across the half court with two colored cone gates 2.5 m beyond each exit. Athletes (1, 2) line up at the start line while Coach (C) stands opposite to flash live visual directional cues."
+    },
+    "rules": {
+      "tr": "Sporcular ayak tarakları üzerinde hafif ve seri temaslarla merdivende \"iç-iç-dış\" (Icky Shuffle) ritmiyle ilerlerken başını dik tutar ve koça bakar. Merdivenin son karesinden çıkmadan hemen önce koç sağ veya sol renkli kapıyı işaret eder; sporcu kalçasını düşürüp dış ayağıyla yeri iterek o huni kapısına kısa patlayıcı çıkış yapar ve huni önünde dizler ayak parmaklarıyla hizalı biçimde 2 saniye çift ayak fren duruşunda kilitlenir. 2 set × 4 tekrar uygulanır; her tekrar arası 45 sn yürüyerek dinlen. Rotasyon: Çıkış yapan sporcu yan kulvardan yürüyerek sıranın sonuna geçer ve sonraki dalga başlar.",
+      "en": "Athletes stay light on the balls of their feet using a crisp in-in-out lateral shuffle rhythm through the ladder while keeping eyes up on Coach. Just before exiting the final square, Coach points to either colored cone gate; the athlete drops hips, pushes off the outside foot into a short burst through the pointed gate, and sticks a balanced two-foot brake (knees over toes) for 2 seconds. Perform 2 sets of 4 reps with 45 s walk-back rest between reps. Rotation: Jog lightly outside the lane to the back of the line as the next wave starts."
+    },
+    "outcomes": {
+      "tr": "Baş yukarıda çabuk ayak ritmi, görsel uyarana göre yön değiştirme tepkisi ve diz-ayak ucu hizalı frenleme.",
+      "en": "Head-up quick-foot coordination, reactive directional cut off visual cues, and knee-aligned deceleration."
+    },
+    "cues": {
+      "tr": "\"Ayakların yeri hızlıca öpsün, gözün koçta kalsın; rengi gördüğün an dış ayağınla it ve hunide sessizce dur!\"",
+      "en": "\"Keep light, fast feet and eyes on Coach; the instant you see the signal, push off the outside foot and stick the brake!\""
+    },
+    "prog": {
+      "tr": "Kolay: Merdivende iki ayak içine-dışına düz tempo uygula ve çıkış yönünü başlangıçtan önce belirle. Zor: Merdiven boyunca göğüste sabit bir No.5–6 basketbol topu taşı ve çıkışta tek ayak dengeli frenleme yap.",
+      "en": "Easier: Use a slower two-feet-in lateral step and pre-announce the exit cone. Harder: Hold a Size 5–6 basketball tightly at chest level through the ladder and stick a single-leg deceleration at the cone."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "cognitive"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) dinamik ısınması tamamlanmış olmalı",
+      "Temel ayak tarağı üzerinde koşu ve çift ayak duruş mekaniği"
+    ],
+    "regression": "Merdivende iki ayak içine-dışına düz tempo uygula ve çıkış yönünü başlangıçtan önce belirle.",
+    "progression": "Merdiven boyunca göğüste sabit bir No.5–6 basketbol topu taşı ve çıkışta tek ayak dengeli frenleme yap.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "EXCESSIVE_FATIGUE"
+    ]
+  },
+  {
+    "id": "ap-plyo-8ab",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 10,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Alçak Çizgi Yan Sekme, 2 Saniye \"Kedi İnişi\" Kilit & Eşli Pas",
+      "en": "Low-Line Lateral Hop, 2-Second Quiet \"Cat Landing\" & Partner Pass"
+    },
+    "equip": {
+      "tr": "4 düz yer hunisi (2 yan yana bant/çizgi koridoru), 2 basketbol topu (No.5), 2 yumuşak iniş halkası/işaretleyicisi",
+      "en": "4 flat floor cones (2 parallel line corridors), 2 basketballs (Size 5), 2 flat floor target rings"
+    },
+    "setup": {
+      "tr": "Yarı sahada karşılıklı 2 eşli koridor oluşturulur; ortadaki iki daire hedefinin önüne düz yer çizgisi (veya bant) çekilir ve yanlara 4 huni konur. Oyuncu 1 sol çizgide topsuz, eşi Oyuncu 2 sağda No.5 topla bekler; koç (C) diz hizalanmasını kontrol eder.",
+      "en": "Set two facing partner lanes separated by a flat floor line/tape in front of two target rings, framed by 4 cones. Player 1 starts on the left without a ball while Partner 2 holds a Size 5 basketball on the right; Coach (C) checks landing alignment from the top."
+    },
+    "rules": {
+      "tr": "Yüksek kasa veya ağır yük olmadan tamamen düz çizgi üzerinden çalışılır (seans toplamı <= 40 yer teması). Oyuncu 1 ve 2 aynı anda alçak çizginin üzerinden iki ayakla yumuşak yan sekme yapar ve hedef daireye dizler ayak parmaklarıyla hizalı, dizler içeri çökmeden sessiz \"kedi inişi\" ile oturur; inişi 2 tam saniye sabit tutar. Denge sabitlendikten sonra Oyuncu 2 topu göğüs hizasında iki elle kontrollü pas olarak Oyuncu 1’e atar; ardından ters tarafa yan sekme tekrarlanır. 3 tur × 4 çift yan sekme uygulanır; her tur arası 45 sn tam dinlen. Rotasyon: Tur bitiminde eşler başlangıç çizgisine yürüyerek döner ve bir yan koridora yer değişir.",
+      "en": "Zero high boxes or heavy loading—use only flat floor lines (<= 40 total ground contacts). Both players execute a low, rhythmic two-foot lateral hop over the floor line into the target ring, absorbing softly with knees aligned over toes (zero inward knee collapse) and holding the quiet \"cat landing\" for 2 full seconds. Once frozen, Partner 2 delivers a controlled two-hand chest pass to Partner 1, then both hop back. Perform 3 rounds of 4 double hops with 45 s full rest between rounds. Rotation: Walk back to the start line and shift one lane right for the next round."
+    },
+    "outcomes": {
+      "tr": "Sessiz iki ayak kuvvet emilimi, diz valgusunu önleyen hizalı iniş ve denge sonrası kontrollü pas.",
+      "en": "Quiet bilateral force absorption, knee-over-toe landing alignment, and controlled post-landing ball release."
+    },
+    "cues": {
+      "tr": "\"Tüy gibi sessiz in, dizlerin ayak parmaklarına baksın ve pas atmadan önce 2 saniye heykel gibi don!\"",
+      "en": "\"Land silent like a cat, point your knees over your toes, and freeze like a statue for 2 seconds before passing!\""
+    },
+    "prog": {
+      "tr": "Kolay: Sıçrama yerine düz çizgi üzerinden hızlı yana adım al (step-over) ve pası yerden sekme pas olarak ver. Zor: Çizgi sekmesinden hemen önce koçun el işaretine göre sağa veya sola karar verip inişi 3 saniye tut.",
+      "en": "Easier: Replace the hop with a crisp lateral step-over and deliver a bounce pass. Harder: Wait for Coach’s directional hand cue before hopping and hold the sticky landing for 3 seconds."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "İki ayak üzerinde dengeli çökme ve temel göğüs pası becerisi"
+    ],
+    "regression": "Sıçrama yerine düz çizgi üzerinden hızlı yana adım al (step-over) ve pası yerden sekme pas olarak ver.",
+    "progression": "Çizgi sekmesinden hemen önce koçun el işaretine göre sağa veya sola karar verip inişi 3 saniye tut.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "OVERUSE_LOAD_SPIKE"
+    ]
+  },
+  {
+    "id": "ap-str-14ab",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 12,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Tek Bacak RDL Denge Zinciri, Yan Kalça Köprüsü & 2,5 kg Göğüs İtişi",
+      "en": "Single-Leg RDL Hinge, Side-Plank Hip Abduction & 2.5 kg Med-Ball Press"
+    },
+    "equip": {
+      "tr": "2 adet 2,5 kg hafif sağlık topu (veya No.7 basketbol topu), 4 yer hunisi, 2 egzersiz matı",
+      "en": "2 light 2.5 kg medicine balls (or Size 7 basketballs), 4 floor cones, 2 exercise mats"
+    },
+    "setup": {
+      "tr": "Yarı sahada 4 huni ile 2 eşli kuvvet bölgesi kurulur: Sol bölgede (1) mat üzerinde arka zincir/yan kalça kontrolü, sağ bölgede (2) hafif 2,5 kg sağlık topu ile gövde-göğüs itişi yapılır; koç (C) kalça hizası ve nötr bel kontrolünü izler.",
+      "en": "Set two paired strength zones with 4 cones on the half court: Left Zone (1) has a mat for posterior-chain and lateral-hip stability, while Right Zone (2) uses a light 2.5 kg medicine ball for anti-rotation chest presses; Coach (C) monitors neutral spine and hip level from the top."
+    },
+    "rules": {
+      "tr": "Tamamen vücut ağırlığı ve maksimum 2,5 kg hafif sağlık topuyla (sıfır ağır serbest ağırlık / 1RM yükü) 3 eşli tur uygulanır. A İstasyonu (1): Diz hafif bükülü ve ayak ucuyla hizalı iken 3 saniye kontrollü inişle her bacak 6 tekrar vücut ağırlığı tek bacak RDL menteşesi, ardından her yan 20 sn yan plankta üst bacağı yavaş kaldır-indir (6 tekrar). B İstasyonu (2): Yarı çömelme (athletic stance) pozisyonunda bel bükülmeden 2,5 kg hafif sağlık topunu göğüsten öne 8 kez patlayıcı ama kontrollü itip geri çek (3 sn eksantrik kontrol). Her eşli tur sonunda 50 sn dinlen ve soluklan. Rotasyon: Dinlenme sonunda A ve B eşleri birbirinin istasyonuna geçer.",
+      "en": "Perform 3 paired rounds using purely bodyweight and a light 2.5 kg medicine ball (zero heavy barbell/1RM loading). Station A (1): Perform 6 bodyweight single-leg RDL hinges per leg with a 3 s controlled descent (knee soft and aligned over second toe), followed by 20 s side-plank with 6 slow top-leg abduction lifts per side. Station B (2): Hold an athletic quarter-squat with braced torso and perform 8 crisp 2.5 kg light medicine-ball chest presses straight forward with a 3 s return. Rest 50 s between rounds to recover fully. Rotation: Partners swap stations after each recovery interval."
+    },
+    "outcomes": {
+      "tr": "Arka uyluk/kalça (posterior chain) eksantrik kontrolü, diz stabilizasyonu ve gövde rotasyonuna dirençli kuvvet.",
+      "en": "Eccentric posterior-chain control, lateral hip stability for knee safety, and anti-rotation upper-body pressing strength."
+    },
+    "cues": {
+      "tr": "\"Tek bacak inerken kalçan yere paralel kalsın; topu öne iterken kaburgalarını kilitle, belin geriye yaylanmasın!\"",
+      "en": "\"Keep your hips square to the floor during the hinge; lock your ribcage down as you press the light ball forward!\""
+    },
+    "prog": {
+      "tr": "Kolay: Tek bacak RDL’de arka ayak parmağını yere hafif destek koyarak (kickstand) uygula ve yan plankı diz bükülü yap. Zor: RDL üst kalkışında diz çekişi ekleyip 2 sn denge tut; sağlık topunu yarı-dizüstü pozisyonda baş üstüne kontrollü it.",
+      "en": "Easier: Use a rear-foot kickstand stance for the RDL and bend the bottom knee on side-planks. Harder: Drive the trail knee up into a 2 s single-leg balance on every RDL rep and press from a narrow half-kneeling stance."
+    },
+    "phase": 2,
+    "load_types": [
+      "mechanical",
+      "technical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "İki ayak menteşe (hip hinge) ve nötr omurga plank duruşu kontrolü"
+    ],
+    "regression": "Tek bacak RDL’de arka ayak parmağını yere hafif destek koyarak (kickstand) uygula ve yan plankı diz bükülü yap.",
+    "progression": "RDL üst kalkışında diz çekişi ekleyip 2 sn denge tut; sağlık topunu yarı-dizüstü pozisyonda baş üstüne kontrollü it.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "GROWTH_SPURT_PHV"
+    ]
+  },
+  {
+    "id": "ap-mob-12ab",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 8,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Ayakta Skapular Y-T Açılış, Topuk-Parmak Bilek Dalgası & Kelebek Torasik Nefes",
+      "en": "Standing Scapular Y-T Reach, Heel-Toe Ankle Wave & Butterfly Thoracic Breath"
+    },
+    "equip": {
+      "tr": "3 basketbol topu (No.6, torakal rehber için), 6 yer hunisi (3 esneme/toparlanma istasyonu)",
+      "en": "3 basketballs (Size 6, thoracic posture guide), 6 floor cones (3 mobility/recovery lanes)"
+    },
+    "setup": {
+      "tr": "Yarı sahada 6 huni ile 3 paralel mobilizasyon dairesi kurulur; her dairede sporcular (1, 2, 3) omuz genişliği açık duruşta önlerinde birer No.6 topla konumlanır; koç (C) üst çizgiden yavaş nefes ritmini yönetir.",
+      "en": "Set 3 parallel mobility circles framed by 6 cones on the half court; athletes (1, 2, 3) stand shoulder-width apart with a Size 6 basketball inside each circle while Coach (C) paces the breathing rhythm from the front."
+    },
+    "rules": {
+      "tr": "Seans sonu Faz 5 kapanışında uygulanır: (1) Sporcular dizleri hafif yumuşak tutarak kollarını baş üstü Y ve yan T açısına yavaşça açıp kürek kemiklerini aşağı-arkaya yerleştirir (6 yavaş tekrar, bel boşluğunu artırmadan). (2) Ardından iki huni arasında yerinde yavaş topuk-parmak ucu bilek dalgası (her bilek 8 yumuşak esnetme; dizler ayak parmağı hizasında) yaparak baldır ve ayak bileği gerginliğini çözer. (3) Son bölümde oturarak ayak tabanlarını birleştirip (kelebek oturuşu) ellerle hafifçe No.6 topu öne iterken her iki yana sırayla 4 saniye burundan nefes alıp 6 saniye yavaşça vererek torasik omurgayı açar (her yön 3 derin nefes). Bölümler arasında 15 sn soluklan ve toparlan. Rotasyon: 1. tur bitince sporcular bir sağ huni istasyonuna geçer.",
+      "en": "Execute as a Phase 5 cool-down flow: (1) With soft knees and braced ribs, slowly sweep arms into overhead Y and lateral T positions to glide shoulder blades down and back (6 slow reps without arching the lower back). (2) Transition into gentle in-place heel-to-toe ankle waves between the lane cones (8 smooth rock-backs per side, knees tracking over toes) to release calf and ankle stiffness. (3) Finish in a seated butterfly stance rolling the Size 6 ball gently to one side while inhaling 4 s through the nose and exhaling 6 s slowly to open the upper back (3 deep breaths per side). Rest 15 s calmly between parts. Rotation: Shift one cone lane to the right for Round 2."
+    },
+    "outcomes": {
+      "tr": "Şut ve ribaund sonrası omuz-skapula rahatlaması, ayak bileği hareket açıklığı ve 4-6 nefesle nabız toparlanması.",
+      "en": "Post-practice scapular decompression, ankle mobility recovery, and parasympathetic down-regulation via 4-6 breathing."
+    },
+    "cues": {
+      "tr": "\"Omuzlarını kulaklarından uzak tut, bileğini yumuşakça esnet ve her dönüşte 6 saniye uzun nefes boşalt!\"",
+      "en": "\"Keep your shoulders away from your ears, roll smoothly through each ankle, and empty a full 6-second exhale on every turn!\""
+    },
+    "prog": {
+      "tr": "Kolay: Kelebek oturuşunda diz altını rahat açıda tut ve topu göğse yakın yuvarla. Zor: Skapular Y-T açılışının üst noktasında 3 saniye yavaş izometrik tutuş ekleyip omuz kontrolünü artır.",
+      "en": "Easier: Keep knees comfortably elevated in the butterfly sit and roll the ball closer to the hips. Harder: Pause 3 seconds at the top of each scapular Y-T lift with smooth breath control."
+    },
+    "phase": 5,
+    "load_types": [
+      "technical"
+    ],
+    "intensity": "low",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Ana antrenman bloğu tamamlanmış olmalı (Faz 5 kapanış/mobilite)",
+      "Omuz ve ayak bileğinde ağrısız doğal hareket açıklığı"
+    ],
+    "regression": "Kelebek oturuşunda diz altını rahat açıda tut ve topu göğse yakın yuvarla.",
+    "progression": "Skapular Y-T açılışının üst noktasında 3 saniye yavaş izometrik tutuş ekleyip omuz kontrolünü artır.",
+    "safety_flags": [
+      "FORM_BREAKDOWN"
+    ]
   }
 ]
