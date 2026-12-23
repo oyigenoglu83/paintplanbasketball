@@ -48796,5 +48796,261 @@
       "EXCESSIVE_FATIGUE",
       "COLLISION_RISK"
     ]
+  },
+  {
+    "id": "wu-8ad",
+    "kind": "drill",
+    "cat": "warmup",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 8,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramId": "wu-8ad",
+    "title": {
+      "tr": "Halka Ada Gezintisi, Köprü Altı Top Yuvarlama & Panya Bırakışı Isınması",
+      "en": "Floor-Ring Island Skip, Under-Bridge Ball Roll & Soft Bank-Finish Warmup"
+    },
+    "equip": {
+      "tr": "4 yumuşak yer halkası, 4 renkli huni, 4–6 adet No.5 basketbol topu, 1 pota",
+      "en": "4 soft floor rings, 4 colored cones, 4–6 Size 5 basketballs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahanın iki yanında 4 huni ve 2 yer halkasıyla iki paralel koridor kurulur. Eşler (1-2 ve 3-4) sıraya girmeden aynı anda çalışır; koç (C) orta çizgi gerisinden tempoyu ve görsel işareti yönetir.",
+      "en": "Set two parallel corridors on either side of the half court with 4 cones and 2 floor rings. Pairs (1-2 and 3-4) work simultaneously without waiting lines while Coach (C) cues pace from the top."
+    },
+    "rules": {
+      "tr": "RAMP ısınma akışıyla uygulanır: (1) Raise & Mobilize: 1 ve 3 numaralı oyuncular No.5 topla iki huni arasında hafif sekerek dripling yaparken, 2 ve 4 numaralı eşleri geniş omuz genişliğinde alçak \"köprü\" duruşunda bekler. (2) Activate: Top süren oyuncu köprü hunisine geldiğinde topu kontrollü biçimde eşinin ayakları arasından yuvarlar (veya alçak sekme pas verir) ve boyalı alandaki halkaya koşar. (3) Potentiate: Eş topu alıp 2 alçak driplingle çembere ilerler, halkada diz-ayak parmağı hizalı yumuşak iki ayak duruşu (jump-stop) yapıp yüksek panya bırakışı ile turnike bitirir. Rotasyon: Bitirici ribaundu alıp topu koridora getirir ve eşler rol değişir.",
+      "en": "Run in a progressive RAMP sequence: (1) Raise & Mobilize: Players 1 and 3 skip-dribble a Size 5 ball between the outer cones while partners 2 and 4 hold a wide, balanced athletic \"bridge\" stance at the inner cones. (2) Activate: At the bridge cone, the dribbler gently rolls the ball (or delivers a low bounce pass) through their partner’s stance and sprints toward the block ring. (3) Potentiate: The partner scoops the ball, takes 2 controlled dribbles to the paint ring, lands in a soft knees-over-toes two-foot jump-stop, and finishes with a high-glass bank layup. Rotation: Rebound your own shot, jog back to the outside cone, and swap roles with your partner."
+    },
+    "outcomes": {
+      "tr": "Kalça-ayak bileği dinamik ısınması, top hâkimiyetiyle hızlanma, güvenli iki ayak duruşu ve panya dokunuşu.",
+      "en": "Dynamic hip-and-ankle activation, controlled dribble acceleration, balanced two-foot stopping, and soft bank-shot touch."
+    },
+    "cues": {
+      "tr": "\"Köprüde sırtını dik tut, halkaya yumuşak iki ayakla kon ve topu panyanın üst karesine bırak!\"",
+      "en": "\"Keep a tall chest in the bridge, stick a quiet two-foot stop in the ring, and kiss the ball off the top square!\""
+    },
+    "prog": {
+      "tr": "Kolay: Yuvarlama yerine iki el göğüs pası kullan ve duruş sonrası sabit pasla bitir. Zor: Köprü sonrası zayıf el driplingi ve koçun kaldırdığı el yönüne göre sağ/sol panya bitirişi iste.",
+      "en": "Easier: Replace the under-bridge roll with a two-hand chest pass and a stationary pass finish. Harder: Require weak-hand dribbles after the scoop and finish on the side signaled by Coach’s raised hand."
+    },
+    "phase": 1,
+    "load_types": [
+      "technical",
+      "neural"
+    ],
+    "intensity": "low",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Temel top sürme ve iki el top yakalama dengesi",
+      "Ağrısız çeyrek çömelme ve sekme koordinasyonu"
+    ],
+    "regression": "Yuvarlama hızını düşürüp iki ayak duruşunu sadece tek sıçramayla uygula.",
+    "progression": "Köprü geçişinden sonra zayıf el driplingiyle ilerleyip koçun gösterdiği tarafa panya bırakışı yap.",
+    "safety_flags": [
+      "AGE_EQUIPMENT_MISMATCH",
+      "FORM_BREAKDOWN",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "ps-10ad",
+    "kind": "drill",
+    "cat": "passing",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 12,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "ps-10ad",
+    "title": {
+      "tr": "Üçgen Pas-Kapanma Baskısı, Omuz Okumalı Boşluk Pası & Çember Katı Turnikesi",
+      "en": "Triangle Pass-and-Closeout Pressure, Shoulder-Read Gap Pass & Rim-Cut Layup"
+    },
+    "equip": {
+      "tr": "4 yerleşim hunisi (kanat ve dirsek noktaları), 2 basketbol topu (No.5–6), 1 savunma yeleği, 1 pota",
+      "en": "4 spacing cones (wings and elbows), 2 basketballs (Size 5–6), 1 defender bib, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada 3 hücumcu (1 tepede, 2 sol kanat hunisinde, 3 sağ kanat hunisinde) ve dirsek hunileri arasında yelekli savunmacı (X1) dizilir. Koç (C) orta çizgi gerisinden pas kalitesini ve karar süresini gözler.",
+      "en": "Half-court triangle with attackers (1 at top, 2 at left wing cone, 3 at right wing cone) and bibbed defender (X1) positioned between the elbow cones; Coach (C) monitors passing tempo and reads from the top."
+    },
+    "rules": {
+      "tr": "1 numaralı oyuncu topu sol kanattaki 2 numaraya tek el itiş veya göğüs pasıyla aktarırken X1 kanat hunisine kontrollü yaklaşma (closeout) baskısı getirir. Topu alan 2 numara savunmacının omuz açısını okur: X1 pas kanalını aşırı kapatıp öne sıçrarsa, sağ dirsek hunisi üzerinden çembere kesen 3 numaraya hızlı yerden sekme (arka kapı) pası gönderir ve 3 numara turnike ile bitirir. X1 içeride kalıp boyalı alanı korursa, 2 numara ters kanada tek driplingle çıkıp dengeli şut veya panya bırakışı uygular. Rotasyon: Bitirici ribaundu alır, pasör savunmaya (X1) geçer, savunmacı kanada kayar ve bekleyen oyuncu tepeye girer.",
+      "en": "Player 1 delivers a crisp one-hand push or chest pass to Player 2 at the left wing cone while X1 sprints into a controlled closeout. Player 2 immediately reads X1’s shoulder angle: if X1 overplays the wing line, Player 2 snaps a bounce pass through the gap to Player 3 cutting backdoor off the right elbow cone for a layup; if X1 stays compact in the paint, Player 2 attacks with 1 dribble for a balanced jumper or bank finish. Rotation: Shooter rebounds, passer rotates to defense (X1), defender rotates to wing, and waiting players step into the top slot."
+    },
+    "outcomes": {
+      "tr": "Baskı altında tek el itiş/sekme pası isabeti, hedef el gösterme ve savunma açısına göre kat okuması.",
+      "en": "Accurate push/bounce passing under closeout pressure, active target hands, and backdoor cut reads."
+    },
+    "cues": {
+      "tr": "\"Hedef elini göster, savunmacının önde kalan omzunun arkasına kes ve pası adım atarak ver!\"",
+      "en": "\"Show a clear target hand, cut behind the defender’s high shoulder, and step into every pass!\""
+    },
+    "prog": {
+      "tr": "Kolay: X1 yalnızca pas sonrası yürüyerek yaklaşsın ve 2 numara pas öncesi 2 saniye okuma süresi alsın. Zor: Savunmaya ikinci bir yardımcı ekleyip pas sonrası 1 saniyelik karar sınırı koy.",
+      "en": "Easier: Have X1 close out at half speed and give Player 2 two full seconds to read the angle. Harder: Add a second help defender and enforce a strict 1-second pass-or-attack decision limit."
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "cognitive"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel göğüs/sekme pası ve triple-threat pivot dengesi"
+    ],
+    "regression": "Savunmacının yaklaşma hızını düşürüp pas öncesi karar süresini uzat.",
+    "progression": "Pas alımından sonra 1 saniyelik karar saati uygula ve zayıf el bitirişini zorunlu tut.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "COLLISION_RISK",
+      "AGE_EQUIPMENT_MISMATCH"
+    ]
+  },
+  {
+    "id": "df-12ad",
+    "kind": "drill",
+    "cat": "defense",
+    "format": "3v3",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 12,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramId": "df-12ad",
+    "title": {
+      "tr": "3v3 Çapraz Skip-Pas Havada Kayma, Orta Kapatma Hunisi & Çift Kişi Kutu-Ribaund (Box-Out)",
+      "en": "3v3 Cross-Court Skip Air-Shift, No-Middle Cone Closeout & Dual Box-Out"
+    },
+    "equip": {
+      "tr": "4 renkli huni (2 kanat orta-kapatma hunisi + 2 orta yardım hattı hunisi), 1 No.6–7 basketbol topu, 3 savunma yeleği, 1 pota",
+      "en": "4 colored cones (2 wing no-middle gates + 2 midline help markers), 1 Size 6–7 basketball, 3 bibs, 1 hoop"
+    },
+    "setup": {
+      "tr": "Yarı sahada 3 hücumcu (1 tepede, 2 sol kanatta, 3 sağ kanatta) ile 3 yelekli savunmacı (X1 topun karşısında, X2 yardım hunisi yanında, X3 pota-orta hattında) yerleşir. Koç (C) üst hattan hava pası anındaki kayma hızını ve sesli iletişimi denetler.",
+      "en": "Half-court 3v3 with attackers (1 top, 2 left wing, 3 right wing) and bibbed defenders (X1 on ball, X2 near help cone, X3 at midline rim help); Coach (C) cues air-time movement and communication from the top."
+    },
+    "rules": {
+      "tr": "Top 1 numaradan sağ kanattaki 3 numaraya çapraz skip pası ile havadayken savunma aksiyonu başlar: X3 pas havadayken orta yardım hunisinden sprintle çıkıp kanat hunisinin iç tarafında kısa fren adımlarına (sprint-to-chop, alçak kalça, dizler ayak parmağı hizasında, eller yukarıda) geçerek orta penetreyi tamamen kapatır ve hücumcuyu dip çizgi hunisi dışına yönlendirir. Aynı anda X1 top çizgisine sıçrayıp tırnak/orta yardım hunisini alır, X2 zayıf taraf pota altına çöker. Canlı 3v3 en fazla 10 saniye veya tek şutla oynanır; şut kalktığında tüm savunmacılar \"Şut!\" diye bağırıp temaslı kutulama (box-out) yapar. Rotasyon: 3 savunma durdurması veya 2 dakika sonunda hücum-savunma yer değişir ve bekleyen üçlü girer.",
+      "en": "Action triggers the instant Player 1 whips a cross-court skip pass toward Player 3: while the ball is in the air, X3 sprints from the midline help cone, transitions into short choppy braking steps (low hips, knees over toes, high hands) inside the wing cone to wall off the middle lane, and channels the ball-handler toward the baseline. Simultaneously X1 jumps to the ball line at the nail cone and X2 sinks to weak-side rim support. Play live 3v3 for up to 10 seconds or one shot—on every release, defenders call \"Shot!\" and lock in dual box-outs. Rotation: Swap offense/defense roles and rotate the waiting trio every 3 stops or 2 minutes."
+    },
+    "outcomes": {
+      "tr": "Pas havadayken erken savunma konumlanması, kontrollü frenli yaklaşma, orta koridor kilidi ve takım ribaundu.",
+      "en": "Air-time defensive jump-to-the-ball, balanced sprint-to-chop closeouts, no-middle containment, and collective box-outs."
+    },
+    "cues": {
+      "tr": "\"Top havadayken çık, huni önünde fren adımıyla alçal, ortayı verme ve şutta rakibini kutula!\"",
+      "en": "\"Move while the ball is in the air, chop down low before the cone, shut off the middle, and box out on the shot!\""
+    },
+    "prog": {
+      "tr": "Kolay: İlk skip pasından sonra hücum 1 saniye beklesin ve en fazla 2 dripling hakkı kullansın. Zor: Hücumu pas sonrası anında canlı başlatıp 2 hızlı ters pasla savunmayı ikinci kez X-Out rotasyonuna zorla.",
+      "en": "Easier: Pause 1 second after the skip catch and cap attackers at 2 dribbles. Harder: Allow instant live attack off the catch and require defenders to survive a second weak-side skip and X-out scramble."
+    },
+    "phase": 3,
+    "load_types": [
+      "cognitive",
+      "neural",
+      "mechanical"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Temel savunma kayması, diz-ayak hizalı fren ve yardım-dönüş (help-recover) kavramı"
+    ],
+    "regression": "Hücumun ilk pas sonrası 1 saniye beklemesini iste ve dripling limitini 2 ile sınırla.",
+    "progression": "Ardışık iki çapraz pasla ikili savunma rotasyonu (X-Out) ve 8 saniye hücum saati uygula.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "COLLISION_RISK"
+    ]
+  },
+  {
+    "id": "tr-14ad",
+    "kind": "drill",
+    "cat": "transition",
+    "format": "3v3",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "6–12",
+    "court": "full",
+    "pro": false,
+    "diagramId": "tr-14ad",
+    "title": {
+      "tr": "Tam Saha İleri Pas (Pitch-Ahead), Huni Koridorundan Erken Kanat DHO & 5 Sn Geçiş Kararı",
+      "en": "Full-Court Pitch-Ahead, Cone-Lane Early Wing DHO & 5-Second Transition Decision"
+    },
+    "equip": {
+      "tr": "4 kenar koridor hunisi, 2 basketbol topu (No.6–7), 3 savunma yeleği, kronometre/süre sayacı, 2 pota (tam saha)",
+      "en": "4 sideline lane cones, 2 basketballs (Size 6–7), 3 bibs, stopwatch/shot clock, 2 hoops (full court)"
+    },
+    "setup": {
+      "tr": "Tam sahada 3 hücumcu (1 merkez çıkışta, 2 ve 3 geniş kanat çıkışlarında) geri sahada yerleşir; 2 savunmacı (X1, X2) karşı yarı sahada dengeli beklerken 3. takipçi savunmacı (X3) dip çizgi hunisi gerisinden kovalar. Koç (C) ribaund/çıkış topuyla 5 saniyelik akışı başlatır.",
+      "en": "Full-court setup with 3 attackers (1 central outlet, 2 and 3 wide wing runners), 2 defenders (X1, X2) matched back in the frontcourt, and a 3rd chaser defender (X3) starting behind the baseline cone; Coach (C) triggers the 5-second clock with the outlet ball."
+    },
+    "rules": {
+      "tr": "Koçun verdiği çıkış topunu alan 1 numara başını hemen kaldırıp orta sahayı geçmeden kanat hunisi dışından koşan 2 veya 3 numaraya erken ileri pas (pitch-ahead) atar—gereksiz merkez driplingi yasaktır. İleri pası alan kanat oyuncusu bekleyen 1 numaranın arkasından sprint atıp elden ele pas (DHO / Get action) verir ya da savunma kapanışı gecikmişse doğrudan çembere turnike veya dengeli üçlük şut kullanır. DHO sonrası 1 numara savunmanın dengesine göre penetre-bitiriş ya da ters kanat şutörüne ekstra pasla 5 saniye içinde sonuca giderken X3 kovalamayı tamamlayıp pota altını kapatmaya çalışır. Rotasyon: Sayı veya savunma ribaundu sonrası bekleyen üçlü sahaya girer ve takımlar karşı potaya hücum-savunma rol değişerek devam eder.",
+      "en": "Player 1 catches Coach’s outlet, keeps eyes up, and fires an early pitch-ahead pass to wide runner 2 or 3 sprinting outside the sideline cones—zero extra middle dribbles before half court. Upon catching, the wing either attacks an open lane for a layup/balanced jumper or flows immediately into a wing DHO (\"Get\" action) with trailing Player 1 while chaser X3 sprints to recover at the rim. The offense must create a rim layup, pull-up, or kick-out shot within 5 seconds of crossing midcourt. Rotation: After a score or defensive rebound, swap offense/defense roles back the opposite way and rotate the waiting trio in."
+    },
+    "outcomes": {
+      "tr": "Tam saha geniş kulvar koşusu, driplingsiz erken ileri pas vizyonu ve yüksek tempoda elden ele (DHO) karar hızı.",
+      "en": "Full-court wide-lane spacing, dribble-free pitch-ahead vision, and high-tempo DHO decision speed."
+    },
+    "cues": {
+      "tr": "\"Topu alınca kafanı kaldır, hunilerin dışından koşan kanadı ileri pasla ödüllendir ve 5 saniyede bitir!\"",
+      "en": "\"Eyes up on the catch, reward the wide cone runner with a pitch-ahead pass, and finish within 5 seconds!\""
+    },
+    "prog": {
+      "tr": "Kolay: Takipçi X3 orta sahaya kadar beklemede kalsın (geçici 3v2 üstünlüğü) ve karar süresini 7 saniyeye çıkar. Zor: X3 anında koşuya başlasın ve DHO sonrası en fazla 2 dripling sınırı uygula.",
+      "en": "Easier: Hold chaser X3 until the ball crosses half court (true 3v2 advantage) and extend the shot clock to 7 seconds. Harder: Release X3 immediately on the whistle and cap post-DHO attacks at 2 dribbles."
+    },
+    "phase": 3,
+    "load_types": [
+      "metabolic",
+      "cognitive",
+      "technical"
+    ],
+    "intensity": "high",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Tam saha kulvar disiplini, hareketli elden ele pas (DHO) ve 3v2 avantaj okuma temelleri"
+    ],
+    "regression": "Takipçi savunmacıyı 1 saniye geciktirerek 3v2 avantaj penceresini büyüt ve karar süresini 7 sn yap.",
+    "progression": "DHO sonrası maksimum 2 dripling kısıtı koy ve savunma ribaundunda tek paslı karşı geçişi zorunlu tut.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "EXCESSIVE_FATIGUE",
+      "COLLISION_RISK"
+    ]
   }
 ]

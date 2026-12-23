@@ -3,10 +3,10 @@
 6–16 yaş altyapı basketbol antrenörleri, sporcular ve veliler için **çevrimdışı öncelikli (PWA)**, çift dilli (**TR / EN**), LTAD uyumlu antrenman planlama ve bireysel gelişim platformu.
 
 ## Doğrulanmış SSOT Envanteri (`ecosystem/SSOT.json`)
-- **1.000 Antrenör Çalışması:** `672` Dril (`data/drills.json`) + `120` Oyun (`data/games.json`) + `208` Atletik Performans (`data/athletic_workouts.json`)
+- **1.168 Antrenör Çalışması:** `772` Dril (`data/drills.json`) + `120` Oyun (`data/games.json`) + `276` Atletik Performans (`data/athletic_workouts.json`)
 - **100 Bireysel / Solo Çalışma** (`data/solo_drills.json`) + `9` hazır solo rutin
 - **37 Hazır Antrenman Şablonu**
-- **792 Saha Diyagramı** (`data/diagrams.json`)
+- **892 Saha Diyagramı** (`data/diagrams.json`)
 
 ## Komutlar (Node.js + Vite + TypeScript)
 ```powershell

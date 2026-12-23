@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #090F1D; color: #F8FAFC;
+    font-family: 'Segoe UI', 'Plus Jakarta Sans', system-ui, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    background-image:
+      radial-gradient(circle at 50% 18%, rgba(234,88,12,0.30), transparent 44%),
+      radial-gradient(circle at 50% 84%, rgba(20,184,166,0.24), transparent 44%);
+    position: relative;
+  }
+  .court-watermark {
+    position: absolute; inset: 0; opacity: 0.06;
+    background-image: linear-gradient(to right, #CBD5E1 2px, transparent 2px),
+                      linear-gradient(to bottom, #CBD5E1 2px, transparent 2px);
+    background-size: 90px 90px;
+  }
+  .safe-frame {
+    position: relative; z-index: 2;
+    width: 940px; height: 1240px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    align-items: center; text-align: center;
+    padding: 36px 24px;
+  }
+  .reel-badge {
+    display: inline-flex; align-items: center; gap: 14px;
+    padding: 14px 28px; border-radius: 999px;
+    background: #EA580C; color: #FFFFFF;
+    font-size: 26px; font-weight: 900; letter-spacing: 0.08em;
+    box-shadow: 0 12px 36px rgba(0,0,0,0.45);
+  }
+  .play-tri {
+    width: 0; height: 0;
+    border-top: 11px solid transparent;
+    border-bottom: 11px solid transparent;
+    border-left: 18px solid #FFFFFF;
+  }
+  .title-wrap { margin-top: 14px; }
+  .eyebrow {
+    font-size: 28px; font-weight: 800; color: #FDBA74;
+    letter-spacing: 0.04em; margin-bottom: 14px;
+  }
+  h1 {
+    font-size: 74px; font-weight: 900; line-height: 1.04;
+    color: #FFFFFF; letter-spacing: -0.025em;
+    text-shadow: 0 6px 24px rgba(0,0,0,0.5);
+  }
+  .sub-hook {
+    margin-top: 18px; font-size: 32px; font-weight: 700;
+    color: #CBD5E1; line-height: 1.25;
+  }
+  .diagram-card {
+    width: 100%; margin: 22px 0;
+    background: #0F172A;
+    border: 3px solid rgba(248,250,252,0.22);
+    border-radius: 26px;
+    padding: 20px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+  }
+  .bottom-meta {
+    display: flex; align-items: center; justify-content: center; gap: 22px;
+    font-size: 26px; font-weight: 800; color: #F8FAFC;
+    letter-spacing: 0.04em;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #EA580C; }
+  .brand-line {
+    font-size: 22px; font-weight: 800; color: #94A3B8; letter-spacing: 0.06em;
+    margin-top: 12px;
+  }
+  .brand-line span { color: #EA580C; }
+</style>
+</head>
+<body>
+  <div class="court-watermark"></div>
+  <div class="safe-frame">
+    <div>
+      <div class="reel-badge"><span class="play-tri"></span> TOP HAKİMİYETİ · 12–14 YAŞ</div>
+    </div>
+
+    <div class="title-wrap">
+      <div class="eyebrow">REELS #17 · 12 DAKİKA</div>
+      <h1>Tam Saha Zikzak Baskı &amp; Geri Çekilme</h1>
+      <div class="sub-hook">Baskı altında top kaybetmeden çıkış</div>
+    </div>
+
+    <div class="diagram-card">
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+    <defs>
+      <marker id="arr-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#FB923C"/></marker>
+      <marker id="arr-white" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#F8FAFC"/></marker>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/></marker>
+    </defs>
+    
+      <rect x="12" y="12" width="296" height="216" rx="4" fill="#132036" stroke="rgba(203, 213, 225, 0.36)" stroke-width="2"/>
+      <line x1="160" y1="12" x2="160" y2="228" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <circle cx="160" cy="120" r="24" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <rect x="12" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 66 96 A 24 24 0 0 1 66 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 12 36 C 110 36, 110 204, 12 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="24" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="18" y1="108" x2="18" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+      <rect x="254" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 254 96 A 24 24 0 0 0 254 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 308 36 C 210 36, 210 204, 308 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="296" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="302" y1="108" x2="302" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+    
+    <rect x="24" y="30" width="272" height="90" rx="4" fill="rgba(20,184,166,0.16)" stroke="rgba(20,184,166,0.55)" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <path d="M 46.0 98.0 L 50.7 90.3 L 61.7 91.9 L 64.3 81.1 L 75.3 82.7 L 77.9 71.9 L 88.9 73.5 L 91.5 62.7 L 102.5 64.3 L 105.1 53.5 L 114.0 52.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/><path d="M 114.0 52.0 L 122.8 53.6 L 125.2 64.4 L 136.2 62.9 L 138.5 73.8 L 149.5 72.2 L 151.8 83.1 L 162.8 81.6 L 165.2 92.4 L 176.2 90.9 L 178.5 101.8 L 189.5 100.2 L 194.0 108.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/><path d="M 194.0 108.0 L 198.9 100.6 L 209.6 102.9 L 212.5 92.3 L 223.3 94.6 L 226.2 83.9 L 237.0 86.2 L 239.9 75.6 L 250.6 77.9 L 253.5 67.3 L 264.3 69.6 L 267.2 58.9 L 276.0 58.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/>
+    
+    
+    
+    <g>
+      <circle cx="72" cy="88" r="10" fill="#1E293B" stroke="#F43F5E" stroke-width="2"/>
+      <text x="72" y="91.6" fill="#FDA4AF" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">X1</text>
+    </g>
+  
+    
+    
+    <g>
+      <circle cx="36" cy="102" r="10.5" fill="#EA580C" stroke="#FEF08A" stroke-width="2.6"/>
+      <text x="36" y="105.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">1</text>
+    </g>
+  
+  </svg>
+    </div>
+
+    <div>
+      <div class="bottom-meta">
+        <span>KAYDET</span>
+        <span class="dot"></span>
+        <span>İDMANDA DENE</span>
+        <span class="dot"></span>
+        <span>PAYLAŞ</span>
+      </div>
+      <div class="brand-line">PAINTPLAN <span>BASKETBALL</span> · paintplanbasketball.com</div>
+    </div>
+  </div>
+</body>
+</html>

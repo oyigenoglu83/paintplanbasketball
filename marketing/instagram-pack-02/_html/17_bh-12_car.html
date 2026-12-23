@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1350px; overflow: hidden;
+    background: #0F172A; color: #F8FAFC;
+    font-family: 'Segoe UI', 'Plus Jakarta Sans', system-ui, sans-serif;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 58px 66px 52px;
+    background-image:
+      radial-gradient(circle at 88% 8%, rgba(234,88,12,0.16), transparent 36%),
+      radial-gradient(circle at 10% 94%, rgba(20,184,166,0.12), transparent 38%);
+  }
+  .top-row {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid rgba(203,213,225,0.22); padding-bottom: 20px;
+  }
+  .brand { font-size: 22px; font-weight: 800; letter-spacing: 0.04em; color: #F8FAFC; }
+  .brand span { color: #EA580C; }
+  .pills { display: flex; gap: 10px; }
+  .pill {
+    font-size: 16px; font-weight: 700; letter-spacing: 0.04em;
+    padding: 8px 16px; border-radius: 999px;
+    background: rgba(255,255,255,0.08); color: #E2E8F0; border: 1px solid rgba(255,255,255,0.15);
+  }
+  .pill.accent { background: #EA580C; color: #FFFFFF; border-color: #EA580C; }
+  .headline-block { margin-top: 26px; }
+  .hook { font-size: 22px; font-weight: 700; color: #EA580C; letter-spacing: 0.01em; margin-bottom: 8px; }
+  h1 { font-size: 46px; font-weight: 800; line-height: 1.08; color: #FFFFFF; letter-spacing: -0.02em; }
+  .diagram-box {
+    margin-top: 24px; background: #0B1220; border: 1px solid rgba(203,213,225,0.2);
+    border-radius: 16px; padding: 18px;
+  }
+  .legend {
+    display: flex; justify-content: center; gap: 26px;
+    margin-top: 14px; font-size: 15px; color: #CBD5E1; font-weight: 600;
+  }
+  .leg { display: flex; align-items: center; gap: 8px; }
+  .sw { display: inline-block; width: 22px; height: 4px; border-radius: 2px; }
+  .sw.pass { border-top: 3px dashed #F8FAFC; height: 0; }
+  .sw.run { background: #93C5FD; }
+  .sw.drib { background: #FB923C; }
+  .sw.scr { background: #2DD4BF; }
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; }
+  .info-col { border-top: 3px solid #EA580C; padding-top: 14px; }
+  .info-col.alt { border-top-color: #14B8A6; }
+  .info-title {
+    font-size: 15px; font-weight: 800; letter-spacing: 0.06em;
+    color: #94A3B8; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .info-text { font-size: 19px; line-height: 1.44; color: #E2E8F0; }
+  .prog-line {
+    margin-top: 16px; padding: 12px 18px;
+    background: rgba(255,255,255,0.05); border-left: 4px solid #EA580C;
+    font-size: 17px; line-height: 1.4; color: #F1F5F9;
+  }
+  .prog-line strong { color: #FDBA74; }
+  .footer {
+    margin-top: 22px; display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(203,213,225,0.22); padding-top: 18px;
+    font-size: 18px; color: #CBD5E1;
+  }
+  .save-cta { font-weight: 700; color: #FFFFFF; }
+  .save-cta span { color: #FB923C; }
+  .handle { font-weight: 700; color: #E2E8F0; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="top-row">
+      <div class="brand">PAINTPLAN <span>BASKETBALL</span></div>
+      <div class="pills">
+        <div class="pill accent">TOP HAKİMİYETİ</div>
+        <div class="pill">12–14 YAŞ</div>
+        <div class="pill">12 DK · TAM SAHA</div>
+      </div>
+    </div>
+    <div class="headline-block">
+      <div class="hook">Baskı altında top kaybetmeden çıkış</div>
+      <h1>Tam Saha Zikzak Baskı &amp; Geri Çekilme</h1>
+    </div>
+    <div class="diagram-box">
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+    <defs>
+      <marker id="arr-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#FB923C"/></marker>
+      <marker id="arr-white" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#F8FAFC"/></marker>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/></marker>
+    </defs>
+    
+      <rect x="12" y="12" width="296" height="216" rx="4" fill="#132036" stroke="rgba(203, 213, 225, 0.36)" stroke-width="2"/>
+      <line x1="160" y1="12" x2="160" y2="228" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <circle cx="160" cy="120" r="24" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <rect x="12" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 66 96 A 24 24 0 0 1 66 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 12 36 C 110 36, 110 204, 12 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="24" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="18" y1="108" x2="18" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+      <rect x="254" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 254 96 A 24 24 0 0 0 254 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 308 36 C 210 36, 210 204, 308 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="296" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="302" y1="108" x2="302" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+    
+    <rect x="24" y="30" width="272" height="90" rx="4" fill="rgba(20,184,166,0.16)" stroke="rgba(20,184,166,0.55)" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <path d="M 46.0 98.0 L 50.7 90.3 L 61.7 91.9 L 64.3 81.1 L 75.3 82.7 L 77.9 71.9 L 88.9 73.5 L 91.5 62.7 L 102.5 64.3 L 105.1 53.5 L 114.0 52.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/><path d="M 114.0 52.0 L 122.8 53.6 L 125.2 64.4 L 136.2 62.9 L 138.5 73.8 L 149.5 72.2 L 151.8 83.1 L 162.8 81.6 L 165.2 92.4 L 176.2 90.9 L 178.5 101.8 L 189.5 100.2 L 194.0 108.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/><path d="M 194.0 108.0 L 198.9 100.6 L 209.6 102.9 L 212.5 92.3 L 223.3 94.6 L 226.2 83.9 L 237.0 86.2 L 239.9 75.6 L 250.6 77.9 L 253.5 67.3 L 264.3 69.6 L 267.2 58.9 L 276.0 58.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/>
+    
+    
+    
+    <g>
+      <circle cx="72" cy="88" r="10" fill="#1E293B" stroke="#F43F5E" stroke-width="2"/>
+      <text x="72" y="91.6" fill="#FDA4AF" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">X1</text>
+    </g>
+  
+    
+    
+    <g>
+      <circle cx="36" cy="102" r="10.5" fill="#EA580C" stroke="#FEF08A" stroke-width="2.6"/>
+      <text x="36" y="105.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">1</text>
+    </g>
+  
+  </svg>
+      <div class="legend">
+        <div class="leg"><span class="sw pass"></span> Pas</div>
+        <div class="leg"><span class="sw run"></span> Koşu</div>
+        <div class="leg"><span class="sw drib"></span> Dripling</div>
+        <div class="leg"><span class="sw scr"></span> Perde</div>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="info-col">
+        <div class="info-title">Kurulum &amp; Akış</div>
+        <div class="info-text">Dip çizgide 1v1 eşleşme; hücumcu toplu, savunmacı kontrollü baskıda.</div>
+      </div>
+      <div class="info-col alt">
+        <div class="info-title">Koç İpucu</div>
+        <div class="info-text">Sıkışınca sırtını dönme; tek sert geri çekilme driplingiyle topu arka kalçana al, yan duruşta gözünle sahayı tara ve çaprazla baskıyı kır.</div>
+      </div>
+    </div>
+    <div class="prog-line"><strong>Varyasyon:</strong> Kolay: %50 savunma. Zor: 8 saniyede orta sahayı geçme süresi.</div>
+  </div>
+  <div class="footer">
+    <div class="save-cta"><span>★</span> Bu drili kaydet, antrenmanda uygula · #17</div>
+    <div class="handle">paintplanbasketball.com</div>
+  </div>
+</body>
+</html>

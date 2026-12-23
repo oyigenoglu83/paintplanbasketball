@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #090F1D; color: #F8FAFC;
+    font-family: 'Segoe UI', 'Plus Jakarta Sans', system-ui, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    background-image:
+      radial-gradient(circle at 50% 18%, rgba(234,88,12,0.30), transparent 44%),
+      radial-gradient(circle at 50% 84%, rgba(20,184,166,0.24), transparent 44%);
+    position: relative;
+  }
+  .court-watermark {
+    position: absolute; inset: 0; opacity: 0.06;
+    background-image: linear-gradient(to right, #CBD5E1 2px, transparent 2px),
+                      linear-gradient(to bottom, #CBD5E1 2px, transparent 2px);
+    background-size: 90px 90px;
+  }
+  .safe-frame {
+    position: relative; z-index: 2;
+    width: 940px; height: 1240px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    align-items: center; text-align: center;
+    padding: 36px 24px;
+  }
+  .reel-badge {
+    display: inline-flex; align-items: center; gap: 14px;
+    padding: 14px 28px; border-radius: 999px;
+    background: #EA580C; color: #FFFFFF;
+    font-size: 26px; font-weight: 900; letter-spacing: 0.08em;
+    box-shadow: 0 12px 36px rgba(0,0,0,0.45);
+  }
+  .play-tri {
+    width: 0; height: 0;
+    border-top: 11px solid transparent;
+    border-bottom: 11px solid transparent;
+    border-left: 18px solid #FFFFFF;
+  }
+  .title-wrap { margin-top: 14px; }
+  .eyebrow {
+    font-size: 28px; font-weight: 800; color: #FDBA74;
+    letter-spacing: 0.04em; margin-bottom: 14px;
+  }
+  h1 {
+    font-size: 74px; font-weight: 900; line-height: 1.04;
+    color: #FFFFFF; letter-spacing: -0.025em;
+    text-shadow: 0 6px 24px rgba(0,0,0,0.5);
+  }
+  .sub-hook {
+    margin-top: 18px; font-size: 32px; font-weight: 700;
+    color: #CBD5E1; line-height: 1.25;
+  }
+  .diagram-card {
+    width: 100%; margin: 22px 0;
+    background: #0F172A;
+    border: 3px solid rgba(248,250,252,0.22);
+    border-radius: 26px;
+    padding: 20px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+  }
+  .bottom-meta {
+    display: flex; align-items: center; justify-content: center; gap: 22px;
+    font-size: 26px; font-weight: 800; color: #F8FAFC;
+    letter-spacing: 0.04em;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #EA580C; }
+  .brand-line {
+    font-size: 22px; font-weight: 800; color: #94A3B8; letter-spacing: 0.06em;
+    margin-top: 12px;
+  }
+  .brand-line span { color: #EA580C; }
+</style>
+</head>
+<body>
+  <div class="court-watermark"></div>
+  <div class="safe-frame">
+    <div>
+      <div class="reel-badge"><span class="play-tri"></span> GEÇİŞ HÜCUMU · 12–14 YAŞ</div>
+    </div>
+    <div class="title-wrap">
+      <div class="eyebrow">REELS #09 · 10 DAKİKA</div>
+      <h1>3 Koridor Tek Dokunuş (Touch-Pass) İlerleme &amp;…</h1>
+      <div class="sub-hook">3 koridor tek dokunuş hızlı hücum</div>
+    </div>
+    <div class="diagram-card">
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+    <defs>
+      <marker id="arr-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#FB923C"/></marker>
+      <marker id="arr-white" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#F8FAFC"/></marker>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/></marker>
+    </defs>
+    
+      <rect x="12" y="12" width="296" height="216" rx="4" fill="#132036" stroke="rgba(203, 213, 225, 0.36)" stroke-width="2"/>
+      <line x1="160" y1="12" x2="160" y2="228" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <circle cx="160" cy="120" r="24" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <rect x="12" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 66 96 A 24 24 0 0 1 66 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 12 36 C 110 36, 110 204, 12 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="24" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="18" y1="108" x2="18" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+      <rect x="254" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 254 96 A 24 24 0 0 0 254 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 308 36 C 210 36, 210 204, 308 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="296" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="302" y1="108" x2="302" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+    
+    
+    <line x1="66" y1="112" x2="124" y2="66" stroke="#F8FAFC" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-white)"/><path d="M 146.0 58.0 L 154.7 55.2 L 161.9 63.8 L 171.1 57.2 L 178.3 65.8 L 187.5 59.2 L 194.7 67.8 L 203.9 61.2 L 211.1 69.8 L 220.3 63.2 L 228.0 68.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/><line x1="146" y1="182" x2="256" y2="134" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arr-blue)"/><line x1="232" y1="78" x2="252" y2="124" stroke="#F8FAFC" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-white)"/><line x1="264" y1="128" x2="286" y2="120" stroke="#EA580C" stroke-width="2.8" marker-end="url(#arr-orange)"/>
+    <polygon points="160,114 154.5,124.5 165.5,124.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/>
+    
+    
+    
+    
+    <g>
+      <circle cx="54" cy="120" r="10.5" fill="#EA580C" stroke="#FEF08A" stroke-width="2.6"/>
+      <text x="54" y="123.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">1</text>
+    </g>
+  
+    <g>
+      <circle cx="134" cy="58" r="10.5" fill="#EA580C" stroke="#F8FAFC" stroke-width="1.8"/>
+      <text x="134" y="61.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">2</text>
+    </g>
+  
+    <g>
+      <circle cx="134" cy="182" r="10.5" fill="#EA580C" stroke="#F8FAFC" stroke-width="1.8"/>
+      <text x="134" y="185.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">3</text>
+    </g>
+  
+  </svg>
+    </div>
+    <div>
+      <div class="bottom-meta">
+        <span>KAYDET</span>
+        <span class="dot"></span>
+        <span>İDMANDA DENE</span>
+        <span class="dot"></span>
+        <span>PAYLAŞ</span>
+      </div>
+      <div class="brand-line">PAINTPLAN <span>BASKETBALL</span> · paintplanbasketball.com</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #0F172A; color: #F8FAFC;
+    font-family: 'Segoe UI', 'Plus Jakarta Sans', system-ui, sans-serif;
+    display: flex; flex-direction: column;
+    padding: 270px 72px 290px;
+    background-image:
+      radial-gradient(circle at 80% 15%, rgba(234,88,12,0.22), transparent 42%),
+      radial-gradient(circle at 18% 82%, rgba(20,184,166,0.18), transparent 44%);
+  }
+  .top-pill-row { display: flex; gap: 12px; align-items: center; margin-bottom: 24px; }
+  .pill {
+    font-size: 20px; font-weight: 800; letter-spacing: 0.05em;
+    padding: 10px 20px; border-radius: 999px;
+    background: rgba(255,255,255,0.1); color: #F1F5F9;
+  }
+  .pill.accent { background: #14B8A6; color: #FFFFFF; }
+  .hook { font-size: 28px; font-weight: 700; color: #14B8A6; margin-bottom: 12px; }
+  h1 { font-size: 56px; font-weight: 800; line-height: 1.08; color: #FFFFFF; letter-spacing: -0.02em; margin-bottom: 34px; }
+  .diagram-box {
+    background: #0B1220; border: 2px solid rgba(203,213,225,0.24);
+    border-radius: 20px; padding: 22px; margin-bottom: 34px;
+  }
+  .cue-block { border-left: 5px solid #14B8A6; padding: 14px 0 14px 24px; margin-bottom: 40px; }
+  .cue-label {
+    font-size: 18px; font-weight: 800; color: #94A3B8;
+    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .cue-text { font-size: 26px; line-height: 1.4; color: #F1F5F9; }
+  .sticker-zone {
+    margin-top: auto; border: 2px dashed rgba(248,250,252,0.3);
+    border-radius: 18px; padding: 26px 28px; text-align: center;
+    background: rgba(255,255,255,0.04);
+  }
+  .sticker-title { font-size: 24px; font-weight: 800; color: #FFFFFF; margin-bottom: 6px; }
+  .sticker-sub { font-size: 20px; color: #CBD5E1; }
+  .brand-foot {
+    margin-top: 24px; text-align: center;
+    font-size: 20px; font-weight: 700; color: #94A3B8; letter-spacing: 0.04em;
+  }
+  .brand-foot span { color: #EA580C; }
+</style>
+</head>
+<body>
+  <div class="top-pill-row">
+    <div class="pill accent">OYUN (SSG)</div>
+    <div class="pill">6–8 YAŞ · 8 DK</div>
+  </div>
+  <div class="hook">8 dakikada dikkat ve yön değiştirme avı</div>
+  <h1>Renkli Huni Hazine Avı</h1>
+  <div class="diagram-box">
+    <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+    <defs>
+      <marker id="arr-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#FB923C"/></marker>
+      <marker id="arr-white" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#F8FAFC"/></marker>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/></marker>
+    </defs>
+    
+    <rect x="12" y="12" width="296" height="216" rx="4" fill="#132036" stroke="rgba(203, 213, 225, 0.36)" stroke-width="2"/>
+    <rect x="114" y="12" width="92" height="92" fill="rgba(234,88,12,0.11)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.6"/>
+    <path d="M 124 104 A 36 36 0 0 0 196 104" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+    <path d="M 124 104 A 36 36 0 0 1 196 104" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <path d="M 38 12 L 38 64 C 38 176, 282 176, 282 64 L 282 12" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+    <path d="M 124 228 A 36 36 0 0 1 196 228" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+    <line x1="142" y1="22" x2="178" y2="22" stroke="#F8FAFC" stroke-width="2.4"/>
+    <circle cx="160" cy="30" r="6" fill="none" stroke="#EA580C" stroke-width="2"/>
+  
+    <circle cx="undefined" cy="undefined" r="22" fill="rgba(20,184,166,0.16)" stroke="rgba(20,184,166,0.55)" stroke-width="1.2" stroke-dasharray="3 3"/><circle cx="undefined" cy="undefined" r="22" fill="rgba(20,184,166,0.16)" stroke="rgba(20,184,166,0.55)" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <line x1="98" y1="186" x2="138" y2="136" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arr-blue)"/><line x1="222" y1="186" x2="182" y2="136" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arr-blue)"/><path d="M 146.0 138.0 L 143.7 146.7 L 132.6 148.1 L 133.2 159.2 L 122.1 160.6 L 122.7 171.7 L 111.6 173.1 L 112.2 184.2 L 104.0 188.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/>
+    <polygon points="126,90 120.5,100.5 131.5,100.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/><polygon points="160,72 154.5,82.5 165.5,82.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/><polygon points="194,90 188.5,100.5 199.5,100.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/><polygon points="144,122 138.5,132.5 149.5,132.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/><polygon points="176,122 170.5,132.5 181.5,132.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/>
+    
+    
+    
+    
+    <g>
+      <circle cx="92" cy="198" r="10.5" fill="#EA580C" stroke="#FEF08A" stroke-width="2.6"/>
+      <text x="92" y="201.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">1</text>
+    </g>
+  
+    <g>
+      <circle cx="228" cy="198" r="10.5" fill="#EA580C" stroke="#F8FAFC" stroke-width="1.8"/>
+      <text x="228" y="201.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">2</text>
+    </g>
+  
+  </svg>
+  </div>
+  <div class="cue-block">
+    <div class="cue-label">Sahada Tek İpucu</div>
+    <div class="cue-text">Aynı anda her takımdan sadece 1 çocuk koşsun; huni/top alırken 2 dripling veya temel beceri görevi ekle ve sıradaki arkadaşa…</div>
+  </div>
+  <div class="sticker-zone">
+    <div class="sticker-title">Tüm 1.168 çalışmaya ve diyagramlara ulaş</div>
+    <div class="sticker-sub">paintplanbasketball.com</div>
+  </div>
+  <div class="brand-foot">PAINTPLAN <span>BASKETBALL</span> · #29</div>
+</body>
+</html>

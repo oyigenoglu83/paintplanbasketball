@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1350px; overflow: hidden;
+    background: #0F172A; color: #F8FAFC;
+    font-family: 'Segoe UI', 'Plus Jakarta Sans', system-ui, sans-serif;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 58px 66px 52px;
+    background-image:
+      radial-gradient(circle at 88% 8%, rgba(234,88,12,0.16), transparent 36%),
+      radial-gradient(circle at 10% 94%, rgba(20,184,166,0.12), transparent 38%);
+  }
+  .top-row {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid rgba(203,213,225,0.22); padding-bottom: 20px;
+  }
+  .brand { font-size: 22px; font-weight: 800; letter-spacing: 0.04em; color: #F8FAFC; }
+  .brand span { color: #EA580C; }
+  .pills { display: flex; gap: 10px; }
+  .pill {
+    font-size: 16px; font-weight: 700; letter-spacing: 0.04em;
+    padding: 8px 16px; border-radius: 999px;
+    background: rgba(255,255,255,0.08); color: #E2E8F0; border: 1px solid rgba(255,255,255,0.15);
+  }
+  .pill.accent { background: #EA580C; color: #FFFFFF; border-color: #EA580C; }
+  .headline-block { margin-top: 26px; }
+  .hook { font-size: 22px; font-weight: 700; color: #EA580C; letter-spacing: 0.01em; margin-bottom: 8px; }
+  h1 { font-size: 46px; font-weight: 800; line-height: 1.08; color: #FFFFFF; letter-spacing: -0.02em; }
+  .diagram-box {
+    margin-top: 24px; background: #0B1220; border: 1px solid rgba(203,213,225,0.2);
+    border-radius: 16px; padding: 18px;
+  }
+  .legend {
+    display: flex; justify-content: center; gap: 26px;
+    margin-top: 14px; font-size: 15px; color: #CBD5E1; font-weight: 600;
+  }
+  .leg { display: flex; align-items: center; gap: 8px; }
+  .sw { display: inline-block; width: 22px; height: 4px; border-radius: 2px; }
+  .sw.pass { border-top: 3px dashed #F8FAFC; height: 0; }
+  .sw.run { background: #93C5FD; }
+  .sw.drib { background: #FB923C; }
+  .sw.scr { background: #2DD4BF; }
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; }
+  .info-col { border-top: 3px solid #EA580C; padding-top: 14px; }
+  .info-col.alt { border-top-color: #14B8A6; }
+  .info-title {
+    font-size: 15px; font-weight: 800; letter-spacing: 0.06em;
+    color: #94A3B8; text-transform: uppercase; margin-bottom: 8px;
+  }
+  .info-text { font-size: 19px; line-height: 1.44; color: #E2E8F0; }
+  .prog-line {
+    margin-top: 16px; padding: 12px 18px;
+    background: rgba(255,255,255,0.05); border-left: 4px solid #EA580C;
+    font-size: 17px; line-height: 1.4; color: #F1F5F9;
+  }
+  .prog-line strong { color: #FDBA74; }
+  .footer {
+    margin-top: 22px; display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(203,213,225,0.22); padding-top: 18px;
+    font-size: 18px; color: #CBD5E1;
+  }
+  .save-cta { font-weight: 700; color: #FFFFFF; }
+  .save-cta span { color: #FB923C; }
+  .handle { font-weight: 700; color: #E2E8F0; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="top-row">
+      <div class="brand">PAINTPLAN <span>BASKETBALL</span></div>
+      <div class="pills">
+        <div class="pill accent">ISINMA</div>
+        <div class="pill">10–12 YAŞ</div>
+        <div class="pill">8 DK · TAM SAHA</div>
+      </div>
+    </div>
+    <div class="headline-block">
+      <div class="hook">8 dakikada tüm vücut dinamik ısınma</div>
+      <h1>Çizgiden Çizgiye Dinamik Aktivasyon</h1>
+    </div>
+    <div class="diagram-box">
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;">
+    <defs>
+      <marker id="arr-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#FB923C"/></marker>
+      <marker id="arr-white" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#F8FAFC"/></marker>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/></marker>
+    </defs>
+    
+      <rect x="12" y="12" width="296" height="216" rx="4" fill="#132036" stroke="rgba(203, 213, 225, 0.36)" stroke-width="2"/>
+      <line x1="160" y1="12" x2="160" y2="228" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <circle cx="160" cy="120" r="24" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.6"/>
+      <rect x="12" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 66 96 A 24 24 0 0 1 66 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 12 36 C 110 36, 110 204, 12 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="24" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="18" y1="108" x2="18" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+      <rect x="254" y="84" width="54" height="72" fill="rgba(234,88,12,0.10)" stroke="rgba(234, 88, 12, 0.45)" stroke-width="1.5"/>
+      <path d="M 254 96 A 24 24 0 0 0 254 144" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.4"/>
+      <path d="M 308 36 C 210 36, 210 204, 308 204" fill="none" stroke="rgba(203, 213, 225, 0.36)" stroke-width="1.5"/>
+      <circle cx="296" cy="120" r="5" fill="none" stroke="#EA580C" stroke-width="1.8"/>
+      <line x1="302" y1="108" x2="302" y2="132" stroke="#F8FAFC" stroke-width="2"/>
+    
+    
+    <line x1="48" y1="66" x2="262" y2="66" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arr-blue)"/><path d="M 266.0 84.0 L 257.9 87.8 L 249.9 80.2 L 241.8 87.8 L 233.7 80.2 L 225.6 87.8 L 217.6 80.2 L 209.5 87.8 L 201.4 80.2 L 193.3 87.8 L 185.3 80.2 L 177.2 87.8 L 169.1 80.2 L 161.0 87.8 L 153.0 80.2 L 144.9 87.8 L 136.8 80.2 L 128.7 87.8 L 120.7 80.2 L 112.6 87.8 L 104.5 80.2 L 96.4 87.8 L 88.4 80.2 L 80.3 87.8 L 72.2 80.2 L 64.1 87.8 L 56.1 80.2 L 48.0 84.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/><line x1="48" y1="162" x2="262" y2="162" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arr-blue)"/><path d="M 266.0 180.0 L 257.9 183.8 L 249.9 176.2 L 241.8 183.8 L 233.7 176.2 L 225.6 183.8 L 217.6 176.2 L 209.5 183.8 L 201.4 176.2 L 193.3 183.8 L 185.3 176.2 L 177.2 183.8 L 169.1 176.2 L 161.0 183.8 L 153.0 176.2 L 144.9 183.8 L 136.8 176.2 L 128.7 183.8 L 120.7 176.2 L 112.6 183.8 L 104.5 176.2 L 96.4 183.8 L 88.4 176.2 L 80.3 183.8 L 72.2 176.2 L 64.1 183.8 L 56.1 176.2 L 48.0 180.0" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-orange)"/>
+    <polygon points="74,79 68.5,89.5 79.5,89.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/><polygon points="160,53 154.5,63.5 165.5,63.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/><polygon points="246,79 240.5,89.5 251.5,89.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/><polygon points="246,149 240.5,159.5 251.5,159.5" fill="#14B8A6" stroke="#0F172A" stroke-width="1"/>
+    <circle cx="274" cy="72" r="5" fill="#EA580C" stroke="#FFF7ED" stroke-width="1"/><circle cx="274" cy="168" r="5" fill="#EA580C" stroke="#FFF7ED" stroke-width="1"/>
+    
+    
+    
+    <g>
+      <circle cx="36" cy="72" r="10.5" fill="#EA580C" stroke="#F8FAFC" stroke-width="1.8"/>
+      <text x="36" y="75.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">1</text>
+    </g>
+  
+    <g>
+      <circle cx="36" cy="168" r="10.5" fill="#EA580C" stroke="#F8FAFC" stroke-width="1.8"/>
+      <text x="36" y="171.8" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle">2</text>
+    </g>
+  
+  </svg>
+      <div class="legend">
+        <div class="leg"><span class="sw pass"></span> Pas</div>
+        <div class="leg"><span class="sw run"></span> Koşu</div>
+        <div class="leg"><span class="sw drib"></span> Dripling</div>
+        <div class="leg"><span class="sw scr"></span> Perde</div>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="info-col">
+        <div class="info-title">Kurulum &amp; Akış</div>
+        <div class="info-text">Oyuncular dip çizgide iki sıra halinde dizilir. Oyuncular (1, 2) tam sahada başlangıç noktalarında top hazır şekilde dizilir (6–16 oyuncu).</div>
+      </div>
+      <div class="info-col alt">
+        <div class="info-title">Koç İpucu</div>
+        <div class="info-text">Hafif koşudan yüksek diz (high knees), diz çekme ve kalça açmaya kademeli geç; dizler ayak ucu hizasında, gövde dik ve iki bacakta eşit esneklikle…</div>
+      </div>
+    </div>
+    <div class="prog-line"><strong>Varyasyon:</strong> Kolay: Orta sahaya kadar. Zor: Dönüşte her çizgide yön değiştirme ekle.</div>
+  </div>
+  <div class="footer">
+    <div class="save-cta"><span>★</span> Bu drili kaydet, antrenmanda uygula · #16</div>
+    <div class="handle">paintplanbasketball.com</div>
+  </div>
+</body>
+</html>
