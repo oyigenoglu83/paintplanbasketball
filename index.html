@@ -8,13 +8,13 @@
   <link rel="apple-touch-icon" href="./icon-192.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%209H23M14%209V55H24V41%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%223.6%22%2F%3E%3Cpath%20d%3D%22M14%2015H18.5A12%2012%200%200%201%2018.5%2037H14%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M14%2021H25.5V31H14%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M22%209C43%209%2053%2016%2053%2026.5C53%2036.5%2044%2043%2031.5%2043%22%20stroke%3D%22%23ea580c%22%20stroke-width%3D%223.8%22%2F%3E%3Cpolygon%20points%3D%2234%2C38.5%2025.5%2C43%2034%2C47.5%22%20fill%3D%22%23ea580c%22%2F%3E%3Cpath%20d%3D%22M33.5%2026.5H52%22%20stroke%3D%22%23ea580c%22%20stroke-width%3D%222.5%22%2F%3E%3Cpath%20d%3D%22M41.5%2012C46%2019.5%2046%2032.5%2040.5%2041%22%20stroke%3D%22%23ea580c%22%20stroke-width%3D%222.4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" />
   <title>PaintPlan Basketball — Basketbol Dril &amp; Antrenman Planlayıcı</title>
-  <meta name="description" content="6–16 yaş basketbol antrenörleri ve sporcuları için 1.232 diyagramlı dril, oyun atölyesi, Canlı Saha Modu, A4 PDF planlayıcı ve Solo mod." />
+  <meta name="description" content="6–16 yaş basketbol antrenörleri ve sporcuları için 1.168 antrenör çalışması, 100 solo çalışma, 892 diyagramlı dril, oyun atölyesi, Canlı Saha Modu ve A4 PDF planlayıcı." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PaintPlan Basketball" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:title" content="PaintPlan Basketball — Basketbol Antrenman Planlayıcı ve Saha Kütüphanesi" />
-  <meta property="og:description" content="6–16 yaş için 1.232 basketbol drili, spor okulu oyunu, atletik performans çalışması, Canlı Saha Modu ve A4 PDF planlayıcı." />
+  <meta property="og:description" content="6–16 yaş için 1.168 antrenör çalışması (772 dril, 120 oyun, 276 atletik), 100 solo çalışma, 892 saha diyagramı, Canlı Saha Modu ve A4 PDF planlayıcı." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PaintPlan Basketball — Basketbol Antrenman Planlayıcı" />
   <meta name="twitter:description" content="6–16 yaş basketbol antrenörleri ve sporcuları için etkileşimli saha kütüphanesi ve 60 dk antrenman planlayıcı." />
@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=54" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=55" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -485,11 +485,11 @@
 
   <!-- Top App Bar -->
   <header class="no-print pp-header sticky top-0 z-30 bg-slate-900 text-white border-b border-slate-800 shadow-sm overflow-x-clip">
-    <div class="max-w-7xl mx-auto px-2 sm:px-6 h-16 flex items-center justify-between gap-1 sm:gap-2">
+    <div class="max-w-[1440px] mx-auto px-2 sm:px-5 h-16 flex items-center justify-between gap-2">
       <!-- Brand (Taktik P Monogramı v1) -->
-      <button id="btn-brand-home" type="button" aria-label="PaintPlan Basketball — Ana Sayfa" title="Ana Sayfa" class="flex items-center justify-center sm:justify-start gap-1.5 sm:gap-2.5 shrink-0 min-w-[44px] min-h-[44px] text-left rounded-xl cursor-pointer transition hover:opacity-90 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-        <div id="pp-brand-emblem" class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-slate-950 border border-slate-700/80 ring-1 ring-orange-500/25 flex items-center justify-center shadow-md shrink-0">
-          <svg viewBox="0 0 64 64" class="w-5 h-5 sm:w-7 sm:h-7" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <button id="btn-brand-home" type="button" aria-label="PaintPlan Basketball — Ana Sayfa" title="Ana Sayfa" class="flex items-center justify-center sm:justify-start gap-1.5 sm:gap-2 shrink-0 min-w-[44px] min-h-[44px] text-left rounded-xl cursor-pointer transition hover:opacity-90 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+        <div id="pp-brand-emblem" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-slate-950 border border-slate-700/80 ring-1 ring-orange-500/25 flex items-center justify-center shadow-md shrink-0">
+          <svg viewBox="0 0 64 64" class="w-5 h-5 sm:w-6 sm:h-6" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <g fill="none" stroke-linecap="round" stroke-linejoin="round">
       <!-- Vertical P-stem & half-court paint key -->
       <path d="M 14 9 H 23 M 14 9 V 55 H 24 V 41" stroke="#ffffff" stroke-width="3.2" />
@@ -510,51 +510,51 @@
         </div>
         <div class="min-w-0">
           <div class="flex flex-col sm:flex-row sm:items-center sm:gap-1.5">
-            <span id="pp-brand-wordmark" lang="en" class="font-extrabold tracking-wide text-[13px] sm:text-base xl:text-lg leading-none whitespace-nowrap">PAINTPLAN</span>
-            <span lang="en" class="inline-block text-[9px] sm:text-[10px] font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-orange-300 sm:px-1.5 sm:py-0.5 sm:rounded sm:bg-orange-700/20 sm:border sm:border-orange-500/35 leading-tight mt-0.5 sm:mt-0 whitespace-nowrap">Basketball</span>
+            <span id="pp-brand-wordmark" lang="en" class="font-extrabold tracking-wide text-[13px] sm:text-base leading-none whitespace-nowrap">PAINTPLAN</span>
+            <span lang="en" class="inline-block text-[9px] sm:text-[10px] font-extrabold uppercase tracking-[0.14em] text-orange-300 sm:px-1.5 sm:py-0.5 sm:rounded sm:bg-orange-700/20 sm:border sm:border-orange-500/35 leading-tight mt-0.5 sm:mt-0 whitespace-nowrap">Basketball</span>
           </div>
-          <p id="brand-subtitle" class="hidden 2xl:block text-[11px] text-slate-400 truncate mt-0.5">6–16 Yaş Antrenör Eğitim &amp; Planlama</p>
+          <p id="brand-subtitle" class="sr-only">6–16 Yaş Antrenör Eğitim &amp; Planlama</p>
         </div>
       </button>
 
-      <!-- Desktop Navigation (6 Tabs, xl+ to prevent 1024px tablet overflow) -->
-      <nav class="hidden xl:flex items-center gap-0.5 2xl:gap-1 bg-slate-800/80 p-1 rounded-xl border border-slate-700/70 min-w-0" id="desktop-nav">
-        <button type="button" data-tab="drills" class="nav-btn min-h-[44px] whitespace-nowrap px-1.5 2xl:px-2.5 py-1.5 rounded-lg text-xs 2xl:text-sm font-semibold transition flex items-center gap-1 2xl:gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-          <i data-lucide="layout-grid" class="w-4 h-4"></i>
+      <!-- Desktop Navigation (6 Tabs, xl+ compact spacing to prevent any overlap with utility bar) -->
+      <nav class="hidden xl:flex items-center gap-0.5 bg-slate-800/80 p-1 rounded-xl border border-slate-700/70 min-w-0 max-w-full overflow-x-auto no-scrollbar" id="desktop-nav">
+        <button type="button" data-tab="drills" class="nav-btn shrink-0 min-h-[44px] whitespace-nowrap px-2 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5 shrink-0"></i>
           <span data-i18n="nav_drills">Driller</span>
         </button>
-        <button type="button" data-tab="games" class="nav-btn min-h-[44px] whitespace-nowrap px-1.5 2xl:px-2.5 py-1.5 rounded-lg text-xs 2xl:text-sm font-semibold transition flex items-center gap-1 2xl:gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-          <i data-lucide="gamepad-2" class="w-4 h-4"></i>
+        <button type="button" data-tab="games" class="nav-btn shrink-0 min-h-[44px] whitespace-nowrap px-2 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+          <i data-lucide="gamepad-2" class="w-3.5 h-3.5 shrink-0"></i>
           <span data-i18n="nav_games">Oyun Atölyesi</span>
         </button>
-        <button type="button" data-tab="athletic" class="nav-btn min-h-[44px] whitespace-nowrap px-1.5 2xl:px-2.5 py-1.5 rounded-lg text-xs 2xl:text-sm font-semibold transition flex items-center gap-1 2xl:gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-          <i data-lucide="zap" class="w-4 h-4"></i>
+        <button type="button" data-tab="athletic" class="nav-btn shrink-0 min-h-[44px] whitespace-nowrap px-2 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+          <i data-lucide="zap" class="w-3.5 h-3.5 shrink-0"></i>
           <span data-i18n="nav_athletic">Atletik Performans</span>
         </button>
-        <button type="button" data-tab="lab" class="nav-btn min-h-[44px] whitespace-nowrap px-1.5 2xl:px-2.5 py-1.5 rounded-lg text-xs 2xl:text-sm font-semibold transition flex items-center gap-1 2xl:gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 relative">
-          <i data-lucide="clipboard-list" class="w-4 h-4"></i>
+        <button type="button" data-tab="lab" class="nav-btn shrink-0 min-h-[44px] whitespace-nowrap px-2 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 relative">
+          <i data-lucide="clipboard-list" class="w-3.5 h-3.5 shrink-0"></i>
           <span data-i18n="nav_lab">Antrenman Atölyesi</span>
           <span id="nav-lab-count-desktop" class="ml-0.5 px-1.5 py-0.5 rounded-full text-[11px] font-bold bg-orange-500 text-white hidden">0</span>
         </button>
-        <button type="button" data-tab="plans" class="nav-btn min-h-[44px] whitespace-nowrap px-1.5 2xl:px-2.5 py-1.5 rounded-lg text-xs 2xl:text-sm font-semibold transition flex items-center gap-1 2xl:gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-          <i data-lucide="calendar-days" class="w-4 h-4"></i>
+        <button type="button" data-tab="plans" class="nav-btn shrink-0 min-h-[44px] whitespace-nowrap px-2 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+          <i data-lucide="calendar-days" class="w-3.5 h-3.5 shrink-0"></i>
           <span data-i18n="nav_plans">Programlarım</span>
         </button>
-        <button type="button" data-tab="curriculum" class="nav-btn min-h-[44px] whitespace-nowrap px-1.5 2xl:px-2.5 py-1.5 rounded-lg text-xs 2xl:text-sm font-semibold transition flex items-center gap-1 2xl:gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+        <button type="button" data-tab="curriculum" class="nav-btn shrink-0 min-h-[44px] whitespace-nowrap px-2 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+          <i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i>
           <span data-i18n="nav_curriculum">Müfredat</span>
         </button>
       </nav>
 
       <!-- Right Utility Controls -->
-      <div class="flex items-center gap-1 sm:gap-2 shrink-0">
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
         <!-- Coach / Solo Mode Switch -->
         <div id="pp-mode-switch" role="group" aria-label="Kullanım Modu / App Mode" class="inline-flex items-center rounded-xl bg-slate-800 border border-slate-700 p-0.5 shrink-0">
-          <button id="btn-mode-coach" type="button" aria-pressed="true" class="min-w-[44px] min-h-[44px] px-1.5 sm:px-2.5 py-1 rounded-lg text-[11px] font-extrabold transition bg-orange-500 text-slate-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
-            <span id="lbl-mode-coach"><span class="2xl:hidden">Koç</span><span class="hidden 2xl:inline">Antrenör</span></span>
+          <button id="btn-mode-coach" type="button" aria-pressed="true" class="min-w-[44px] min-h-[44px] px-2 py-1 rounded-lg text-[11px] font-extrabold transition bg-orange-500 text-slate-950 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+            <span id="lbl-mode-coach">Koç</span>
           </button>
-          <button id="btn-mode-solo" type="button" aria-pressed="false" class="min-w-[44px] min-h-[44px] px-1.5 sm:px-2.5 py-1 rounded-lg text-[11px] font-extrabold transition text-slate-300 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400">
-            <span id="lbl-mode-solo"><span class="2xl:hidden">Solo</span><span class="hidden 2xl:inline">Bireysel</span></span>
+          <button id="btn-mode-solo" type="button" aria-pressed="false" class="min-w-[44px] min-h-[44px] px-2 py-1 rounded-lg text-[11px] font-extrabold transition text-slate-300 hover:text-white whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400">
+            <span id="lbl-mode-solo">Solo</span>
           </button>
         </div>
         <!-- Language Toggle -->
@@ -3616,9 +3616,9 @@
     function applyStaticI18n() {
       document.documentElement.lang = state.lang;
       const lmcHeader = document.getElementById('lbl-mode-coach');
-      if (lmcHeader) lmcHeader.innerHTML = state.lang === 'tr'? '<span class="2xl:hidden">Koç</span><span class="hidden 2xl:inline">Antrenör</span>': 'Coach';
+      if (lmcHeader) lmcHeader.textContent = state.lang === 'tr' ? 'Koç' : 'Coach';
       const lmsHeader = document.getElementById('lbl-mode-solo');
-      if (lmsHeader) lmsHeader.innerHTML = state.lang === 'tr'? '<span class="2xl:hidden">Solo</span><span class="hidden 2xl:inline">Bireysel</span>': 'Solo';
+      if (lmsHeader) lmsHeader.textContent = 'Solo';
       document.getElementById('brand-subtitle').textContent = t('brand_sub');
       const isTrStatic = state.lang === 'tr';
       document.title = isTrStatic
@@ -8282,9 +8282,9 @@
       // Sync bilingual labels
       const setTxt = (id, tr, en) => { const el = document.getElementById(id); if (el) el.textContent = lang === 'tr'? tr: en; };
       const lmc = document.getElementById('lbl-mode-coach');
-      if (lmc) lmc.innerHTML = state.lang === 'tr'? '<span class="2xl:hidden">Koç</span><span class="hidden 2xl:inline">Antrenör</span>': 'Coach';
+      if (lmc) lmc.textContent = state.lang === 'tr' ? 'Koç' : 'Coach';
       const lms = document.getElementById('lbl-mode-solo');
-      if (lms) lms.innerHTML = state.lang === 'tr'? '<span class="2xl:hidden">Solo</span><span class="hidden 2xl:inline">Bireysel</span>': 'Solo';
+      if (lms) lms.textContent = 'Solo';
       setTxt('hub-solo-title', 'Bireysel / Solo Antrenman (Sporcu & Veli)', 'Solo / Individual Training (Player & Parent)');
       setTxt('hub-solo-badge', 'YENİ • TEK KİŞİLİK', 'NEW • 1-PLAYER ONLY');
       setTxt('hub-solo-sub', '100 Tek Kişilik Çalışma (Ekipmanlı & Ekipmansız) • Evde Potasız & Parkta Tek Pota • 9 Hazır Rutin • Veli Kontrol İpuçları', '100 1-Player Drills (No-Gear & Equipment) • Home No-Hoop & Park 1-Hoop • 9 Ready Routines • Parent Check Tips');

@@ -210,7 +210,7 @@ test('P1/P2 audit regressions: email domain, player min bounds, tablet nav, smar
   assert.ok(html.includes('id="hoop-count-select"'), 'Hoop count filter must exist in Drills Library');
   assert.ok(html.includes('id="lab-attendance-drawer"'), 'Attendance & team splitter drawer must exist in Atölye');
   assert.ok(html.includes('id="lab-post-review-note"'), 'Post-session review note must exist in Atölye');
-  assert.ok(html.includes('class="hidden xl:flex items-center gap-0.5 2xl:gap-1 bg-slate-800/80'), 'Desktop nav must switch at xl to prevent 1024px overflow');
+  assert.ok(html.includes('class="hidden xl:flex items-center gap-0.5 bg-slate-800/80'), 'Desktop nav must switch at xl with compact spacing to prevent overlap');
   assert.ok(diagrams['off-14b'].defenders.some((d) => d.l === 'X2'), 'Spain PnR off-14b must include X2');
 
   for (const d of drills) {
