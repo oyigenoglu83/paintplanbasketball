@@ -200,7 +200,7 @@ test('P1/P2 audit regressions: email domain, player min bounds, tablet nav, smar
   const diagrams = readJson('data/diagrams.json');
 
   assert.equal(html.includes('paintplanbasketbol.com'), false, 'Legacy typo email domain must not appear');
-  assert.ok(html.includes('mailto:info@paintplan-basketball.com'), 'Official contact email must be present');
+  assert.ok(html.includes('mailto:info@paintplanbasketball.com'), 'Official contact email must be present');
   assert.ok(html.includes('function normalizeSearchText('), 'Turkish/synonym search normalizer must exist');
   assert.ok(html.includes('id="lab-u8-cap-notice"'), 'U8 60-min cap notice must exist in Atölye');
   assert.ok(html.includes('id="cd-tactical-board"'), 'Interactive tactical drawing board must exist in custom drill modal');
