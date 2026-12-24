@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=64" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=65" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -7139,9 +7139,43 @@
       return isTr? 'E-posta Profili': 'Email Profile';
     }
 
+    // Set while the coach is here from a "reset password" e-mail and has not chosen a new password yet
+    let _passwordResetPending = false;
+    let _unlinkArmed = false;
+    let _authFeedback = null;
+
+    function renderNewPasswordForm(body, isTr) {
+      if (document.getElementById('form-new-password')) return; // a sync re-render must not wipe what is being typed
+      body.innerHTML = `
+        <form id="form-new-password" class="space-y-3">
+          <h4 class="font-extrabold text-base text-slate-900">${isTr ? 'Yeni şifreni belirle' : 'Choose a new password'}</h4>
+          <p class="text-xs text-slate-600">${isTr ? 'Hesap:' : 'Account:'} <strong>${escHTML(state.account?.email || '')}</strong></p>
+          <div id="acc-auth-feedback" role="alert" aria-live="assertive" class="hidden rounded-xl border p-3 text-xs font-semibold leading-relaxed"></div>
+          <input type="text" name="username" autocomplete="username" value="${escHTML(state.account?.email || '')}" class="hidden" readonly />
+          <div>
+            <label for="new-password" class="block text-xs font-bold text-slate-700 mb-1">${isTr ? 'Yeni şifre' : 'New password'}</label>
+            <input id="new-password" name="new-password" autocomplete="new-password" required minlength="6" type="password" placeholder="${isTr ? 'En az 6 karakter' : 'At least 6 characters'}" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+          </div>
+          <div>
+            <label for="new-password-again" class="block text-xs font-bold text-slate-700 mb-1">${isTr ? 'Yeni şifre (tekrar)' : 'New password (again)'}</label>
+            <input id="new-password-again" name="new-password-again" autocomplete="new-password" required minlength="6" type="password" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+          </div>
+          <button id="btn-save-new-password" type="submit" class="w-full min-h-[44px] py-2.5 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Şifremi Kaydet' : 'Save Password'}</button>
+          <button id="btn-skip-new-password" type="button" class="w-full min-h-[44px] py-2 rounded-xl text-slate-700 font-bold text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Şimdi değil, eski şifrem kalsın' : 'Not now, keep my old password'}</button>
+        </form>
+      `;
+    }
+
+    // The panel is redrawn whenever a sync finishes; the message the coach is reading has to survive that
     function renderAccountModal() {
+      drawAccountModal();
+      if (_authFeedback) setAuthFeedback(_authFeedback.type, _authFeedback.message, false);
+    }
+
+    function drawAccountModal() {
       const body = document.getElementById('modal-account-body');
       const isTr = state.lang === 'tr';
+      if (_passwordResetPending) { renderNewPasswordForm(body, isTr); return; }
       if (state.account) {
         const activeProvider = state.account.authProvider || 'email';
         const linked = Array.isArray(state.account.linkedProviders)
@@ -7158,7 +7192,7 @@
                 <span class="text-[11px] font-semibold ${isLinked? 'text-emerald-700': 'text-slate-500'}">${isLinked? (isTr? 'Bağlı': 'Connected'): (isTr? 'Bağlı değil': 'Not linked')}</span>
               </div>
               <button type="button" class="link-provider-btn min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${isLinked? 'border border-slate-300 bg-white text-slate-700 hover:bg-rose-50 hover:text-rose-700 hover:border-rose-200': 'bg-slate-900 text-white hover:bg-slate-800'}" data-link-provider="${pid}">
-                ${isLinked? (isTr? 'Bağlantıyı Kaldır': 'Disconnect'): (isTr? 'Bağla': 'Connect')}
+                ${isLinked? (_unlinkArmed? (isTr? 'Emin misin? Kaldır': 'Sure? Disconnect'): (isTr? 'Bağlantıyı Kaldır': 'Disconnect')): (isTr? 'Bağla': 'Connect')}
               </button>
             </div>
           `;
@@ -7188,9 +7222,13 @@
           <div id="linked-accounts-panel" class="rounded-xl bg-slate-50 border border-slate-200 p-3">
             <div class="flex items-center justify-between gap-2 mb-1.5">
               <div class="font-extrabold text-[11px] uppercase tracking-wide text-slate-600">${isTr? 'Bağlı Hesaplar (Tek Tıkla Giriş)': 'Linked Accounts (One-Tap Sign-In)'}</div>
-              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-200 text-slate-700">${isTr? 'OAuth 2.0 Hazır': 'OAuth 2.0 Ready'}</span>
             </div>
             ${providerRows}
+            ${state.account.isCloud ? `<div class="flex items-center justify-between gap-2 pt-2">
+              <span class="text-xs font-bold text-slate-800">${isTr ? 'E-posta ve şifre' : 'Email and password'}</span>
+              <button id="btn-change-password" type="button" class="link-provider-btn shrink-0 min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 border border-slate-300 bg-white text-slate-800">${isTr ? 'Şifre Belirle / Değiştir' : 'Set / Change Password'}</button>
+            </div>` : ''}
+            <div id="acc-auth-feedback" role="alert" aria-live="assertive" class="hidden mt-2 rounded-xl border p-3 text-xs font-semibold leading-relaxed"></div>
           </div>
           ${state.account?.isAdmin ? `<button id="btn-account-open-monitoring" type="button" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-900 font-extrabold text-sm flex items-center justify-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
             <span aria-hidden="true">📊</span>
@@ -9564,6 +9602,7 @@
       }
     }
     function closeDialogAndRestoreFocus(modalId, opts = {}) {
+      if (modalId === 'modal-account') _authFeedback = null;
       const modal = document.getElementById(modalId);
       if (!modal || modal.classList.contains('hidden')) return;
       modal.classList.add('hidden');
@@ -13326,6 +13365,7 @@
           terms: Boolean(document.getElementById('acc-consent-terms')?.checked),
           waiver: Boolean(document.getElementById('acc-consent-waiver')?.checked),
         };
+        _authFeedback = null;
         state.authFormMode = authModeBtn.getAttribute('data-auth-mode') === 'signup' ? 'signup' : 'signin';
         renderAccountModal();
         const setVal = (id, v) => { const el = document.getElementById(id); if (el && v) el.value = v; };
@@ -13427,25 +13467,28 @@
       if (linkBtn && state.account) {
         const pid = linkBtn.getAttribute('data-link-provider');
         if (pid !== 'google') return;
-        const linked = Array.isArray(state.account.linkedProviders)? state.account.linkedProviders.filter(p => p === 'google'): [];
-        const idx = linked.indexOf('google');
-        if (idx >= 0) {
-          const hasEmailFallback = !state.account.authProvider || state.account.authProvider === 'email';
-          if (!hasEmailFallback) {
-            showToast(state.lang === 'tr'? 'Tek aktif giriş yöntemi Google olduğu için bağlantı kaldırılamaz.': 'Cannot disconnect Google because it is your only active sign-in method.');
-            return;
-          }
-          linked.splice(idx, 1);
-          state.account.linkedProviders = linked;
-          persistState();
-          showToast(state.lang === 'tr'? 'Google bağlantısı kaldırıldı.': 'Google disconnected.');
-        } else {
-          linked.push('google');
-          state.account.linkedProviders = linked;
-          persistState();
-          showToast(state.lang === 'tr'? '✅ Google hesabınız başarıyla bağlandı!': '✅ Google account linked!');
+        if (!state.account.isCloud || !isSupabaseReady()) {
+          setAuthFeedback('warning', state.lang === 'tr'
+            ? 'Şu an sunucuya ulaşılamıyor. İnternet bağlantını kontrol edip sayfayı yenile.'
+            : 'The server cannot be reached right now. Check your connection and reload.');
+          return;
         }
+        if ((state.account.linkedProviders || []).includes('google')) supabaseUnlinkGoogle();
+        else supabaseLinkGoogle();
+        return;
+      }
+
+      if (e.target.closest('#btn-change-password')) {
+        if (state.account?.email && isSupabaseReady()) supabaseResetPassword(state.account.email);
+        else setAuthFeedback('warning', state.lang === 'tr' ? 'Şu an sunucuya ulaşılamıyor.' : 'The server cannot be reached right now.');
+        return;
+      }
+
+      if (e.target.closest('#btn-skip-new-password')) {
+        _passwordResetPending = false;
         renderAccountModal();
+        closeDialogAndRestoreFocus('modal-account');
+        showToast(state.lang === 'tr' ? 'Şifren değişmedi, giriş yapıldı.' : 'Password unchanged, you are signed in.');
         return;
       }
 
@@ -13461,6 +13504,12 @@
         renderAll();
         return;
       }
+    });
+
+    document.getElementById('modal-account-body').addEventListener('submit', e => {
+      if (e.target.id !== 'form-new-password') return;
+      e.preventDefault();
+      submitNewPassword();
     });
 
     document.addEventListener('change', e => {
@@ -14062,6 +14111,7 @@
     // SUPABASE AUTH & CLOUD SYNC LAYER (CLIENT-SAFE PUBLISHABLE KEY ONLY)
     // =========================================================================
     const PENDING_CONSENTS_KEY = 'paintplan_pending_oauth_consents';
+    const PENDING_LINK_KEY = 'paintplan_pending_google_link';
     let _sbClient = null;
     let _sbSyncTimer = null;
     let _syncRun = null;        // running sync pass, if any
@@ -14462,6 +14512,14 @@
       };
       applyProfile(null);
       persistLocal();
+      let linkingFor = null;
+      try { linkingFor = sessionStorage.getItem(PENDING_LINK_KEY); sessionStorage.removeItem(PENDING_LINK_KEY); } catch (e) {}
+      if (linkingFor === user.id) {
+        const linkedNow = linkedProviders.includes('google');
+        showToast(linkedNow
+          ? (state.lang === 'tr' ? '✅ Google hesabın bağlandı.' : '✅ Google account linked.')
+          : (state.lang === 'tr' ? 'Google bağlanmadı. İstersen tekrar dene.' : 'Google was not linked. You can try again.'));
+      }
 
       let pendingConsents = null;
       try { pendingConsents = JSON.parse(sessionStorage.getItem(PENDING_CONSENTS_KEY) || 'null'); } catch (e) {}
@@ -14715,7 +14773,8 @@
       return ok;
     }
 
-    function setAuthFeedback(type, message) {
+    function setAuthFeedback(type, message, scroll = true) {
+      _authFeedback = message ? { type, message } : null;
       const box = document.getElementById('acc-auth-feedback');
       if (!box) return;
       if (!message) {
@@ -14732,13 +14791,50 @@
       const icon = type === 'error' ? '⚠️ ' : (type === 'warning' ? '⚠️ ' : (type === 'success' ? '✅ ' : 'ℹ️ '));
       box.className = `rounded-xl border p-3 text-xs font-semibold leading-relaxed ${palette[type] || palette.info}`;
       box.textContent = icon + message;
-      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (scroll) box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
-    function localizeAuthError(rawMsg) {
+    function localizeAuthError(rawMsg, code = '') {
       const isTr = state.lang === 'tr';
       const msg = String(rawMsg || '').trim();
       const lower = msg.toLowerCase();
+      const is = (c, text) => code === c || (text && lower.includes(text));
+      if (is('otp_expired', 'link is invalid or has expired')) {
+        return isTr
+          ? 'Bu bağlantının süresi dolmuş ya da daha önce kullanılmış. ' + (state.account ? 'Şifreni değiştirmek için aşağıdan yenisini isteyebilirsin.' : 'E-postanı yazıp "Şifremi Unuttum" ile yenisini iste.')
+          : 'This link has expired or was already used. Enter your email and use "Forgot Password?" to get a new one.';
+      }
+      if (is('manual_linking_disabled', 'manual linking is disabled')) {
+        return isTr
+          ? 'Buradan bağlama şu an kapalı. Google adresin bu hesabın e-postasıyla aynıysa çıkış yapıp "Google ile Devam Et"e bas; hesapların birleşir.'
+          : 'Linking from here is turned off. If your Google address matches this account\'s email, sign out and use "Continue with Google"; the accounts will be joined.';
+      }
+      if (is('identity_already_exists', 'already linked')) {
+        return isTr
+          ? 'Bu Google hesabı başka bir PaintPlan hesabına bağlı. Başka bir Google hesabı seç.'
+          : 'This Google account belongs to another PaintPlan account. Choose a different one.';
+      }
+      if (is('single_identity_not_deletable', 'at least 1 identity')) {
+        return isTr
+          ? 'Google tek giriş yolun olduğu için kaldırılamaz.'
+          : 'Google is your only way to sign in, so it cannot be removed.';
+      }
+      if (is('same_password', 'should be different from the old')) {
+        return isTr ? 'Yeni şifren eskisiyle aynı olamaz.' : 'Your new password must differ from the old one.';
+      }
+      if (is('over_email_send_rate_limit', 'email rate limit')) {
+        return isTr
+          ? 'Kısa sürede çok fazla e-posta istendi. Biraz bekleyip tekrar dene; gelmezse bir saat sonra yeniden iste.'
+          : 'Too many emails were requested. Wait a little and try again, or retry in an hour.';
+      }
+      if (code === 'access_denied') {
+        return isTr ? 'İşlem tamamlanmadı, izin verilmedi. İstersen tekrar dene.' : 'Not completed: permission was not given. You can try again.';
+      }
+      if (lower.includes('failed to fetch') || lower.includes('network')) {
+        return isTr ? 'Sunucuya ulaşılamadı. İnternet bağlantını kontrol edip tekrar dene.' : 'The server could not be reached. Check your connection and try again.';
+      }
+      const minLen = lower.match(/password should be at least (\d+)/);
+      if (minLen) return isTr ? `Şifre en az ${minLen[1]} karakter olmalıdır.` : `Password must be at least ${minLen[1]} characters.`;
       if (lower.includes('email not confirmed')) {
         return isTr
           ? 'E-posta adresin henüz doğrulanmamış. Gelen kutundaki (veya spam klasöründeki) doğrulama bağlantısına tıklayıp tekrar giriş yap.'
@@ -14777,18 +14873,108 @@
       if (error) setAuthFeedback('error', localizeAuthError(error.message));
     }
 
+    // The confirmation happens on Google's page; handleAuthReturn() reports the result when the coach is back
+    async function supabaseLinkGoogle() {
+      setAuthFeedback('', '');
+      const redirectTo = window.location.origin + window.location.pathname;
+      try { sessionStorage.setItem(PENDING_LINK_KEY, state.account.id); } catch (e) {}
+      const { error } = await _sbClient.auth.linkIdentity({ provider: 'google', options: { redirectTo } });
+      if (error) {
+        try { sessionStorage.removeItem(PENDING_LINK_KEY); } catch (e) {}
+        setAuthFeedback('error', localizeAuthError(error.message, error.code));
+      }
+    }
+
+    async function supabaseUnlinkGoogle() {
+      const isTr = state.lang === 'tr';
+      const userId = state.account.id;
+      if (!_unlinkArmed) {
+        _unlinkArmed = true;
+        renderAccountModal();
+        setTimeout(() => { if (_unlinkArmed) { _unlinkArmed = false; if (!_passwordResetPending) renderAccountModal(); } }, 5000);
+        return;
+      }
+      _unlinkArmed = false;
+      renderAccountModal();
+      const { data, error } = await _sbClient.auth.getUserIdentities();
+      if (state.account?.id !== userId) return;
+      if (error) { setAuthFeedback('error', localizeAuthError(error.message, error.code)); return; }
+      const identities = (data && data.identities) || [];
+      const google = identities.find(i => i.provider === 'google');
+      if (google && !identities.some(i => i.provider === 'email')) {
+        setAuthFeedback('warning', localizeAuthError('', 'single_identity_not_deletable'));
+        return;
+      }
+      if (google) {
+        const { error: unlinkError } = await _sbClient.auth.unlinkIdentity(google);
+        if (state.account?.id !== userId) return;
+        if (unlinkError) { setAuthFeedback('error', localizeAuthError(unlinkError.message, unlinkError.code)); return; }
+        try { await _sbClient.auth.refreshSession(); } catch (e) {} // the stored session still lists Google
+        if (state.account?.id !== userId) return;
+      }
+      state.account.linkedProviders = (state.account.linkedProviders || []).filter(p => p !== 'google');
+      persistLocal();
+      renderAccountModal();
+      showToast(isTr ? 'Google bağlantısı kaldırıldı.' : 'Google disconnected.');
+    }
+
+    // Reset e-mails and Google come back with their result in the URL hash. An error is taken out
+    // before the SDK starts, because the SDK would sign the coach out over it.
+    function takeAuthReturn() {
+      const p = new URLSearchParams(String(window.location.hash || '').replace(/^#/, ''));
+      if (p.get('type') === 'recovery' && p.get('access_token')) return { recovery: true };
+      if (!p.get('error') && !p.get('error_code')) return null;
+      try { window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search); } catch (e) {}
+      return { error: p.get('error_description') || p.get('error') || '', code: p.get('error_code') || p.get('error') || '' };
+    }
+
+    function showAuthReturnError(ret) {
+      try { sessionStorage.removeItem(PENDING_LINK_KEY); } catch (e) {}
+      renderAccountModal();
+      openDialogWithFocus('modal-account');
+      setAuthFeedback('error', localizeAuthError(ret.error, ret.code));
+    }
+
+    function askForNewPassword() {
+      _passwordResetPending = true;
+      renderAccountModal();
+      openDialogWithFocus('modal-account');
+      document.getElementById('new-password')?.focus();
+    }
+
+    async function submitNewPassword() {
+      const isTr = state.lang === 'tr';
+      const pass = document.getElementById('new-password').value;
+      if (pass.length < 6) { setAuthFeedback('warning', isTr ? 'Şifre en az 6 karakter olmalıdır.' : 'Password must be at least 6 characters.'); return; }
+      if (pass !== document.getElementById('new-password-again').value) {
+        setAuthFeedback('warning', isTr ? 'İki şifre aynı değil. Tekrar yaz.' : 'The two passwords do not match.');
+        return;
+      }
+      const btn = document.getElementById('btn-save-new-password');
+      btn.disabled = true;
+      setAuthFeedback('', '');
+      let error = null;
+      try { error = (await _sbClient.auth.updateUser({ password: pass })).error; } catch (e) { error = e; }
+      btn.disabled = false;
+      if (error) { setAuthFeedback('error', localizeAuthError(error.message, error.code)); return; }
+      _passwordResetPending = false;
+      renderAccountModal();
+      closeDialogAndRestoreFocus('modal-account');
+      showToast(isTr ? '✅ Yeni şifren kaydedildi, giriş yapıldı.' : '✅ New password saved, you are signed in.');
+    }
+
     async function supabaseResetPassword(email) {
       if (!_sbClient) return;
       setAuthFeedback('', '');
       const redirectTo = window.location.origin + window.location.pathname;
       const { error } = await _sbClient.auth.resetPasswordForEmail(email, { redirectTo });
       if (error) {
-        setAuthFeedback('error', localizeAuthError(error.message));
+        setAuthFeedback('error', localizeAuthError(error.message, error.code));
         return;
       }
       const okMsg = state.lang === 'tr'
-        ? `${email} adresine şifre sıfırlama bağlantısı gönderildi. Gelen kutunu (ve spam klasörünü) kontrol et!`
-        : `Password reset link sent to ${email}. Check your inbox (and spam folder)!`;
+        ? `${email} kayıtlıysa şifre bağlantısı birazdan gelir. Gelen kutuna ve spam klasörüne bak. Bağlantı yeni şifreni soracak.`
+        : `If ${email} is registered, a password link will arrive shortly. Check your inbox and spam folder. The link will ask for your new password.`;
       setAuthFeedback('success', okMsg);
       showToast('✉️ ' + okMsg);
     }
@@ -14827,6 +15013,8 @@
     }
 
     async function supabaseSignOut() {
+      _passwordResetPending = false;
+      _unlinkArmed = false;
       if (canSync() && hasUnsyncedContent()) {
         await Promise.race([syncStateToCloud(), new Promise(res => setTimeout(res, 5000))]);
       }
@@ -14846,6 +15034,7 @@
 
     // The session ended without the coach asking (expired, or signed out in another tab)
     function handleSessionEnded() {
+      _passwordResetPending = false;
       if (!state.ownerId) return;
       _sessionUserId = null;
       if (!document.getElementById('modal-live')?.classList.contains('hidden')) {
@@ -14860,6 +15049,7 @@
 
     async function initSupabaseIntegration() {
       const cfg = getSupabasePublicConfig();
+      const authReturn = cfg ? takeAuthReturn() : null;
       if (!cfg) return; // Unconfigured: stay silently in local-only mode
       try {
         await loadScriptOnce('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js');
@@ -14870,6 +15060,7 @@
           auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
         });
         _sbClient.auth.onAuthStateChange((event, session) => {
+          if (event === 'PASSWORD_RECOVERY') setTimeout(askForNewPassword, 0);
           if (session?.user) {
             // Outside the callback: supabase-js holds its auth lock while this runs
             setTimeout(() => hydrateFromSupabaseSession(session), 0);
@@ -14883,12 +15074,14 @@
         if (!document.getElementById('modal-account')?.classList.contains('hidden')) {
           renderAccountModal();
         }
+        if (authReturn?.error || authReturn?.code) showAuthReturnError(authReturn);
         if (typeof syncAndLoadRatings === 'function') syncAndLoadRatings();
         if (typeof flushPendingReports === 'function') flushPendingReports();
       } catch (err) {
         console.warn('[PaintPlan] Supabase initialization failed, continuing in local mode:', err);
         _sbClient = null;
         if (state.account?.isCloud) _cloudSyncState = 'error';
+        if (authReturn) showToast(state.lang === 'tr' ? 'Sunucuya ulaşılamadı. İnternetini kontrol edip bu sayfayı yenile.' : 'The server could not be reached. Check your connection and reload this page.');
       }
     }
 
