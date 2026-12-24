@@ -1,14 +1,15 @@
-const CACHE_NAME = 'paintplan-v67';
+const CACHE_NAME = 'paintplan-v68';
 
 const CORE_ASSETS = [
   './',
   './index.html',
+  './privacy.html',
   './manifest.json',
   './supabase-config.js',
   './icon.svg',
   './icon-192.png',
   './icon-512.png',
-  './vendor/tailwind.min.css?v=67',
+  './vendor/tailwind.min.css?v=68',
   './vendor/lucide.min.js',
   './vendor/supabase-2.121.0.min.js',
   './vendor/fonts/inter-v21-latin.woff2',
@@ -66,16 +67,20 @@ self.addEventListener('fetch', (event) => {
   // Network-first for HTML page navigations so deploys update immediately while staying offline-safe
   const isHtmlNav = req.mode === 'navigate' || (url.origin === self.location.origin && (url.pathname === '/' || url.pathname.endsWith('/index.html')));
   if (isHtmlNav) {
+    // Each page keeps its own offline copy; only the app itself may be stored as index.html
+    const scopePath = new URL('./', self.location.href).pathname;
+    const isApp = url.origin === self.location.origin && (url.pathname === scopePath || url.pathname === scopePath + 'index.html');
+    const pageKey = isApp ? './index.html' : url.origin + url.pathname;
     event.respondWith(
       fetch(req)
         .then((res) => {
           if (res && res.status === 200) {
             const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy)).catch(() => {});
+            caches.open(CACHE_NAME).then((cache) => cache.put(pageKey, copy)).catch(() => {});
           }
           return res;
         })
-        .catch(() => caches.match('./index.html'))
+        .catch(async () => (await caches.match(pageKey)) || caches.match('./index.html'))
     );
     return;
   }
