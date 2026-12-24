@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=71" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=72" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <!-- Inter is served from this site, so visitors' IP addresses do not go to a font service -->
@@ -1772,11 +1772,11 @@
       <div class="no-print bg-white rounded-2xl border border-slate-200 p-2 shadow-sm flex flex-wrap items-center gap-2">
         <button type="button" data-hub="plans" aria-pressed="true" class="coach-hub-btn min-h-[44px] flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1 bg-slate-900 text-white">
           <span>📋</span>
-          <span id="lbl-hub-plans">Antrenman Programlarım</span>
+          <span id="lbl-hub-plans">Programlar</span>
         </button>
         <button type="button" data-hub="athletes" aria-pressed="false" class="coach-hub-btn min-h-[44px] flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1 bg-slate-100 text-slate-700 hover:bg-slate-200">
           <span>🏀</span>
-          <span id="lbl-hub-athletes">Takım, Sporcu &amp; Performans Raporları</span>
+          <span id="lbl-hub-athletes">Sporcular</span>
           <span id="athletes-count-badge" class="px-1.5 py-0.5 rounded-md bg-orange-700 text-white text-[10px] font-extrabold tabular-nums">0</span>
         </button>
       </div>
@@ -1796,24 +1796,6 @@
               <i data-lucide="sparkles" class="w-3.5 h-3.5 text-orange-500"></i>
               <span data-i18n="btn_load_template">Örnek Program Yükle</span>
             </button>
-            <details id="plans-backup-drawer" class="relative">
-              <summary id="btn-plans-backup-summary" aria-label="Program yedekleme seçenekleri" class="list-none cursor-pointer min-h-[44px] min-w-[44px] px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1.5 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-                <i data-lucide="hard-drive" class="w-3.5 h-3.5 text-slate-500 shrink-0"></i>
-                <span id="lbl-plans-backup-text">Yedekle</span>
-                <span class="text-[10px] text-slate-500" aria-hidden="true">▾</span>
-              </summary>
-              <div class="absolute left-0 sm:left-auto sm:right-0 top-full mt-1.5 z-20 w-48 max-w-[calc(100vw-2rem)] p-2 rounded-xl bg-white border border-slate-200 shadow-lg flex flex-col gap-1.5">
-                <button id="btn-export-json" type="button" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" title="Programları JSON Yedekle">
-                  <i data-lucide="download" class="w-3.5 h-3.5 text-slate-500 shrink-0"></i>
-                  <span id="lbl-export-json">Yedek İndir</span>
-                </button>
-                <label id="lbl-import-json-wrap" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer focus-within:ring-2 focus-within:ring-orange-500" title="JSON Program Yükle">
-                  <i data-lucide="upload" class="w-3.5 h-3.5 text-slate-500 shrink-0"></i>
-                  <span id="lbl-import-json">Yedek Yükle</span>
-                  <input id="inp-import-json" type="file" accept=".json,application/json" class="hidden" />
-                </label>
-              </div>
-            </details>
           </div>
         </div>
 
@@ -1828,7 +1810,7 @@
         <!-- Search & filters across every saved plan -->
         <div id="plans-filter-bar" class="hidden space-y-2">
           <input id="plans-search" type="search" autocomplete="off" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" />
-          <div class="grid grid-cols-2 gap-2">
+          <div id="plans-filter-selects" class="grid grid-cols-2 gap-2">
             <select id="plans-team-filter" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-slate-200 bg-white text-xs font-bold text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></select>
             <select id="plans-when-filter" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-slate-200 bg-white text-xs font-bold text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></select>
           </div>
@@ -1846,6 +1828,26 @@
 
         <!-- Monthly Skill Balance & Blind-Spot Radar -->
         <div id="blindspot-radar-box" class="rounded-2xl bg-slate-900 text-white p-4 space-y-3"></div>
+
+        <!-- Backup (rarely used, so it sits at the bottom) -->
+        <details id="plans-backup-drawer" class="border-t border-slate-200 pt-3">
+          <summary id="btn-plans-backup-summary" aria-label="Program yedekleme seçenekleri" class="list-none cursor-pointer min-h-[44px] px-1 py-2 rounded-xl hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1.5 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
+            <i data-lucide="hard-drive" class="w-3.5 h-3.5 text-slate-500 shrink-0"></i>
+            <span id="lbl-plans-backup-text">Programları Yedekle</span>
+            <span class="text-[10px] text-slate-500" aria-hidden="true">▾</span>
+          </summary>
+          <div class="mt-1.5 grid grid-cols-2 gap-1.5">
+            <button id="btn-export-json" type="button" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" title="Programları JSON Yedekle">
+              <i data-lucide="download" class="w-3.5 h-3.5 text-slate-500 shrink-0"></i>
+              <span id="lbl-export-json">Yedek İndir</span>
+            </button>
+            <label id="lbl-import-json-wrap" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer focus-within:ring-2 focus-within:ring-orange-500" title="JSON Program Yükle">
+              <i data-lucide="upload" class="w-3.5 h-3.5 text-slate-500 shrink-0"></i>
+              <span id="lbl-import-json">Yedek Yükle</span>
+              <input id="inp-import-json" type="file" accept=".json,application/json" class="hidden" />
+            </label>
+          </div>
+        </details>
       </div>
 
       <!-- ATHLETE ROSTER & PERFORMANCE MEASUREMENT HUB -->
@@ -2678,7 +2680,7 @@
         tab_monthly: 'Aylık',
         plans_empty: 'Bu periyotta henüz kayıtlı programın yok.',
         plans_empty_sub: 'Antrenman Atölyesi\'nde program oluşturup kaydedebilir veya hazır bir örnek yükleyebilirsin.',
-        btn_edit_in_lab: 'Atölyede Aç',
+        btn_edit_in_lab: 'Düzenle',
         btn_delete: 'Sil',
         curr_eyebrow: 'Uluslararası Altyapı Gelişim Sistemi • LTAD',
         curr_title: '8–16 Yaş Uzun Vadeli Gelişim Müfredatı',
@@ -2844,7 +2846,7 @@
         tab_monthly: 'Monthly',
         plans_empty: 'No saved plans in this period yet.',
         plans_empty_sub: 'Build and save a session in Practice Lab or load a ready-made sample template.',
-        btn_edit_in_lab: 'Open in Lab',
+        btn_edit_in_lab: 'Edit',
         btn_delete: 'Delete',
         curr_eyebrow: 'International Youth Development System • LTAD',
         curr_title: 'Ages 8–16 Long-Term Development Curriculum',
@@ -3950,8 +3952,8 @@
       const drillsH2 = document.getElementById('drills-list-heading');
       if (drillsH2) drillsH2.textContent = isTrStatic ? 'Dril Kartları' : 'Drill Cards';
       const staticTextMap = {
-        'lbl-hub-plans': isTrStatic? 'Antrenman Programlarım': 'My Practice Plans',
-        'lbl-hub-athletes': isTrStatic? 'Takım, Sporcu & Performans Raporları': 'Teams, Athletes & Performance Reports',
+        'lbl-hub-plans': isTrStatic? 'Programlar': 'Plans',
+        'lbl-hub-athletes': isTrStatic? 'Sporcular': 'Athletes',
         'lbl-export-json': isTrStatic? 'Yedek İndir': 'Export Backup',
         'lbl-import-json': isTrStatic? 'Yedek Yükle': 'Import Backup',
         'lbl-roster-title': isTrStatic? 'Takım Kadrosu, Sporcu Kayıt & Performans Ölçümleri': 'Team Roster, Athlete Registry & Performance Tests',
@@ -4140,7 +4142,7 @@
         'btn-plans-backup-summary': { aria: isTrStatic? 'Program yedekleme seçenekleri': 'Plan backup options' }
       };
       const lblPlansBackupEl = document.getElementById('lbl-plans-backup-text');
-      if (lblPlansBackupEl) lblPlansBackupEl.textContent = isTrStatic? 'Yedekle': 'Backup';
+      if (lblPlansBackupEl) lblPlansBackupEl.textContent = isTrStatic? 'Programları Yedekle': 'Back Up Plans';
       const liveTextMap = {
         'btn-live-water': isTrStatic ? '💧 20sn Su' : '💧 20s Water',
         'btn-live-plus30': isTrStatic ? '+30 sn' : '+30s',
@@ -5648,7 +5650,10 @@
       const bar = document.getElementById('plans-filter-bar');
       if (!bar) return;
       const isTr = state.lang === 'tr';
-      bar.classList.toggle('hidden', !state.savedPlans.length);
+      bar.classList.toggle('hidden', !state.savedPlans.length && !isPlanFilterActive());
+      // A short list needs no team or date filter; keep them while one is on so it can be changed back
+      const filtering = (state.planTeamFilter || 'all') !== 'all' || (state.planWhenFilter || 'all') !== 'all';
+      document.getElementById('plans-filter-selects').classList.toggle('hidden', state.savedPlans.length <= 5 && !filtering);
       const inp = document.getElementById('plans-search');
       inp.placeholder = isTr ? 'Programlarımda ara: başlık, not, dril...' : 'Search my plans: title, note, drill...';
       inp.setAttribute('aria-label', isTr ? 'Kayıtlı programlarda ara' : 'Search saved plans');
@@ -6232,7 +6237,56 @@
       return { ranked, totalLoggedMins: Object.values(totals).reduce((s, v) => s + v, 0) };
     }
 
+    // Second row of a plan card: print and parents one tap away with written labels;
+    // copy and delete open on request, so a stray tap cannot delete a plan
+    function planCardExtras(plan, sIdx, { day = true, whole = true, multi = false } = {}) {
+      const isTr = state.lang === 'tr';
+      const at = `data-plan-id="${escHTML(plan.id)}"`;
+      const cls = 'min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border text-xs font-bold whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500';
+      const plain = `${cls} border-slate-200 bg-white hover:bg-slate-100 text-slate-700`;
+      return `
+        <div class="plan-extras w-full flex flex-wrap items-center gap-1.5">
+          ${day ? `
+          <button type="button" class="plan-print-btn ${plain}" ${at} data-session-idx="${sIdx}">🖨 ${isTr ? 'Yazdır' : 'Print'}</button>
+          <button type="button" class="plan-parent-wa-btn ${plain}" ${at} data-session-idx="${sIdx}">💬 ${isTr ? 'Veliye Gönder' : 'To Parents'}</button>` : ''}
+          ${whole ? `
+          <button type="button" class="plan-more-btn ${plain}" aria-expanded="false">${multi ? (isTr ? 'Program seçenekleri' : 'Plan options') : (isTr ? 'Diğer' : 'More')} <span class="text-[10px] text-slate-500" aria-hidden="true">▾</span></button>
+          <div class="plan-more-panel hidden w-full">
+            <div class="flex items-center gap-1.5">
+              <button type="button" class="plan-dup-btn ${plain}" ${at}>⧉ ${multi ? (isTr ? 'Programı Kopyala' : 'Copy Plan') : (isTr ? 'Kopyala' : 'Copy')}</button>
+              <button type="button" class="plan-delete-btn ${cls} border-rose-200 bg-white text-rose-600 hover:bg-rose-50" ${at}>${multi ? (isTr ? 'Programı Sil' : 'Delete Plan') : t('btn_delete')}</button>
+            </div>
+          </div>` : ''}
+        </div>`;
+    }
+    // Opening the menu can scroll the page, so the second tap of a double tap may land on Delete:
+    // taps right after opening are ignored
+    function planMoreJustOpened(btn) {
+      const panel = btn.closest('.plan-extras')?.querySelector('.plan-more-panel');
+      return Boolean(panel) && performance.now() - Number(panel.dataset.openedAt || -1e6) < 800;
+    }
+    function togglePlanMore(btn) {
+      if (planMoreJustOpened(btn)) return;
+      const panel = btn.closest('.plan-extras').querySelector('.plan-more-panel');
+      const open = panel.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (!open) {
+        delete panel.dataset.openedAt;
+        return;
+      }
+      panel.dataset.openedAt = performance.now();
+      // Keep the opened choices clear of the fixed bottom bar
+      const nav = document.getElementById('coach-mobile-nav');
+      const navTop = nav && nav.getBoundingClientRect().height ? nav.getBoundingClientRect().top : window.innerHeight;
+      const hiddenBy = panel.getBoundingClientRect().bottom + 12 - navTop;
+      if (hiddenBy > 0) window.scrollBy({ top: hiddenBy, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+
     function renderSavedPlans() {
+      // Samples help an empty tab, whose text offers one; the lab keeps its own sample picker
+      document.getElementById('btn-load-template').classList.toggle('hidden', state.planPeriodTab === 'calendar'
+        ? state.savedPlans.length > 0
+        : (isPlanFilterActive() || state.savedPlans.some(p => p.period === state.planPeriodTab)));
       const radarEl = document.getElementById('blindspot-radar-box');
       if (radarEl) {
         const { ranked, totalLoggedMins } = computeBlindSpotCategories();
@@ -6245,7 +6299,7 @@
             <div class="flex items-center justify-between gap-2.5">
               <div class="min-w-0">
                 <div class="text-[10px] font-extrabold uppercase tracking-wider text-orange-400">
-                  🎯 ${state.lang === 'tr'? 'Kör Nokta Radarı': 'Blind-Spot Radar'}
+                  🎯 ${state.lang === 'tr'? 'Az Çalışılan Beceriler': 'Least-Practiced Skills'}
                 </div>
                 <p class="text-xs text-slate-200 truncate">
                   ${state.lang === 'tr'? 'İlk planını kaydettiğinde beceri dengesi burada oluşur.': 'Skill balance appears here once you save your first plan.'}
@@ -6262,7 +6316,7 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div class="space-y-1">
               <div class="text-[10px] font-extrabold uppercase tracking-wider text-orange-400">
-                🎯 ${state.lang === 'tr'? 'Beceri Dengesi & Kör Nokta Radarı': 'Skill Balance & Blind-Spot Radar'}
+                🎯 ${state.lang === 'tr'? 'Az Çalışılan Beceriler': 'Least-Practiced Skills'}
               </div>
               <p class="text-xs sm:text-sm font-bold text-white">
                 ${state.lang === 'tr'
@@ -6396,11 +6450,10 @@
                       }).join('')}
                     </div>
                     <div class="flex flex-wrap items-center gap-1.5 pt-1">
-                      <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">▶ ${isTr ? 'Canlı Başlat' : 'Start Live'}</button>
+                      <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">▶ ${isTr ? 'Başlat' : 'Start'}</button>
                       <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
-                      <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">✏️ ${isTr ? 'Atölyede Düzenle' : 'Edit in Lab'}</button>
-                      <button type="button" class="plan-print-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}" title="${t('btn_print')}" aria-label="${t('btn_print')}">🖨</button>
-                      <button type="button" class="plan-parent-wa-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl bg-green-50 border border-green-200 text-green-700 hover:bg-green-100 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}" title="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}" aria-label="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}">💬</button>
+                      <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">${t('btn_edit_in_lab')}</button>
+                      ${planCardExtras(plan, sIdx, { whole: false })}
                     </div>
                   </article>
                 `;
@@ -6486,13 +6539,10 @@
                 </div>
               </div>
               <div class="flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-200">
-                <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">▶ ${isTr? 'Canlı Başlat': 'Start Live'}</button>
+                <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">▶ ${isTr? 'Başlat': 'Start'}</button>
                 <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
                 <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">${t('btn_edit_in_lab')}</button>
-                <button type="button" class="plan-print-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0" title="${t('btn_print')}" aria-label="${t('btn_print')}">🖨</button>
-                <button type="button" class="plan-parent-wa-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl bg-green-50 border border-green-200 text-green-700 hover:bg-green-100 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0" title="${isTr? 'Veli WhatsApp Özeti': 'Parent WhatsApp Recap'}" aria-label="${isTr? 'Veli WhatsApp Özeti': 'Parent WhatsApp Recap'}">💬</button>
-                <button type="button" class="plan-dup-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" title="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}" aria-label="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}">⧉</button>
-                <button type="button" class="plan-delete-btn min-h-[44px] py-2 px-2.5 rounded-xl border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}">${t('btn_delete')}</button>
+                ${planCardExtras(plan, 0)}
               </div>
             </article>
           `;
@@ -6559,11 +6609,10 @@
                 }).join('')}
               </div>
               <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100">
-                <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">▶ ${isTr ? 'Bu Günü Başlat' : 'Start This Day'}</button>
+                <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">▶ ${isTr ? 'Başlat' : 'Start'}</button>
                 <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
-                <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">✏️ ${isTr ? 'Günü Düzenle' : 'Edit Day'}</button>
-                <button type="button" class="plan-print-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}" title="${t('btn_print')}" aria-label="${t('btn_print')}">🖨</button>
-                <button type="button" class="plan-parent-wa-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl bg-green-50 border border-green-200 text-green-700 hover:bg-green-100 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}" title="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}" aria-label="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}">💬</button>
+                <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">${t('btn_edit_in_lab')}</button>
+                ${planCardExtras(plan, expandedIdx, { whole: false })}
               </div>
             </div>
           `;
@@ -6590,10 +6639,10 @@
               ${expandedDayHtml}
             </div>
             <div class="flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-indigo-100">
-              <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx >= 0 ? expandedIdx : 0}">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
-              <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx >= 0 ? expandedIdx : 0}">${t('btn_edit_in_lab')}</button>
-              <button type="button" class="plan-dup-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" title="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}" aria-label="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}">⧉</button>
-              <button type="button" class="plan-delete-btn min-h-[44px] py-2 px-2.5 rounded-xl border border-rose-200 bg-white text-rose-600 hover:bg-rose-50 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}">${t('btn_delete')}</button>
+              ${expandedIdx >= 0 ? '' : `
+              <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
+              <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">${t('btn_edit_in_lab')}</button>`}
+              ${planCardExtras(plan, 0, { day: false, multi: true })}
             </div>
           </article>
         `;
@@ -10690,7 +10739,11 @@
     function buildParentWhatsAppSummary(planTitle, team, date, items) {
       const resolved = (items || []).map(it => getItemById(it.drillId)).filter(Boolean);
       const totalMin = (items || []).reduce((s, it) => s + Number(it.duration || 10), 0);
-      const focusNames = [...new Set(resolved.slice(0, 4).map(d => d.title[state.lang]))].join(', ');
+      const focusNames = [...new Set(resolved.map(d => d.title[state.lang]))].join(', ');
+      // Sent before the practice day, it must not talk about it as if it had happened
+      const nowISO = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10); // fresh: the app may stay open overnight
+      const upcoming = Boolean(date) && date > nowISO;
+      const isToday = !date || date === nowISO;
       const outcomeHighlights = [...new Set(resolved.slice(0, 3).map(d => d.outcomes[state.lang]))].join(' • ');
       const hwCandidate = resolved.find(d => ['ballhandling', 'footwork'].includes(d.cat) || d.pillar === 'mobility' || d.focus === 'dribble') || resolved[0];
       const hwText = hwCandidate
@@ -10702,20 +10755,20 @@
           `🏀 *Veli Antrenman Özeti & Ev Tekrarı*`,
           `📅 *Tarih:* ${date || todayISO} | *Grup:* ${team} (${totalMin} dk)`,
           `📋 *Antrenman:* ${planTitle}`,
-          `✅ *Bugün Çalışılanlar:* ${focusNames}`,
+          `${upcoming ? '📌 *Çalışılacaklar:*' : (isToday ? '✅ *Bugün Çalışılanlar:*' : '✅ *Çalışılanlar:*')} ${focusNames}`,
           `🎯 *Gelişim Kazanımı:* ${outcomeHighlights}`,
           `🏠 *5 Dakikalık Ev / Bahçe Ödevi (Potasız):* ${hwText}`,
-          `👏 Sporcularımızın gayreti harikaydı! — *${coachSignature}*`
+          `${upcoming ? '🏀 Antrenmanda görüşmek üzere!' : '👏 Sporcularımızın gayreti harikaydı!'} — *${coachSignature}*`
         ].join('\n');
       }
       return [
         `🏀 *Parent Practice Recap & 5-Min Home Drill*`,
         `📅 *Date:* ${date || todayISO} | *Team:* ${formatTeamLabelForLang(team, 'en')} (${totalMin} min)`,
         `📋 *Session:* ${planTitle}`,
-        `✅ *Today's Focus:* ${focusNames}`,
+        `${upcoming ? '📌 *Planned Drills:*' : (isToday ? "✅ *Today's Focus:*" : '✅ *Practiced:*')} ${focusNames}`,
         `🎯 *Key Outcomes:* ${outcomeHighlights}`,
         `🏠 *5-Minute Home Homework (No Hoop Needed):* ${hwText}`,
-        `👏 Great effort from the players today! — *${coachSignature}*`
+        `${upcoming ? '🏀 See you at practice!' : (isToday ? '👏 Great effort from the players today!' : '👏 Great effort from the players!')} — *${coachSignature}*`
       ].join('\n');
     }
 
@@ -13121,7 +13174,7 @@
         state.labPeriod = 'daily';
         state.labItems = chosen.map(x => ({ drillId: x.id, duration: x.duration, customNote: '' }));
         document.getElementById('lab-plan-title').value = state.lang === 'tr'
-? `Kör Nokta Gelişim İdmanı: ${getCat(c1).tr} & ${getCat(c2).tr}`
+? `Eksik Beceri İdmanı: ${getCat(c1).tr} & ${getCat(c2).tr}`
 : `Blind-Spot Focus Session: ${getCat(c1).en} & ${getCat(c2).en}`;
         persistState();
         renderAll();
@@ -13260,6 +13313,12 @@
         return;
       }
 
+      const morePlanBtn = e.target.closest('.plan-more-btn');
+      if (morePlanBtn) {
+        togglePlanMore(morePlanBtn);
+        return;
+      }
+
       const printPlanBtn = e.target.closest('.plan-print-btn');
       if (printPlanBtn) {
         const plan = state.savedPlans.find(p => p.id === printPlanBtn.dataset.planId);
@@ -13299,6 +13358,7 @@
 
       const dupPlanBtn = e.target.closest('.plan-dup-btn');
       if (dupPlanBtn) {
+        if (planMoreJustOpened(dupPlanBtn)) return;
         const plan = state.savedPlans.find(p => p.id === dupPlanBtn.dataset.planId);
         if (plan) {
           const copyPlan = {
@@ -13347,6 +13407,7 @@
 
       const delPlanBtn = e.target.closest('.plan-delete-btn');
       if (delPlanBtn) {
+        if (planMoreJustOpened(delPlanBtn)) return;
         deleteWithUndo('savedPlans', delPlanBtn.dataset.planId, renderSavedPlans,
           p => state.lang === 'tr' ? `"${p.title}" silindi.` : `"${p.title}" deleted.`);
         return;
@@ -13821,7 +13882,7 @@
           <h4 class="font-extrabold text-slate-900">4. İzin verilmeyen kullanım</h4>
           <p>Çalışma metinlerini ve diyagramları otomatik araçlarla toplu kopyalamak, izinsiz çoğaltıp satmak ve uygulamanın güvenliğini bozmaya çalışmak yasaktır.</p>
           <h4 class="font-extrabold text-slate-900">5. Hizmetin sürekliliği</h4>
-          <p>Uygulamayı çalışır tutmak için özen gösteririz, ancak kesintisiz olacağını garanti etmeyiz. Önemli planlarınızı “Yedekle” menüsünden indirmenizi öneririz.</p>
+          <p>Uygulamayı çalışır tutmak için özen gösteririz, ancak kesintisiz olacağını garanti etmeyiz. Önemli planlarınızı “Programları Yedekle” bölümünden indirmenizi öneririz.</p>
           <h4 class="font-extrabold text-slate-900">6. Değişiklik ve uyuşmazlık</h4>
           <p>Şartlar değişirse uygulamada duyururuz. Türk hukuku uygulanır. Tüketicilerin Tüketici Hakem Heyeti ve Tüketici Mahkemesi’ne başvuru hakkı saklıdır.</p>
         `,
