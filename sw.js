@@ -1,4 +1,4 @@
-const CACHE_NAME = 'paintplan-v59';
+const CACHE_NAME = 'paintplan-v60';
 
 const CORE_ASSETS = [
   './',
@@ -8,7 +8,7 @@ const CORE_ASSETS = [
   './icon.svg',
   './icon-192.png',
   './icon-512.png',
-  './vendor/tailwind.min.css?v=59',
+  './vendor/tailwind.min.css?v=60',
   './vendor/lucide.min.js',
   './data/diagrams.json',
   './data/drills.json',

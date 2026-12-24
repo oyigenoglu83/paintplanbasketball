@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=59" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=60" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14193,7 +14193,8 @@
       }
       const kept = detachAccountData();
       if (_sbClient) {
-        try { await _sbClient.auth.signOut(); } catch (e) {}
+        // This device only: the default scope signs the coach out everywhere
+        try { await _sbClient.auth.signOut({ scope: 'local' }); } catch (e) {}
       }
       // Offline sign-out leaves the token behind and would sign the coach back in on reload
       try {

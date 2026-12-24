@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'index.html'), 'utf8');
 const core = html.match(/\/\/ <pp-sync-core>[^\n]*\n([\s\S]*?)\/\/ <\/pp-sync-core>/);
@@ -59,4 +60,16 @@ test('favourites merge additions and removals from both sides', () => {
 test('viewing another day is not a draft change', () => {
   const sessions = [{ date: '1', items: [{ drillId: 'x', duration: 5 }] }, { date: '2', items: [] }];
   assert.equal(ppDraftKey({ items: [], sessions, idx: 0 }), ppDraftKey({ items: [{ drillId: 'x' }], sessions, idx: 1 }));
+});
+
+test('signing out ends the session on this device only', () => {
+  const calls = html.match(/auth\.signOut\([^)]*\)/g) || [];
+  assert.ok(calls.length > 0);
+  calls.forEach((c) => assert.match(c, /scope: 'local'/));
+});
+
+test('inline scripts in index.html parse without syntax errors', () => {
+  const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  assert.ok(scripts.length > 0);
+  scripts.forEach((code) => assert.doesNotThrow(() => new vm.Script(code)));
 });
