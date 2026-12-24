@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=61" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=62" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1619,6 +1619,7 @@
                   <span class="text-[11px] font-bold text-emerald-800" aria-hidden="true">▾</span>
                 </summary>
                 <div class="pt-2 pb-2 space-y-2.5 text-xs">
+                  <p id="lab-log-target" class="text-[11px] font-bold text-emerald-900"></p>
                   <div class="space-y-1.5">
                     <label for="att-player-names" class="block font-bold text-slate-800">Salona Gelen Oyuncular (virgül veya satır ile yaz)</label>
                     <textarea id="att-player-names" rows="2" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-emerald-200 bg-white text-xs font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" placeholder="Örn: Ali, Mehmet, Can, Efe, Mert, Arda, Demir, Kerem"></textarea>
@@ -3273,7 +3274,7 @@
     // Title, notes, team and date of the draft live in form fields; keep them with the draft
     function captureLabMeta() {
       const v = id => document.getElementById(id)?.value || '';
-      return { title: v('lab-plan-title'), notes: v('lab-plan-notes'), team: v('lab-team-select'), date: v('lab-plan-date') };
+      return { title: v('lab-plan-title'), notes: v('lab-plan-notes'), team: v('lab-team-select'), date: v('lab-plan-date'), log: state.draftLog || null };
     }
     function applyLabMeta(meta) {
       const m = meta || {};
@@ -3281,6 +3282,7 @@
       set('lab-plan-title', m.title || '');
       set('lab-plan-notes', m.notes || '');
       set('lab-plan-date', m.date || todayISO);
+      state.draftLog = m.log || null;
       const teamEl = document.getElementById('lab-team-select');
       if (teamEl && m.team && Array.from(teamEl.options).some(o => o.value === m.team)) teamEl.value = m.team;
     }
@@ -3365,6 +3367,7 @@
       labEditingPlanId: persisted?.labEditingPlanId || null,
       labMeta: persisted?.labMeta || null,
       labMetaReady: false,
+      draftLog: null, // attendance and review note of a draft that is not saved yet
       ownerId: persisted?.ownerId || (persisted?.account?.isCloud ? persisted.account.id : null) || null,
       syncBase: persisted?.syncBase || null,
       planExpandedDay: {},
@@ -5279,6 +5282,7 @@
       const d = getDraft();
       const atRisk = getEditedPlan() ? hasUnsavedEdits() : (ppDraftHasItems(d) && !isDraftSaved(d));
       if (ppDraftHasItems(d)) pushLabUndoSnapshot({ whole: true });
+      state.draftLog = null; // the next plan starts with its own log
       return atRisk;
     }
     function offerParkedDraft(atRisk) {
@@ -5337,6 +5341,7 @@
         if (!words.length) return true;
         const hay = normalizeSearchText([
           plan.title, plan.notes, plan.team, formatTeamLabelForLang(plan.team, state.lang),
+          ...Object.values(plan.log || {}).flatMap(l => [l.note || '', ...(l.present || [])]),
           ...getPlanSessions(plan).flatMap(s => [formatFullDateLabel(s.date, state.lang), ...(s.items || []).flatMap(it => {
             const d = getItemById(it.drillId);
             return d ? [d.title.tr, d.title.en, it.customNote || ''] : [];
@@ -5367,6 +5372,86 @@
       document.getElementById('plans-filter-result').classList.toggle('hidden', !active);
       document.getElementById('plans-filter-count').textContent = isTr ? `${count} program bulundu` : `${count} plan${count === 1 ? '' : 's'} found`;
       document.getElementById('btn-plans-filter-clear').textContent = isTr ? 'Temizle' : 'Clear';
+    }
+
+    // ---- Practice log: attendance, review note and "done", stored on the plan per date
+    function parseNames(text) {
+      return String(text || '').split(/[\n,;]+/).map(x => x.trim()).filter(Boolean);
+    }
+    function isLogEmpty(log) {
+      return !log || !(log.done || (log.note || '').trim() || (log.present || []).length);
+    }
+    function getPlanLog(plan, date) {
+      return (plan && plan.log && plan.log[date]) || null;
+    }
+    function setPlanLog(planId, date, patch) {
+      const idx = state.savedPlans.findIndex(p => p.id === planId);
+      if (idx < 0) return false;
+      const log = { ...(state.savedPlans[idx].log || {}) };
+      const entry = { ...(log[date] || {}), ...patch };
+      if (isLogEmpty(entry)) delete log[date]; else log[date] = entry;
+      state.savedPlans[idx] = { ...state.savedPlans[idx], log };
+      return persistState();
+    }
+    function logBadge(plan, date) {
+      const log = getPlanLog(plan, date);
+      if (isLogEmpty(log)) return '';
+      const isTr = state.lang === 'tr';
+      const n = (log.present || []).length;
+      const parts = log.done ? [isTr ? '✓ Yapıldı' : '✓ Done'] : [];
+      if (n) parts.push(isTr ? `${n} oyuncu` : `${n} players`);
+      if ((log.note || '').trim()) parts.push('📝');
+      return `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">${parts.join(' • ')}</span>`;
+    }
+    // Where the lab drawer writes: the saved plan's day being edited, or the draft itself
+    function getLabLogTarget() {
+      const plan = getEditedPlan();
+      if (!plan) return null;
+      const sessions = getPlanSessions(plan);
+      const idx = Math.min(Number(state.labActiveSessionIdx || 0), sessions.length - 1);
+      return { planId: plan.id, date: sessions[idx].date, log: getPlanLog(plan, sessions[idx].date) };
+    }
+    function writeLabLog(patch) {
+      const target = getLabLogTarget();
+      if (target) { setPlanLog(target.planId, target.date, patch); return; }
+      const next = { ...(state.draftLog || {}), ...patch };
+      state.draftLog = isLogEmpty(next) ? null : next;
+      persistLocal();
+      try { localStorage.removeItem('paintplan_post_review_note_v1'); } catch (e) {}
+    }
+    function syncLabLogDrawer() {
+      const names = document.getElementById('att-player-names');
+      const note = document.getElementById('lab-post-review-note');
+      const info = document.getElementById('lab-log-target');
+      if (!names || !note || !info) return;
+      const isTr = state.lang === 'tr';
+      const target = getLabLogTarget();
+      const log = (target ? target.log : state.draftLog) || {};
+      if (document.activeElement !== names) names.value = (log.present || []).join(', ');
+      if (document.activeElement !== note) note.value = log.note || '';
+      info.textContent = target
+        ? (isTr ? `${formatFullDateLabel(target.date, 'tr')} antrenmanına kaydediliyor.` : `Saved to the practice on ${formatFullDateLabel(target.date, 'en')}.`)
+        : (isTr ? 'Programı kaydettiğinde yoklama ve not o antrenmana bağlanır.' : 'Attendance and note attach to this practice once you save the plan.');
+    }
+    // A note typed while a saved plan runs live belongs to that plan
+    function writeLiveNoteToPlan(itemIdx, text) {
+      const ref = state.livePlanRef;
+      if (!ref || !state.soloLiveBackup) return;
+      const pIdx = state.savedPlans.findIndex(p => p.id === ref.id);
+      const drillId = state.labItems[itemIdx]?.drillId;
+      if (pIdx < 0 || !drillId) return;
+      const put = items => (Array.isArray(items) ? items : []).map((it, i) => (i === itemIdx && it.drillId === drillId ? { ...it, customNote: text } : it));
+      const plan = { ...state.savedPlans[pIdx] };
+      const multi = Array.isArray(plan.sessions) && plan.sessions.length > 0;
+      if (multi) plan.sessions = plan.sessions.map((x, i) => (i === ref.idx ? { ...x, items: put(x.items) } : x));
+      if (!multi || ref.idx === 0) plan.items = put(plan.items);
+      state.savedPlans[pIdx] = plan;
+      // The lab may hold the same plan; without this, "Update" there would erase the note
+      if (state.labEditingPlanId === ref.id) {
+        const draftMulti = state.labSessions.length > 1;
+        if (draftMulti && state.labSessions[ref.idx]) state.labSessions[ref.idx].items = put(state.labSessions[ref.idx].items);
+        if (!draftMulti || state.labActiveSessionIdx === ref.idx) state.soloLiveBackup = put(state.soloLiveBackup);
+      }
     }
 
     // Read-only look at a saved plan; the draft in the lab is not touched
@@ -5405,11 +5490,32 @@
           ? `<div class="w-full rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-3">${inner}</div>`
           : `<button type="button" data-view-drill="${escHTML(d.id)}" class="w-full text-left rounded-xl border border-slate-200 bg-white hover:border-orange-400 p-3 flex items-start gap-3 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${inner}</button>`;
       }).join('');
+      const log = getPlanLog(plan, sess.date) || {};
+      const planDates = new Set(sessions.map(x => x.date));
+      // Entries whose practice was later moved to another date stay readable
+      const otherLogs = Object.keys(plan.log || {}).filter(d => !planDates.has(d) && !isLogEmpty(plan.log[d])).sort().map(d => {
+        const l = plan.log[d];
+        return `<div class="text-xs text-slate-800 border-t border-emerald-200 pt-2"><strong>${formatFullDateLabel(d, state.lang)}</strong>${(l.present || []).length ? ` • ${escHTML(l.present.join(', '))}` : ''}${l.note ? ` • ${escHTML(l.note)}` : ''}</div>`;
+      }).join('');
       const body = document.getElementById('plan-view-body');
       body.innerHTML = `
         ${chips}
         <div class="text-xs font-extrabold text-slate-700 tabular-nums">⏱ ${mins} ${t('unit_min')} • ${items.length} ${isTr ? 'çalışma' : 'drills'}${theme ? ` • ${escHTML(theme)}` : ''}</div>
         ${plan.notes ? `<p class="text-xs font-semibold text-slate-800 rounded-xl bg-amber-50 border border-amber-300 p-3">📝 ${escHTML(plan.notes)}</p>` : ''}
+        <section id="plan-view-log" class="rounded-xl border border-emerald-200 bg-emerald-50 p-3 space-y-2" data-plan-id="${escHTML(plan.id)}" data-date="${escHTML(sess.date)}">
+          <label class="min-h-[44px] flex items-center gap-2 text-sm font-extrabold text-emerald-950 cursor-pointer">
+            <input type="checkbox" data-log="done" class="w-5 h-5" ${log.done ? 'checked' : ''} />
+            <span>${isTr ? 'Bu antrenman yapıldı' : 'This practice is done'}</span>
+          </label>
+          <label class="block text-xs font-bold text-slate-800">${isTr ? 'Gelen oyuncular (virgülle ayır)' : 'Players present (comma separated)'}
+            <textarea data-log="present" rows="2" class="w-full mt-1 px-2.5 py-2 rounded-xl border border-emerald-200 bg-white text-sm font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">${escHTML((log.present || []).join(', '))}</textarea>
+          </label>
+          <label class="block text-xs font-bold text-slate-800">${isTr ? 'Seans sonu notu' : 'Review note'}
+            <textarea data-log="note" rows="2" class="w-full mt-1 px-2.5 py-2 rounded-xl border border-emerald-200 bg-white text-sm font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">${escHTML(log.note || '')}</textarea>
+          </label>
+          <p class="text-[11px] font-semibold text-slate-600">${isTr ? 'Yazdıkça kaydedilir.' : 'Saved as you type.'}</p>
+          ${otherLogs}
+        </section>
         ${rows || `<p class="text-xs text-slate-600">${isTr ? 'Bu günde çalışma yok.' : 'No drills on this day.'}</p>`}
       `;
       body.scrollTop = 0;
@@ -5430,6 +5536,7 @@
 
     function renderPracticeLab() {
       renderLabEditStrip();
+      syncLabLogDrawer();
       renderPresetSelect();
       const periodEl = document.getElementById('lab-period-select');
       if (periodEl && state.labPeriod && periodEl.value !== state.labPeriod) {
@@ -5970,7 +6077,7 @@
                 const statusPill = sess.date === todayISO
                   ? `<span class="px-2 py-0.5 rounded-full bg-orange-100 text-orange-800 text-[10px] font-extrabold">${isTr ? 'BUGÜN' : 'TODAY'}</span>`
                   : (isPastDay
-                    ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">✓ ${isTr ? 'Geçmiş Kayıt' : 'Past Log'}</span>`
+                    ? `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-extrabold">${isTr ? 'Geçmiş' : 'Past'}</span>`
                     : `<span class="px-2 py-0.5 rounded-full bg-sky-100 text-sky-900 text-[10px] font-extrabold">${isTr ? 'Planlandı' : 'Scheduled'}</span>`);
                 const themeTxt = sess.theme ? (sess.theme[state.lang] || sess.theme.tr || '') : '';
                 return `
@@ -5979,6 +6086,7 @@
                       <div class="flex flex-wrap items-center gap-1.5">
                         <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-orange-100 text-orange-800">${escHTML(formatTeamLabelForLang(plan.team, state.lang))}</span>
                         ${statusPill}
+                        ${logBadge(plan, sess.date)}
                       </div>
                       <span class="text-xs font-extrabold text-slate-700 tabular-nums">⏱ ${mins} ${t('unit_min')} • ${(sess.items || []).length} ${isTr ? 'çalışma' : 'drills'}</span>
                     </div>
@@ -6072,6 +6180,7 @@
                 <div class="flex items-center gap-3 mt-2.5 text-xs font-bold text-slate-700">
                   <span>⏱ ${totalMin} ${t('unit_min')}</span>
                   <span>📋 ${items.length}</span>
+                  ${logBadge(plan, s0.date)}
                 </div>
                 <div class="mt-2.5 space-y-1">
                   ${items.slice(0, 4).map((it, i) => {
@@ -9109,6 +9218,10 @@
       const src = state.labEditingPlanId ? state.savedPlans.find(p => p.id === state.labEditingPlanId) : null;
       const meta = state.labMeta || (src ? { title: src.title, notes: src.notes, team: src.team, date: src.date } : null);
       applyLabMeta(hasDraft ? meta : { ...(meta || {}), date: todayISO });
+      try { // the review note used to be one loose text shared by every practice
+        const loose = localStorage.getItem('paintplan_post_review_note_v1');
+        if (loose && !state.draftLog) state.draftLog = { note: loose };
+      } catch (e) {}
       state.labMetaReady = true;
       ['lab-plan-title', 'lab-plan-notes'].forEach(id => document.getElementById(id)?.addEventListener('input', debounce(() => persistLocal(), 300)));
     })();
@@ -10947,11 +11060,12 @@
     document.getElementById('btn-att-split-3')?.addEventListener('click', () => runAttendanceTeamSplit(3));
     const _postNoteEl = document.getElementById('lab-post-review-note');
     if (_postNoteEl) {
-      try { _postNoteEl.value = localStorage.getItem('paintplan_post_review_note_v1') || ''; } catch (e) {}
       _postNoteEl.addEventListener('input', () => {
-        try { localStorage.setItem('paintplan_post_review_note_v1', _postNoteEl.value); } catch (e) {}
+        writeLabLog({ note: _postNoteEl.value });
       });
     }
+
+    document.getElementById('att-player-names')?.addEventListener('input', e => writeLabLog({ present: parseNames(e.target.value) }));
 
     // Live Court-Side Runner (Web Audio Whistle + Countdown)
     let activeWakeLock = null;
@@ -11445,9 +11559,10 @@
       openLiveSession();
     });
     function closeLiveModalAndRestore(opts = {}) {
-      if (saveLiveResume()) {
-        showToast(state.lang === 'tr'? '⏸ Antrenman duraklatıldı. Tekrar başlatınca kaldığın yerden devam eder.': '⏸ Practice paused. Start it again to pick up where you left off.');
-      }
+      const isTr = state.lang === 'tr';
+      const edited = !state.soloLiveBackup ? getEditedPlan() : null;
+      const ref = state.soloLiveBackup ? state.livePlanRef : (edited ? { id: edited.id, idx: Number(state.labActiveSessionIdx || 0) } : null);
+      const paused = saveLiveResume();
       resetLiveSessionState();
       releaseCourtWakeLock();
       closeDialogAndRestoreFocus('modal-live', opts);
@@ -11457,6 +11572,18 @@
         state.liveTitle = '';
         renderPracticeLab();
       }
+      state.livePlanRef = null;
+      const pausedMsg = isTr ? '⏸ Antrenman duraklatıldı. Tekrar başlatınca kaldığın yerden devam eder.' : '⏸ Practice paused. Start it again to pick up where you left off.';
+      if (ref) {
+        showToast(paused ? pausedMsg : (isTr ? 'Antrenmanı kaydetmek ister misin?' : 'Log this practice?'), {
+          label: isTr ? 'Yoklama ve not' : 'Attendance & note',
+          run: () => {
+            if (document.getElementById('modal-plan-view').classList.contains('hidden')) openPlanView(ref.id, ref.idx);
+            else renderPlanView(ref.id, ref.idx);
+            document.getElementById('plan-view-log')?.scrollIntoView({ block: 'start' });
+          }
+        });
+      } else if (paused) showToast(pausedMsg);
     }
 
     document.getElementById('btn-close-live').addEventListener('click', () => {
@@ -11693,6 +11820,7 @@
       if (e.target && e.target.id === 'live-custom-note-inp') {
         if (state.labItems[state.liveIdx]) {
           state.labItems[state.liveIdx].customNote = e.target.value;
+          writeLiveNoteToPlan(state.liveIdx, e.target.value);
           persistState();
         }
       }
@@ -12024,6 +12152,7 @@
         notes,
         weekdays: hasMulti ? sortWeekdaysMonFirst(state.labWeekdays) : undefined,
         weeksCount: hasMulti ? Math.max(...sessionsPayload.map(s => s.week || 1)) : 1,
+        log: source ? (asNew ? undefined : source.log) : (isLogEmpty(state.draftLog) ? undefined : { [hasMulti ? (state.labSessions[state.labActiveSessionIdx || 0] || {}).date || firstDate : firstDate]: state.draftLog }),
         sessions: sessionsPayload || undefined,
         items: (sessionsPayload ? sessionsPayload[0].items : state.labItems).map(i => ({ ...i }))
       };
@@ -12034,6 +12163,7 @@
         state.savedPlans.unshift(planObj);
       }
       state.labEditingPlanId = planObj.id;
+      state.draftLog = null;
       document.getElementById('lab-plan-title').value = planObj.title;
       if (!hasMulti) document.getElementById('lab-plan-date').value = date;
       clearPlanFilters();
@@ -12077,7 +12207,16 @@
       renderSavedPlans();
       document.getElementById('plans-search').focus();
     });
-    document.getElementById('btn-close-plan-view').addEventListener('click', () => closeDialogAndRestoreFocus('modal-plan-view'));
+    document.getElementById('btn-close-plan-view').addEventListener('click', () => { closeDialogAndRestoreFocus('modal-plan-view'); if (state.activeTab === 'plans') renderSavedPlans(); });
+    const onPlanLogEdit = e => {
+      const field = e.target.dataset ? e.target.dataset.log : null;
+      const box = e.target.closest('#plan-view-log');
+      if (!field || !box || (field === 'done') !== (e.type === 'change')) return;
+      const value = field === 'done' ? e.target.checked : (field === 'present' ? parseNames(e.target.value) : e.target.value);
+      if (!setPlanLog(box.dataset.planId, box.dataset.date, { [field]: value })) showToast(t('toast_save_failed'));
+    };
+    document.getElementById('plan-view-body').addEventListener('input', onPlanLogEdit);
+    document.getElementById('plan-view-body').addEventListener('change', onPlanLogEdit);
     document.getElementById('modal-plan-view').addEventListener('click', e => {
       if (e.target.id === 'modal-plan-view') { closeDialogAndRestoreFocus('modal-plan-view'); return; }
       const day = e.target.closest('[data-view-session]');
@@ -12674,6 +12813,7 @@
             state.labItems = sess.items.map(i => ({ ...i }));
             const dayLbl = sessions.length > 1 ? ` — ${formatShortDateLabel(sess.date, state.lang)} (${PP_WEEKDAY_LABELS[state.lang][sess.weekday]})` : '';
             state.liveTitle = `${plan.title}${dayLbl}`;
+            state.livePlanRef = { id: plan.id, idx: sIdx };
             openLiveSession();
           }
         }
@@ -12725,6 +12865,7 @@
             ...plan,
             id: 'plan-' + Date.now(),
             title: `${plan.title} (${state.lang === 'tr'? 'Kopya': 'Copy'})`,
+            log: undefined,
             items: (plan.items || []).map(i => ({ ...i })),
             sessions: Array.isArray(plan.sessions)
               ? plan.sessions.map(s => ({ ...s, items: (s.items || []).map(i => ({ ...i })) }))
@@ -13944,6 +14085,7 @@
         period: d.period || 'daily',
         date,
         notes: (meta && meta.notes) || (src && src.notes) || '',
+        log: meta && !isLogEmpty(meta.log) ? { [date]: meta.log } : undefined,
         weekdays: multi ? sortWeekdaysMonFirst(d.weekdays) : undefined,
         weeksCount: multi ? Math.max(...d.sessions.map(s => s.week || 1)) : 1,
         sessions: multi ? d.sessions.map(s => ({ ...s, items: (s.items || []).map(i => ({ ...i })) })) : undefined,
