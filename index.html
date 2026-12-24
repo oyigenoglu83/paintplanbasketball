@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=65" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=66" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -487,6 +487,17 @@
     /* Data Status & Slim Daily Pick Strip */
     #pp-data-status { background: #f1f5f9; border-bottom: 1px solid #cbd5e1; color: #334155; }
     #pp-data-status[data-state="error"] { background: #fef2f2; border-bottom-color: #fecaca; color: #991b1b; }
+    #stats-consent-bar { border-bottom: 1px solid #cbd5e1; background: #f1f5f9; }
+    .stats-consent-in { max-width: 80rem; margin: 0 auto; padding: 10px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+    .stats-consent-text { flex: 1 1 320px; font-size: 12px; line-height: 1.5; color: #334155; }
+    .stats-consent-text strong { display: block; color: #0f172a; font-size: 13px; }
+    .stats-consent-btns { display: flex; gap: 8px; flex: 1 0 auto; max-width: 340px; }
+    [data-stats-consent] { flex: 1; min-height: 44px; padding: 8px 14px; border-radius: 12px; border: 1px solid #94a3b8; background: #fff; color: #0f172a; font-size: 12px; font-weight: 800; white-space: nowrap; cursor: pointer; }
+    [data-stats-consent]:hover { background: #e2e8f0; }
+    [data-stats-consent]:focus-visible { outline: 2px solid #ea580c; outline-offset: 2px; }
+    .stats-consent-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid #e2e8f0; border-radius: 12px; background: #f8fafc; font-size: 11px; line-height: 1.5; color: #475569; }
+    .stats-consent-row strong { display: block; font-size: 12px; color: #0f172a; }
+    .stats-consent-row button { flex: 0 0 auto; }
     #daily-pick-bar { width: 100%; max-width: 100vw; overflow: hidden; border-bottom: 1px solid rgba(234, 88, 12, 0.24); background: linear-gradient(90deg, #fff7ed 0%, #ffedd5 100%); }
     #daily-pick-bar[data-mode="solo"] { border-bottom-color: rgba(13, 148, 136, 0.28); background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%); }
     .daily-pick-badge { font-size: 10px; line-height: 1; font-weight: 800; letter-spacing: 0.02em; text-transform: uppercase; padding: 4px 6px; border-radius: 9999px; background: #c2410c; color: #ffffff; }
@@ -625,6 +636,20 @@
       <button id="btn-daily-inspect" type="button" class="daily-pick-btn daily-pick-btn-ghost shrink-0 whitespace-nowrap">İncele</button>
       <button id="btn-daily-start" type="button" class="daily-pick-btn daily-pick-btn-primary shrink-0 whitespace-nowrap">Sahada Başlat</button>
       <button id="btn-daily-dismiss" type="button" class="daily-pick-close shrink-0" aria-label="Şeridi kapat" title="Şeridi kapat">&times;</button>
+    </div>
+  </div>
+
+  <!-- Usage statistics: asked once, never in Solo mode, off until the coach says yes -->
+  <div id="stats-consent-bar" class="no-print hidden" role="region" aria-labelledby="stats-consent-title">
+    <div class="stats-consent-in">
+      <div class="stats-consent-text">
+        <strong id="stats-consent-title"></strong>
+        <span id="stats-consent-desc"></span>
+      </div>
+      <div class="stats-consent-btns">
+        <button type="button" data-stats-consent="no"></button>
+        <button type="button" data-stats-consent="yes"></button>
+      </div>
     </div>
   </div>
 
@@ -3302,6 +3327,78 @@
     // =========================================================================
     const STORAGE_KEY = 'paintplan_basketball_state_v2';
 
+    // Usage statistics: nothing is sent, and the city lookup is not made, until the coach agrees. Never in Solo mode.
+    const STATS_CONSENT_KEY = 'paintplan_stats_consent_v1';
+    let _statsConsentMem = null;
+    let _statsMs = 0;
+    let _statsMark = Date.now();
+    let _statsRunning = false;
+
+    // 'yes', 'no' or null (not asked yet). Read each time, so an answer given in another tab counts here too.
+    function getStatsConsent() {
+      try {
+        const c = JSON.parse(localStorage.getItem(STATS_CONSENT_KEY) || 'null');
+        if (c && (c.answer === 'yes' || c.answer === 'no')) return c.answer;
+      } catch (e) {}
+      return _statsConsentMem;
+    }
+
+    function statsAllowed() {
+      return getStatsConsent() === 'yes' && state.activeTab !== 'solo';
+    }
+
+    // Counts only the time during which statistics are allowed
+    function statsElapsedSec() {
+      const now = Date.now();
+      if (_statsRunning) _statsMs += now - _statsMark;
+      _statsMark = now;
+      _statsRunning = statsAllowed();
+      return Math.round(_statsMs / 1000);
+    }
+
+    function setStatsConsent(answer) {
+      _statsConsentMem = answer;
+      try { localStorage.setItem(STATS_CONSENT_KEY, JSON.stringify({ answer, version: 1, at: new Date().toISOString() })); } catch (e) {}
+      if (answer !== 'yes') {
+        _geoCachePromise = null;
+        ['pp_geo_v1', 'pp_anon_sess_v1', 'pp_visit_logged_v1'].forEach(k => { try { sessionStorage.removeItem(k); } catch (e) {} });
+      }
+      syncStatsConsentUi();
+      const row = document.querySelector('#modal-account:not(.hidden) .stats-consent-row');
+      if (row) { // only this row changes, so a half-filled sign-in form stays as it is
+        row.outerHTML = statsConsentRow(state.lang === 'tr');
+        document.querySelector('.stats-consent-row button').focus();
+        return;
+      }
+      showToast(answer === 'yes'
+        ? (state.lang === 'tr' ? 'Teşekkürler. İstatistik açık; hesap ekranından kapatabilirsin.' : 'Thank you. Statistics are on; you can turn them off in the account screen.')
+        : (state.lang === 'tr' ? 'İstatistik kapalı. Hiçbir kullanım kaydı gönderilmez.' : 'Statistics are off. No usage records are sent.'));
+    }
+
+    function syncStatsConsentUi() {
+      const isTr = state.lang === 'tr';
+      statsElapsedSec();
+      const bar = document.getElementById('stats-consent-bar');
+      bar.classList.toggle('hidden', getStatsConsent() !== null || state.activeTab === 'solo');
+      document.getElementById('stats-consent-title').textContent = isTr ? 'Kullanım istatistiğine izin veriyor musun?' : 'Do you allow usage statistics?';
+      document.getElementById('stats-consent-desc').textContent = isTr
+        ? 'Açılan drilleri, süreyi, cihaz türünü, dili ve şehri adın olmadan kaydederiz. Şehir IP adresinden bulunur; bunun için IP adresin yurt dışındaki GeoJS hizmetine gider. Kayıtlar Almanya\'da saklanır. İzin vermesen de her şey aynı çalışır.'
+        : 'We record opened drills, time, device type, language and city, without your name. The city comes from your IP address, which is sent to the GeoJS service abroad. Records are kept in Germany. Everything works the same if you say no.';
+      bar.querySelector('[data-stats-consent="no"]').textContent = isTr ? 'İzin verme' : 'Don\'t allow';
+      bar.querySelector('[data-stats-consent="yes"]').textContent = isTr ? 'İzin ver' : 'Allow';
+      if (statsAllowed()) setTimeout(() => trackSiteAnalytics('session_visit'), 0);
+    }
+
+    function statsConsentRow(isTr) {
+      const on = getStatsConsent() === 'yes';
+      return `<div class="stats-consent-row">
+        <div><strong>${isTr ? `Kullanım istatistiği: ${on ? 'Açık' : 'Kapalı'}` : `Usage statistics: ${on ? 'On' : 'Off'}`}</strong>${isTr
+          ? 'Açılan driller, süre, cihaz, dil ve IP adresinden bulunan şehir (GeoJS). Solo modda hiç toplanmaz.'
+          : 'Opened drills, time, device, language and the city found from the IP address (GeoJS). Never collected in Solo mode.'}</div>
+        <button type="button" data-stats-consent="${on ? 'no' : 'yes'}">${on ? (isTr ? 'Kapat' : 'Turn off') : (isTr ? 'İzin ver' : 'Allow')}</button>
+      </div>`;
+    }
+
     function loadSavedState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
@@ -4200,6 +4297,7 @@
         soloMob.classList.toggle('hidden',!isSoloMode);
       }
       if (typeof renderDailyBanner === 'function') renderDailyBanner();
+      syncStatsConsentUi();
     }
 
     function syncMobileFilterBadge() {
@@ -7169,6 +7267,7 @@
     // The panel is redrawn whenever a sync finishes; the message the coach is reading has to survive that
     function renderAccountModal() {
       drawAccountModal();
+      if (!_passwordResetPending) document.getElementById('modal-account-body').insertAdjacentHTML('beforeend', statsConsentRow(state.lang === 'tr'));
       if (_authFeedback) setAuthFeedback(_authFeedback.type, _authFeedback.message, false);
     }
 
@@ -15648,7 +15747,6 @@
     let _founderAnalyticsError = '';
     let _founderAnalyticsDays = 30;
     let _geoCachePromise = null;
-    const _analyticsSessionStartMs = Date.now();
     let _lastDurationPingSec = 0;
 
     function getAnonSessionHash() {
@@ -15689,7 +15787,7 @@
               region: String(j?.region || '').slice(0, 100),
               city: String(j?.city || '').slice(0, 100)
             };
-            try { sessionStorage.setItem('pp_geo_v1', JSON.stringify(clean)); } catch (_) {}
+            try { if (getStatsConsent() === 'yes') sessionStorage.setItem('pp_geo_v1', JSON.stringify(clean)); } catch (_) {}
             return clean;
           })
           .catch(() => ({ country_code: '', country_name: '', region: '', city: '' }));
@@ -15698,15 +15796,18 @@
     }
 
     async function trackSiteAnalytics(eventType, item, durationSec = 0) {
+      if (!statsAllowed() || item?.kind === 'solo') return;
       if (!navigator.onLine || !isSupabaseReady()) return;
       try {
-        if (eventType === 'session_visit') {
-          try {
-            if (sessionStorage.getItem('pp_visit_logged_v1')) return;
-            sessionStorage.setItem('pp_visit_logged_v1', '1');
-          } catch (_) {}
-        }
+        const isVisit = eventType === 'session_visit';
+        const visitLogged = () => { try { return Boolean(sessionStorage.getItem('pp_visit_logged_v1')); } catch (_) { return false; } };
+        if (isVisit && visitLogged()) return;
         const geo = await getCoarseGeoOnce();
+        if (!statsAllowed()) return; // consent withdrawn or Solo mode opened while the city was looked up
+        if (isVisit) {
+          if (visitLogged()) return;
+          try { sessionStorage.setItem('pp_visit_logged_v1', '1'); } catch (_) {}
+        }
         const itemType = item ? (item.kind === 'solo' ? 'solo' : (item.kind === 'game' ? 'game' : (item.kind === 'athletic' ? 'athletic' : 'drill'))) : '';
         const itemTitle = item ? (item.title?.tr || item.title?.en || item.id || '') : '';
         await _sbClient.rpc('log_site_analytics_event', {
@@ -15727,7 +15828,8 @@
     }
 
     function sendSessionDurationPing() {
-      const elapsedSec = Math.round((Date.now() - _analyticsSessionStartMs) / 1000);
+      const elapsedSec = statsElapsedSec();
+      if (!statsAllowed()) return;
       if (elapsedSec < 5 || elapsedSec - _lastDurationPingSec < 15) return;
       _lastDurationPingSec = elapsedSec;
       trackSiteAnalytics('session_ping', null, elapsedSec);
@@ -15886,7 +15988,7 @@
               <button type="button" class="pp-mon-days-btn min-h-[44px] px-3 rounded-xl text-xs font-extrabold border transition ${_founderAnalyticsDays === opt.d ? 'bg-orange-700 text-white border-orange-700' : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50'}" data-mon-days="${opt.d}">${isTrMon ? opt.tr : opt.en}</button>
             `).join('')}
           </div>
-          <span class="text-[11px] font-bold text-slate-500">${isTrMon ? '🔒 Yalnızca Kurucu (Admin) Erişimi • KVKK Uyumlu (IP Saklanmaz)' : '🔒 Founder-Only Access • Privacy-First (Zero IP Stored)'}</span>
+          <span class="text-[11px] font-bold text-slate-500">${isTrMon ? '🔒 Yalnızca yönetici görür • Yalnızca izin veren ziyaretçiler sayılır, Solo mod sayılmaz' : '🔒 Admin only • Counts only visitors who agreed; Solo mode is not counted'}</span>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
           <div class="rounded-xl bg-indigo-50 border border-indigo-200 p-3">
@@ -16092,6 +16194,11 @@
     setTimeout(() => { if (typeof trackSiteAnalytics === 'function') trackSiteAnalytics('session_visit'); }, 1500);
     setInterval(() => { if (document.visibilityState === 'visible' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); }, 60000);
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
+    document.addEventListener('click', e => {
+      const btn = e.target.closest('[data-stats-consent]');
+      if (btn) setStatsConsent(btn.getAttribute('data-stats-consent'));
+    });
+    window.addEventListener('storage', e => { if (e.key === STATS_CONSENT_KEY) syncStatsConsentUi(); });
     window.addEventListener('pagehide', () => { if (typeof sendSessionDurationPing === 'function') sendSessionDurationPing(); });
     window.addEventListener('popstate', (e) => {
       if (_ppIgnoreNextPopstate) {
