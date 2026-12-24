@@ -5,14 +5,28 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 
-test('KVKK pre-signup legal consent checkboxes exist and are unchecked by default', () => {
+// KVKK Board principle decision 2026/347: the notice is only shown, never "accepted"; consents are asked separately
+test('Sign-up asks only for the terms, unchecked, and shows the privacy notice without asking for approval', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  for (const id of ['acc-consent-kvkk', 'acc-consent-terms', 'acc-consent-waiver']) {
-    assert.ok(html.includes(`id="${id}"`), `Missing mandatory consent checkbox #${id}`);
-    assert.ok(
-      !new RegExp(`id="${id}"[^>]*checked`, 'i').test(html),
-      `Consent checkbox #${id} must NOT be pre-checked by default`,
-    );
+  assert.ok(html.includes('id="acc-consent-terms"'), 'Missing terms checkbox');
+  assert.ok(!/id="acc-consent-terms"[^>]*checked/i.test(html), 'Terms checkbox must not be pre-checked');
+  assert.ok(!/acc-consent-(kvkk|all)/.test(html), 'The privacy notice must not be a consent checkbox');
+  assert.ok(html.includes('id="acc-notice-line"'), 'The notice must be shown at sign-up');
+});
+
+test('Saving an athlete requires confirming parental permission', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  assert.match(html, /<input id="ath-inp-consent" type="checkbox" required /);
+  assert.ok(html.includes('payload.parentConsentAt ='));
+  assert.ok(fs.existsSync(path.join(ROOT, 'veli-izin-formu.html')));
+});
+
+test('Published legal pages have both languages and no unfilled placeholders', () => {
+  const page = fs.readFileSync(path.join(ROOT, 'privacy.html'), 'utf8');
+  assert.ok(page.includes('id="notice-tr"') && page.includes('id="notice-en"'));
+  for (const name of ['privacy.html', 'veli-izin-formu.html']) {
+    const text = fs.readFileSync(path.join(ROOT, name), 'utf8');
+    assert.ok(!/\[[A-ZÇĞİÖŞÜ ]{4,}\]/.test(text), name + ' still has a placeholder such as [VERİ SORUMLUSU]');
   }
 });
 

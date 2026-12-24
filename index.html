@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=69" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=70" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <!-- Inter is served from this site, so visitors' IP addresses do not go to a font service -->
@@ -501,6 +501,15 @@
     .stats-consent-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid #e2e8f0; border-radius: 12px; background: #f8fafc; font-size: 11px; line-height: 1.5; color: #475569; }
     .stats-consent-row strong { display: block; font-size: 12px; color: #0f172a; }
     .stats-consent-row button { flex: 0 0 auto; }
+    .legal-inline { color: #c2410c; font-weight: 800; text-decoration: underline; padding: 6px 2px; margin: -6px 0; }
+    .legal-inline:focus-visible { outline: 2px solid #ea580c; outline-offset: 2px; }
+    #legal-update-bar { border-bottom: 1px solid #cbd5e1; background: #f1f5f9; }
+    #legal-update-bar .stats-consent-btns button { flex: 1; min-height: 44px; padding: 8px 14px; border-radius: 12px; border: 1px solid #94a3b8; background: #fff; color: #0f172a; font-size: 12px; font-weight: 800; }
+    #legal-tabs-bar { flex-shrink: 0; }
+    #modal-legal-body h3 { font-weight: 800; color: #0f172a; margin-top: 14px; }
+    #modal-legal-body section ul { list-style: disc; padding-left: 20px; }
+    #modal-legal-body section li { margin: 6px 0; }
+    #modal-legal-body a { color: #c2410c; text-decoration: underline; }
     #btn-delete-confirm { background: #be123c; }
     #btn-delete-confirm:disabled { background: #94a3b8; cursor: not-allowed; }
     #daily-pick-bar { width: 100%; max-width: 100vw; overflow: hidden; border-bottom: 1px solid rgba(234, 88, 12, 0.24); background: linear-gradient(90deg, #fff7ed 0%, #ffedd5 100%); }
@@ -645,6 +654,15 @@
   </div>
 
   <!-- Usage statistics: asked once, never in Solo mode, off until the coach says yes -->
+  <div id="legal-update-bar" class="no-print hidden" role="region" aria-labelledby="legal-update-title">
+    <div class="stats-consent-in">
+      <div class="stats-consent-text"><strong id="legal-update-title"></strong><span id="legal-update-desc"></span></div>
+      <div class="stats-consent-btns">
+        <button type="button" class="open-legal-doc-btn" id="btn-legal-update-read" data-legal-tab="kvkk"></button>
+        <button type="button" id="btn-legal-update-ok"></button>
+      </div>
+    </div>
+  </div>
   <div id="stats-consent-bar" class="no-print hidden" role="region" aria-labelledby="stats-consent-title">
     <div class="stats-consent-in">
       <div class="stats-consent-text">
@@ -1993,11 +2011,11 @@
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-1.5">
-        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="kvkk">KVKK &amp; Açık Rıza</button>
-        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="terms">Kullanım Şartları &amp; Abonelik</button>
+        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="kvkk">Aydınlatma Metni</button>
+        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="terms">Kullanım Şartları</button>
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="sales">Mesafeli Satış</button>
-        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="waiver">Sorumluluk Reddi</button>
-        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="privacy">Gizlilik &amp; Veri İşleme</button>
+        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="waiver">Güvenlik Uyarısı</button>
+        <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="privacy">İzinler &amp; Veli Formu</button>
         <button type="button" class="open-legal-doc-btn min-h-[44px] inline-flex items-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-orange-300 hover:text-orange-700 font-bold text-[11px] text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="copyright">Telif, DMCA &amp; İçerik Sahipliği</button>
         <a id="link-legal-contact" href="mailto:info@paintplanbasketball.com" class="min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-orange-50 border border-orange-200 hover:border-orange-400 hover:bg-orange-100 font-extrabold text-[11px] text-orange-900 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
           <span aria-hidden="true">✉️</span>
@@ -2201,7 +2219,7 @@
           <span class="text-lg">⚖️</span>
           <div class="min-w-0">
             <h3 id="modal-legal-title" class="font-extrabold text-sm sm:text-base truncate">PaintPlan Yasal Merkez &amp; Sözleşmeler</h3>
-            <p id="modal-legal-sub" class="text-[11px] text-slate-300 truncate">Sürüm 1.0 • Şeffaf Uyumluluk &amp; Fikri Mülkiyet Çerçevesi</p>
+            <p id="modal-legal-sub" class="text-[11px] text-slate-300 truncate">Sürüm 2.0 • Şeffaf Uyumluluk &amp; Fikri Mülkiyet Çerçevesi</p>
           </div>
         </div>
         <button id="btn-close-legal-modal" type="button" aria-label="Kapat / Close" class="w-11 h-11 rounded-xl bg-slate-800 hover:bg-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 text-white flex items-center justify-center shrink-0 transition">
@@ -2209,16 +2227,16 @@
         </button>
       </div>
       <div id="legal-tabs-bar" class="px-4 py-2 bg-slate-50 border-b border-slate-200 flex flex-nowrap sm:flex-wrap overflow-x-auto gap-1.5">
-        <button type="button" aria-pressed="true" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="kvkk">KVKK &amp; Açık Rıza</button>
-        <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="terms">Kullanım &amp; Abonelik</button>
+        <button type="button" aria-pressed="true" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="kvkk">Aydınlatma Metni</button>
+        <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="terms">Kullanım Şartları</button>
         <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="sales">Mesafeli Satış</button>
-        <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="waiver">Sorumluluk Reddi</button>
-        <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="privacy">Gizlilik &amp; Veri</button>
+        <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="waiver">Güvenlik Uyarısı</button>
+        <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="privacy">İzinler &amp; Veli Formu</button>
         <button type="button" aria-pressed="false" class="legal-tab-btn shrink-0 whitespace-nowrap min-h-[44px] px-2.5 py-1.5 rounded-xl text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-legal-tab="copyright">Telif &amp; DMCA</button>
       </div>
       <div id="modal-legal-body" class="p-5 overflow-y-auto overscroll-contain space-y-4 text-sm text-slate-700 leading-relaxed"></div>
       <div class="px-5 py-3 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
-        <span id="modal-legal-note" class="text-[11px] text-slate-500">Bu metinler standart uyumluluk taslağıdır; ticari yayına almadan önce hukuk danışmanı incelemesi önerilir.</span>
+        <span id="modal-legal-note" class="text-[11px] text-slate-500">Bu belgeler her zaman alt menüden erişime açıktır.</span>
         <button id="btn-legal-ok" type="button" class="min-h-[44px] px-4 py-2 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">Anladım / Kapat</button>
       </div>
     </div>
@@ -2490,6 +2508,13 @@
         <div>
           <label for="ath-inp-notes" class="block text-[11px] font-bold text-slate-600 mb-1">Pozisyon / Antrenör Notu</label>
           <input id="ath-inp-notes" type="text" class="min-h-[44px] w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" placeholder="Örn. Sol el dripling gelişiyor, oyun kurucu potansiyeli" />
+        </div>
+        <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 text-xs text-slate-700">
+          <label for="ath-inp-consent" class="flex items-start gap-2.5 min-h-[44px] py-1.5 cursor-pointer leading-relaxed">
+            <input id="ath-inp-consent" type="checkbox" required class="mt-0.5 w-4 h-4 accent-orange-700 rounded shrink-0 cursor-pointer" />
+            <span id="lbl-ath-consent"></span>
+          </label>
+          <a id="link-parent-form" href="./veli-izin-formu.html" target="_blank" rel="noopener" class="legal-inline"></a>
         </div>
         <div class="pt-2 flex items-center justify-end gap-2">
           <button type="button" id="btn-cancel-athlete" class="min-h-[44px] px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">Vazgeç</button>
@@ -3392,6 +3417,30 @@
       bar.querySelector('[data-stats-consent="no"]').textContent = isTr ? 'İzin verme' : 'Don\'t allow';
       bar.querySelector('[data-stats-consent="yes"]').textContent = isTr ? 'İzin ver' : 'Allow';
       if (statsAllowed()) setTimeout(() => trackSiteAnalytics('session_visit'), 0);
+      syncLegalUpdateBar();
+    }
+
+    // Terms and notice version. Raise it when the texts change: existing members then see the update bar once
+    const LEGAL_VERSION = 'v2.0';
+    const LEGAL_SEEN_KEY = 'paintplan_legal_seen_v1';
+
+    function termsRecord(authScope) {
+      return { version: LEGAL_VERSION, terms: true, safetyNotice: true, over18: true, socialAuthScope: authScope, acceptedAt: new Date().toISOString() };
+    }
+
+    function syncLegalUpdateBar() {
+      const isTr = state.lang === 'tr';
+      let seen = null;
+      try { seen = localStorage.getItem(LEGAL_SEEN_KEY); } catch (e) {}
+      const accepted = state.account?.legalConsents?.version;
+      const statsBarOpen = !document.getElementById('stats-consent-bar').classList.contains('hidden');
+      document.getElementById('legal-update-bar').classList.toggle('hidden', !state.account || accepted === LEGAL_VERSION || seen === LEGAL_VERSION || statsBarOpen);
+      document.getElementById('legal-update-title').textContent = isTr ? 'Yasal metinlerimizi yeniledik' : 'We updated our legal texts';
+      document.getElementById('legal-update-desc').textContent = isTr
+        ? 'Hangi veriyi neden işlediğimizi daha açık yazdık. Sporcu kaydederken artık veli iznini onaylaman gerekiyor.'
+        : 'They now explain more clearly what we process and why. Saving an athlete now needs you to confirm parental permission.';
+      document.getElementById('btn-legal-update-read').textContent = isTr ? 'Metni oku' : 'Read';
+      document.getElementById('btn-legal-update-ok').textContent = isTr ? 'Tamam' : 'OK';
     }
 
     function statsConsentRow(isTr) {
@@ -3945,10 +3994,10 @@
 ? '6–16 yaş gençlik basketbolu eğitim ve antrenman planlama platformu. Tüm yasal politikalara her an tek tıkla ulaşabilirsiniz.'
 : 'Youth basketball coaching & training platform for ages 6–16. Access all legal policies in one click.',
         'modal-legal-title': isTrStatic? 'PaintPlan Yasal Merkez & Sözleşmeler': 'PaintPlan Legal Center & Policies',
-        'modal-legal-sub': isTrStatic? 'Sürüm 1.0 • Şeffaf Uyumluluk & Fikri Mülkiyet Çerçevesi': 'Version 1.0 • Transparent Compliance & IP Framework',
+        'modal-legal-sub': isTrStatic? 'Sürüm 2.0 • Şeffaf Uyumluluk & Fikri Mülkiyet Çerçevesi': 'Version 2.0 • Transparent Compliance & IP Framework',
         'modal-legal-note': isTrStatic
-? 'Bu metinler standart uyumluluk taslağıdır; ticari yayına almadan önce hukuk danışmanı incelemesi önerilir.'
-: 'Standard compliance drafts; legal counsel review is recommended before commercial launch.',
+? 'Bu belgeler her zaman alt menüden erişime açıktır.'
+: 'These documents are always accessible from the footer.',
         'btn-legal-ok': isTrStatic? 'Anladım / Kapat': 'Got It / Close',
         'modal-pro-sub': isTrStatic? 'Pro Koç ve Kulüp Planları • İstediğin zaman iptal': 'Pro Coach & Club Plans • Cancel anytime',
         'modal-athlete-title': isTrStatic? 'Yeni Sporcu Kaydet': 'Add New Athlete',
@@ -3966,8 +4015,8 @@
         if (el) el.textContent = txt;
       });
       const legalTabLabels = isTrStatic
-? { kvkk: 'KVKK & Açık Rıza', terms: 'Kullanım & Abonelik', sales: 'Mesafeli Satış', waiver: 'Sorumluluk Reddi', privacy: 'Gizlilik & Veri', copyright: 'Telif & DMCA' }
-: { kvkk: 'Data Protection', terms: 'Terms & Billing', sales: 'Distance Sales', waiver: 'Liability Waiver', privacy: 'Privacy & Data', copyright: 'Copyright & DMCA' };
+? { kvkk: 'Aydınlatma Metni', terms: 'Kullanım Şartları', sales: 'Mesafeli Satış', waiver: 'Güvenlik Uyarısı', privacy: 'İzinler & Veli Formu', copyright: 'Telif & DMCA' }
+: { kvkk: 'Privacy Notice', terms: 'Terms of Use', sales: 'Distance Sales', waiver: 'Safety Notice', privacy: 'Consents & Parent Form', copyright: 'Copyright & DMCA' };
       document.querySelectorAll('#pp-legal-footer.open-legal-doc-btn, #legal-tabs-bar.legal-tab-btn').forEach(btn => {
         const tab = btn.getAttribute('data-legal-tab');
         if (tab && legalTabLabels[tab]) btn.textContent = legalTabLabels[tab];
@@ -3981,6 +4030,11 @@
       setLblFor('ath-inp-agecat', 'Yaş Kategorisi *', 'Age Group *');
       setLblFor('ath-inp-dob', 'Doğum Tarihi', 'Date of Birth');
       setLblFor('ath-inp-phone', 'Telefon (Veli/Sporcu)', 'Phone (Parent/Athlete)');
+      document.getElementById('lbl-ath-consent').textContent = isTrStatic
+        ? 'Sporcu 18 yaşından küçükse velisini bilgilendirdim ve yazdığım bilgiler için iznini aldım. Oturumum açıksa kaydın Almanya’daki sunucuda saklanacağını biliyorum.'
+        : 'If the athlete is under 18, I informed the parent and got permission for what I enter. I know the record is kept on a server in Germany while I am signed in.';
+      document.getElementById('link-parent-form').textContent = isTrStatic ? 'Veli izin formunu aç ve yazdır' : 'Open and print the parent form';
+      document.getElementById('link-parent-form').href = isTrStatic ? './veli-izin-formu.html' : './veli-izin-formu.html#en';
       setLblFor('ath-inp-height', 'Boy (cm)', 'Height (cm)');
       setLblFor('ath-inp-weight', 'Kilo (kg)', 'Weight (kg)');
       setLblFor('ath-inp-notes', 'Pozisyon / Antrenör Notu', 'Position / Coach Note');
@@ -4095,18 +4149,18 @@
       if (liveMoreSum) liveMoreSum.textContent = isTrStatic ? '⚙️ Süre & Oto-Geçiş ▾' : '⚙️ Time & Auto-Next ▾';
       // Tur 33: Sync #pp-legal-footer 6 legal doc buttons to active language
       const _footerLegalMap33 = isTrStatic ? {
-        kvkk: 'KVKK & Açık Rıza',
-        terms: 'Kullanım Şartları & Abonelik',
+        kvkk: 'Aydınlatma Metni',
+        terms: 'Kullanım Şartları',
         sales: 'Mesafeli Satış',
-        waiver: 'Sorumluluk Reddi',
-        privacy: 'Gizlilik & Veri İşleme',
+        waiver: 'Güvenlik Uyarısı',
+        privacy: 'İzinler & Veli Formu',
         copyright: 'Telif, DMCA & İçerik Sahipliği'
       } : {
-        kvkk: 'KVKK & Consent',
-        terms: 'Terms & Billing',
+        kvkk: 'Privacy Notice',
+        terms: 'Terms of Use',
         sales: 'Distance Sales',
-        waiver: 'Liability Waiver',
-        privacy: 'Privacy & Data',
+        waiver: 'Safety Notice',
+        privacy: 'Consents & Parent Form',
         copyright: 'Copyright & DMCA'
       };
       document.querySelectorAll('#pp-legal-footer .open-legal-doc-btn[data-legal-tab]').forEach(btn => {
@@ -4116,8 +4170,8 @@
       const athPhoneEl = document.getElementById('ath-inp-phone');
       if (athPhoneEl) athPhoneEl.placeholder = isTrStatic ? '05xx xxx xx xx' : '+1 (555) 000-0000';
       const _legalTabLabels32 = isTrStatic
-        ? { kvkk: 'KVKK & Açık Rıza', terms: 'Kullanım & Abonelik', sales: 'Mesafeli Satış', waiver: 'Sorumluluk Reddi', privacy: 'Gizlilik & Veri', copyright: 'Telif & DMCA' }
-        : { kvkk: 'KVKK & Consent', terms: 'Terms & Billing', sales: 'Distance Sales', waiver: 'Liability Waiver', privacy: 'Privacy & Data', copyright: 'Copyright & DMCA' };
+        ? { kvkk: 'Aydınlatma Metni', terms: 'Kullanım Şartları', sales: 'Mesafeli Satış', waiver: 'Güvenlik Uyarısı', privacy: 'İzinler & Veli Formu', copyright: 'Telif & DMCA' }
+        : { kvkk: 'Privacy Notice', terms: 'Terms of Use', sales: 'Distance Sales', waiver: 'Safety Notice', privacy: 'Consents & Parent Form', copyright: 'Copyright & DMCA' };
       document.querySelectorAll('.legal-tab-btn').forEach(btn => {
         const k = btn.dataset.legalTab;
         if (k && _legalTabLabels32[k]) btn.textContent = _legalTabLabels32[k];
@@ -7353,7 +7407,7 @@
             <div>${isTr? `Kayıtlı Program Sayısı: <strong>${state.savedPlans.length}</strong> • Erişim: <strong>${FREE_LAUNCH_MODE ? 'Tam Erişim (Ücretsiz)' : (state.isPro? 'Pro Koç': 'Ücretsiz')}</strong>`: `Saved Plans: <strong>${state.savedPlans.length}</strong> • Access: <strong>${FREE_LAUNCH_MODE ? 'Full Access (Free)' : (state.isPro? 'Pro Coach': 'Free')}</strong>`}</div>
             ${typeof renderCloudSyncStatusRow === 'function' ? renderCloudSyncStatusRow(isTr) : ''}
             <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-slate-200/80 text-[11px]">
-              <span class="text-emerald-700 font-bold">✅ ${state.account.legalConsents? (isTr? `KVKK, Şartlar &amp; Sorumluluk Reddi onaylı (${state.account.legalConsents.acceptedAt.slice(0, 10)})`: `Legal consents recorded (${state.account.legalConsents.acceptedAt.slice(0, 10)})`): (isTr? 'Yasal metinler erişime açık': 'Legal policies available')}</span>
+              <span class="text-emerald-700 font-bold">✅ ${state.account.legalConsents? (isTr? `Kullanım Şartları kabul edildi (${state.account.legalConsents.acceptedAt.slice(0, 10)})`: `Terms of Use accepted (${state.account.legalConsents.acceptedAt.slice(0, 10)})`): (isTr? 'Yasal metinler erişime açık': 'Legal policies available')}</span>
               <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 inline-flex items-center text-orange-700 hover:underline font-extrabold rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="kvkk">${isTr? 'Sözleşmeleri Gör': 'View Policies'}</button>
             </div>
           </div>
@@ -7389,42 +7443,32 @@
           : (isTr ? 'Giriş Yap & Profili Aç' : 'Sign In & Activate Profile');
         body.innerHTML = `
           <div class="flex items-center justify-between gap-2">
-            <p class="text-xs text-slate-600">${isTr? 'Programlarını kaydetmek için onayları işaretle ve tek tıkla giriş yap.': 'Accept the required consents below and sign in with one click.'}</p>
+            <p class="text-xs text-slate-600">${isTr? 'Programlarını kaydetmek için Kullanım Şartları’nı kabul et ve giriş yap.': 'Accept the required consents below and sign in with one click.'}</p>
             <span class="shrink-0 text-[10px] font-extrabold px-2 py-0.5 rounded-full ${sbReady ? 'bg-emerald-100 text-emerald-800 border border-emerald-200' : 'bg-slate-200 text-slate-700'}">${sbReady ? (isTr ? '☁️ Bulut Aktif' : '☁️ Cloud Ready') : (isTr ? '💾 Yerel Mod' : '💾 Local Mode')}</span>
           </div>
 
           <div id="acc-auth-feedback" role="alert" aria-live="assertive" class="hidden rounded-xl border p-3 text-xs font-semibold leading-relaxed"></div>
 
           <div id="acc-legal-box" class="rounded-xl bg-slate-50 border border-slate-200 p-3 space-y-2 text-xs text-slate-700 transition">
-            <div class="font-extrabold text-[11px] uppercase tracking-wide text-slate-700">${isTr? '1. Zorunlu Yasal Onaylar': '1. Required Legal Consents'}</div>
-            <label class="flex items-center gap-2.5 p-2 rounded-lg bg-orange-50 border border-orange-200 cursor-pointer min-h-[44px]">
-              <input id="acc-consent-all" type="checkbox" class="w-4 h-4 accent-orange-700 rounded shrink-0" />
-              <span class="font-extrabold text-orange-950 text-xs">${isTr? 'Tüm zorunlu yasal onayları tek tıkla kabul ediyorum (KVKK, Şartlar &amp; Sorumluluk Reddi)': 'Accept all required legal consents in one click (Privacy, Terms &amp; Waiver)'}</span>
-            </label>
-            <label for="acc-consent-kvkk" class="flex items-start gap-2.5 min-h-[44px] py-1.5 cursor-pointer leading-relaxed">
-              <input id="acc-consent-kvkk" type="checkbox" required class="mt-0.5 w-4 h-4 accent-orange-700 rounded shrink-0 cursor-pointer" />
-              <span>${isTr? 'KVKK Aydınlatma Metni &amp; Açık Rıza ile Gizlilik Politikasını okudum, onaylıyorum.': 'I read and accept the Privacy Policy &amp; Data Protection Consent.'}</span>
-            </label>
+            <p id="acc-notice-line" class="leading-relaxed">${isTr
+              ? 'Verilerini nasıl işlediğimizi <button type="button" class="open-legal-doc-btn legal-inline" data-legal-tab="kvkk">Aydınlatma Metni</button>’nde okuyabilirsin.'
+              : 'Read how we process your data in the <button type="button" class="open-legal-doc-btn legal-inline" data-legal-tab="kvkk">Privacy Notice</button>.'}</p>
             <label for="acc-consent-terms" class="flex items-start gap-2.5 min-h-[44px] py-1.5 cursor-pointer leading-relaxed">
               <input id="acc-consent-terms" type="checkbox" required class="mt-0.5 w-4 h-4 accent-orange-700 rounded shrink-0 cursor-pointer" />
-              <span>${isTr? 'Kullanım Şartları, Mesafeli Satış Sözleşmesi ve Telif/İçerik Sahipliği şartlarını kabul ediyorum.': 'I accept the Terms of Service, Distance Sales Agreement, and Copyright/Content Ownership terms.'}</span>
-            </label>
-            <label for="acc-consent-waiver" class="flex items-start gap-2.5 min-h-[44px] py-1.5 cursor-pointer leading-relaxed">
-              <input id="acc-consent-waiver" type="checkbox" required class="mt-0.5 w-4 h-4 accent-orange-700 rounded shrink-0 cursor-pointer" />
-              <span>${isTr? 'Antrenmanların fiziksel riskler içerdiğini belirten Sorumluluk Reddi (Liability Waiver) metnini onaylıyorum.': 'I acknowledge and accept the Physical Activity Liability Waiver.'}</span>
+              <span>${isTr? '18 yaşından büyüğüm, Kullanım Şartları’nı ve Güvenlik Uyarısı’nı kabul ediyorum.': 'I am over 18 and accept the Terms of Use and the Safety Notice.'}</span>
             </label>
             <details id="acc-legal-docs-drawer" class="rounded-lg bg-white border border-slate-200 px-2.5 py-1">
               <summary class="cursor-pointer select-none min-h-[44px] flex items-center justify-between gap-2 text-[11px] font-extrabold text-orange-800 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
-                <span>${isTr? '📄 6 Yasal Belgeyi İncele (KVKK, Gizlilik, Şartlar…)': '📄 View 6 Legal Policies (Privacy, Terms, Waiver…)'}</span>
+                <span>${isTr? '📄 Bütün belgeleri gör': '📄 View all documents'}</span>
                 <span class="text-slate-500" aria-hidden="true">▾</span>
               </summary>
               <div class="pt-2 pb-1 flex flex-wrap items-center gap-1.5 border-t border-slate-100">
-                <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="kvkk">${isTr? '📄 KVKK Metni': '📄 Data Protection'}</button>
-                  <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="privacy">${isTr? '🔒 Gizlilik Politikası': '🔒 Privacy Policy'}</button>
+                <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="kvkk">${isTr? '📄 Aydınlatma Metni': '📄 Privacy Notice'}</button>
+                  <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="privacy">${isTr? '🔒 İzinler': '🔒 Consents'}</button>
                 <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="terms">${isTr? '📜 Kullanım Şartları': '📜 Terms'}</button>
                   <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="sales">${isTr? '🧾 Mesafeli Satış': '🧾 Sales'}</button>
                   <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="copyright">${isTr? '© Telif': '© Copyright'}</button>
-                <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="waiver">${isTr? '⚠️ Sorumluluk Reddi': '⚠️ Liability Waiver'}</button>
+                <button type="button" class="open-legal-doc-btn min-h-[44px] px-2 py-1 rounded-lg bg-white border border-slate-200 hover:bg-orange-50 text-[11px] text-orange-700 font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-legal-tab="waiver">${isTr? '⚠️ Güvenlik Uyarısı': '⚠️ Safety Notice'}</button>
               </div>
             </details>
           </div>
@@ -9980,6 +10024,8 @@
         notes: document.getElementById('ath-inp-notes').value.trim()
       };
       if (!payload.name ||!payload.team) return;
+      if (!document.getElementById('ath-inp-consent').checked) return;
+      payload.parentConsentAt = state.athletes.find(x => x.id === editId)?.parentConsentAt || new Date().toISOString();
       if (editId) {
         const idx = state.athletes.findIndex(x => x.id === editId);
         if (idx >= 0) state.athletes[idx] = {...state.athletes[idx],...payload };
@@ -10133,6 +10179,7 @@
             String(m.jump) === String(editMeasBtn.dataset.mjump)
           );
           if (idx >= 0) {
+            if (needsParentConsent(a)) return;
             const m = a.measurements[idx];
             document.getElementById('meas-athlete-id').value = a.id;
             document.getElementById('meas-edit-idx').value = String(idx);
@@ -10202,7 +10249,7 @@
       const mBtn = e.target.closest('.ath-measure-btn');
       if (mBtn) {
         const a = state.athletes.find(x => x.id === mBtn.dataset.id);
-        if (!a) return;
+        if (!a || needsParentConsent(a)) return;
         document.getElementById('meas-athlete-id').value = a.id;
         document.getElementById('meas-edit-idx').value = '';
         document.getElementById('form-measure').reset();
@@ -10215,22 +10262,35 @@
       }
     });
 
+    function openAthleteEditForm(a) {
+      document.getElementById('ath-edit-id').value = a.id;
+      document.getElementById('ath-inp-name').value = a.name || '';
+      document.getElementById('ath-inp-team').value = a.team || '';
+      document.getElementById('ath-inp-agecat').value = a.ageCat || '10-12';
+      document.getElementById('ath-inp-dob').value = a.dob || '';
+      document.getElementById('ath-inp-phone').value = a.phone || '';
+      document.getElementById('ath-inp-height').value = a.height || '';
+      document.getElementById('ath-inp-weight').value = a.weight || '';
+      document.getElementById('ath-inp-notes').value = a.notes || '';
+      document.getElementById('modal-athlete-title').textContent = state.lang === 'tr'? 'Sporcu Bilgilerini Düzenle': 'Edit Athlete Profile';
+      document.getElementById('ath-inp-consent').checked = Boolean(a.parentConsentAt);
+      openDialogWithFocus('modal-athlete');
+    }
+
+    // Records saved before the permission step: no new measurements until the coach confirms it
+    function needsParentConsent(a) {
+      if (a.parentConsentAt || String(a.id).startsWith('ath-demo-')) return false;
+      openAthleteEditForm(a);
+      document.getElementById('ath-inp-consent').focus();
+      showToast(state.lang === 'tr' ? 'Ölçüm eklemeden önce veli iznini onaylayıp kaydet.' : 'Confirm parental permission and save before adding a test.');
+      return true;
+    }
+
     document.getElementById('athletes-grid').addEventListener('click', e => {
       const editBtn = e.target.closest('.ath-edit-btn');
       if (editBtn) {
         const a = state.athletes.find(x => x.id === editBtn.dataset.id);
-        if (!a) return;
-        document.getElementById('ath-edit-id').value = a.id;
-        document.getElementById('ath-inp-name').value = a.name || '';
-        document.getElementById('ath-inp-team').value = a.team || '';
-        document.getElementById('ath-inp-agecat').value = a.ageCat || '10-12';
-        document.getElementById('ath-inp-dob').value = a.dob || '';
-        document.getElementById('ath-inp-phone').value = a.phone || '';
-        document.getElementById('ath-inp-height').value = a.height || '';
-        document.getElementById('ath-inp-weight').value = a.weight || '';
-        document.getElementById('ath-inp-notes').value = a.notes || '';
-        document.getElementById('modal-athlete-title').textContent = state.lang === 'tr'? 'Sporcu Bilgilerini Düzenle': 'Edit Athlete Profile';
-        openDialogWithFocus('modal-athlete');
+        if (a) openAthleteEditForm(a);
         return;
       }
       const delBtn = e.target.closest('.ath-del-btn');
@@ -10246,7 +10306,7 @@
       const measBtn = e.target.closest('.ath-measure-btn');
       if (measBtn) {
         const a = state.athletes.find(x => x.id === measBtn.dataset.id);
-        if (!a) return;
+        if (!a || needsParentConsent(a)) return;
         document.getElementById('meas-athlete-id').value = a.id;
         document.getElementById('meas-edit-idx').value = '';
         document.getElementById('form-measure').reset();
@@ -13499,10 +13559,7 @@
           email: document.getElementById('acc-email')?.value || '',
           name: document.getElementById('acc-name')?.value || '',
           club: document.getElementById('acc-club')?.value || '',
-          all: Boolean(document.getElementById('acc-consent-all')?.checked),
-          kvkk: Boolean(document.getElementById('acc-consent-kvkk')?.checked),
           terms: Boolean(document.getElementById('acc-consent-terms')?.checked),
-          waiver: Boolean(document.getElementById('acc-consent-waiver')?.checked),
         };
         _authFeedback = null;
         state.authFormMode = authModeBtn.getAttribute('data-auth-mode') === 'signup' ? 'signup' : 'signin';
@@ -13512,10 +13569,7 @@
         setVal('acc-email', draft.email);
         setVal('acc-name', draft.name);
         setVal('acc-club', draft.club);
-        setChk('acc-consent-kvkk', draft.kvkk);
         setChk('acc-consent-terms', draft.terms);
-        setChk('acc-consent-waiver', draft.waiver);
-        setChk('acc-consent-all', draft.all || (draft.kvkk && draft.terms && draft.waiver));
         return;
       }
 
@@ -13528,28 +13582,18 @@
       if (oauthBtn) {
         const provider = oauthBtn.getAttribute('data-oauth-provider');
         if (provider !== 'google') return;
-        const cKvkk = document.getElementById('acc-consent-kvkk')?.checked;
-        const cTerms = document.getElementById('acc-consent-terms')?.checked;
-        const cWaiver = document.getElementById('acc-consent-waiver')?.checked;
-        if (!cKvkk || !cTerms || !cWaiver) {
+        if (!document.getElementById('acc-consent-terms')?.checked) {
           const box = document.getElementById('acc-legal-box');
           if (box) {
             box.classList.add('ring-2', 'ring-orange-500', 'bg-orange-50');
             box.scrollIntoView({ behavior: 'smooth', block: 'center' });
           }
-          const msg = state.lang === 'tr'? 'Google ile girişten önce 3 zorunlu yasal onay kutusunu işaretleyin.': 'Please check all 3 required legal consents before continuing with Google.';
+          const msg = state.lang === 'tr'? 'Google ile devam etmeden önce Kullanım Şartları kutusunu işaretle.': 'Please accept the Terms of Use before continuing with Google.';
           setAuthFeedback('warning', msg);
           showToast(msg);
           return;
         }
-        const consentsObj = {
-          version: 'v1.1',
-          kvkk: true,
-          termsAndSales: true,
-          waiver: true,
-          socialAuthScope: 'google',
-          acceptedAt: new Date().toISOString()
-        };
+        const consentsObj = termsRecord('google');
         if (typeof isSupabaseReady === 'function' && isSupabaseReady()) {
           supabaseSignInOAuth('google', consentsObj);
           return;
@@ -13681,43 +13725,19 @@
       if (e.target.id === 'delete-confirm') document.getElementById('btn-delete-confirm').disabled = !isDeleteConfirmed();
     });
 
-    document.addEventListener('change', e => {
-      const consentIds = ['acc-consent-kvkk', 'acc-consent-terms', 'acc-consent-waiver'];
-      if (e.target.id === 'acc-consent-all') {
-        const checked =!!e.target.checked;
-        e.target.indeterminate = false;
-        consentIds.forEach(cid => {
-          const el = document.getElementById(cid);
-          if (el) el.checked = checked;
-        });
-        return;
-      }
-      if (consentIds.includes(e.target.id)) {
-        const allEl = document.getElementById('acc-consent-all');
-        if (allEl) {
-          const checkedCount = consentIds.filter(cid => document.getElementById(cid)?.checked).length;
-          allEl.checked = checkedCount === consentIds.length;
-          allEl.indeterminate = checkedCount > 0 && checkedCount < consentIds.length;
-        }
-      }
-    });
-
     document.addEventListener('submit', e => {
       if (e.target.id === 'form-coach-login') {
         e.preventDefault();
         const sbReady = typeof isSupabaseReady === 'function' && isSupabaseReady();
         const isSignUp = !sbReady || state.authFormMode === 'signup';
         if (isSignUp) {
-          const cKvkk = document.getElementById('acc-consent-kvkk')?.checked;
-          const cTerms = document.getElementById('acc-consent-terms')?.checked;
-          const cWaiver = document.getElementById('acc-consent-waiver')?.checked;
-          if (!cKvkk ||!cTerms ||!cWaiver) {
+          if (!document.getElementById('acc-consent-terms')?.checked) {
             const box = document.getElementById('acc-legal-box');
             if (box) {
               box.classList.add('ring-2', 'ring-orange-500', 'bg-orange-50');
               box.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
-            const msg = state.lang === 'tr'? 'Lütfen devam etmek için tüm zorunlu yasal onay kutularını işaretleyin.': 'Please check all required legal consent boxes to continue.';
+            const msg = state.lang === 'tr'? 'Devam etmek için Kullanım Şartları kutusunu işaretle.': 'Please accept the Terms of Use to continue.';
             setAuthFeedback('warning', msg);
             showToast(msg);
             return;
@@ -13734,10 +13754,7 @@
             password: passVal,
             name: nameVal,
             club: clubVal,
-            legalConsents: isSignUp ? {
-              version: 'v1.1', kvkk: true, termsAndSales: true, waiver: true,
-              socialAuthScope: 'email', acceptedAt: new Date().toISOString()
-            } : null
+            legalConsents: isSignUp ? termsRecord('email') : null
           });
           return;
         }
@@ -13754,14 +13771,7 @@
           email: emailVal || 'coach@paintplanbasketball.com',
           authProvider: 'email',
           linkedProviders: [],
-          legalConsents: {
-            version: 'v1.1',
-            kvkk: true,
-            termsAndSales: true,
-            waiver: true,
-            socialAuthScope: 'email',
-            acceptedAt: new Date().toISOString()
-          }
+          legalConsents: termsRecord('email')
         };
         persistState();
         closeDialogAndRestoreFocus('modal-account');
@@ -13775,123 +13785,100 @@
     // LEGAL CENTER & COMPLIANCE ARCHITECTURE (KVKK, TERMS, SALES, WAIVER, PRIVACY, DMCA)
     // =========================================================================
     const LEGAL_DOCS = {
+      // The notice itself lives only in privacy.html; openLegalModal loads it from there
       kvkk: {
-        trTitle: 'KVKK Aydınlatma Metni & Açık Rıza',
-        enTitle: 'Data Protection (KVKK) & Consent Notice',
-        tr: `
-          <div class="rounded-xl bg-amber-50 border border-amber-200 p-3 text-xs text-amber-900 font-semibold">
-            6698 Sayılı Kişisel Verilerin Korunması Kanunu (KVKK) uyarınca şeffaf bilgilendirme taslağıdır.
-          </div>
-          <h4 class="font-extrabold text-slate-900">1. Veri Sorumlusu ve İşleme Amacı</h4>
-          <p>PaintPlan Basketball platformu üzerinden oluşturduğunuz antrenör profili (ad-soyad, kulüp/spor okulu adı, e-posta), antrenman programları ve isteğe bağlı olarak kaydettiğiniz sporcu ölçüm verileri; yalnızca antrenman planlama, gelişim takibi ve kişiselleştirilmiş raporlama hizmetlerini sunmak amacıyla işlenir.</p>
-          <h4 class="font-extrabold text-slate-900">1b. Sosyal Giriş (Google, Facebook, Apple) ve Şifresiz Bağlantı Veri Kapsamı</h4>
-          <p>Google, Facebook veya Apple ile tek tıkla giriş yaptığınızda yalnızca temel kimlik doğrulama kapsamı (ad-soyad, e-posta adresi ve sağlayıcı kimlik belirteci) işlenir; sosyal medya şifrenize erişilmez, kişileriniz veya paylaşımlarınız okunmaz. Bağlı hesaplarınızı dilediğiniz zaman <strong>Antrenör Hesabı &gt; Bağlı Hesaplar</strong> bölümünden kaldırabilirsiniz.</p>
-          <h4 class="font-extrabold text-slate-900">2. 18 Yaş Altı Sporcular ve Veli Açık Rızası Yükümlülüğü</h4>
-          <p>Antrenörler, <strong>Takım, Sporcu &amp; Performans Raporları</strong> modülüne 18 yaş altı sporculara ait ad-soyad, doğum tarihi, boy, kilo, telefon veya fiziksel test ölçümleri girmeden önce ilgili sporcunun <strong>yasal velisinden yazılı açık rıza</strong> almakla yükümlüdür. Platform, veli onayı olmadan çocuklara ait kişisel verilerin kaydedilmesinden sorumlu tutulamaz.</p>
-          <h4 class="font-extrabold text-slate-900">3. Veri Saklama Yöntemi ve İlgili Kişi Hakları</h4>
-          <p>Mevcut web uygulaması verilerinizi öncelikli olarak kendi cihazınızın tarayıcı yerel depolama alanında (<em>localStorage</em>) saklar ve izniniz olmadan üçüncü taraflara aktarmaz. KVKK madde 11 kapsamındaki bilgi talep etme, düzeltme, silme ve veri taşınabilirliği haklarınızı uygulama içindeki <strong>Yedekle (JSON/CSV)</strong> ve <strong>Sil</strong> araçlarıyla anında kullanabilirsiniz.</p>
-        `,
-        en: `
-          <h4 class="font-extrabold text-slate-900">1. Purpose of Data Processing</h4>
-          <p>Coach profile fields, saved practice plans, and optional athlete performance metrics are processed solely to deliver session planning, live court execution, and player development reporting.</p>
-          <h4 class="font-extrabold text-slate-900">1b. Social Sign-In (Google, Facebook, Apple) &amp; Passwordless Link Scope</h4>
-          <p>When signing in with Google, Facebook, or Apple, only basic identity scope (display name, email address, and provider identifier) is processed; social passwords, contacts, and posts are never accessed. You may unlink providers at any time under <strong>Coach Account &gt; Linked Accounts</strong>.</p>
-          <h4 class="font-extrabold text-slate-900">2. Minors &amp; Parental Consent Obligation</h4>
-          <p>Before entering personal or physical measurement data for athletes under age 18 into the Athlete Registry, the coach or club is strictly responsible for obtaining explicit written parental/guardian consent.</p>
-          <h4 class="font-extrabold text-slate-900">3. Local Storage &amp; User Control</h4>
-          <p>Data is stored locally in your browser (<em>localStorage</em>) with full user-controlled export (JSON/CSV) and deletion tools.</p>
-        `
+        trTitle: 'KVKK Aydınlatma Metni',
+        enTitle: 'Privacy Notice',
+        page: './privacy.html',
+        tr: '<p>Metin yükleniyor… Açılmazsa: <a href="./privacy.html">Aydınlatma Metni sayfası</a></p>',
+        en: '<p>Loading… If it does not open: <a href="./privacy.html">Privacy Notice page</a></p>'
       },
       terms: {
-        trTitle: 'Kullanım Şartları, Abonelik İptali & Ödeme Uyuşmazlıkları',
-        enTitle: 'Terms of Service, Subscription Cancellation & Payment Disputes',
+        trTitle: 'Kullanım Şartları',
+        enTitle: 'Terms of Use',
         tr: `
-          <h4 class="font-extrabold text-slate-900">1. Hizmet Kapsamı ve Üyelik</h4>
-          <p>PaintPlan Basketball, 6–16 yaş basketbol antrenörleri ve spor okulları için dijital antrenman kütüphanesi, planlama ve takip yazılımıdır. Hesap güvenliği ve paylaşılan verilerin doğruluğu kullanıcının sorumluluğundadır.</p>
-          <h4 class="font-extrabold text-slate-900">2. Abonelik, Yenileme ve İptal Koşulları</h4>
-          <p>Ücretli Pro abonelikler aylık veya yıllık periyotlarla faturalandırılır. Kullanıcı, yenileme tarihinden en az 24 saat önce hesap ayarlarından aboneliğini tek tıkla iptal edebilir; iptal halinde mevcut ödenmiş dönem sonuna kadar erişim devam eder ve sonraki dönem ücretlendirilmez.</p>
-          <h4 class="font-extrabold text-slate-900">3. Ödeme Uyuşmazlıkları ve İtiraz Süreci</h4>
-          <p>Hatalı çekim, mükerrer tahsilat veya teknik erişim kesintisi kaynaklı ödeme uyuşmazlıklarında kullanıcı, işlem tarihinden itibaren 14 gün içinde destek kanalı üzerinden yazılı bildirimde bulunur. Talepler en geç 10 iş günü içinde incelenir; çözülemeyen uyuşmazlıklarda Tüketici Hakem Heyetleri ve yetkili mahkemeler yetkilidir.</p>
-          <h4 class="font-extrabold text-slate-900">4. Yasaklı Kullanım</h4>
-          <p>Kütüphanedeki çalışma metinlerinin ve SVG diyagramlarının otomatik kazıma (scraping), toplu kopyalama veya ticari yeniden satış amacıyla izinsiz çoğaltılması yasaktır.</p>
+          <h4 class="font-extrabold text-slate-900">1. Hizmet</h4>
+          <p>PaintPlan Basketball, 6–16 yaş basketbol antrenörleri için antrenman kütüphanesi ve planlama uygulamasıdır. Bugün ücretsizdir ve ödeme alınmaz. Ücretli bir seçenek gelirse koşulları önceden yayımlanır; onayınız olmadan ücret alınmaz.</p>
+          <h4 class="font-extrabold text-slate-900">2. Hesap</h4>
+          <p>Hesap açmak için 18 yaşını doldurmuş olmanız gerekir. Şifrenizi korumak ve doğru bilgi vermek sizin sorumluluğunuzdadır. Hesabınızı istediğiniz zaman hesap ekranından silebilirsiniz.</p>
+          <h4 class="font-extrabold text-slate-900">3. Sporcu bilgileri</h4>
+          <p>Sporcu bilgilerini siz veya kulübünüz veri sorumlusu olarak girersiniz; PaintPlan bu bilgileri sizin adınıza, yalnızca size hizmet vermek için saklar. 18 yaşından küçük bir sporcuyu kaydetmeden önce velisini bilgilendirir ve gereken izni alırsınız. Yalnızca gerekli bilgiyi girer, izin geri alınırsa kaydı silersiniz. Yoklama ve notlara çocukların sağlık bilgisini yazmazsınız.</p>
+          <p>PaintPlan bu kayıtları başka amaçla kullanmaz, satmaz, erişimi hesabınızla sınırlar. Kayıtları etkileyen bir güvenlik ihlalini öğrenirse size gecikmeden bildirir. Hizmetin sağlayıcıları Aydınlatma Metni’nde sayılıdır.</p>
+          <h4 class="font-extrabold text-slate-900">4. İzin verilmeyen kullanım</h4>
+          <p>Çalışma metinlerini ve diyagramları otomatik araçlarla toplu kopyalamak, izinsiz çoğaltıp satmak ve uygulamanın güvenliğini bozmaya çalışmak yasaktır.</p>
+          <h4 class="font-extrabold text-slate-900">5. Hizmetin sürekliliği</h4>
+          <p>Uygulamayı çalışır tutmak için özen gösteririz, ancak kesintisiz olacağını garanti etmeyiz. Önemli planlarınızı “Yedekle” menüsünden indirmenizi öneririz.</p>
+          <h4 class="font-extrabold text-slate-900">6. Değişiklik ve uyuşmazlık</h4>
+          <p>Şartlar değişirse uygulamada duyururuz. Türk hukuku uygulanır. Tüketicilerin Tüketici Hakem Heyeti ve Tüketici Mahkemesi’ne başvuru hakkı saklıdır.</p>
         `,
         en: `
-          <h4 class="font-extrabold text-slate-900">1. Service Scope</h4>
-          <p>PaintPlan Basketball provides digital coaching tools, drills, and practice management for youth basketball coaches.</p>
-          <h4 class="font-extrabold text-slate-900">2. Subscriptions &amp; Cancellation</h4>
-          <p>Paid Pro plans renew per billing cycle and may be cancelled anytime at least 24 hours before renewal. Access remains active through the paid period.</p>
-          <h4 class="font-extrabold text-slate-900">3. Payment Disputes</h4>
-          <p>Billing errors or duplicate charges must be reported within 14 days for review within 10 business days, subject to applicable consumer protection laws.</p>
+          <h4 class="font-extrabold text-slate-900">1. Service</h4>
+          <p>PaintPlan Basketball is a practice library and planning app for coaches of players aged 6–16. It is free today and takes no payments. If a paid option is introduced, its terms are published first and nothing is charged without your approval.</p>
+          <h4 class="font-extrabold text-slate-900">2. Account</h4>
+          <p>You must be 18 or older to open an account. You are responsible for your password and for giving correct information. You can delete your account at any time from the account screen.</p>
+          <h4 class="font-extrabold text-slate-900">3. Athlete information</h4>
+          <p>You or your club enter athlete information as data controller; PaintPlan stores it on your behalf, only to provide the service to you. Before saving an athlete under 18 you inform the parent and obtain the required permission. You enter only what is needed, delete the record if permission is withdrawn, and do not write children’s health information in attendance or notes.</p>
+          <p>PaintPlan does not use these records for other purposes or sell them, and limits access to your account. If it learns of a security breach affecting them, it informs you without delay. Service providers are listed in the Privacy Notice.</p>
+          <h4 class="font-extrabold text-slate-900">4. Prohibited use</h4>
+          <p>Bulk copying of drills and diagrams with automated tools, unauthorised resale and attempts to break the app’s security are prohibited.</p>
+          <h4 class="font-extrabold text-slate-900">5. Availability</h4>
+          <p>We take care to keep the app running but do not guarantee uninterrupted service. We recommend downloading important plans from the backup menu.</p>
+          <h4 class="font-extrabold text-slate-900">6. Changes and disputes</h4>
+          <p>Changes are announced in the app. Turkish law applies. Consumers’ mandatory rights and remedies are reserved.</p>
         `
       },
       sales: {
-        trTitle: 'Mesafeli Satış Sözleşmesi (Dijital İçerik & Abonelik)',
-        enTitle: 'Distance Sales Agreement (Digital Content & Subscription)',
+        trTitle: 'Mesafeli Satış Bilgisi',
+        enTitle: 'Distance Sales Information',
         tr: `
-          <h4 class="font-extrabold text-slate-900">1. Sözleşmenin Konusu</h4>
-          <p>İşbu sözleşme, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği uyarınca, Alıcı'nın PaintPlan Basketball dijital yazılım aboneliğini elektronik ortamda satın almasına ilişkin hak ve yükümlülükleri düzenler.</p>
-          <h4 class="font-extrabold text-slate-900">2. Anında İfa ve Cayma Hakkı Bilgilendirmesi</h4>
-          <p>Elektronik ortamda anında ifa edilen dijital hizmetler ve abonelik erişiminde, Alıcı'nın onayı ile hizmetin ifasına başlanması halinde mevzuat gereği cayma hakkı istisnası uygulanabilir; bununla birlikte platform, teknik arıza veya hizmetin hiç kullanılamaması durumlarında iyi niyetli iade değerlendirmesi sunar.</p>
-          <h4 class="font-extrabold text-slate-900">3. Teslimat ve Erişim</h4>
-          <p>Dijital abonelik ödemenin onaylanmasıyla eş zamanlı olarak kullanıcı hesabına tanımlanır; fiziksel kargo teslimatı bulunmaz.</p>
-          <h4 class="font-extrabold text-slate-900">4. Güvenli Ödeme Altyapısı (PCI-DSS &amp; 3D Secure)</h4>
-          <p>Abonelik ödemeleri Türkiye'de <strong>iyzico / PayTR (3D Secure)</strong>, uluslararası satışlarda ise <strong>Stripe / Paddle</strong> barındırılan ödeme (Hosted Checkout) altyapısı üzerinden işlenir. Kredi/banka kartı numarası, son kullanma tarihi ve CVV bilgileri hiçbir koşulda PaintPlan sunucularında veya tarayıcı yerel belleğinde saklanmaz.</p>
+          <p>PaintPlan Basketball bugün ücretsizdir. Uygulamada satış yapılmaz ve ödeme bilgisi alınmaz; bu nedenle kurulmuş bir mesafeli satış sözleşmesi yoktur.</p>
+          <p>Ücretli bir seçenek başlarsa ön bilgilendirme formu, cayma hakkı ve satış sözleşmesi satıştan önce burada yayımlanır.</p>
         `,
         en: `
-          <h4 class="font-extrabold text-slate-900">1. Subject &amp; Scope</h4>
-          <p>This agreement governs the electronic purchase and subscription access of PaintPlan Basketball digital software services by the Buyer.</p>
-          <h4 class="font-extrabold text-slate-900">2. Right of Withdrawal Notice</h4>
-          <p>For digital content delivered immediately upon user consent, statutory withdrawal exceptions apply once access begins, except in verified cases of technical non-delivery.</p>
-          <h4 class="font-extrabold text-slate-900">3. Digital Delivery &amp; Access</h4>
-          <p>Pro and Club digital subscriptions activate immediately upon payment confirmation with no physical shipping.</p>
-          <h4 class="font-extrabold text-slate-900">4. Secure Payment Infrastructure (PCI-DSS &amp; 3D Secure)</h4>
-          <p>Subscription payments are processed via <strong>iyzico / PayTR (3D Secure)</strong> in Turkey and <strong>Stripe / Paddle</strong> Hosted Checkout internationally. Credit/debit card numbers, expiration dates, and CVV codes are never stored on PaintPlan servers or in browser local storage under any circumstances.</p>
+          <p>PaintPlan Basketball is free today. Nothing is sold in the app and no payment details are collected, so no distance sales contract exists.</p>
+          <p>If a paid option starts, the pre-contract information, right of withdrawal and sales agreement will be published here before any sale.</p>
         `
       },
       waiver: {
-        trTitle: 'Fiziksel Aktivite & Antrenman Sorumluluk Reddi (Liability Waiver)',
-        enTitle: 'Physical Activity & Training Liability Waiver',
+        trTitle: 'Güvenlik Uyarısı ve Sorumluluk',
+        enTitle: 'Safety Notice and Liability',
         tr: `
-          <div class="rounded-xl bg-rose-50 border border-rose-200 p-3 text-xs text-rose-900 font-semibold">
-            ÖNEMLİ UYARI: Basketbol, çeviklik (SAQ), pliometrik sıçrama, kuvvet ve mobilizasyon çalışmaları doğası gereği fiziksel efor ve yaralanma riski içerir.
-          </div>
-          <h4 class="font-extrabold text-slate-900">1. Yalnızca Eğitim ve Planlama Aracıdır</h4>
-          <p>PaintPlan Basketball içerisindeki tüm driller, spor okulu oyunları, atletik performans ve mobilizasyon önerileri yalnızca genel spor eğitimi ve antrenman planlama rehberi niteliğindedir; <strong>tıbbi tanı, fizyoterapi veya bireysel sağlık tavsiyesi yerine geçmez.</strong></p>
-          <h4 class="font-extrabold text-slate-900">2. Sağlık Raporu ve Saha Güvenliği Sorumluluğu</h4>
-          <p>Antrenmanı uygulatan antrenör, kulüp veya veli; sporcuların spora katılım için geçerli sağlık raporuna sahip olmasından, saha zemini/ekipman güvenliğinden, yaşa uygun yüklenme dozajından ve egzersizi gözetim altında yaptırmaktan münhasıran sorumludur.</p>
-          <h4 class="font-extrabold text-slate-900">3. Sorumluluk Sınırı</h4>
-          <p>Uygulamadaki çalışmaların saha içi veya ev içi uygulanması sırasında doğabilecek doğrudan veya dolaylı fiziksel yaralanma, sakatlık veya maddi zararlardan PaintPlan Basketball geliştiricileri ve içerik üreticileri sorumlu tutulamaz. Ağrı, baş dönmesi veya sakatlık şüphesinde çalışma derhal durdurulmalı ve sağlık profesyoneline başvurulmalıdır.</p>
-          <h4 class="font-extrabold text-slate-900">4. Bireysel / Evde Çalışma Güvenliği (Sporcu &amp; Veli Modu)</h4>
-          <p>Bireysel / Solo Antrenman bölümündeki ev içi potasız ve parkta tek pota çalışmaları 6–16 yaş sporcular için veli gözetiminde, kaymaz düz zeminde, çevrede kırılabilir eşya olmadan ve yaşa uygun top boyutuyla (6–10 yaş No. 4–5, 11–14 yaş No. 6, 15–16 yaş No. 6–7) uygulanmalıdır. Bireysel modda çocuklara ait kişisel veri toplanmaz veya kayıt zorunluluğu aranmaz.</p>
+          <h4 class="font-extrabold text-slate-900">1. Eğitim aracıdır</h4>
+          <p>Basketbol, çeviklik, sıçrama ve kuvvet çalışmaları yaralanma riski taşır. Uygulamadaki içerik genel antrenman bilgisidir; tıbbi tanı, fizyoterapi veya kişisel sağlık tavsiyesi yerine geçmez.</p>
+          <h4 class="font-extrabold text-slate-900">2. Uygulayanın sorumluluğu</h4>
+          <p>Çalışmayı yaptıran antrenör, kulüp veya veli; sporcunun spora uygunluğunu, zemin ve malzeme güvenliğini, yaşa uygun yüklenmeyi ve gözetimi sağlar. Ağrı, baş dönmesi veya sakatlık şüphesinde çalışma hemen durdurulur ve sağlık uzmanına başvurulur.</p>
+          <h4 class="font-extrabold text-slate-900">3. Sorumluluğun sınırı</h4>
+          <p>PaintPlan, bu kurallara uyulmamasından doğan zararlardan sorumlu değildir. Kast, ağır kusur ve kanunun sınırlanmasına izin vermediği diğer sorumluluklar saklıdır.</p>
+          <h4 class="font-extrabold text-slate-900">4. Evde ve parkta çalışma</h4>
+          <p>Solo çalışmalar veli gözetiminde, kaymaz ve düz zeminde, kırılabilir eşyadan uzakta ve yaşa uygun topla yapılır (6–10 yaş No. 4–5, 11–14 yaş No. 6, 15–16 yaş No. 6–7). Solo mod üyelik istemez ve kullanım istatistiği toplamaz.</p>
         `,
         en: `
-          <div class="rounded-xl bg-rose-50 border border-rose-200 p-3 text-xs text-rose-900 font-semibold">
-            IMPORTANT: Basketball drills, SAQ, plyometrics, strength, and mobility activities carry inherent risks of physical injury.
-          </div>
-          <h4 class="font-extrabold text-slate-900">1. Educational Tool Only</h4>
-          <p>PaintPlan Basketball is a coaching and planning reference only and does not constitute medical, physiotherapy, or clinical advice.</p>
-          <h4 class="font-extrabold text-slate-900">2. Supervision &amp; Medical Clearance</h4>
-          <p>Coaches, clubs, and parents are solely responsible for verifying medical clearance, safe court conditions, and age-appropriate supervision. PaintPlan Basketball assumes no liability for injuries arising from physical execution.</p>
-          <h4 class="font-extrabold text-slate-900">3. Solo / At-Home Safety (Player &amp; Parent Mode)</h4>
-          <p>Individual home (no-hoop) and park (single-hoop) drills for ages 6–16 must be performed under parent supervision on a flat non-slip surface clear of breakable objects, using an age-appropriate ball size (Ages 6–10 Size 4–5, 11–14 Size 6, 15–16 Size 6–7). Solo mode requires no account and collects zero personal child data.</p>
+          <h4 class="font-extrabold text-slate-900">1. An educational tool</h4>
+          <p>Basketball, agility, jumping and strength work carry a risk of injury. The content is general training information and does not replace medical diagnosis, physiotherapy or personal health advice.</p>
+          <h4 class="font-extrabold text-slate-900">2. Responsibility of the person in charge</h4>
+          <p>The coach, club or parent running the activity checks the athlete’s fitness to take part, surface and equipment safety, age-appropriate load and supervision. In case of pain, dizziness or suspected injury, stop at once and see a health professional.</p>
+          <h4 class="font-extrabold text-slate-900">3. Limits of liability</h4>
+          <p>PaintPlan is not liable for damage caused by not following these rules. Intent, gross negligence and any liability that cannot be limited by law are reserved.</p>
+          <h4 class="font-extrabold text-slate-900">4. Training at home or in the park</h4>
+          <p>Solo drills are done under parental supervision, on a flat non-slip surface, away from breakable objects and with an age-appropriate ball (ages 6–10 size 4–5, 11–14 size 6, 15–16 size 6–7). Solo mode needs no account and collects no usage statistics.</p>
         `
       },
       privacy: {
-        trTitle: 'Gizlilik Politikası & Veri İşleme Şartları',
-        enTitle: 'Privacy Policy & Data Processing Terms',
+        trTitle: 'İzinler ve Veli Formu',
+        enTitle: 'Consents and Parent Form',
         tr: `
-          <h4 class="font-extrabold text-slate-900">1. Toplanan ve Yerelde Saklanan Veriler</h4>
-          <p>Uygulama; dil tercihiniz, favori çalışmalarınız, antrenman kuyruğunuz, kayıtlı programlarınız, özel eklediğiniz driller ve isteğe bağlı sporcu ölçüm kayıtlarınızı cihazınızın tarayıcı hafızasında (<em>localStorage</em>) depolar.</p>
-          <h4 class="font-extrabold text-slate-900">2. Veri İşleme Güvenliği ve Üçüncü Taraf Paylaşımı</h4>
-          <p>Kullanıcı verileri reklam amaçlı satılmaz veya izinsiz üçüncü taraflarla paylaşılmaz. WhatsApp paylaşımı, JSON/CSV dışa aktarma veya A4 yazdırma işlemleri yalnızca kullanıcının kendi açık aksiyonuyla cihaz üzerinde tetiklenir.</p>
-          <h4 class="font-extrabold text-slate-900">3. Veri Silme ve Taşınabilirlik</h4>
-          <p>Kullanıcı istediği an sporcu kayıtlarını, ölçüm geçmişini veya antrenman planlarını uygulama içinden kalıcı olarak silebilir ya da JSON/CSV formatında kendi bilgisayarına indirebilir.</p>
+          <h4 class="font-extrabold text-slate-900">1. Kullanım istatistiği için açık rıza</h4>
+          <p>Bu izin isteğe bağlıdır ve ayrıca sorulur. İzin verirseniz açtığınız driller, kullanım süresi, cihaz türü, dil ve şehir kaydedilir. Şehri bulmak için IP adresiniz yurt dışındaki GeoJS hizmetine gider; kayıt Almanya’da saklanır. İzin vermezseniz uygulama aynı şekilde çalışır. İzni hesap ekranından istediğiniz an kapatabilirsiniz.</p>
+          <h4 class="font-extrabold text-slate-900">2. Sporcu kaydı için veli izni</h4>
+          <p>18 yaşından küçük bir sporcuyu kaydetmeden önce antrenör velisini bilgilendirir ve iznini alır. Uygulama bunu her kayıtta antrenöre onaylatır. İmzalı formu antrenör veya kulüp saklar; PaintPlan’a gönderilmez.</p>
+          <p><a href="./veli-izin-formu.html" target="_blank" rel="noopener">Veli bilgilendirme ve izin formunu aç</a></p>
         `,
         en: `
-          <h4 class="font-extrabold text-slate-900">1. Local-First Data Storage</h4>
-          <p>Preferences, saved plans, custom drills, and optional athlete logs are stored in your browser's localStorage and are never sold to advertisers.</p>
-          <h4 class="font-extrabold text-slate-900">2. User-Initiated Exports</h4>
-          <p>WhatsApp summaries, CSV/JSON exports, and A4 prints are triggered strictly by explicit user actions.</p>
+          <h4 class="font-extrabold text-slate-900">1. Explicit consent for usage statistics</h4>
+          <p>This is optional and asked separately. If you allow it, opened drills, usage time, device type, language and city are recorded. To find the city, your IP address is sent to the GeoJS service abroad; the record is kept in Germany. The app works the same if you refuse. You can turn it off at any time on the account screen.</p>
+          <h4 class="font-extrabold text-slate-900">2. Parental permission for athlete records</h4>
+          <p>Before saving an athlete under 18, the coach informs the parent and obtains permission. The app makes the coach confirm this for each record. The signed form is kept by the coach or club and is not sent to PaintPlan.</p>
+          <p><a href="./veli-izin-formu.html#en" target="_blank" rel="noopener">Open the parent information and consent form</a></p>
         `
       },
       copyright: {
@@ -13916,6 +13903,21 @@
       }
     };
 
+    async function loadLegalPage(page, key) {
+      const lang = state.lang === 'tr' ? 'tr' : 'en';
+      try {
+        const res = await fetch(page);
+        if (!res.ok) return;
+        const section = new DOMParser().parseFromString(await res.text(), 'text/html').getElementById('notice-' + lang);
+        const bodyEl = document.getElementById('modal-legal-body');
+        if (!section || bodyEl.dataset.doc !== key || (state.lang === 'tr') !== (lang === 'tr')) return;
+        section.querySelector('h2')?.remove(); // the window already shows the title
+        bodyEl.replaceChildren(document.importNode(section, true));
+      } catch (e) {
+        console.warn('[PaintPlan] Legal page could not be loaded:', e);
+      }
+    }
+
     function openLegalModal(tabKey) {
       const key = LEGAL_DOCS[tabKey]? tabKey: 'kvkk';
       const docObj = LEGAL_DOCS[key];
@@ -13925,13 +13927,17 @@
       const noteEl = document.getElementById('modal-legal-note');
       const okEl = document.getElementById('btn-legal-ok');
       if (titleEl) titleEl.textContent = state.lang === 'tr'? docObj.trTitle: docObj.enTitle;
-      if (bodyEl) bodyEl.innerHTML = state.lang === 'tr'? docObj.tr: docObj.en;
+      if (bodyEl) {
+        bodyEl.innerHTML = state.lang === 'tr'? docObj.tr: docObj.en;
+        bodyEl.dataset.doc = key;
+        if (docObj.page) loadLegalPage(docObj.page, key);
+      }
       if (subEl) subEl.textContent = state.lang === 'tr'? 'PaintPlan Basketball — Resmi Yasal Belgeler & Uyumluluk': 'PaintPlan Basketball — Official Legal Documents & Compliance';
       if (noteEl) noteEl.textContent = state.lang === 'tr'? 'Bu belgeler her zaman alt menüden erişime açıktır.': 'These documents are always accessible from the footer.';
       if (okEl) okEl.textContent = state.lang === 'tr'? 'Okudum, Kapat': 'Read & Close';
       const legalTabLabels = state.lang === 'tr'
-        ? { kvkk: 'KVKK & Açık Rıza', terms: 'Kullanım & Abonelik', sales: 'Mesafeli Satış', waiver: 'Sorumluluk Reddi', privacy: 'Gizlilik & Veri', copyright: 'Telif & DMCA' }
-        : { kvkk: 'KVKK & Consent', terms: 'Terms & Billing', sales: 'Distance Sales', waiver: 'Liability Waiver', privacy: 'Privacy & Data', copyright: 'Copyright & DMCA' };
+        ? { kvkk: 'Aydınlatma Metni', terms: 'Kullanım Şartları', sales: 'Mesafeli Satış', waiver: 'Güvenlik Uyarısı', privacy: 'İzinler & Veli Formu', copyright: 'Telif & DMCA' }
+        : { kvkk: 'Privacy Notice', terms: 'Terms of Use', sales: 'Distance Sales', waiver: 'Safety Notice', privacy: 'Consents & Parent Form', copyright: 'Copyright & DMCA' };
       document.querySelectorAll('.legal-tab-btn').forEach(btn => {
         const active = btn.dataset.legalTab === key;
         if (btn.dataset.legalTab && legalTabLabels[btn.dataset.legalTab]) btn.textContent = legalTabLabels[btn.dataset.legalTab];
@@ -13956,6 +13962,11 @@
         openLegalModal(legalTabBtn.dataset.legalTab || 'kvkk');
         return;
       }
+    });
+
+    document.getElementById('btn-legal-update-ok').addEventListener('click', () => {
+      try { localStorage.setItem(LEGAL_SEEN_KEY, LEGAL_VERSION); } catch (e) {}
+      document.getElementById('legal-update-bar').classList.add('hidden');
     });
 
     document.getElementById('btn-close-legal-modal')?.addEventListener('click', () => {

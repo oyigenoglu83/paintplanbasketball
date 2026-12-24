@@ -372,6 +372,9 @@ begin
     raise exception 'Invalid reporter_hash';
   end if;
 
+  -- Retention promised in privacy.html: 12 months after a report is resolved
+  delete from public.drill_reports where status = 'resolved' and updated_at < now() - interval '12 months';
+
   insert into public.drill_reports (item_id, item_type, item_title, reason, details, reporter_hash)
   values (
     trim(p_item_id),
@@ -575,6 +578,9 @@ begin
   if p_session_hash is null or char_length(p_session_hash) < 16 or char_length(p_session_hash) > 128 then
     raise exception 'Invalid session_hash';
   end if;
+
+  -- Retention promised in privacy.html: 12 months
+  delete from public.site_analytics_events where created_at < now() - interval '12 months';
 
   insert into public.site_analytics_events (
     event_type, session_hash, item_id, item_type, item_title,

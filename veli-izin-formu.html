@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaintPlan Basketball — Veli Bilgilendirme ve İzin Formu</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font-family: Inter, system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.5; font-size: 14px; }
+    main { max-width: 780px; margin: 0 auto; padding: 20px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    nav a, nav button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid #94a3b8; background: #fff; color: #0f172a; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+    nav button { background: #c2410c; border-color: #c2410c; color: #fff; }
+    /* One language at a time: Turkish unless the address ends with #en */
+    section { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; }
+    #en { display: none; }
+    #en:target { display: block; }
+    #en:target ~ #tr { display: none; }
+    h1 { font-size: 1.25rem; margin: 0 0 10px; }
+    h2 { font-size: 1rem; margin: 16px 0 4px; }
+    p, ul { margin: 6px 0; }
+    ul { padding-left: 20px; }
+    ul.box { list-style: none; padding: 0; }
+    ul.box li { padding: 3px 0; }
+    .line { display: flex; gap: 8px; margin: 10px 0; }
+    .line span { flex: 1; border-bottom: 1px dotted #334155; }
+    @media print {
+      body { background: #fff; font-size: 11.5px; line-height: 1.4; }
+      nav { display: none; }
+      main { padding: 0; max-width: none; }
+      section { border: 0; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <button id="btn-print" type="button">Yazdır / Print</button>
+      <a href="#tr">Türkçe</a>
+      <a href="#en">English</a>
+      <a href="./">Uygulama / App</a>
+    </nav>
+
+    <section id="en" lang="en">
+      <h1>Parent information and consent form</h1>
+      <div class="line">Athlete’s name: <span></span></div>
+      <div class="line">Club / coach (data controller): <span></span></div>
+      <div class="line">Coach’s contact: <span></span></div>
+      <h2>A. Information</h2>
+      <p>We plan practices and follow development with the PaintPlan Basketball app. The information you tick below is entered into the app by the coach. The legal basis is your explicit consent.</p>
+      <ul>
+        <li>Records are kept on a server in Germany, provided by Supabase. Data protection law there differs from Türkiye’s, and exercising your rights abroad may be harder.</li>
+        <li>In the app only the coach sees them. PaintPlan’s database administrator may access them for technical maintenance.</li>
+        <li>Records are kept until the coach deletes them. If the coach sends you a WhatsApp report, WhatsApp also processes that message.</li>
+        <li>You may ask the coach for information, correction or deletion under Article 11 of the KVKK. PaintPlan: info@paintplanbasketball.com</li>
+      </ul>
+      <h2>B. Consent</h2>
+      <p>Tick only what you allow. Your child can practise even if you allow nothing. You may withdraw at any time.</p>
+      <ul class="box">
+        <li>☐ Name, team, age group and attendance</li>
+        <li>☐ Date of birth</li>
+        <li>☐ Parent’s phone number</li>
+        <li>☐ Height and weight</li>
+        <li>☐ Physical test results and coach’s notes</li>
+        <li>☐ Keeping the information I ticked on the server in Germany</li>
+      </ul>
+      <p>If the last box is not ticked, the coach does not enter the child into the app.</p>
+      <div class="line">Parent’s name: <span></span></div>
+      <div class="line">Date and signature: <span></span></div>
+    </section>
+
+    <section id="tr" lang="tr">
+      <h1>Veli bilgilendirme ve izin formu</h1>
+      <div class="line">Sporcunun adı: <span></span></div>
+      <div class="line">Kulüp / antrenör (veri sorumlusu): <span></span></div>
+      <div class="line">Antrenörün iletişim bilgisi: <span></span></div>
+      <h2>A. Bilgilendirme</h2>
+      <p>Antrenmanları planlamak ve gelişimi izlemek için PaintPlan Basketball uygulamasını kullanıyoruz. Aşağıda işaretlediğiniz bilgileri antrenör uygulamaya girer. Hukuki sebep, açık rızanızdır.</p>
+      <ul>
+        <li>Kayıtlar, hizmeti Supabase’in verdiği Almanya’daki bir sunucuda durur. Oradaki veri koruma kuralları Türkiye’dekinden farklıdır; haklarınızı yurt dışında kullanmak daha zor olabilir.</li>
+        <li>Uygulamada yalnızca antrenör görür. Teknik bakımda PaintPlan’ın veritabanı yöneticisi erişebilir.</li>
+        <li>Kayıtlar antrenör silene kadar durur. Antrenör size WhatsApp’tan rapor gönderirse mesajı WhatsApp da işler.</li>
+        <li>KVKK’nın 11. maddesi kapsamında antrenörden bilgi, düzeltme veya silme isteyebilirsiniz. PaintPlan: info@paintplanbasketball.com</li>
+      </ul>
+      <h2>B. Açık rıza</h2>
+      <p>Yalnızca izin verdiklerinizi işaretleyin. Hiçbirine izin vermeseniz de çocuğunuz antrenmana katılır. İzninizi istediğiniz zaman geri alabilirsiniz.</p>
+      <ul class="box">
+        <li>☐ Ad soyad, takım, yaş grubu ve antrenmana katılım</li>
+        <li>☐ Doğum tarihi</li>
+        <li>☐ Veli telefonu</li>
+        <li>☐ Boy ve kilo</li>
+        <li>☐ Fiziksel test sonuçları ve antrenör notu</li>
+        <li>☐ İşaretlediğim bilgilerin Almanya’daki sunucuda saklanması</li>
+      </ul>
+      <p>Son kutu işaretlenmezse antrenör çocuğu uygulamaya kaydetmez.</p>
+      <div class="line">Velinin adı soyadı: <span></span></div>
+      <div class="line">Tarih ve imza: <span></span></div>
+    </section>
+  </main>
+  <script>document.getElementById('btn-print').addEventListener('click', () => window.print());</script>
+</body>
+</html>
