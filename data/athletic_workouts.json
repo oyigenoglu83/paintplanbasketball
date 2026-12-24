@@ -18250,5 +18250,264 @@
       "GROWTH_SPURT_PHV",
       "OVERUSE_LOAD_SPIKE"
     ]
+  },
+  {
+    "id": "ap-saq-8af",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "saq",
+    "age": "8-10",
+    "ages": [
+      "8-10"
+    ],
+    "duration": 10,
+    "players": "6–14",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "10 m \"Don-Kilitle\" Frenleme Koridoru & Renkli Yan Kapı İvmelenmesi",
+      "en": "10 m \"Freeze-Lock\" Deceleration Lane & Color-Gate Lateral Burst"
+    },
+    "equip": {
+      "tr": "6 adet renkli huni (2 başlangıç, 2 orta duruş kapısı, 2 sağ/sol çıkış kapısı)",
+      "en": "6 colored cones (2 start cones, 2 mid freeze-zone cones, 2 left/right exit gate cones)"
+    },
+    "setup": {
+      "tr": "Yarı sahada 10 metrelik iki paralel koşu koridoru kurulur; 5. metrede orta duruş kapısı, 10. metrede ise sağ ve sol renkli çıkış kapıları hunilerle işaretlenir. Sporcular (1, 2) başlangıç çizgisi gerisinde sıralanır; koç (C) ön hattan renk ve duruş işareti verir.",
+      "en": "Mark two parallel 10 m acceleration lanes on the half court with mid-lane freeze cones at 5 m and colored left/right exit gate cones at 10 m. Athletes (1, 2) line up behind the start cones while Coach (C) gives the live freeze and color-gate signal from the front."
+    },
+    "rules": {
+      "tr": "Her sporcu 3 set × 3 tekrar (tekrar süresi 4–5 saniye) uygular: Başlangıç hunisinden akıcı ivmelenmeyle çıkan sporcu, koçun görsel el ya da sesli \"Don!\" işaretiyle adımlarını hızla küçültüp (chopping feet) orta kapıda atletik yarım-squat pozisyonunda 2 saniye heykel gibi sabitlenir. İniş ve frenlemede dizler içe çökmeden doğrudan ayak parmağı hizasında tutulur, göğüs dik kalır. Koç ikinci renk işaretini gösterdiğinde sporcu ilgili yan çıkış kapısına patlayıcı adımla yönelir. Tekrarlar arası 25–30 saniye yürüyerek dönüş dinlenmesi (1:6 oran), setler arası ise 60 saniye tam dinlen ve toparlan. Rotasyon: Çıkış kapısını geçen sporcu güvenli dış yan şeritten yürüyerek başlangıç çizgisinin ve sıranın sonuna döner.",
+      "en": "Run 3 sets × 3 crisp reps (4–5 seconds per rep): accelerate smoothly off the start cone, then on Coach’s visual hand or \"Freeze!\" cue chop your feet rapidly into a 2-second athletic half-squat lock at the mid gate—keeping knees tracked directly over toes without inward collapse and chest tall. When Coach flashes the exit color, burst cleanly through the matching side gate. Walk back for 25–30 seconds rest between reps (1:6 work-to-rest) and 60 seconds full recovery between sets. Rotation: Exit through the outer safety lane and walk back to the end of the start line."
+    },
+    "outcomes": {
+      "tr": "Çok adımlı güvenli frenleme, diz-ayak parmağı hizalı duruş kontrolü ve görsel uyarana hızlı yönlenme.",
+      "en": "Controlled deceleration mechanics, knee-over-toe athletic freeze posture, and quick visual cue redirection."
+    },
+    "cues": {
+      "tr": "\"Adımlarını hızla küçült, dizlerin ayak parmaklarının üstünde 2 saniye çivilen ve işaret edilen renk kapısından fışkır!\"",
+      "en": "\"Chop your feet quickly, lock knees over toes for 2 full seconds, and burst through the signaled color gate!\""
+    },
+    "prog": {
+      "tr": "Kolay: Önceden belirlenen orta huni çizgisinde görsel uyaran beklemeden kontrollü duruş yap. Zor: Orta fren kilidinin ardından basketbol topu taşıyarak çıkış kapısına alçak dripling ivmelenmesi ekle.",
+      "en": "Easier: Brake at a pre-set cone line without a surprise signal. Harder: Hold a size 5 basketball and add a low dribble burst through the signaled exit gate."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "cognitive"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 8,
+      "max": 10
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) dinamik ısınması tamamlanmış olmalı",
+      "İki ayak atletik duruş (üçlü fleksiyon) dengesi"
+    ],
+    "regression": "Koşu hızını düşürüp işaretli orta çizgide önceden planlı frenleme uygula.",
+    "progression": "Fren kilidinden hemen sonra yön işaretine göre topla çıkış ivmelenmesi ekle.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "LANDING_VALGUS"
+    ]
+  },
+  {
+    "id": "ap-plyo-10af",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "plyo",
+    "age": "10-12",
+    "ages": [
+      "10-12"
+    ],
+    "duration": 12,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "15 cm Alçak Step Üstü \"Ninja\" Çift Ayak İniş Kilidi & Kontrollü Adımla İnme",
+      "en": "15 cm Low-Step \"Ninja\" Two-Foot Stick Landing & Controlled Step-Down"
+    },
+    "equip": {
+      "tr": "2 adet kaymaz 15 cm alçak step platformu (yüksek kutu kullanılmaz), 4 güvenlik hunisi",
+      "en": "2 non-slip 15 cm low aerobic step platforms (never high boxes), 4 perimeter safety cones"
+    },
+    "setup": {
+      "tr": "Yarı sahada iki paralel şeritte kaymaz 15 cm alçak step platformları yerleştirilir ve her istasyon çevresi 2 metre güvenlik boşluğu sağlayacak biçimde hunilerle çerçevelenir. Sporcular (1, 2) başlangıç çizgisinde sıralanır; koç (C) ön hattan iniş sesini ve diz hizalanmasını izler.",
+      "en": "Set two parallel non-slip 15 cm low step platforms framed by 4 cones ensuring a 2 m clearance zone around each lane. Athletes (1, 2) wait behind the start line while Coach (C) watches landing quietness and knee alignment from the front."
+    },
+    "rules": {
+      "tr": "Aşırı yüksek kutu kullanmadan 3 set × 4 kaliteli tekrar (toplam 12 yer teması; haftada en fazla 2 pliometrik seans) uygulanır: Sporcu omuz genişliği duruştan çeyrek-squat yüklenip 15 cm alçak step üstüne çift ayakla yumuşakça sıçrar. Ayak bileği-diz-kalça eşzamanlı bükülerek (üçlü fleksiyon) \"ninja gibi sessiz\" iner ve dizler içe çökmeden doğrudan 2. ayak parmağı hizasında 2 saniye heykel kilidi tutar. Güvenlik kuralı: Platformdan asla geriye sıçranmaz; denge sonrası daima tek ayakla öne veya yana kontrollü adımlayarak yere inilir. Tekrarlar arası 20 saniye, setler arası 60–75 saniye tam dinlen (1:8+ iş-dinlenme oranı). Rotasyon: Tekrarı bitiren sporcu dış güvenlik koridorundan yürüyerek sıranın sonuna döner.",
+      "en": "Perform 3 sets × 4 crisp reps (12 total contacts per station, well within youth limits; max 2 plyometric sessions/week): from a quarter-squat load, hop softly off two feet onto the 15 cm low platform, absorbing silently through ankles, knees, and hips while holding a 2-second stick freeze with knees aligned directly over the 2nd toe (zero inward knee collapse). Safety rule: Never jump backward off the platform—always step down one foot at a time with control. Rest 20 seconds between reps and 60–75 seconds between sets (1:8+ work-to-rest). Rotation: Walk along the outer safety lane back to the end of the line."
+    },
+    "outcomes": {
+      "tr": "Sessiz çift ayak kuvvet emilimi, dinamik diz valgusunu önleyen iniş kilidi ve güvenli sıçrama-inme alışkanlığı.",
+      "en": "Quiet bilateral force absorption, valgus-free stick landing mechanics, and safe step-down habits."
+    },
+    "cues": {
+      "tr": "\"Ninja gibi sessiz in, bağcıklarını göster ve dizlerin tam ayak parmaklarının üstünde 2 saniye kilitleyip tek tek adımla in!\"",
+      "en": "\"Land ninja-quiet, keep knees tracked right over your toes for 2 full seconds, and step down one foot at a time!\""
+    },
+    "prog": {
+      "tr": "Kolay: 15 cm step yerine yerdeki düz çizgi üzerinden çift ayak ileri sıçrayıp 2 saniye sessiz iniş kilidi yap. Zor: Step üstü 2 saniye iniş kilidi sonrası tek ayakla öne kontrollü adımlayıp yerde ikinci bir 2 saniyelik tek-ayak denge kilidi ekle.",
+      "en": "Easier: Replace the 15 cm platform with a flat floor line for straight 2-second stick landings. Harder: After sticking 2 seconds on the platform, step down smoothly into a 2-second single-leg floor balance hold."
+    },
+    "phase": 2,
+    "load_types": [
+      "neural",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 10,
+      "max": 12
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Yer çizgisinde sessiz çift ayak iniş ve 2 sn diz-parmak hizalı squat dengesi"
+    ],
+    "regression": "Platformu kaldırıp yer çizgisi üzerinde alçak çift ayak iniş kilidine dön.",
+    "progression": "Step sonrası tek ayak adımlamayı 2 saniyelik tek ayak denge kilidine bağla.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "LANDING_VALGUS",
+      "OVERUSE_LOAD_SPIKE",
+      "GROWTH_SPURT_PHV"
+    ]
+  },
+  {
+    "id": "ap-mob-12af",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "mobility",
+    "age": "12-14",
+    "ages": [
+      "12-14"
+    ],
+    "duration": 10,
+    "players": "6–16",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "12 m İleri Hamle Gövde Rotasyonu, Diz Çekme & Akıcı Yan Carioca Mobilite Şeridi",
+      "en": "12 m Walking Knee-Hug, Lunge Thoracic Twist & Smooth Carioca Mobility Lane"
+    },
+    "equip": {
+      "tr": "4 şerit hunisi (iki adet 12 metrelik paralel mobilite koridoru)",
+      "en": "4 lane cones (two parallel 12 m dynamic mobility corridors)"
+    },
+    "setup": {
+      "tr": "Yarı sahada 4 huni ile iki adet 12 metrelik paralel mobilite ve toparlanma şeridi kurulur (soğuk veya ağrı verici zorlamalı statik germe yapılmaz). Sporcular (1, 2, 3) başlangıç hunilerinde yan yana ikişerli dalga düzeninde yerleşir; koç (C) yan hattan gövde dikliğini ve diz hizasını izler.",
+      "en": "Set two parallel 12 m mobility corridors using 4 cones (avoiding forced painful static holds). Athletes (1, 2, 3) line up in staggered wave pairs at the start cones while Coach (C) monitors upright posture and knee alignment from the side."
+    },
+    "rules": {
+      "tr": "Kesintisiz 2 gidiş-geliş turu (her harekette taraf başına 5–6 kontrollü tekrar) uygulanır: (1) Gidişte yürüyerek diz göğse çekme ile kalça açılımı yapılır. (2) Devamında kontrollü ileri hamle (lunge) adımında ön diz içe devrilmeden doğrudan 2. ayak parmağı hizasında tutulurken gövde ön dize doğru akıcı biçimde döndürülür (arka diz yere vurmaz). (3) Dönüş şeridinde kalçayı ritmik döndüren akıcı yan carioca adımlarıyla başlangıca dönülür. Turlar arası 20 saniye aktif yürüme ve burundan yavaş nefeslenerek toparlanma, akış sonunda 45 saniye dinlen ve sakinleş. Rotasyon: İlk dalga 6 metre çizgisini geçince sıradaki dalga başlar; dönüş şeridinden yürüyerek sıranın sonuna geçilir.",
+      "en": "Complete 2 continuous round-trip waves (5–6 controlled reps per side): (1) Walk out with alternating knee-hugs to open the hips without rounding the lower back. (2) Transition into walking forward lunges with a smooth thoracic twist toward the lead leg, keeping the front knee aligned strictly over the 2nd toe and back knee clear of the floor. (3) Return along the outer lane with relaxed hip-turning carioca steps. Take 20 seconds of easy walking and slow nasal breathing between waves, and 45 seconds rest to conclude. Rotation: The next pair launches once the front pair clears halfway, rotating smoothly back to the start line."
+    },
+    "outcomes": {
+      "tr": "Kalça fleksörü esnekliği, torakal omurga hareketliliği, ayak koordinasyonu ve seans sonu sinir-kas sakinleşmesi.",
+      "en": "Hip mobility, thoracic rotation, smooth hip-crossover coordination, and calm post-session recovery."
+    },
+    "cues": {
+      "tr": "\"Hamlede ön dizin ayak parmağınla aynı çizgide kalsın, belinden değil üst sırtından dön ve dönüşte kalçanı akıcı bırak!\"",
+      "en": "\"Keep your front knee aligned over your toes in the lunge, rotate from your upper back rather than your lower back, and stay smooth on the carioca!\""
+    },
+    "prog": {
+      "tr": "Kolay: Hamle adımlarını kısa tutup gövde rotasyonu olmadan eller belde dengeli yürü. Zor: Hamle rotasyonunun ardından kolları baş üstüne uzatıp yan ayak bileği mobilizasyonu ekle.",
+      "en": "Easier: Shorten the lunge stride and keep hands on hips without rotation. Harder: Add an overhead reach after each lunge twist plus a controlled heel-down ankle rock."
+    },
+    "phase": 5,
+    "load_types": [
+      "technical",
+      "metabolic"
+    ],
+    "intensity": "low",
+    "target_age_range": {
+      "min": 12,
+      "max": 14
+    },
+    "prerequisites": [
+      "Seans ana bloğunun tamamlanmış olması veya dinamik ısınma/soğuma geçişi",
+      "Ağrısız temel hamle dengesi"
+    ],
+    "regression": "Kısa adımlı düz yürüyüş hamlesine geç ve hareket menzilini rahat bölgede tut.",
+    "progression": "Hamle dönüşüne baş üstü uzanma ve dönüşte seri carioca ritmi ekle.",
+    "safety_flags": [
+      "FORM_BREAKDOWN",
+      "GROWTH_SPURT_PHV"
+    ]
+  },
+  {
+    "id": "ap-str-14af",
+    "kind": "athletic",
+    "cat": "athletic",
+    "pillar": "strength",
+    "age": "14-16",
+    "ages": [
+      "14-16"
+    ],
+    "duration": 14,
+    "players": "6–12",
+    "court": "half",
+    "pro": false,
+    "diagramSource": "athletic",
+    "title": {
+      "tr": "Tek Bacak Kalça Menteşesi (RDL) & 2 kg Hafif Sağlık Topu Yarım-Dizüstü Patlayıcı Duvar Pası",
+      "en": "Single-Leg Hinge (RDL) & 2 kg Light Med-Ball Half-Kneeling Explosive Wall Chest Pass"
+    },
+    "equip": {
+      "tr": "2 adet yumuşak kabuklu maksimum 2 kg hafif sağlık topu (ağır serbest yük kullanılmaz), 2 duvar hedef hunisi, 2 egzersiz matı",
+      "en": "2 soft-shell 2 kg light medicine balls (strictly bodyweight and light 2 kg ball only), 2 wall target cones, 2 exercise mats"
+    },
+    "setup": {
+      "tr": "Salon duvarına 2 metre mesafede iki paralel mat ve hedef hunisi yerleştirilir. Sporcu (1) duvar önünde vücut ağırlığıyla kalça menteşesi ve sağlık topu duvar pası için hazır bekler, eş (2) ise 3 metre gerideki güvenlik hunisinin arkasında sırasını bekler; koç (C) yan hattan omurga düzlüğünü ve top hızını denetler.",
+      "en": "Set two mats and wall target cones 2 m from a solid gym wall. Athlete 1 stands at the mat for bodyweight hinges and 2 kg med-ball passes while Partner 2 waits 3 m behind the safety cone; Coach (C) monitors neutral spine alignment and pass velocity from the side."
+    },
+    "rules": {
+      "tr": "Yalnızca vücut ağırlığı ve maksimum 2 kg hafif sağlık topuyla 3 set uygulanır (maksimal ağırlık veya yorgunluğa kadar zorlama kesinlikle yasaktır): (1) Sporcu duvar önünde yük olmadan her bacakta 5 kontrollü Tek Bacak Kalça Menteşesi (RDL) yapar; basan diz hafif bükülü tutulup içe çökmeden ayak parmağı doğrultusunda sabitlenir, arka bacakla vücut düz bir \"T\" hattı oluşturur. (2) Hemen ardından mat üzerinde yarım-dizüstü (half-kneeling) pozisyonda (ön diz tam ayak bileği üstünde, gövde dik) 2 kg hafif sağlık topunu göğüsten duvara hızla patlayıcı biçimde atıp geri yakalar (her diz önde 6 tekrar). Top hızı veya duruş kalitesi düştüğünde set hemen sonlandırılır. Setler arası 60 saniye tam dinlen ve toparlan (1:4–1:5 oran). Rotasyon: Seti bitiren sporcu topu mat kenarına bırakır, yan güvenlik koridorundan yürüyerek sıranın sonuna geçer ve eşiyle yer değiştirir.",
+      "en": "Complete 3 crisp sets using strictly bodyweight and a 2 kg light medicine ball (zero heavy external loading or grinding reps): (1) Perform 5 controlled bodyweight Single-Leg Hinges (RDL) per side—keep the standing knee soft and aligned over the toes while reaching the back leg into a straight \"T\" line. (2) Drop into a tall half-kneeling stance on the mat (front knee stacked over the ankle) and fire 6 explosive 2 kg chest passes into the wall per lead leg, catching cleanly off the bounce. Stop the set immediately if pass speed or posture drops. Rest 60 seconds between sets (1:4–1:5 ratio). Rotation: Set the ball safely beside the mat, walk through the outer lane to the back of the line, and swap with your partner."
+    },
+    "outcomes": {
+      "tr": "Arka zincir (hamstring-kalça) tek bacak dengesi, kalça-gövde ayrışması ve yüksek hızlı üst vücut pas gücü.",
+      "en": "Unilateral posterior-chain balance, neutral hip-hinge control, and high-velocity chest-pass power."
+    },
+    "cues": {
+      "tr": "\"Tek bacakta kalçan düz bir kapı menteşesi gibi açılsın, dizin içe dönmesin ve 2 kg topu duvara en yüksek hızınla patlat!\"",
+      "en": "\"Hinge from the hip like a solid door keeping your standing knee aligned over your toes, and fire the 2 kg ball into the wall with crisp speed!\""
+    },
+    "prog": {
+      "tr": "Kolay: Çift ayak kalça menteşesi yapıp 1–1,5 kg hafif topla yakın mesafeden duvar pası uygula. Zor: Yarım-dizüstü yerine split-stance (ayakta hamle) duruşunda 2 kg topla göğüs pası hızını koru.",
+      "en": "Easier: Use a two-foot hip hinge and closer 1–1.5 kg wall passes. Harder: Progress from half-kneeling to a tall split-stance explosive 2 kg chest pass."
+    },
+    "phase": 2,
+    "load_types": [
+      "technical",
+      "neural",
+      "mechanical"
+    ],
+    "intensity": "moderate",
+    "target_age_range": {
+      "min": 14,
+      "max": 16
+    },
+    "prerequisites": [
+      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
+      "Çift ayak kalça menteşesi (hip hinge) ve nötr omurga koruma becerisi"
+    ],
+    "regression": "Çift ayak kalça menteşesine geç ve sağlık topunu 1,5 kg seviyesine düşür.",
+    "progression": "Yarım-dizüstü yerine split-stance duruşunda patlayıcı 2 kg duvar pası uygula.",
+    "safety_flags": [
+      "MISSING_WARMUP",
+      "FORM_BREAKDOWN",
+      "AGE_EQUIPMENT_MISMATCH",
+      "EXCESSIVE_FATIGUE"
+    ]
   }
 ]

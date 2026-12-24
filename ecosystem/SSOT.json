@@ -1,7 +1,7 @@
 {
   "ecosystem_version": "V4",
   "project": "PaintPlan Basketball",
-  "locked_at": "2026-12-24T03:22:00+03:00",
+  "locked_at": "2026-12-24T08:25:00+03:00",
   "ssot": {
     "mode": "modular-static-pwa",
     "entry": "index.html",
@@ -33,14 +33,14 @@
     ]
   },
   "inventory": {
-    "coach_drills": 784,
+    "coach_drills": 788,
     "coach_games": 120,
-    "coach_athletic_workouts": 288,
-    "coach_total": 1192,
+    "coach_athletic_workouts": 292,
+    "coach_total": 1200,
     "solo_drills": 100,
     "solo_routines": 9,
     "ready_templates": 37,
-    "diagrams": 904,
+    "diagrams": 908,
     "forbidden_legacy_counts": [
       612
     ]
