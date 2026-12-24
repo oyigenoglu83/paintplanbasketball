@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=68" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=69" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <!-- Inter is served from this site, so visitors' IP addresses do not go to a font service -->
@@ -501,6 +501,8 @@
     .stats-consent-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid #e2e8f0; border-radius: 12px; background: #f8fafc; font-size: 11px; line-height: 1.5; color: #475569; }
     .stats-consent-row strong { display: block; font-size: 12px; color: #0f172a; }
     .stats-consent-row button { flex: 0 0 auto; }
+    #btn-delete-confirm { background: #be123c; }
+    #btn-delete-confirm:disabled { background: #94a3b8; cursor: not-allowed; }
     #daily-pick-bar { width: 100%; max-width: 100vw; overflow: hidden; border-bottom: 1px solid rgba(234, 88, 12, 0.24); background: linear-gradient(90deg, #fff7ed 0%, #ffedd5 100%); }
     #daily-pick-bar[data-mode="solo"] { border-bottom-color: rgba(13, 148, 136, 0.28); background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%); }
     .daily-pick-badge { font-size: 10px; line-height: 1; font-weight: 800; letter-spacing: 0.02em; text-transform: uppercase; padding: 4px 6px; border-radius: 9999px; background: #c2410c; color: #ffffff; }
@@ -7244,6 +7246,7 @@
     let _passwordResetPending = false;
     let _unlinkArmed = false;
     let _authFeedback = null;
+    let _deleteAccountOpen = false;
 
     function renderNewPasswordForm(body, isTr) {
       if (document.getElementById('form-new-password')) return; // a sync re-render must not wipe what is being typed
@@ -7267,10 +7270,41 @@
       `;
     }
 
+    function renderDeleteAccountForm(body, isTr) {
+      if (document.getElementById('form-delete-account')) return; // a sync re-render must not wipe what is being typed
+      const li = (n, tr, en) => `<li>${n} ${isTr ? tr : en}</li>`;
+      body.innerHTML = `
+        <form id="form-delete-account" class="space-y-3" autocomplete="off">
+          <h4 class="font-extrabold text-base text-slate-900">${isTr ? 'Hesabını sil' : 'Delete your account'}</h4>
+          <p class="text-xs text-slate-600">${isTr ? 'Hesap:' : 'Account:'} <strong>${escHTML(state.account.email || '')}</strong></p>
+          <div class="rounded-xl border border-rose-200 p-3 text-xs text-slate-700 space-y-1.5" style="background:#fff1f2">
+            <strong class="text-rose-700">${isTr ? 'Bu işlem geri alınamaz. Şunlar silinir:' : 'This cannot be undone. It deletes:'}</strong>
+            <ul style="list-style:disc;padding-left:18px">
+              ${li(state.savedPlans.length, 'kayıtlı program, notları ve yoklamalarıyla', 'saved plans with their notes and attendance')}
+              ${li(state.athletes.length, 'sporcu kaydı ve ölçümleri', 'athlete records and measurements')}
+              ${li(state.customDrills.length, 'kendi çalışman ve favorilerin', 'own drills, and your favorites')}
+              <li>${isTr ? 'Adın, e-postan ve giriş bilgilerin' : 'Your name, email and sign-in details'}</li>
+            </ul>
+          </div>
+          <p class="text-xs text-slate-600">${isTr
+            ? 'Dril puanların ve hata bildirimlerin hesabına bağlı olmadığı için kalır. Sunucu yedeklerinden silinmesi biraz sürebilir.'
+            : 'Drill ratings and issue reports stay, because they are not tied to your account. Removal from server backups can take a while.'}</p>
+          <button id="btn-delete-backup" type="button" class="w-full min-h-[44px] py-2 rounded-xl border border-slate-300 bg-white text-slate-800 font-bold text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Önce yedeğimi indir' : 'Download my backup first'}</button>
+          <div>
+            <label for="delete-confirm" class="block text-xs font-bold text-slate-700 mb-1">${isTr ? 'Onaylamak için SİL yaz' : 'Type DELETE to confirm'}</label>
+            <input id="delete-confirm" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+          </div>
+          <div id="acc-auth-feedback" role="alert" aria-live="assertive" class="hidden rounded-xl border p-3 text-xs font-semibold leading-relaxed"></div>
+          <button id="btn-delete-confirm" type="submit" disabled class="w-full min-h-[44px] py-2.5 rounded-xl text-white font-bold text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Hesabımı kalıcı olarak sil' : 'Permanently delete my account'}</button>
+          <button id="btn-delete-cancel" type="button" class="w-full min-h-[44px] py-2 rounded-xl text-slate-700 font-bold text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Vazgeç' : 'Cancel'}</button>
+        </form>
+      `;
+    }
+
     // The panel is redrawn whenever a sync finishes; the message the coach is reading has to survive that
     function renderAccountModal() {
       drawAccountModal();
-      if (!_passwordResetPending) document.getElementById('modal-account-body').insertAdjacentHTML('beforeend', statsConsentRow(state.lang === 'tr'));
+      if (!_passwordResetPending && !_deleteAccountOpen) document.getElementById('modal-account-body').insertAdjacentHTML('beforeend', statsConsentRow(state.lang === 'tr'));
       if (_authFeedback) setAuthFeedback(_authFeedback.type, _authFeedback.message, false);
     }
 
@@ -7278,6 +7312,8 @@
       const body = document.getElementById('modal-account-body');
       const isTr = state.lang === 'tr';
       if (_passwordResetPending) { renderNewPasswordForm(body, isTr); return; }
+      if (_deleteAccountOpen && state.account?.isCloud) { renderDeleteAccountForm(body, isTr); return; }
+      _deleteAccountOpen = false;
       if (state.account) {
         const activeProvider = state.account.authProvider || 'email';
         const linked = Array.isArray(state.account.linkedProviders)
@@ -7343,6 +7379,7 @@
           <button id="btn-sign-out" type="button" class="w-full min-h-[44px] py-2.5 rounded-xl border border-rose-200 text-rose-700 hover:bg-rose-50 font-bold text-sm transition">
             ${isTr? 'Çıkış Yap': 'Sign Out'}
           </button>
+          ${state.account.isCloud ? `<button id="btn-delete-account" type="button" class="w-full min-h-[44px] py-2 rounded-xl text-slate-600 hover:underline font-bold text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${isTr ? 'Hesabımı ve verilerimi sil' : 'Delete my account and data'}</button>` : ''}
         `;
       } else {
         const sbReady = typeof isSupabaseReady === 'function' && isSupabaseReady();
@@ -9704,7 +9741,7 @@
       }
     }
     function closeDialogAndRestoreFocus(modalId, opts = {}) {
-      if (modalId === 'modal-account') _authFeedback = null;
+      if (modalId === 'modal-account') { _authFeedback = null; _deleteAccountOpen = false; }
       const modal = document.getElementById(modalId);
       if (!modal || modal.classList.contains('hidden')) return;
       modal.classList.add('hidden');
@@ -13594,6 +13631,28 @@
         return;
       }
 
+      if (e.target.closest('#btn-delete-account')) {
+        _deleteAccountOpen = true;
+        setAuthFeedback('', '');
+        renderAccountModal();
+        document.getElementById('modal-account-body').scrollTop = 0;
+        document.getElementById('btn-delete-backup')?.focus();
+        return;
+      }
+
+      if (e.target.closest('#btn-delete-backup')) {
+        document.getElementById('btn-export-json').click();
+        return;
+      }
+
+      if (e.target.closest('#btn-delete-cancel')) {
+        _deleteAccountOpen = false;
+        setAuthFeedback('', '');
+        renderAccountModal();
+        document.getElementById('btn-delete-account')?.focus();
+        return;
+      }
+
       if (e.target.closest('#btn-sign-out')) {
         if (state.account?.isCloud) {
           supabaseSignOut();
@@ -13609,9 +13668,17 @@
     });
 
     document.getElementById('modal-account-body').addEventListener('submit', e => {
+      if (e.target.id === 'form-delete-account') {
+        e.preventDefault();
+        deleteMyAccount();
+        return;
+      }
       if (e.target.id !== 'form-new-password') return;
       e.preventDefault();
       submitNewPassword();
+    });
+    document.getElementById('modal-account-body').addEventListener('input', e => {
+      if (e.target.id === 'delete-confirm') document.getElementById('btn-delete-confirm').disabled = !isDeleteConfirmed();
     });
 
     document.addEventListener('change', e => {
@@ -14506,7 +14573,7 @@
     }
     // Take the signed-in coach's data off this device. Anything the cloud has not
     // received yet waits under a key bound to that account and returns on their next sign-in.
-    function detachAccountData() {
+    function detachAccountData(keepUnsynced = true) {
       const ownerId = state.ownerId;
       _syncEpoch++;
       _hydratedFor = null;
@@ -14518,7 +14585,7 @@
       let kept = false;
       if (ownerId) {
         if (typeof syncActiveLabSession === 'function') syncActiveLabSession();
-        if (hasUnsyncedContent()) {
+        if (keepUnsynced && hasUnsyncedContent()) {
           try {
             localStorage.setItem(PENDING_STASH_PREFIX + ownerId, JSON.stringify({
               savedPlans: state.savedPlans, athletes: state.athletes, favorites: state.favorites, customDrills: state.customDrills,
@@ -15112,6 +15179,51 @@
         closeDialogAndRestoreFocus('modal-account');
         showToast(t('toast_signed_in'));
       }
+    }
+
+    function isDeleteConfirmed() {
+      const v = (document.getElementById('delete-confirm')?.value || '').trim().toLocaleUpperCase('tr');
+      return v === 'SİL' || v === 'SIL' || v === 'DELETE';
+    }
+
+    async function deleteMyAccount() {
+      const isTr = state.lang === 'tr';
+      const userId = state.account?.id;
+      if (!isDeleteConfirmed()) return;
+      if (!navigator.onLine || !_sbClient || _sessionUserId !== userId) {
+        setAuthFeedback('warning', isTr
+          ? 'Hesabı silmek için internet ve açık oturum gerekir. Bağlantını kontrol et; olmazsa çıkış yapıp yeniden gir. Hiçbir şey silinmedi.'
+          : 'Deleting needs a connection and an active session. Check your connection, or sign out and in again. Nothing was deleted.');
+        return;
+      }
+      const btn = document.getElementById('btn-delete-confirm');
+      btn.disabled = true;
+      setAuthFeedback('info', isTr ? 'Hesabın siliniyor…' : 'Deleting your account…');
+      let error = null;
+      try { error = (await _sbClient.rpc('delete_my_account')).error; } catch (e) { error = e; }
+      if (state.account?.id !== userId) return;
+      if (error) {
+        console.warn('[PaintPlan] Account deletion failed:', error);
+        const msg = String(error.message || '');
+        const text = msg.includes('admin_account')
+          ? (isTr ? 'Yönetici hesabı buradan silinemez. Önce yönetici yetkisinin kaldırılması gerekir.' : 'An admin account cannot be deleted here. The admin role has to be removed first.')
+          : (isTr ? 'Silme işlemi doğrulanamadı. Birazdan tekrar dene; olmazsa info@paintplanbasketball.com adresine yaz.' : 'The deletion could not be confirmed. Try again shortly, or write to info@paintplanbasketball.com.');
+        setAuthFeedback('error', text);
+        btn.disabled = !isDeleteConfirmed();
+        return;
+      }
+      _deleteAccountOpen = false;
+      _unlinkArmed = false;
+      detachAccountData(false);
+      try { await _sbClient.auth.signOut({ scope: 'local' }); } catch (e) {}
+      try {
+        localStorage.removeItem(PENDING_STASH_PREFIX + userId);
+        Object.keys(localStorage).filter(k => /^sb-.+-auth-token/.test(k)).forEach(k => localStorage.removeItem(k));
+      } catch (e) {}
+      renderAccountModal();
+      renderAll();
+      closeDialogAndRestoreFocus('modal-account');
+      showToast(isTr ? 'Hesabın ve verilerin silindi.' : 'Your account and data were deleted.');
     }
 
     async function supabaseSignOut() {

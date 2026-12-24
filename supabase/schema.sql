@@ -692,3 +692,28 @@ $$;
 
 grant execute on function public.log_site_analytics_event(text, text, text, text, text, text, text, text, text, text, text, integer) to anon, authenticated;
 grant execute on function public.get_founder_analytics(integer) to authenticated;
+
+-- 10. Account deletion: a signed-in coach can delete only their own account.
+-- Profile, plans and workspace (athletes, favorites, own drills) go with it through "on delete cascade".
+create or replace function public.delete_my_account()
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  v_uid uuid := auth.uid();
+begin
+  if v_uid is null then
+    raise exception 'not_authenticated' using errcode = '42501';
+  end if;
+  -- An admin account must first be demoted in the SQL Editor, so the panel cannot lose its only admin by accident
+  if public.is_admin_user() then
+    raise exception 'admin_account' using errcode = 'P0001';
+  end if;
+  delete from auth.users where id = v_uid;
+end;
+$$;
+
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;
