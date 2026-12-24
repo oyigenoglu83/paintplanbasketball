@@ -1,0 +1,62 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const html = fs.readFileSync(path.join(process.cwd(), 'index.html'), 'utf8');
+const core = html.match(/\/\/ <pp-sync-core>[^\n]*\n([\s\S]*?)\/\/ <\/pp-sync-core>/);
+assert.ok(core, 'sync core block not found in index.html');
+const { ppHash, ppHashMap, ppMergeById, ppMergeSet, ppDraftKey } = new Function(
+  `${core[1]}; return { ppHash, ppHashMap, ppMergeById, ppMergeSet, ppDraftKey };`,
+)();
+
+const A = { id: 'a', title: 'eski' };
+const A2 = { id: 'a', title: 'yeni' };
+const base = ppHashMap([A]);
+const ids = (list) => list.map((x) => x.id);
+
+test('hash ignores key order and undefined fields (jsonb reorders keys)', () => {
+  assert.equal(ppHash({ b: 1, a: [{ y: 2, x: 1 }], z: undefined }), ppHash({ a: [{ x: 1, y: 2 }], b: 1 }));
+  assert.notEqual(ppHash({ a: 1 }), ppHash({ a: 2 }));
+});
+
+test('a stale device takes the newer cloud version', () => {
+  assert.deepEqual(ppMergeById([A], [A2], base), [A2]);
+});
+
+test('a local edit survives an unchanged cloud', () => {
+  assert.deepEqual(ppMergeById([A2], [A], base), [A2]);
+});
+
+test('unsent local items survive, items deleted elsewhere go away', () => {
+  const fresh = { id: 'n', title: 'yeni program' };
+  assert.deepEqual(ids(ppMergeById([fresh, A], [], base)), ['n']);
+});
+
+test('an item edited here but deleted elsewhere is kept', () => {
+  assert.deepEqual(ppMergeById([A2], [], base), [A2]);
+});
+
+test('an item deleted here stays deleted unless the cloud copy changed', () => {
+  assert.deepEqual(ppMergeById([], [A], base), []);
+  assert.deepEqual(ppMergeById([], [A2], base), [A2]);
+});
+
+test('when both sides changed, both versions are kept', () => {
+  const theirs = { id: 'a', title: 'diger' };
+  const out = ppMergeById([A2], [theirs], base, (m, t) => ({ keep: m, copy: { ...t, id: 'a-copy' } }));
+  assert.deepEqual(ids(out), ['a', 'a-copy']);
+});
+
+test('without a known base nothing is dropped', () => {
+  assert.deepEqual(ids(ppMergeById([A], [{ id: 'b' }], null)).sort(), ['a', 'b']);
+});
+
+test('favourites merge additions and removals from both sides', () => {
+  assert.deepEqual(ppMergeSet(['a', 'c'], ['a', 'b', 'd'], ['a', 'b']).sort(), ['a', 'c', 'd']);
+});
+
+test('viewing another day is not a draft change', () => {
+  const sessions = [{ date: '1', items: [{ drillId: 'x', duration: 5 }] }, { date: '2', items: [] }];
+  assert.equal(ppDraftKey({ items: [], sessions, idx: 0 }), ppDraftKey({ items: [{ drillId: 'x' }], sessions, idx: 1 }));
+});

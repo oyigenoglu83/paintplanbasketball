@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=58" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=59" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2475,6 +2475,7 @@
   <div id="toast" role="status" aria-live="polite" class="no-print pointer-events-none fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-4 py-2.5 rounded-xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2 border border-slate-700">
     <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
     <span id="toast-msg"></span>
+    <button id="toast-action" type="button" class="hidden min-h-[44px] px-3 rounded-lg bg-orange-600 text-white font-extrabold shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
   </div>
 
   <script>
@@ -2555,7 +2556,13 @@
         full_court: 'Tam Saha',
         toast_added: 'Antrenman Atölyesi\'ne eklendi',
         toast_removed: 'Atölyeden çıkarıldı',
-        toast_saved: 'Program hesabına kaydedildi!',
+        toast_saved: '✅ Program kaydedildi!',
+        toast_saved_cloud: '☁️ Program hesabına kaydedildi.',
+        toast_saved_device: '⚠️ Program şimdilik yalnız bu cihazda. Bağlantı gelince buluta gönderilecek.',
+        toast_save_failed: '⚠️ Program kaydedilemedi: cihaz deposu dolu. Yedek alıp eski bir planı silin.',
+        toast_cloud_synced: '☁️ Tüm planların bulutla senkronize edildi!',
+        toast_cloud_failed: '⚠️ Senkronizasyon başarısız oldu. Kayıtların bu cihazda duruyor.',
+        toast_signed_out_pending: 'Çıkış yapıldı. Buluta gitmemiş değişikliklerin, bu cihazda tekrar giriş yapınca yüklenecek.',
         toast_need_drills: 'Kaydetmek için en az 1 çalışma veya oyun eklemelisin.',
         toast_need_login: 'Programı kaydetmek için önce antrenör hesabına giriş yap.',
         toast_template_loaded: 'Örnek program Atölye\'ye yüklendi!',
@@ -2714,7 +2721,13 @@
         full_court: 'Full Court',
         toast_added: 'Added to Practice Lab',
         toast_removed: 'Removed from Practice Lab',
-        toast_saved: 'Practice plan saved to your account!',
+        toast_saved: '✅ Practice plan saved!',
+        toast_saved_cloud: '☁️ Plan saved to your account.',
+        toast_saved_device: '⚠️ Plan is only on this device for now. It will upload when the connection returns.',
+        toast_save_failed: '⚠️ Plan could not be saved: device storage is full. Export a backup and delete an old plan.',
+        toast_cloud_synced: '☁️ All plans synced to the cloud!',
+        toast_cloud_failed: '⚠️ Sync failed. Your data is kept on this device.',
+        toast_signed_out_pending: 'Signed out. Changes not yet uploaded will return when you sign in again on this device.',
         toast_need_drills: 'Add at least 1 drill or game before saving.',
         toast_need_login: 'Sign in to your coach account to save plans.',
         toast_template_loaded: 'Sample plan loaded into Practice Lab!',
@@ -3217,8 +3230,26 @@
       return null;
     }
 
-    function persistState() {
+    // Title, notes, team and date of the draft live in form fields; keep them with the draft
+    function captureLabMeta() {
+      const v = id => document.getElementById(id)?.value || '';
+      return { title: v('lab-plan-title'), notes: v('lab-plan-notes'), team: v('lab-team-select'), date: v('lab-plan-date') };
+    }
+    function applyLabMeta(meta) {
+      const m = meta || {};
+      const set = (id, val) => { const el = document.getElementById(id); if (el) el.value = val; };
+      set('lab-plan-title', m.title || '');
+      set('lab-plan-notes', m.notes || '');
+      set('lab-plan-date', m.date || todayISO);
+      const teamEl = document.getElementById('lab-team-select');
+      if (teamEl && m.team && Array.from(teamEl.options).some(o => o.value === m.team)) teamEl.value = m.team;
+    }
+
+    // Writes this device's copy only. Returns false when the browser refused to store it.
+    function persistLocal() {
+      let stored = true;
       try {
+        if (state.labMetaReady) state.labMeta = captureLabMeta();
         if (typeof syncActiveLabSession === 'function') syncActiveLabSession();
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
           lang: state.lang,
@@ -3230,12 +3261,16 @@
           labSessions: state.labSessions,
           labActiveSessionIdx: state.labActiveSessionIdx,
           labEditingPlanId: state.labEditingPlanId,
+          labMeta: state.labMeta,
+          ownerId: state.ownerId,
+          syncBase: state.syncBase,
           savedPlans: state.savedPlans,
           favorites: state.favorites,
           customDrills: state.customDrills,
           athletes: state.athletes
         }));
       } catch (e) {
+        stored = false;
         if (!window._ppStorageQuotaWarned && (e?.name === 'QuotaExceededError' || e?.name === 'NS_ERROR_DOM_QUOTA_REACHED')) {
           window._ppStorageQuotaWarned = true;
           if (typeof showToast === 'function') {
@@ -3245,11 +3280,17 @@
           }
         }
       }
+      return stored;
+    }
+
+    function persistState() {
+      const stored = persistLocal();
       if (typeof scheduleCloudSync === 'function') scheduleCloudSync();
+      return stored;
     }
 
     const persisted = loadSavedState();
-    const todayISO = new Date().toISOString().slice(0, 10);
+    const todayISO = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10); // local day, not UTC
 
     const state = {
       lang: persisted?.lang || 'tr',
@@ -3281,6 +3322,10 @@
       labSessions: Array.isArray(persisted?.labSessions) ? persisted.labSessions : [],
       labActiveSessionIdx: Number(persisted?.labActiveSessionIdx || 0),
       labEditingPlanId: persisted?.labEditingPlanId || null,
+      labMeta: persisted?.labMeta || null,
+      labMetaReady: false,
+      ownerId: persisted?.ownerId || (persisted?.account?.isCloud ? persisted.account.id : null) || null,
+      syncBase: persisted?.syncBase || null,
       planExpandedDay: {},
       planSelectedWeek: {},
       calMonthISO: todayISO.slice(0, 7),
@@ -3600,9 +3645,21 @@
     }
 
     let toastTimer = null;
-    function showToast(msg) {
+    let _toastAction = null;
+    document.getElementById('toast-action').addEventListener('click', () => {
+      const act = _toastAction;
+      _toastAction = null;
+      document.getElementById('toast').classList.add('hidden');
+      if (act) act.run();
+    });
+    function showToast(msg, action = null) {
       const el = document.getElementById('toast');
       document.getElementById('toast-msg').textContent = msg;
+      const actBtn = document.getElementById('toast-action');
+      actBtn.classList.toggle('hidden', !action);
+      el.classList.toggle('pointer-events-none', !action);
+      actBtn.textContent = action ? action.label : '';
+      _toastAction = action;
       const liveOpen = !document.getElementById('modal-live')?.classList.contains('hidden');
       el.classList.toggle('top-4', liveOpen);
       el.classList.toggle('bottom-auto', liveOpen);
@@ -3610,7 +3667,7 @@
       el.classList.toggle('lg:bottom-6', !liveOpen);
       el.classList.remove('hidden');
       if (toastTimer) clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), action ? 10000 : 2600);
     }
 
     // =========================================================================
@@ -8532,6 +8589,27 @@
     // =========================================================================
     // 11. ACTIONS & EVENT WIRING
     // =========================================================================
+    function deleteWithUndo(key, id, render, message) {
+      const idx = state[key].findIndex(x => x.id === id);
+      if (idx < 0) return;
+      const removed = state[key][idx];
+      const ownerId = state.ownerId;
+      state[key] = state[key].filter(x => x.id !== id);
+      persistState();
+      render();
+      showToast(message(removed), {
+        label: state.lang === 'tr' ? 'Geri Al' : 'Undo',
+        run: () => {
+          if (state.ownerId !== ownerId || state[key].some(x => x.id === id)) return;
+          const next = [...state[key]];
+          next.splice(Math.min(idx, next.length), 0, removed);
+          state[key] = next;
+          persistState();
+          render();
+        }
+      });
+    }
+
     function toggleDrillInLab(itemId) {
       const idx = state.labItems.findIndex(x => x.drillId === itemId);
       if (idx >= 0) {
@@ -8780,7 +8858,14 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    document.getElementById('lab-plan-date').value = todayISO;
+    (() => {
+      const hasDraft = state.labItems.length || state.labSessions.length;
+      const src = state.labEditingPlanId ? state.savedPlans.find(p => p.id === state.labEditingPlanId) : null;
+      const meta = state.labMeta || (src ? { title: src.title, notes: src.notes, team: src.team, date: src.date } : null);
+      applyLabMeta(hasDraft ? meta : { ...(meta || {}), date: todayISO });
+      state.labMetaReady = true;
+      ['lab-plan-title', 'lab-plan-notes'].forEach(id => document.getElementById(id)?.addEventListener('input', debounce(() => persistLocal(), 300)));
+    })();
     const _initPeriodSel = document.getElementById('lab-period-select');
     if (_initPeriodSel && state.labPeriod) _initPeriodSel.value = state.labPeriod;
     renderLabWeekdaysControl();
@@ -9492,10 +9577,12 @@
       }
       const delBtn = e.target.closest('.ath-del-btn');
       if (delBtn) {
-        state.athletes = state.athletes.filter(x => x.id!== delBtn.dataset.id);
-        persistState();
-        renderAthletesHub();
-        showToast(state.lang === 'tr'? 'Sporcu kaydı silindi.': 'Athlete removed.');
+        const ath = state.athletes.find(x => x.id === delBtn.dataset.id);
+        if (!ath || !window.confirm(state.lang === 'tr'
+          ? `${ath.name} ve bütün ölçümleri silinsin mi?`
+          : `Delete ${ath.name} and all test results?`)) return;
+        deleteWithUndo('athletes', ath.id, renderAthletesHub,
+          () => state.lang === 'tr' ? 'Sporcu kaydı silindi.' : 'Athlete removed.');
         return;
       }
       const measBtn = e.target.closest('.ath-measure-btn');
@@ -9542,13 +9629,30 @@
 
     document.getElementById('lab-period-select').addEventListener('change', e => {
       const nextPeriod = e.target.value || 'daily';
-      state.labPeriod = nextPeriod;
       if (nextPeriod === 'daily') {
+        const filled = (state.labSessions || []).filter(s => s.items && s.items.length).length;
+        if (filled > 1) {
+          const wasSaved = Boolean(state.labEditingPlanId);
+          const ok = window.confirm(state.lang === 'tr'
+            ? `Bu program ${filled} antrenmandan oluşuyor. Günlüğe geçersen yalnız ekrandaki gün kalır.\n\n${wasSaved ? 'Kayıtlı programın değişmez; bu gün yeni bir program olur.' : 'Diğer günler bu taslaktan çıkar.'}\n\nDevam edilsin mi?`
+            : `This plan has ${filled} sessions. Switching to daily keeps only the day on screen.\n\n${wasSaved ? 'Your saved plan stays as it is; this day becomes a new plan.' : 'The other days leave this draft.'}\n\nContinue?`);
+          if (!ok) {
+            e.target.value = state.labPeriod;
+            return;
+          }
+          pushLabUndoSnapshot();
+          const day = state.labSessions[state.labActiveSessionIdx || 0];
+          const dEl = document.getElementById('lab-plan-date');
+          if (day && day.date && dEl) dEl.value = day.date;
+          state.labEditingPlanId = null;
+        }
+        state.labPeriod = nextPeriod;
         syncActiveLabSession();
         state.labSessions = [];
         state.labActiveSessionIdx = 0;
-      } else if (!Array.isArray(state.labWeekdays) || !state.labWeekdays.length) {
-        state.labWeekdays = getDefaultWeekdaysForTeam(document.getElementById('lab-team-select')?.value || '');
+      } else {
+        state.labPeriod = nextPeriod;
+        if (!Array.isArray(state.labWeekdays) || !state.labWeekdays.length) state.labWeekdays = getDefaultWeekdaysForTeam(document.getElementById('lab-team-select')?.value || '');
       }
       persistState();
       renderPracticeLab();
@@ -9649,7 +9753,8 @@
     const _labUndoStack = [];
     function pushLabUndoSnapshot() {
       if (!state.labItems) return;
-      _labUndoStack.push(state.labItems.map(it => ({...it })));
+      syncActiveLabSession();
+      _labUndoStack.push(JSON.parse(JSON.stringify({ draft: getDraft(), meta: captureLabMeta() })));
       if (_labUndoStack.length > 10) _labUndoStack.shift();
     }
 
@@ -9658,7 +9763,19 @@
         showToast(state.lang === 'tr'? 'Geri alınacak değişiklik yok.': 'Nothing to undo.');
         return;
       }
-      state.labItems = _labUndoStack.pop();
+      const snap = _labUndoStack.pop();
+      const days = list => (Array.isArray(list) ? list : []).map(s => s.date).join('|');
+      const sameWeek = snap.draft.sessions.length > 1 && days(snap.draft.sessions) === days(state.labSessions);
+      if (sameWeek) {
+        // Bring back only the day that was changed, and show it
+        syncActiveLabSession();
+        state.labActiveSessionIdx = snap.draft.idx;
+        state.labItems = snap.draft.items;
+        state.labSessions[snap.draft.idx].items = snap.draft.items.map(i => ({ ...i }));
+      } else {
+        setDraft(snap.draft);
+        applyLabMeta(snap.meta);
+      }
       persistState();
       renderPracticeLab();
       showToast(state.lang === 'tr'? '↩️ Son plan değişikliği geri alındı!': '↩️ Last practice plan change undone!');
@@ -10504,6 +10621,10 @@
         .map(pair => Array.isArray(pair) ? { drillId: String(pair[0]), duration: Math.max(1, Math.min(60, Number(pair[1]) || 8)) } : null)
         .filter(x => x && getItemById(x.drillId));
       if (!validItems.length) return;
+      pushLabUndoSnapshot();
+      if (state.account) rescueDraft(getDraft(), captureLabMeta());
+      state.labEditingPlanId = null;
+      applyLabMeta(null);
       state.labItems = validItems;
       state.labPeriod = 'daily';
       state.labSessions = [];
@@ -10514,6 +10635,11 @@
       if (titleEl && decoded.t) titleEl.value = decoded.t;
       if (teamEl && decoded.tm) teamEl.value = decoded.tm;
       if (notesEl && decoded.n) notesEl.value = decoded.n;
+      const sharePeriodSel = document.getElementById('lab-period-select');
+      if (sharePeriodSel) sharePeriodSel.value = 'daily';
+      persistState();
+      // The plan is now the draft; a reload must not load the link over later edits
+      try { window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search); } catch (e) {}
       switchTab('lab');
       renderPracticeLab();
       showToast(state.lang === 'tr'
@@ -11650,10 +11776,15 @@
       state.planPeriodTab = period;
       state.calSelectedDate = firstDate;
       state.calMonthISO = firstDate.slice(0, 7);
-      persistState();
+      if (!persistState()) {
+        showToast(t('toast_save_failed'));
+        return;
+      }
+      _announceSave = Boolean(state.account?.isCloud);
       showToast(existingIdx >= 0
         ? (state.lang === 'tr' ? '✅ Kayıtlı program güncellendi!' : '✅ Saved plan updated!')
         : t('toast_saved'));
+      if (state.account?.isCloud && !canSync()) { _announceSave = false; showToast(t('toast_saved_device')); }
       switchTab('plans');
     });
 
@@ -12330,9 +12461,8 @@
 
       const delPlanBtn = e.target.closest('.plan-delete-btn');
       if (delPlanBtn) {
-        state.savedPlans = state.savedPlans.filter(p => p.id!== delPlanBtn.dataset.planId);
-        persistState();
-        renderSavedPlans();
+        deleteWithUndo('savedPlans', delPlanBtn.dataset.planId, renderSavedPlans,
+          p => state.lang === 'tr' ? `"${p.title}" silindi.` : `"${p.title}" deleted.`);
         return;
       }
 
@@ -12611,6 +12741,13 @@
           supabaseSignInOAuth('google', consentsObj);
           return;
         }
+        if (getSupabasePublicConfig()) {
+          const msg = state.lang === 'tr'
+            ? 'Şu an sunucuya ulaşılamıyor. İnternet bağlantını kontrol edip sayfayı yenile; taslağın bu cihazda duruyor.'
+            : 'The server cannot be reached right now. Check your connection and reload; your draft is kept on this device.';
+          setAuthFeedback('warning', msg);
+          return;
+        }
         const defaultEmail = 'coach.google@paintplanbasketball.com';
         const nameVal = document.getElementById('acc-name')?.value?.trim() || 'Coach (Google)';
         const clubVal = document.getElementById('acc-club')?.value?.trim() || 'PaintPlan Academy';
@@ -12679,7 +12816,7 @@
       }
 
       if (e.target.closest('#btn-sign-out')) {
-        if (typeof isSupabaseReady === 'function' && isSupabaseReady() && state.account?.isCloud) {
+        if (state.account?.isCloud) {
           supabaseSignOut();
           return;
         }
@@ -12750,6 +12887,13 @@
               socialAuthScope: 'email', acceptedAt: new Date().toISOString()
             } : null
           });
+          return;
+        }
+        if (getSupabasePublicConfig()) {
+          const msg = state.lang === 'tr'
+            ? 'Şu an sunucuya ulaşılamıyor. İnternet bağlantını kontrol edip sayfayı yenile; taslağın bu cihazda duruyor.'
+            : 'The server cannot be reached right now. Check your connection and reload; your draft is kept on this device.';
+          setAuthFeedback('warning', msg);
           return;
         }
         state.account = {
@@ -13286,10 +13430,15 @@
     const PENDING_CONSENTS_KEY = 'paintplan_pending_oauth_consents';
     let _sbClient = null;
     let _sbSyncTimer = null;
-    let _isHydratingCloud = false;
+    let _syncRun = null;        // running sync pass, if any
+    let _syncAgain = false;     // something changed while a pass was running
+    let _syncEpoch = 0;         // bumped whenever the account on this device changes
+    let _syncRetryMs = 0;
+    let _sessionUserId = null;  // user confirmed by the auth server's session
+    let _hydratedFor = null;
+    let _announceSave = false;  // tell the coach where the plan they just saved ended up
     let _cloudSyncState = 'idle'; // 'idle' | 'syncing' | 'synced' | 'error'
     let _cloudSyncTime = '';
-    let _knownCloudPlanIds = new Set();
 
     function getSupabasePublicConfig() {
       const cfg = (typeof window !== 'undefined' && window.PAINTPLAN_SUPABASE_CONFIG) || {};
@@ -13317,7 +13466,7 @@
         label = isTr ? '⏳ Bulutla senkronize ediliyor...' : '⏳ Syncing to cloud...';
         cls = 'text-amber-700';
       } else if (_cloudSyncState === 'error') {
-        label = isTr ? '⚠️ Bulut senkron hatası (yerel kayıt güvende)' : '⚠️ Cloud sync error (local copy saved)';
+        label = isTr ? '⚠️ Bulutla eşitlenmedi (kayıtların bu cihazda)' : '⚠️ Not synced to cloud (kept on this device)';
         cls = 'text-rose-700';
       } else if (_cloudSyncTime) {
         label = isTr ? `☁️ Bulutla senkron (${_cloudSyncTime})` : `☁️ Synced (${_cloudSyncTime})`;
@@ -13342,187 +13491,589 @@
         s.src = src;
         s.async = true;
         s.onload = () => { s.dataset.loaded = '1'; resolve(); };
-        s.onerror = () => reject(new Error(`Failed to load ${src}`));
+        s.onerror = () => { s.remove(); reject(new Error(`Failed to load ${src}`)); };
         document.head.appendChild(s);
       });
     }
 
-    function mergeById(cloudArr, localArr) {
-      const map = new Map();
-      (Array.isArray(cloudArr) ? cloudArr : []).forEach(it => { if (it && it.id) map.set(it.id, it); });
-      (Array.isArray(localArr) ? localArr : []).forEach(it => { if (it && it.id && !map.has(it.id)) map.set(it.id, it); });
-      return Array.from(map.values());
+    // <pp-sync-core> Pure merge helpers (covered by tests/sync-core.test.mjs)
+    function ppCanon(v) {
+      if (Array.isArray(v)) return '[' + v.map(x => ppCanon(x === undefined ? null : x)).join(',') + ']';
+      if (v && typeof v === 'object') {
+        return '{' + Object.keys(v).filter(k => v[k] !== undefined).sort().map(k => JSON.stringify(k) + ':' + ppCanon(v[k])).join(',') + '}';
+      }
+      return JSON.stringify(v === undefined ? null : v);
+    }
+    function ppHash(v) {
+      const s = ppCanon(v);
+      let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+      for (let i = 0; i < s.length; i++) {
+        const c = s.charCodeAt(i);
+        h1 = Math.imul(h1 ^ c, 2654435761);
+        h2 = Math.imul(h2 ^ c, 1597334677);
+      }
+      h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+      h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+      return (h2 >>> 0).toString(36) + (h1 >>> 0).toString(36);
+    }
+    function ppHashMap(list) {
+      const out = {};
+      (Array.isArray(list) ? list : []).forEach(x => { if (x && x.id) out[x.id] = ppHash(x); });
+      return out;
+    }
+    // Three-way merge by id. base = { id: hash } of the last cloud copy this device saw.
+    // Only-local changes survive, only-cloud changes are taken, and when both sides changed
+    // the local version keeps its id while resolve() returns what to do with the cloud version.
+    function ppMergeById(local, cloud, base, resolve) {
+      const b = base || {};
+      const L = (Array.isArray(local) ? local : []).filter(x => x && x.id);
+      const C = (Array.isArray(cloud) ? cloud : []).filter(x => x && x.id);
+      const localMap = new Map(L.map(x => [x.id, x]));
+      const cloudMap = new Map(C.map(x => [x.id, x]));
+      const out = [];
+      const extra = [];
+      L.forEach(x => {
+        const h = ppHash(x);
+        const c = cloudMap.get(x.id);
+        if (!c) {
+          if (b[x.id] !== h) out.push(x); // new or edited here; otherwise deleted elsewhere
+          return;
+        }
+        const ch = ppHash(c);
+        if (h === ch || ch === b[x.id]) { out.push(x); return; }
+        if (h === b[x.id]) { out.push(c); return; }
+        const r = resolve ? resolve(x, c) : { keep: x };
+        out.push(r.keep);
+        if (r.copy && !localMap.has(r.copy.id) && !cloudMap.has(r.copy.id)) extra.push(r.copy);
+      });
+      const added = C.filter(c => !localMap.has(c.id) && b[c.id] !== ppHash(c)); // b match = deleted here
+      return [...added, ...out, ...extra];
+    }
+    function ppMergeSet(local, cloud, base) {
+      const L = new Set(Array.isArray(local) ? local : []);
+      const C = new Set(Array.isArray(cloud) ? cloud : []);
+      const B = new Set(Array.isArray(base) ? base : []);
+      return Array.from(new Set([...L, ...C])).filter(x => (L.has(x) && C.has(x)) || !B.has(x));
+    }
+    // Comparable content of the working draft (which day is on screen is not a change)
+    function ppDraftKey(d) {
+      const sessions = Array.isArray(d.sessions) ? d.sessions : [];
+      const slim = arr => (Array.isArray(arr) ? arr : []).map(i => ({ drillId: i.drillId, duration: Number(i.duration || 0), customNote: i.customNote || '' }));
+      if (sessions.length > 1) {
+        return ppHash({ s: sessions.map(s => ({ d: s.date || '', w: Number(s.week || 1), i: slim(s.items) })), e: d.editingId || null });
+      }
+      return ppHash({ i: slim(d.items), e: d.editingId || null });
+    }
+    function ppDraftHasItems(d) {
+      return Boolean((Array.isArray(d.items) && d.items.length) || (Array.isArray(d.sessions) && d.sessions.some(s => s && Array.isArray(s.items) && s.items.length)));
+    }
+    // </pp-sync-core>
+
+    function ppConflictTag() {
+      return state.lang === 'tr' ? ' (diğer cihazdaki sürüm)' : ' (version from other device)';
+    }
+    function ppResolvePlan(mine, theirs) {
+      return { keep: mine, copy: { ...theirs, id: `${theirs.id}-c${ppHash(theirs).slice(0, 6)}`, title: String(theirs.title || '') + ppConflictTag() } };
+    }
+    function ppResolveCustom(mine, theirs) {
+      const tag = ppConflictTag();
+      const tt = theirs.title && typeof theirs.title === 'object' ? theirs.title : { tr: '', en: '' };
+      return { keep: mine, copy: { ...theirs, id: `${theirs.id}-c${ppHash(theirs).slice(0, 6)}`, title: { ...tt, tr: (tt.tr || '') + tag, en: (tt.en || '') + tag } } };
+    }
+    function ppResolveAthlete(mine, theirs) {
+      const bare = a => { const { measurements, ...rest } = a; return ppHash(rest); };
+      if (bare(mine) === bare(theirs)) {
+        const seen = new Map();
+        [...(theirs.measurements || []), ...(mine.measurements || [])].forEach(m => seen.set(ppHash(m), m));
+        const measurements = Array.from(seen.values()).sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
+        return { keep: { ...mine, measurements } };
+      }
+      return { keep: mine, copy: { ...theirs, id: `${theirs.id}-c${ppHash(theirs).slice(0, 6)}`, name: String(theirs.name || '') + ppConflictTag() } };
     }
 
-    function mergePrimitives(cloudArr, localArr) {
-      return Array.from(new Set([...(Array.isArray(cloudArr) ? cloudArr : []), ...(Array.isArray(localArr) ? localArr : [])]));
+    function getDraft() {
+      return {
+        items: state.labItems, sessions: state.labSessions, period: state.labPeriod,
+        weekdays: state.labWeekdays, idx: Number(state.labActiveSessionIdx || 0), editingId: state.labEditingPlanId || null
+      };
+    }
+    function draftFromWorkspace(ws) {
+      return {
+        items: Array.isArray(ws.lab_items) ? ws.lab_items : [],
+        sessions: Array.isArray(ws.lab_sessions) ? ws.lab_sessions : [],
+        period: ws.lab_period || 'daily',
+        weekdays: Array.isArray(ws.lab_weekdays) ? ws.lab_weekdays : [],
+        idx: Number(ws.lab_active_session_idx || 0),
+        editingId: ws.lab_editing_plan_id || null
+      };
+    }
+    function setDraft(d) {
+      state.labItems = Array.isArray(d.items) ? d.items : [];
+      state.labSessions = Array.isArray(d.sessions) ? d.sessions : [];
+      state.labPeriod = d.period || 'daily';
+      if (Array.isArray(d.weekdays) && d.weekdays.length) state.labWeekdays = d.weekdays;
+      state.labActiveSessionIdx = Number(d.idx || 0);
+      state.labEditingPlanId = d.editingId || null;
+      const pSel = document.getElementById('lab-period-select');
+      if (pSel) pSel.value = state.labPeriod;
+    }
+    // True when the draft's exact content already sits in a saved plan
+    function isDraftSaved(d) {
+      const key = ppDraftKey({ ...d, editingId: null });
+      return state.savedPlans.some(p => ppDraftKey({ items: p.items, sessions: p.sessions, editingId: null }) === key);
+    }
+    // A draft about to be replaced is kept in "Programlarım" instead of vanishing
+    function rescueDraft(d, meta) {
+      if (!ppDraftHasItems(d) || isDraftSaved(d)) return false;
+      const isTr = state.lang === 'tr';
+      const multi = Array.isArray(d.sessions) && d.sessions.length > 1;
+      const src = d.editingId ? state.savedPlans.find(p => p.id === d.editingId) : null;
+      const baseTitle = (meta && meta.title) || (src && src.title) || (isTr ? 'Taslak' : 'Draft');
+      const date = multi ? d.sessions[0].date : ((meta && meta.date) || (src && src.date) || todayISO);
+      const id = 'plan-draft-' + ppDraftKey({ ...d, editingId: null });
+      if (state.savedPlans.some(p => p.id === id)) return false;
+      state.savedPlans.unshift({
+        id,
+        title: `${baseTitle} ${isTr ? '(kaydedilmemiş taslak)' : '(unsaved draft)'}`,
+        team: (meta && meta.team) || (src && src.team) || document.getElementById('lab-team-select')?.value || '',
+        period: d.period || 'daily',
+        date,
+        notes: (meta && meta.notes) || (src && src.notes) || '',
+        weekdays: multi ? sortWeekdaysMonFirst(d.weekdays) : undefined,
+        weeksCount: multi ? Math.max(...d.sessions.map(s => s.week || 1)) : 1,
+        sessions: multi ? d.sessions.map(s => ({ ...s, items: (s.items || []).map(i => ({ ...i })) })) : undefined,
+        items: (multi ? (d.sessions[0].items || []) : d.items).map(i => ({ ...i }))
+      });
+      return true;
+    }
+
+    // state.syncBase describes the cloud copy this device last saw:
+    // { ws, wsU, lang, draft, favorites, customDrills, athletes, plans: { id: { h, u } } }
+    function planBaseHashes(base) {
+      const out = {};
+      Object.entries((base && base.plans) || {}).forEach(([id, v]) => { out[id] = v.h; });
+      return out;
+    }
+    function getUnsyncedChanges() {
+      const b = state.syncBase || {};
+      const planHashes = ppHashMap(state.savedPlans);
+      const basePlans = planBaseHashes(b);
+      const ws = {};
+      if (b.lang !== state.lang) ws.lang = state.lang;
+      if (b.draft !== ppDraftKey(getDraft())) {
+        ws.lab_items = state.labItems;
+        ws.lab_period = state.labPeriod;
+        ws.lab_weekdays = state.labWeekdays;
+        ws.lab_sessions = state.labSessions;
+        ws.lab_active_session_idx = Number(state.labActiveSessionIdx || 0);
+        ws.lab_editing_plan_id = state.labEditingPlanId || null;
+      }
+      if (ppHash([...state.favorites].sort()) !== ppHash([...(b.favorites || [])].sort())) ws.favorites = state.favorites;
+      if (ppHash(ppHashMap(state.customDrills)) !== ppHash(b.customDrills || {})) ws.custom_drills = state.customDrills;
+      if (ppHash(ppHashMap(state.athletes)) !== ppHash(b.athletes || {})) ws.athletes = state.athletes;
+      return {
+        ws,
+        upserts: state.savedPlans.filter(p => p && p.id && basePlans[p.id] !== planHashes[p.id]),
+        deletes: Object.keys(basePlans).filter(id => !planHashes[id])
+      };
+    }
+    // Real content that would be lost if this device's copy disappeared now
+    function hasUnsyncedContent() {
+      const c = getUnsyncedChanges();
+      const w = c.ws;
+      const b = state.syncBase || {};
+      return Boolean(c.upserts.length || c.deletes.length
+        || (w.lab_items && ppDraftHasItems(getDraft()))
+        || (w.favorites && (w.favorites.length || (b.favorites || []).length))
+        || (w.custom_drills && (w.custom_drills.length || Object.keys(b.customDrills || {}).length))
+        || (w.athletes && (w.athletes.length || Object.keys(b.athletes || {}).length)));
+    }
+
+    const PENDING_STASH_PREFIX = 'paintplan_pending_';
+    function clearCoachData() {
+      state.savedPlans = [];
+      state.athletes = [];
+      state.favorites = [];
+      state.customDrills = [];
+      _customDrillRev++;
+      state.labItems = [];
+      state.labSessions = [];
+      state.labActiveSessionIdx = 0;
+      state.labPeriod = 'daily';
+      state.labEditingPlanId = null;
+      state.syncBase = null;
+      state.openReportAthleteId = null;
+      _labUndoStack.length = 0;
+      applyLabMeta(null);
+      const pSel = document.getElementById('lab-period-select');
+      if (pSel) pSel.value = 'daily';
+      ['att-player-names', 'lab-post-review-note'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+      const teamsOut = document.getElementById('att-teams-output');
+      if (teamsOut) { teamsOut.innerHTML = ''; teamsOut.classList.add('hidden'); }
+      clearLiveResume();
+      try { localStorage.removeItem('paintplan_post_review_note_v1'); } catch (e) {}
+    }
+    // Take the signed-in coach's data off this device. Anything the cloud has not
+    // received yet waits under a key bound to that account and returns on their next sign-in.
+    function detachAccountData() {
+      const ownerId = state.ownerId;
+      _syncEpoch++;
+      _hydratedFor = null;
+      _sessionUserId = null;
+      _announceSave = false;
+      _cloudSyncState = 'idle';
+      _cloudSyncTime = '';
+      if (_sbSyncTimer) { clearTimeout(_sbSyncTimer); _sbSyncTimer = null; }
+      let kept = false;
+      if (ownerId) {
+        if (typeof syncActiveLabSession === 'function') syncActiveLabSession();
+        if (hasUnsyncedContent()) {
+          try {
+            localStorage.setItem(PENDING_STASH_PREFIX + ownerId, JSON.stringify({
+              savedPlans: state.savedPlans, athletes: state.athletes, favorites: state.favorites, customDrills: state.customDrills,
+              draft: getDraft(), labMeta: captureLabMeta(), syncBase: state.syncBase
+            }));
+            kept = true;
+          } catch (e) { console.warn('[PaintPlan] Could not keep unsynced changes:', e); }
+        }
+        ['modal-report', 'modal-athlete', 'modal-measure'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el && !el.classList.contains('hidden')) closeDialogAndRestoreFocus(id);
+        });
+        clearCoachData();
+      }
+      state.ownerId = null;
+      state.account = null;
+      state.isPro = false;
+      state.subscription = null;
+      persistLocal();
+      return kept;
+    }
+    function takePendingStash(userId) {
+      try {
+        const raw = localStorage.getItem(PENDING_STASH_PREFIX + userId);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) { return null; }
+    }
+
+    // Decide whose data is on screen before anything talks to the cloud
+    function claimLocalDataFor(userId) {
+      if (state.ownerId === userId) return;
+      if (state.ownerId) detachAccountData();
+      const isTr = state.lang === 'tr';
+      if (state.savedPlans.length || state.athletes.length) {
+        // No owner on record: possibly left behind by another coach on a shared device
+        const adopt = window.confirm(isTr
+          ? `Bu cihazda hesaba bağlı olmayan ${state.savedPlans.length} program ve ${state.athletes.length} sporcu kaydı var.\n\nBunlar senin mi? "Tamam" dersen hesabına eklenir. "İptal" dersen bu cihazdan kaldırılır.`
+          : `This device has ${state.savedPlans.length} plans and ${state.athletes.length} athletes not linked to any account.\n\nAre they yours? OK adds them to your account. Cancel removes them from this device.`);
+        if (!adopt) clearCoachData();
+      }
+      if (state.labEditingPlanId && !state.savedPlans.some(p => p.id === state.labEditingPlanId)) state.labEditingPlanId = null;
+      const stash = takePendingStash(userId);
+      state.syncBase = null;
+      if (stash) {
+        const guest = { plans: state.savedPlans, athletes: state.athletes, favorites: state.favorites, custom: state.customDrills };
+        const ids = arr => new Set((arr || []).map(x => x.id));
+        const join = (mine, add) => { const have = ids(mine); return [...(mine || []), ...add.filter(x => !have.has(x.id))]; };
+        state.savedPlans = join(stash.savedPlans, guest.plans);
+        state.athletes = join(stash.athletes, guest.athletes);
+        state.customDrills = join(stash.customDrills, guest.custom);
+        state.favorites = Array.from(new Set([...(stash.favorites || []), ...guest.favorites]));
+        state.syncBase = stash.syncBase || null;
+        _customDrillRev++;
+        if (ppDraftHasItems(getDraft())) rescueDraft(stash.draft || {}, stash.labMeta);
+        else if (stash.draft) { setDraft(stash.draft); applyLabMeta(stash.labMeta); }
+      }
+      state.ownerId = userId;
+      if (persistLocal() && stash) {
+        try { localStorage.removeItem(PENDING_STASH_PREFIX + userId); } catch (e) {}
+      }
     }
 
     async function hydrateFromSupabaseSession(session) {
       if (!_sbClient || !session || !session.user) return;
       const user = session.user;
-      const wasGuest = !state.account || !state.account.isCloud || state.account.id !== user.id;
-      const guestPlans = wasGuest ? [...state.savedPlans] : [];
-      const guestFavs = wasGuest ? [...state.favorites] : [];
-      const guestCustom = wasGuest ? [...state.customDrills] : [];
-      const guestAthletes = wasGuest ? [...state.athletes] : [];
-      const guestLabItems = wasGuest ? [...state.labItems] : [];
+      _sessionUserId = user.id;
+      if (_hydratedFor === user.id && state.ownerId === user.id) { scheduleCloudSync(300); return; }
+      _hydratedFor = user.id;
+      const sameAccount = state.account?.isCloud && state.account.id === user.id;
+      const prevAccount = sameAccount ? state.account : null;
+      const prevPro = sameAccount ? state.isPro : false;
+      claimLocalDataFor(user.id);
+      const epoch = _syncEpoch;
 
-      _isHydratingCloud = true;
-      _cloudSyncState = 'syncing';
-      try {
-        // Persist pending OAuth consents if present
-        let pendingConsents = null;
-        try {
-          const raw = sessionStorage.getItem(PENDING_CONSENTS_KEY);
-          if (raw) { pendingConsents = JSON.parse(raw); sessionStorage.removeItem(PENDING_CONSENTS_KEY); }
-        } catch (e) {}
-
-        const [profRes, wsRes, plansRes] = await Promise.all([
-          _sbClient.from('profiles').select('full_name, club, email, is_pro, is_admin, legal_consents').eq('id', user.id).maybeSingle(),
-          _sbClient.from('coach_workspace').select('*').eq('user_id', user.id).maybeSingle(),
-          _sbClient.from('coach_plans').select('id, payload, updated_at').eq('user_id', user.id).order('updated_at', { ascending: false })
-        ]);
-
-        let profile = profRes.data || null;
-        const meta = user.user_metadata || {};
-        const fallbackName = meta.full_name || meta.name || (user.email ? user.email.split('@')[0] : 'Coach');
-        const fallbackClub = meta.club || 'PaintPlan Academy';
-
-        if (!profile) {
-          const upsertProf = {
-            id: user.id,
-            full_name: fallbackName,
-            club: fallbackClub,
-            email: user.email || '',
-            legal_consents: pendingConsents || meta.legal_consents || null
-          };
-          await _sbClient.from('profiles').upsert(upsertProf, { onConflict: 'id' });
-          profile = { ...upsertProf, is_pro: false };
-        } else if (pendingConsents && !profile.legal_consents) {
-          await _sbClient.from('profiles').update({ legal_consents: pendingConsents }).eq('id', user.id);
-          profile.legal_consents = pendingConsents;
-        }
-
-        const identities = Array.isArray(user.identities) ? user.identities : [];
-        const linkedProviders = identities.map(i => i.provider).filter(p => ['google', 'facebook', 'apple'].includes(p));
-        const primaryProvider = (user.app_metadata && user.app_metadata.provider) || linkedProviders[0] || 'email';
-
+      const meta = user.user_metadata || {};
+      const fallbackName = meta.full_name || meta.name || (user.email ? user.email.split('@')[0] : 'Coach');
+      const fallbackClub = meta.club || 'PaintPlan Academy';
+      const identities = Array.isArray(user.identities) ? user.identities : [];
+      const linkedProviders = identities.map(i => i.provider).filter(p => ['google', 'facebook', 'apple'].includes(p));
+      const applyProfile = (profile) => {
         state.account = {
           id: user.id,
           isCloud: true,
-          isAdmin: Boolean(profile.is_admin),
-          name: profile.full_name || fallbackName,
-          club: profile.club || fallbackClub,
-          email: profile.email || user.email || '',
-          authProvider: primaryProvider,
+          isAdmin: Boolean(profile ? profile.is_admin : prevAccount?.isAdmin),
+          name: profile?.full_name || prevAccount?.name || fallbackName,
+          club: profile?.club || prevAccount?.club || fallbackClub,
+          email: profile?.email || user.email || '',
+          authProvider: (user.app_metadata && user.app_metadata.provider) || linkedProviders[0] || 'email',
           linkedProviders,
-          legalConsents: profile.legal_consents || null
+          legalConsents: (profile ? profile.legal_consents : prevAccount?.legalConsents) || null
         };
-        state.isPro = Boolean(profile.is_pro);
+        state.isPro = profile ? Boolean(profile.is_pro) : prevPro;
+      };
+      applyProfile(null);
+      persistLocal();
 
-        const cloudPlans = (Array.isArray(plansRes.data) ? plansRes.data : [])
-          .map(r => (r && r.payload && typeof r.payload === 'object' ? { ...r.payload, id: r.id } : null))
-          .filter(Boolean);
-        _knownCloudPlanIds = new Set(cloudPlans.map(p => p.id));
-
-        const ws = wsRes.data || null;
-        if (ws) {
-          if (ws.lang === 'tr' || ws.lang === 'en') state.lang = ws.lang;
-          state.labItems = Array.isArray(ws.lab_items) && ws.lab_items.length ? ws.lab_items : (wasGuest ? guestLabItems : []);
-          state.labPeriod = ws.lab_period || state.labPeriod;
-          if (Array.isArray(ws.lab_weekdays) && ws.lab_weekdays.length) state.labWeekdays = ws.lab_weekdays;
-          state.labSessions = Array.isArray(ws.lab_sessions) ? ws.lab_sessions : [];
-          state.labActiveSessionIdx = Number(ws.lab_active_session_idx || 0);
-          state.labEditingPlanId = ws.lab_editing_plan_id || null;
-          state.favorites = mergePrimitives(ws.favorites, guestFavs);
-          state.customDrills = mergeById(ws.custom_drills, guestCustom);
-          state.athletes = mergeById(ws.athletes, guestAthletes);
+      let pendingConsents = null;
+      try { pendingConsents = JSON.parse(sessionStorage.getItem(PENDING_CONSENTS_KEY) || 'null'); } catch (e) {}
+      try {
+        const { data, error } = await _sbClient.from('profiles').select('full_name, club, email, is_pro, is_admin, legal_consents').eq('id', user.id).maybeSingle();
+        if (error) throw error;
+        if (epoch !== _syncEpoch) return;
+        let profile = data || null;
+        if (!profile) {
+          const row = { id: user.id, full_name: fallbackName, club: fallbackClub, email: user.email || '', legal_consents: pendingConsents || meta.legal_consents || null };
+          const { error: upErr } = await _sbClient.from('profiles').upsert(row, { onConflict: 'id' });
+          if (upErr) throw upErr;
+          profile = { ...row, is_pro: false };
+        } else if (pendingConsents && !profile.legal_consents) {
+          const { error: conErr } = await _sbClient.from('profiles').update({ legal_consents: pendingConsents }).eq('id', user.id);
+          if (conErr) throw conErr;
+          profile.legal_consents = pendingConsents;
         }
-
-        state.savedPlans = mergeById(cloudPlans, guestPlans);
-        _customDrillRev++;
-        _cloudSyncState = 'synced';
-        _cloudSyncTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-        persistState();
+        if (epoch !== _syncEpoch) return;
+        try { sessionStorage.removeItem(PENDING_CONSENTS_KEY); } catch (e) {}
+        applyProfile(profile);
+        persistLocal();
       } catch (err) {
-        console.warn('[PaintPlan] Cloud hydration failed:', err);
-        _cloudSyncState = 'error';
-      } finally {
-        _isHydratingCloud = false;
+        console.warn('[PaintPlan] Profile could not be read; will retry on the next load:', err);
       }
-
-      // If guest had local items to merge upward, push them cleanly
-      if (wasGuest && (guestPlans.length || guestFavs.length || guestCustom.length || guestAthletes.length || guestLabItems.length)) {
-        scheduleCloudSync(250);
-      }
+      if (epoch !== _syncEpoch) return;
       renderAccountModal();
       renderAll();
+      await syncStateToCloud({ full: true });
+    }
+
+    function canSync() {
+      return Boolean(_sbClient && state.account?.isCloud && state.account?.id && state.account.id === state.ownerId && _sessionUserId === state.ownerId);
     }
 
     function scheduleCloudSync(delayMs = 800) {
-      if (_isHydratingCloud || !_sbClient || !state.account?.isCloud || !state.account?.id) return;
+      if (!canSync()) return;
       if (_sbSyncTimer) clearTimeout(_sbSyncTimer);
       _sbSyncTimer = setTimeout(() => {
-        syncStateToCloud({ manual: false });
+        _sbSyncTimer = null;
+        syncStateToCloud();
       }, delayMs);
     }
 
-    async function syncStateToCloud({ manual = false } = {}) {
-      if (!_sbClient || !state.account?.isCloud || !state.account?.id) return;
-      const userId = state.account.id;
-      _cloudSyncState = 'syncing';
-      if (manual && !document.getElementById('modal-account')?.classList.contains('hidden')) renderAccountModal();
-      try {
-        const wsPayload = {
-          user_id: userId,
-          lang: state.lang,
-          lab_items: state.labItems,
-          lab_period: state.labPeriod,
-          lab_weekdays: state.labWeekdays,
-          lab_sessions: state.labSessions,
-          lab_active_session_idx: Number(state.labActiveSessionIdx || 0),
-          lab_editing_plan_id: state.labEditingPlanId || null,
-          favorites: state.favorites,
-          custom_drills: state.customDrills,
-          athletes: state.athletes
-        };
-        const { error: wsErr } = await _sbClient.from('coach_workspace').upsert(wsPayload, { onConflict: 'user_id' });
-        if (wsErr) throw wsErr;
+    function assertSyncOwner(epoch) {
+      if (epoch !== _syncEpoch) { const e = new Error('Account changed during sync'); e.ppStale = true; throw e; }
+    }
 
-        const currentIds = new Set();
-        const planRows = (Array.isArray(state.savedPlans) ? state.savedPlans : []).map(p => {
-          const pid = String(p.id || ('plan-' + Date.now()));
-          currentIds.add(pid);
-          return {
-            user_id: userId,
-            id: pid,
-            title: String(p.title || ''),
-            team: String(p.team || ''),
-            period: String(p.period || 'daily'),
-            plan_date: String(p.date || ''),
-            payload: { ...p, id: pid }
-          };
-        });
-        if (planRows.length) {
-          const { error: pErr } = await _sbClient.from('coach_plans').upsert(planRows, { onConflict: 'user_id,id' });
-          if (pErr) throw pErr;
-        }
-        const removedIds = Array.from(_knownCloudPlanIds).filter(id => !currentIds.has(id));
-        if (removedIds.length) {
-          const { error: dErr } = await _sbClient.from('coach_plans').delete().eq('user_id', userId).in('id', removedIds);
-          if (dErr) throw dErr;
-        }
-        _knownCloudPlanIds = currentIds;
-        _cloudSyncState = 'synced';
-        _cloudSyncTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-        if (manual) showToast(state.lang === 'tr' ? '☁️ Tüm planların bulutla senkronize edildi!' : '☁️ All plans synced to the cloud!');
-      } catch (err) {
-        console.warn('[PaintPlan] Cloud sync failed:', err);
-        _cloudSyncState = 'error';
-        if (manual) showToast(state.lang === 'tr' ? '⚠️ Senkronizasyon başarısız oldu. Yerel kayıt korundu.' : '⚠️ Sync failed. Local copy is safe.');
+    // Read what changed in the cloud and merge it; afterwards state.syncBase mirrors the cloud
+    async function pullCloudChanges(userId, epoch, full) {
+      const base = state.syncBase || {};
+      const known = full ? {} : (base.plans || {});
+      const [wsHead, planHead] = await Promise.all([
+        _sbClient.from('coach_workspace').select(full || !base.wsU ? '*' : 'updated_at').eq('user_id', userId).maybeSingle(),
+        _sbClient.from('coach_plans').select('id, updated_at').eq('user_id', userId)
+      ]);
+      if (wsHead.error) throw wsHead.error;
+      if (planHead.error) throw planHead.error;
+      if (!Array.isArray(planHead.data)) throw new Error('Unexpected plan list from cloud');
+      // The workspace row is never deleted. If it vanished, the read was not trustworthy.
+      if (!wsHead.data && base.ws) throw new Error('Workspace row missing; refusing to treat it as a deletion');
+
+      let ws = wsHead.data || null;
+      const wsChanged = Boolean(ws) && (full || !base.wsU || ws.updated_at !== base.wsU);
+      if (wsChanged && !full && base.wsU) {
+        const r = await _sbClient.from('coach_workspace').select('*').eq('user_id', userId).maybeSingle();
+        if (r.error) throw r.error;
+        if (!r.data) throw new Error('Workspace row missing');
+        ws = r.data;
       }
-      if (!document.getElementById('modal-account')?.classList.contains('hidden')) renderAccountModal();
+      const heads = planHead.data;
+      const truncated = heads.length >= 1000;
+      const need = heads.filter(h => !known[h.id] || !h.updated_at || known[h.id].u !== h.updated_at).map(h => h.id);
+      const fetched = new Map();
+      for (let i = 0; i < need.length; i += 50) {
+        const r = await _sbClient.from('coach_plans').select('id, payload, updated_at').eq('user_id', userId).in('id', need.slice(i, i + 50));
+        if (r.error) throw r.error;
+        (r.data || []).forEach(row => {
+          if (row && row.payload && typeof row.payload === 'object') fetched.set(row.id, { plan: { ...row.payload, id: row.id }, u: row.updated_at || null });
+        });
+      }
+      assertSyncOwner(epoch);
+
+      // ---- From here on synchronous, against the state as it is now ----
+      syncActiveLabSession();
+      let changed = false;
+      const next = { ...(state.syncBase || {}), plans: { ...((state.syncBase || {}).plans || {}) } };
+
+      const oldHashes = planBaseHashes(state.syncBase);
+      const headIds = new Set(heads.map(h => h.id));
+      const beforePlans = ppHash(state.savedPlans);
+      const localById = new Map(state.savedPlans.map(p => [p.id, p]));
+      // Cloud view: fetched rows as they are; untouched rows are represented by the local copy
+      // when it equals the base, and otherwise by a marker merged below.
+      const cloudPlans = [];
+      const untouched = new Set();
+      headIds.forEach(id => {
+        if (fetched.has(id)) cloudPlans.push(fetched.get(id).plan);
+        else untouched.add(id);
+      });
+      if (truncated) Object.keys(oldHashes).forEach(id => { if (!headIds.has(id)) untouched.add(id); });
+      const mergeable = state.savedPlans.filter(p => !untouched.has(p.id));
+      const merged = ppMergeById(mergeable, cloudPlans, oldHashes, ppResolvePlan);
+      const mergedById = new Map(merged.map(p => [p.id, p]));
+      const ordered = [];
+      merged.forEach(p => { if (!localById.has(p.id)) ordered.push(p); });
+      state.savedPlans.forEach(p => {
+        if (untouched.has(p.id)) ordered.push(p);
+        else if (mergedById.has(p.id)) ordered.push(mergedById.get(p.id));
+      });
+      state.savedPlans = ordered;
+      if (ppHash(state.savedPlans) !== beforePlans) changed = true;
+      Object.keys(next.plans).forEach(id => { if (!headIds.has(id) && !truncated) delete next.plans[id]; });
+      fetched.forEach((v, id) => { next.plans[id] = { h: ppHash(v.plan), u: v.u }; });
+
+      if (wsChanged) {
+        const b = state.syncBase || {};
+        if ((ws.lang === 'tr' || ws.lang === 'en') && ws.lang !== state.lang && (b.lang === undefined || b.lang === state.lang)) { state.lang = ws.lang; changed = true; }
+        const favs = ppMergeSet(state.favorites, ws.favorites, b.favorites);
+        const customs = ppMergeById(state.customDrills, ws.custom_drills, b.customDrills, ppResolveCustom);
+        const athletes = ppMergeById(state.athletes, ws.athletes, b.athletes, ppResolveAthlete);
+        if (ppHash([...favs].sort()) !== ppHash([...state.favorites].sort())) { state.favorites = favs; changed = true; }
+        if (ppHash(customs) !== ppHash(state.customDrills)) { state.customDrills = customs; _customDrillRev++; changed = true; }
+        if (ppHash(athletes) !== ppHash(state.athletes)) { state.athletes = athletes; changed = true; }
+
+        const mine = getDraft();
+        const theirs = draftFromWorkspace(ws);
+        const mineKey = ppDraftKey(mine);
+        const theirKey = ppDraftKey(theirs);
+        const liveOpen = !document.getElementById('modal-live')?.classList.contains('hidden');
+        let draftKey = theirKey;
+        if (mineKey !== theirKey && theirKey !== b.draft) {
+          const mineUntouched = b.draft ? mineKey === b.draft : !ppDraftHasItems(mine);
+          if (mineUntouched && liveOpen) {
+            draftKey = b.draft; // never swap the plan under a running practice
+          } else if (mineUntouched) {
+            setDraft(theirs);
+            const src = theirs.editingId ? state.savedPlans.find(p => p.id === theirs.editingId) : null;
+            applyLabMeta(src ? { title: src.title, notes: src.notes, team: src.team, date: src.date } : null);
+            changed = true;
+          } else if (rescueDraft(theirs, null)) {
+            changed = true;
+          }
+        }
+        next.ws = true;
+        next.wsU = draftKey === theirKey ? (ws.updated_at || null) : null;
+        next.lang = ws.lang;
+        next.draft = draftKey;
+        next.favorites = Array.isArray(ws.favorites) ? ws.favorites : [];
+        next.customDrills = ppHashMap(ws.custom_drills);
+        next.athletes = ppHashMap(ws.athletes);
+      }
+      state.syncBase = next;
+      persistLocal();
+      return changed;
+    }
+
+    async function pushLocalChanges(userId, epoch) {
+      const diff = getUnsyncedChanges();
+      // Freeze what is being sent, so edits made while waiting stay marked as unsent
+      const sent = JSON.parse(JSON.stringify({ ws: diff.ws, upserts: diff.upserts }));
+      const sentDraft = ppDraftKey(getDraft());
+      for (let i = 0; i < sent.upserts.length; i += 50) {
+        const part = sent.upserts.slice(i, i + 50);
+        const { data, error } = await _sbClient.from('coach_plans').upsert(part.map(p => ({
+          user_id: userId,
+          id: String(p.id),
+          title: String(p.title || ''),
+          team: String(p.team || ''),
+          period: String(p.period || 'daily'),
+          plan_date: String(p.date || ''),
+          payload: p
+        })), { onConflict: 'user_id,id' }).select('id, updated_at');
+        if (error) throw error;
+        assertSyncOwner(epoch);
+        const stamps = new Map((Array.isArray(data) ? data : []).map(r => [r.id, r.updated_at]));
+        part.forEach(p => { state.syncBase.plans[p.id] = { h: ppHash(p), u: stamps.get(p.id) || null }; });
+      }
+      for (let i = 0; i < diff.deletes.length; i += 50) {
+        const ids = diff.deletes.slice(i, i + 50);
+        const { error } = await _sbClient.from('coach_plans').delete().eq('user_id', userId).in('id', ids);
+        if (error) throw error;
+        assertSyncOwner(epoch);
+        ids.forEach(id => { delete state.syncBase.plans[id]; });
+      }
+      if (Object.keys(sent.ws).length || !state.syncBase.ws) {
+        const { data, error } = await _sbClient.from('coach_workspace').upsert({ user_id: userId, lang: state.lang, ...sent.ws }, { onConflict: 'user_id' }).select('updated_at');
+        if (error) throw error;
+        assertSyncOwner(epoch);
+        const b = state.syncBase;
+        b.ws = true;
+        b.wsU = (Array.isArray(data) && data[0] && data[0].updated_at) || null;
+        b.lang = sent.ws.lang || b.lang || state.lang;
+        if (sent.ws.lab_items) b.draft = sentDraft;
+        if (sent.ws.favorites) b.favorites = sent.ws.favorites;
+        if (sent.ws.custom_drills) b.customDrills = ppHashMap(sent.ws.custom_drills);
+        if (sent.ws.athletes) b.athletes = ppHashMap(sent.ws.athletes);
+      }
+      persistLocal();
+    }
+
+    // One pass at a time: pull and merge first, then send only what changed here
+    async function syncStateToCloud({ manual = false, full = false } = {}) {
+      const isTr = state.lang === 'tr';
+      if (!canSync()) {
+        if (manual) showToast(isTr ? '⚠️ Buluta bağlanılamadı. Kayıtların bu cihazda duruyor.' : '⚠️ Could not reach the cloud. Your data is kept on this device.');
+        return false;
+      }
+      if (_syncRun) {
+        _syncAgain = true;
+        const ok = await _syncRun;
+        if (manual) showToast(ok ? t('toast_cloud_synced') : t('toast_cloud_failed'));
+        return ok;
+      }
+      const userId = state.ownerId;
+      const epoch = _syncEpoch;
+      const refreshModal = () => { if (!document.getElementById('modal-account')?.classList.contains('hidden')) renderAccountModal(); };
+      _cloudSyncState = 'syncing';
+      if (manual) refreshModal();
+      _syncRun = (async () => {
+        try {
+          let wantFull = full;
+          do {
+            _syncAgain = false;
+            const changed = await pullCloudChanges(userId, epoch, wantFull);
+            if (changed) renderAll();
+            await pushLocalChanges(userId, epoch);
+            wantFull = false;
+          } while (_syncAgain);
+          _cloudSyncState = 'synced';
+          _cloudSyncTime = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+          _syncRetryMs = 0;
+          return true;
+        } catch (err) {
+          if (err && err.ppStale) return false;
+          console.warn('[PaintPlan] Cloud sync failed:', err);
+          _cloudSyncState = 'error';
+          persistLocal();
+          _syncRetryMs = Math.min(300000, (_syncRetryMs || 7500) * 2);
+          if (epoch === _syncEpoch) scheduleCloudSync(_syncRetryMs);
+          return false;
+        }
+      })();
+      const ok = await _syncRun;
+      _syncRun = null;
+      if (epoch !== _syncEpoch) { if (canSync()) scheduleCloudSync(300); return false; }
+      if (manual) showToast(ok ? t('toast_cloud_synced') : t('toast_cloud_failed'));
+      else if (_announceSave) showToast(ok ? t('toast_saved_cloud') : t('toast_saved_device'));
+      _announceSave = false;
+      refreshModal();
+      return ok;
     }
 
     function setAuthFeedback(type, message) {
@@ -13637,16 +14188,32 @@
     }
 
     async function supabaseSignOut() {
+      if (canSync() && hasUnsyncedContent()) {
+        await Promise.race([syncStateToCloud(), new Promise(res => setTimeout(res, 5000))]);
+      }
+      const kept = detachAccountData();
       if (_sbClient) {
         try { await _sbClient.auth.signOut(); } catch (e) {}
       }
-      _knownCloudPlanIds.clear();
-      _cloudSyncState = 'idle';
-      _cloudSyncTime = '';
-      state.account = null;
-      state.isPro = false;
-      persistState();
-      showToast(t('toast_signed_out'));
+      // Offline sign-out leaves the token behind and would sign the coach back in on reload
+      try {
+        Object.keys(localStorage).filter(k => /^sb-.+-auth-token/.test(k)).forEach(k => localStorage.removeItem(k));
+      } catch (e) {}
+      showToast(t(kept ? 'toast_signed_out_pending' : 'toast_signed_out'));
+      renderAccountModal();
+      renderAll();
+    }
+
+    // The session ended without the coach asking (expired, or signed out in another tab)
+    function handleSessionEnded() {
+      if (!state.ownerId) return;
+      _sessionUserId = null;
+      if (!document.getElementById('modal-live')?.classList.contains('hidden')) {
+        setTimeout(() => { if (!_sessionUserId) handleSessionEnded(); }, 5000); // not in the middle of a practice
+        return;
+      }
+      const kept = detachAccountData();
+      showToast(t(kept ? 'toast_signed_out_pending' : 'toast_signed_out'));
       renderAccountModal();
       renderAll();
     }
@@ -13663,18 +14230,14 @@
           auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
         });
         _sbClient.auth.onAuthStateChange((event, session) => {
-          if ((event === 'SIGNED_IN' || event === 'INITIAL_SESSION') && session?.user) {
-            hydrateFromSupabaseSession(session);
+          if (session?.user) {
+            // Outside the callback: supabase-js holds its auth lock while this runs
+            setTimeout(() => hydrateFromSupabaseSession(session), 0);
           } else if (event === 'SIGNED_OUT') {
-            _knownCloudPlanIds.clear();
-            _cloudSyncState = 'idle';
-            if (state.account?.isCloud) {
-              state.account = null;
-              state.isPro = false;
-              persistState();
-              renderAccountModal();
-              renderAll();
-            }
+            handleSessionEnded();
+          } else if (event === 'INITIAL_SESSION' && state.account?.isCloud) {
+            // Offline or expired token: keep showing this device's copy, just do not sync
+            _cloudSyncState = 'error';
           }
         });
         if (!document.getElementById('modal-account')?.classList.contains('hidden')) {
@@ -13685,6 +14248,7 @@
       } catch (err) {
         console.warn('[PaintPlan] Supabase initialization failed, continuing in local mode:', err);
         _sbClient = null;
+        if (state.account?.isCloud) _cloudSyncState = 'error';
       }
     }
 
@@ -14058,7 +14622,12 @@
       }
     });
 
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') scheduleCloudSync(300);
+    });
     window.addEventListener('online', () => {
+      if (!_sbClient && _appDataLoaded) initSupabaseIntegration();
+      else scheduleCloudSync(300);
       syncAndLoadRatings();
       flushPendingReports();
     });
