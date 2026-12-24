@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=63" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=64" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -120,6 +120,7 @@
 
     /* Tabular numbers for clocks, counters, metrics */
     #live-clock-readout,
+    #live-clock-side,
     #lab-total-minutes,
     #games-total-badge,
     #ath-total-badge,
@@ -441,6 +442,37 @@
       }
       .pp-court-mobile-fit-drill .court-svg {
         max-height: 178px;
+        width: auto;
+        max-width: 100%;
+        margin-inline: auto;
+      }
+    }
+    #live-clock-side { display: none; }
+    @media (orientation: landscape) and (max-height: 500px) {
+      #modal-live { padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+      #live-panel {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 252px;
+        grid-template-rows: auto minmax(0, 1fr);
+        max-width: none;
+        height: 100vh;
+        height: 100dvh;
+        max-height: none;
+        border-radius: 0;
+      }
+      #live-head { grid-column: 1 / -1; padding: 4px 12px; }
+      #live-body { padding: 8px 12px; }
+      #live-foot { border-top: 0; border-left: 1px solid #1e293b; padding: 6px 10px; }
+      #live-clock-side { display: block; text-align: center; font-size: 56px; line-height: 1; }
+      #live-clock-readout, #live-timeline-top { display: none; }
+      #live-main-controls { grid-template-columns: 1fr 1fr; }
+      #btn-live-toggle { order: -1; grid-column: 1 / -1; }
+      #live-tools { flex-wrap: nowrap; }
+      #live-tools > button { flex: 1 1 auto; padding-left: 4px; padding-right: 4px; white-space: nowrap; }
+      #live-more-controls > summary { padding-left: 8px; padding-right: 8px; }
+      #live-more-controls > summary .live-more-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+      #live-body .pp-court-mobile-fit .court-svg {
+        max-height: calc(100vh - 150px);
         width: auto;
         max-width: 100%;
         margin-inline: auto;
@@ -2183,8 +2215,8 @@
 
   <!-- Live Court-Side Practice Runner Modal (Zero-Scroll Mobile First) -->
   <div id="modal-live" role="dialog" aria-modal="true" aria-labelledby="live-session-title" class="no-print fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-1 sm:p-4">
-    <div class="bg-slate-900 text-white w-full max-w-2xl max-h-[97vh] sm:max-h-[94vh] rounded-2xl border border-slate-700 shadow-2xl overflow-hidden flex flex-col">
-      <div class="px-3 sm:px-5 py-2 sm:py-3 border-b border-slate-800 flex items-center justify-between gap-1.5">
+    <div id="live-panel" class="bg-slate-900 text-white w-full max-w-2xl max-h-[97vh] sm:max-h-[94vh] rounded-2xl border border-slate-700 shadow-2xl overflow-hidden flex flex-col">
+      <div id="live-head" class="px-3 sm:px-5 py-2 sm:py-3 border-b border-slate-800 flex items-center justify-between gap-1.5">
         <div class="flex items-center gap-1.5 sm:gap-2 min-w-0">
           <span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
           <span id="live-progress-label" class="text-xs font-extrabold uppercase tracking-wider text-emerald-400 whitespace-nowrap shrink-0">1 / 6</span>
@@ -2200,15 +2232,17 @@
         </div>
       </div>
       <div id="live-body" class="px-3 py-2 sm:p-5 overflow-y-auto space-y-2 sm:space-y-3.5 flex-1"></div>
-      <div class="px-3 sm:px-5 py-2 sm:py-3 border-t border-slate-800 bg-slate-950/80 space-y-1.5 sm:space-y-2 shrink-0">
+      <div id="live-foot" class="px-3 sm:px-5 py-2 sm:py-3 border-t border-slate-800 bg-slate-950/80 space-y-1.5 sm:space-y-2 shrink-0">
+        <!-- Shown only on a phone held sideways, where the card clock would scroll away -->
+        <div id="live-clock-side" role="timer" class="font-extrabold font-mono tracking-tight text-emerald-400"></div>
         <!-- Primary Courtside 44-48px Thumb Controls -->
-        <div class="grid grid-cols-3 gap-1.5 sm:gap-2">
+        <div id="live-main-controls" class="grid grid-cols-3 gap-1.5 sm:gap-2">
           <button id="btn-live-prev" type="button" class="min-h-[44px] sm:min-h-[48px] px-2.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-40 disabled:cursor-not-allowed text-white text-xs sm:text-sm font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">← <span data-i18n="live_prev">Önceki</span></button>
           <button id="btn-live-toggle" type="button" aria-label="Kronometreyi başlat veya duraklat" class="min-h-[44px] sm:min-h-[48px] px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs sm:text-sm font-extrabold shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"></button>
           <button id="btn-live-next" type="button" class="min-h-[44px] sm:min-h-[48px] px-2.5 py-2 rounded-xl bg-orange-700 hover:bg-orange-800 disabled:opacity-40 disabled:cursor-not-allowed text-white text-xs sm:text-sm font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400"><span data-i18n="live_next">Sonraki</span> →</button>
         </div>
         <!-- Secondary Compact Courtside Utilities -->
-        <div class="flex flex-wrap items-center justify-center gap-1 sm:gap-1.5">
+        <div id="live-tools" class="flex flex-wrap items-center justify-center gap-1 sm:gap-1.5">
           <button id="btn-live-plus30" type="button" class="min-h-[44px] px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-emerald-300 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" title="Süreyi 30 Saniye Uzat">+30 sn</button>
           <button id="btn-live-whistle" type="button" class="min-h-[44px] px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-orange-300 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400" title="Manuel Dijital Düdük Çal (Kısayol: W)"><span aria-hidden="true">🔔</span> <span id="lbl-live-whistle">Düdük</span></button>
           <button id="btn-live-flip" type="button" aria-label="Saha Diyagramını 180° Çevir / Flip Court 180°" class="min-h-[44px] px-2.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-sky-300 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400" title="Saha Diyagramını 180° Çevir (Karşı Pota / Çocuklara Göster)"><span aria-hidden="true">🔄</span> 180°</button>
@@ -5279,9 +5313,12 @@
       const dayLocalUsed = new Set();
       const pickOne = (slotSpec) => {
         let pool = [];
-        if (slotSpec === 'game') {
+        if (slotSpec.startsWith('game')) {
           const gAge = isU8 ? '6-8' : (targetAge === '8-10' ? '8-10' : '10-12');
-          pool = GAMES.filter(g => g.ages.includes(gAge) && !dayLocalUsed.has(g.id));
+          const focus = slotSpec.split(':')[1];
+          const ageGames = GAMES.filter(g => g.ages.includes(gAge) && !dayLocalUsed.has(g.id));
+          pool = focus ? ageGames.filter(g => g.focus === focus && !usedIds.has(g.id)) : ageGames;
+          if (!pool.length) pool = ageGames;
           if (!pool.length) pool = GAMES.filter(g => !dayLocalUsed.has(g.id));
         } else if (slotSpec === 'mobility_cool') {
           pool = ATHLETIC_WORKOUTS.filter(a => a.pillar === 'mobility' && a.age === targetAge && !dayLocalUsed.has(a.id));
@@ -5310,10 +5347,10 @@
           pickedSpecs.push(spec);
         }
       });
-      const weights = pickedSpecs.map(sp => {
+      const weights = pickedSpecs.map((sp, idx) => {
         if (sp === 'mobility_cool') return 0.55;
-        if (sp === 'warmup') return 0.85;
-        if (sp === 'ssg' || sp === 'transition' || sp === 'game') return targetAge === '14-16' ? 1.45 : 1.15;
+        if (sp === 'warmup' || (isU8 && idx === 0)) return 0.85;
+        if (sp === 'ssg' || sp === 'transition' || sp.startsWith('game')) return targetAge === '14-16' ? 1.45 : 1.15;
         if (sp === 'offense' || sp === 'defense' || sp === 'cutting') return 1.15;
         return 1.0;
       });
@@ -10615,11 +10652,13 @@
       const _teamDisp = (_teamSel && _teamSel.selectedOptions && _teamSel.selectedOptions[0]) ? _teamSel.selectedOptions[0].text : teamVal;
       const usedIds = new Set();
 
+      // Ages 6-8 learn through play: one short skill drill, everything else is a game.
+      // A 45-minute plan drops the last entry before the cool-down, so the games matching the theme come first.
       const DAY_THEMES = isU8 ? [
-        { tr: 'Top Sevgisi & Denge Oyunları', en: 'Ball Joy & Balance Games', seq: ['warmup', 'footwork', 'ballhandling', 'shooting', 'game', 'game', 'mobility_cool'] },
-        { tr: 'Pas, Koordinasyon & Eğlence', en: 'Passing, Coordination & Play', seq: ['warmup', 'athletic_mod', 'footwork', 'passing', 'game', 'game', 'mobility_cool'] },
-        { tr: 'Şut, Hareket & Mini Maç', en: 'Shooting, Movement & Mini Play', seq: ['warmup', 'athletic_mod', 'ballhandling', 'shooting', 'game', 'game', 'mobility_cool'] },
-        { tr: 'Hızlı Tepki & Takım Oyunları', en: 'Quick Reaction & Team Games', seq: ['warmup', 'footwork', 'passing', 'shooting', 'game', 'ssg', 'mobility_cool'] }
+        { tr: 'Top Sevgisi & Denge Oyunları', en: 'Ball Joy & Balance Games', seq: ['game:movement', 'ballhandling', 'game:dribble', 'game:dribble', 'game', 'mobility_cool'] },
+        { tr: 'Pas, Koordinasyon & Eğlence', en: 'Passing, Coordination & Play', seq: ['game:movement', 'passing', 'game:passing', 'game:dribble', 'game', 'mobility_cool'] },
+        { tr: 'Şut, Hareket & Eğlence', en: 'Shooting, Movement & Play', seq: ['game:movement', 'shooting', 'game:shooting', 'game:movement', 'game', 'mobility_cool'] },
+        { tr: 'Hızlı Tepki & Takım Oyunları', en: 'Quick Reaction & Team Games', seq: ['game:movement', 'footwork', 'game:movement', 'game:passing', 'game', 'mobility_cool'] }
       ] : [
         { tr: 'Dengeli Gelişim: Beceri, Taktik & Oyun', en: 'Balanced Session: Skill, Tactics & Play', seq: ['warmup', 'athletic_mod', 'ballhandling', 'shooting', 'offense', 'defense', 'ssg', 'transition', 'mobility_cool'] },
         { tr: 'Pas, Katlar & Hücum Akışı', en: 'Passing, Cuts & Offense Flow', seq: ['warmup', 'footwork', 'passing', 'shooting', 'cutting', 'offense', 'ssg', 'mobility_cool'] },
@@ -10644,11 +10683,12 @@
         state.labEditingPlanId = null;
         const theme0 = DAY_THEMES[0];
         state.labItems = buildAutoSessionItems(teamVal, targetAge, effectiveMins, theme0.seq, usedIds, state.rosterCount);
-        document.getElementById('lab-plan-title').value = `${_teamDisp} — ${effectiveMins} ${t('unit_min')} ${isTr ? 'Dengeli Antrenman' : 'Balanced Practice'}`;
+        document.getElementById('lab-plan-title').value = `${_teamDisp} — ${effectiveMins} ${t('unit_min')} ${isU8 ? (isTr ? 'Oyunla Antrenman' : 'Game-Based Practice') : (isTr ? 'Dengeli Antrenman' : 'Balanced Practice')}`;
         persistState();
         renderAll();
         showToast(u8Capped
           ? (isTr ? 'ℹ️ U8 güvenlik sınırı gereği plan 60 dk olarak dengeli oluşturuldu.' : 'ℹ️ Per U8 safety limit, a balanced 60-min plan was built.')
+          : isU8 ? (isTr ? `⚡ ${effectiveMins} dakikalık oyun ağırlıklı antrenman hazır!` : `⚡ ${effectiveMins}-min game-based practice built!`)
           : (isTr ? `⚡ ${effectiveMins} dakikalık 4 bloklu dengeli antrenman oluşturuldu!` : `⚡ ${effectiveMins}-min 4-pillar balanced practice built!`));
         return;
       }
@@ -10688,9 +10728,11 @@
       if (setupDrw) setupDrw.open = true;
       persistState();
       renderAll();
+      const allPicked = sessions.flatMap(x => x.items.map(i => i.drillId));
+      const noRepeat = new Set(allPicked).size === allPicked.length;
       showToast(isTr
-        ? `⚡ ${sessions.length} antrenmanlık tekrarsız ${period === 'monthly' ? 'aylık' : 'haftalık'} program hazır! Gün sekmelerinden her günü inceleyebilirsin.`
-        : `⚡ ${sessions.length}-session ${period} plan built with zero repeats! Switch days above to review.`);
+        ? `⚡ ${sessions.length} antrenmanlık ${noRepeat ? 'tekrarsız ' : ''}${period === 'monthly' ? 'aylık' : 'haftalık'} program hazır! Gün sekmelerinden her günü inceleyebilirsin.`
+        : `⚡ ${sessions.length}-session ${period} plan built${noRepeat ? ' with zero repeats' : ''}! Switch days above to review.`);
     });
 
     // View Mode Toggle (Card Grid vs Compact List) & Load More
@@ -11394,6 +11436,13 @@
       return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
     }
 
+    function paintLiveSideClock(sec, colorClass) {
+      const el = document.getElementById('live-clock-side');
+      el.textContent = fmtMMSS(sec);
+      el.classList.remove('text-emerald-400', 'text-rose-400', 'text-sky-300', 'text-slate-200');
+      el.classList.add(colorClass);
+    }
+
     function renderLiveModal() {
       const itemRef = state.labItems[state.liveIdx];
       const d = itemRef? getItemById(itemRef.drillId): null;
@@ -11460,7 +11509,7 @@
       const moreSum = document.querySelector('#live-more-controls > summary');
       if (moreSum) {
         const moreLbl = isTrLive? 'Süre ve Oto-Geçiş': 'Time and Auto-Next';
-        moreSum.innerHTML = `<span aria-hidden="true">⚙️</span> <span class="sr-only sm:not-sr-only">${moreLbl}</span> <span aria-hidden="true">▾</span>`;
+        moreSum.innerHTML = `<span aria-hidden="true">⚙️</span> <span class="live-more-label sr-only sm:not-sr-only">${moreLbl}</span> <span aria-hidden="true">▾</span>`;
         moreSum.title = moreLbl;
       }
       const m1Btn = document.getElementById('btn-live-minus1');
@@ -11473,6 +11522,8 @@
         p1Btn.textContent = isTrLive? '+1 dk': '+1 min';
         p1Btn.title = isTrLive? 'Süreyi 1 Dakika Uzat': 'Add 1 Minute';
       }
+      const clockColor = isWaterVisibleHere? 'text-sky-300': (displaySec <= 15? 'text-rose-400': (isPeekingWhileRunning? 'text-slate-200': 'text-emerald-400'));
+      paintLiveSideClock(displaySec, clockColor);
       const barTotal = (state.liveWaterBreak && isViewingRunningStep)? 20: totalSec;
       const pct = barTotal > 0? Math.max(0, Math.min(100, ((barTotal - displaySec) / barTotal) * 100)): 0;
       const timelineHTML = `
@@ -11523,13 +11574,13 @@
         `;
       })();
       const customNoteHTML = `
-        <div class="rounded-xl bg-amber-500/15 border border-amber-400/30 p-2.5 flex items-center gap-2">
+        <div class="rounded-xl bg-amber-500/15 border border-amber-400/30 px-2.5 py-1 flex items-center gap-2">
           <span class="text-xs font-extrabold text-amber-300 shrink-0">✎ ${state.lang === 'tr'? 'Saha Notu:': 'Court Note:'}</span>
-          <input id="live-custom-note-inp" type="text" aria-label="${state.lang === 'tr'? 'Anlık saha notu': 'Live court note'}" class="w-full min-h-[44px] bg-transparent text-xs text-amber-100 placeholder-amber-300/60 rounded px-2 py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400" value="${escHTML(itemRef.customNote || '')}" placeholder="${state.lang === 'tr'? 'Bu çalışma için anlık saha notu yaz (örn. Sol el bitiriş)...': 'Type live court note for this drill...'}" />
+          <input id="live-custom-note-inp" type="text" aria-label="${state.lang === 'tr'? 'Anlık saha notu': 'Live court note'}" class="w-full min-h-[44px] bg-transparent text-xs text-amber-100 placeholder-amber-300/60 rounded px-2 py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400" value="${escHTML(itemRef.customNote || '')}" placeholder="${state.lang === 'tr'? 'Not yaz (örn. sol el bitiriş)': 'Type a note for this drill'}" />
         </div>
       `;
       document.getElementById('live-body').innerHTML = `
-        <div class="hidden sm:block">${timelineHTML}</div>
+        <div id="live-timeline-top" class="hidden sm:block">${timelineHTML}</div>
         ${bgRunningBannerHTML}
         ${state.liveResumed? `
         <div class="rounded-xl bg-sky-500/15 border border-sky-400/40 pl-3.5 pr-2 py-1.5 flex items-center justify-between gap-2 text-xs">
@@ -11551,7 +11602,7 @@
               <h3 class="text-sm sm:text-xl font-extrabold text-white mt-0.5 leading-tight line-clamp-2">${escHTML(d.title[state.lang])}</h3>
             </div>
             <div class="flex items-end justify-between gap-2 sm:block sm:text-right shrink-0">
-              <div id="live-clock-readout" role="timer" class="text-6xl sm:text-5xl font-extrabold tracking-tight font-mono tabular-nums leading-none ${isWaterVisibleHere? 'text-sky-300': (displaySec <= 15? 'text-rose-400': (isPeekingWhileRunning? 'text-slate-200': 'text-emerald-400'))}">${fmtMMSS(displaySec)}</div>
+              <div id="live-clock-readout" role="timer" class="text-6xl sm:text-5xl font-extrabold tracking-tight font-mono tabular-nums leading-none ${clockColor}">${fmtMMSS(displaySec)}</div>
               <div class="text-[10px] sm:text-[11px] mt-0.5 ${isWaterVisibleHere? 'text-sky-300 font-bold': 'text-slate-400'}">${isWaterVisibleHere? (state.lang === 'tr'? `💧 Su Molası (${fmtMMSS(stepSecLeft)})`: `💧 Water Break (${fmtMMSS(stepSecLeft)})`): (isPeekingWhileRunning? (state.lang === 'tr'? `Önizleme • ${itemRef.duration} ${t('unit_min')}`: `Preview • ${itemRef.duration} ${t('unit_min')}`): `${itemRef.duration} ${t('unit_min')}`)}</div>
             </div>
           </div>
@@ -11559,7 +11610,6 @@
             <div id="live-bar-fill" style="width:${pct.toFixed(1)}%" class="h-full bg-gradient-to-r from-emerald-400 to-orange-500 transition-all"></div>
           </div>
         </div>
-        ${(itemRef.customNote && itemRef.customNote.trim())? customNoteHTML: ''}
         <div class="max-w-md mx-auto">
           <div class="relative pp-court-mobile-fit rounded-xl bg-slate-950/60 p-1 sm:p-0 border border-slate-800 sm:border-0">
             <div id="live-court-svg-wrap" class="transition-transform duration-300 cursor-zoom-in ${state.liveCourtFlipped? 'pp-court-flipped': ''}" data-zoom-trigger-id="${d.id}">${renderCourtSVG(d, 'live')}</div>
@@ -11588,6 +11638,7 @@
             `;
           })()}
         </div>
+        ${customNoteHTML}
         ${d.kind === 'solo' && d.parentCheck? `
         <div class="rounded-xl bg-teal-950/80 border border-teal-500/40 px-3 py-2 text-xs flex flex-wrap items-center gap-1.5">
           <span class="font-extrabold text-teal-300 uppercase tracking-wide shrink-0">👀 ${state.lang === 'tr'? 'Veli Neye Bakmalı?': 'Parent Quick Check'}:</span>
@@ -11607,7 +11658,6 @@
         <details class="rounded-xl bg-slate-800/60 border border-slate-700 px-3 py-2 text-xs">
           <summary class="cursor-pointer font-extrabold text-sky-300 select-none min-h-[44px] flex items-center gap-1.5 rounded-lg px-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400">⚙️ ${state.lang === 'tr'? 'Saha Kurulumu, Ekipman & Kolaylaştır / Zorlaştır': 'Court Setup, Equipment & Easier / Harder'}</summary>
           <div class="mt-2 pt-2 border-t border-slate-700/80 space-y-2 text-slate-200 leading-relaxed">
-            ${!(itemRef.customNote && itemRef.customNote.trim())? customNoteHTML: ''}
             <p><strong class="text-slate-100">${t('lbl_setup')}:</strong> ${escHTML(d.setup[state.lang])}</p>
             <p><strong class="text-amber-300">${t('lbl_equip')}:</strong> ${escHTML(d.equip[state.lang])}</p>
             <div><div class="font-bold text-emerald-300 mb-1">${t('lbl_progression')}:</div>${formatProgressionHTML(d.prog[state.lang], 'dark')}</div>
@@ -12032,11 +12082,13 @@
         });
         if (state.liveIdx === rIdx) {
           if (!state.liveWaterBreak) state.liveSecLeft = nextSec;
+          const tickColor = state.liveWaterBreak? 'text-sky-300': (nextSec <= 15? 'text-rose-400': 'text-emerald-400');
+          paintLiveSideClock(nextSec, tickColor);
           const clk = document.getElementById('live-clock-readout');
           if (clk) {
             clk.textContent = fmtMMSS(nextSec);
             clk.classList.remove('text-emerald-400', 'text-rose-400', 'text-sky-300', 'text-slate-200');
-            clk.classList.add(state.liveWaterBreak? 'text-sky-300': (nextSec <= 15? 'text-rose-400': 'text-emerald-400'));
+            clk.classList.add(tickColor);
           }
           const itemRef = state.labItems[rIdx];
           const bar = document.getElementById('live-bar-fill');
