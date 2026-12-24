@@ -7,8 +7,8 @@ import vm from 'node:vm';
 const html = fs.readFileSync(path.join(process.cwd(), 'index.html'), 'utf8');
 const core = html.match(/\/\/ <pp-sync-core>[^\n]*\n([\s\S]*?)\/\/ <\/pp-sync-core>/);
 assert.ok(core, 'sync core block not found in index.html');
-const { ppHash, ppHashMap, ppMergeById, ppMergeSet, ppDraftKey } = new Function(
-  `${core[1]}; return { ppHash, ppHashMap, ppMergeById, ppMergeSet, ppDraftKey };`,
+const { ppCloudPlan, ppPresent, ppWithPresent, ppHash, ppHashMap, ppMergeById, ppMergeSet, ppDraftKey } = new Function(
+  `${core[1]}; return { ppCloudPlan, ppPresent, ppWithPresent, ppHash, ppHashMap, ppMergeById, ppMergeSet, ppDraftKey };`,
 )();
 
 const A = { id: 'a', title: 'eski' };
@@ -72,4 +72,23 @@ test('inline scripts in index.html parse without syntax errors', () => {
   const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
   assert.ok(scripts.length > 0);
   scripts.forEach((code) => assert.doesNotThrow(() => new vm.Script(code)));
+});
+
+test('attendance names are left out of the cloud copy and can be put back', () => {
+  const plan = { id: 'p', log: { d1: { present: ['Efe'], note: 'iyi' }, d2: { present: ['Can'] }, d3: { done: true } } };
+  const cloud = ppCloudPlan(plan);
+  assert.deepEqual(cloud, { id: 'p', log: { d1: { note: 'iyi' }, d3: { done: true } } });
+  assert.equal(plan.log.d1.present[0], 'Efe', 'the original plan is not changed');
+  assert.equal(ppHash(ppWithPresent(cloud, ppPresent(plan))), ppHash(plan));
+  assert.deepEqual(ppCloudPlan({ id: 'q', log: { d: { present: ['Efe'] } } }), { id: 'q' });
+});
+
+test('putting names back never replaces names already there', () => {
+  const plan = { id: 'p', log: { d1: { present: ['Yeni'] } } };
+  assert.equal(ppWithPresent(plan, { d1: ['Eski'] }), plan);
+});
+
+test('athlete records are never uploaded; only an empty list may be sent', () => {
+  const uploads = [...html.matchAll(/ws\.athletes = ([^;]+);/g)].map((m) => m[1]);
+  assert.deepEqual(uploads, ['[]']);
 });

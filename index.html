@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=70" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=71" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <!-- Inter is served from this site, so visitors' IP addresses do not go to a font service -->
@@ -1855,6 +1855,7 @@
             <div>
               <h2 class="text-lg sm:text-xl font-extrabold text-slate-900" id="lbl-roster-title">Takım Kadrosu, Sporcu Kayıt &amp; Performans Ölçümleri</h2>
               <p class="text-xs sm:text-sm text-slate-500 mt-0.5" id="lbl-roster-sub">Sporcularını takım ve yaş kategorisine göre kaydet; boy, kilo, hız, çabukluk, dayanıklılık, reaksiyon ve sıçrama gelişimini grafikli raporla.</p>
+              <p class="text-xs font-semibold text-emerald-900 mt-1"><span id="lbl-roster-device">Sporcu kayıtları ve yoklama isimleri yalnızca bu cihazda durur, buluta gitmez. Tarayıcı verisi silinirse kaybolur.</span> <button id="btn-roster-backup" type="button" class="min-h-[44px] font-extrabold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 rounded">Yedek indir</button></p>
             </div>
             <div class="flex flex-wrap items-center gap-2 shrink-0">
               <button id="btn-export-athletes-csv" type="button" class="min-h-[44px] px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-extrabold transition flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" title="Takım Kadrosu ve Son Ölçümleri Excel/CSV Olarak İndir">
@@ -2713,6 +2714,7 @@
         toast_pro_off: 'Ücretsiz (Freemium) moda geçildi.',
         toast_signed_in: 'Antrenör hesabına giriş yapıldı!',
         toast_signed_out: 'Hesaptan çıkış yapıldı.',
+        toast_signed_out_device: 'Çıkış yapıldı. Sporcu kayıtların ve yoklama isimleri bu cihazda saklı; tekrar girince açılır.',
         pro_locked_msg: 'Bu çalışma Pro Kütüphane kapsamındadır. Üstteki PRO butonundan Demo Pro\'yu açarak inceleyebilirsin.',
         btn_fav_only: 'Favoriler',
         btn_custom_drill: 'Kendi Çalışmanı Ekle',
@@ -2878,6 +2880,7 @@
         toast_pro_off: 'Switched to Free (Freemium) mode.',
         toast_signed_in: 'Signed in to Coach Account!',
         toast_signed_out: 'Signed out.',
+        toast_signed_out_device: 'Signed out. Athlete records and attendance names are kept on this device and return when you sign in again.',
         pro_locked_msg: 'This drill is part of the Pro Library. Toggle Demo Pro via the PRO button above to inspect it.',
         btn_fav_only: 'Favorites',
         btn_custom_drill: 'Add Custom Drill',
@@ -3421,7 +3424,7 @@
     }
 
     // Terms and notice version. Raise it when the texts change: existing members then see the update bar once
-    const LEGAL_VERSION = 'v2.0';
+    const LEGAL_VERSION = 'v2.1';
     const LEGAL_SEEN_KEY = 'paintplan_legal_seen_v1';
 
     function termsRecord(authScope) {
@@ -3437,8 +3440,8 @@
       document.getElementById('legal-update-bar').classList.toggle('hidden', !state.account || accepted === LEGAL_VERSION || seen === LEGAL_VERSION || statsBarOpen);
       document.getElementById('legal-update-title').textContent = isTr ? 'Yasal metinlerimizi yeniledik' : 'We updated our legal texts';
       document.getElementById('legal-update-desc').textContent = isTr
-        ? 'Hangi veriyi neden işlediğimizi daha açık yazdık. Sporcu kaydederken artık veli iznini onaylaman gerekiyor.'
-        : 'They now explain more clearly what we process and why. Saving an athlete now needs you to confirm parental permission.';
+        ? 'Sporcu kayıtları ve yoklama isimleri artık buluta gitmiyor, yalnızca cihazında duruyor. Arada bir yedek indir.'
+        : 'Athlete records and attendance names are no longer uploaded and stay on your device only. Download a backup now and then.';
       document.getElementById('btn-legal-update-read').textContent = isTr ? 'Metni oku' : 'Read';
       document.getElementById('btn-legal-update-ok').textContent = isTr ? 'Tamam' : 'OK';
     }
@@ -3507,7 +3510,8 @@
           savedPlans: state.savedPlans,
           favorites: state.favorites,
           customDrills: state.customDrills,
-          athletes: state.athletes
+          athletes: state.athletes,
+          attendance: state.attendance
         }));
       } catch (e) {
         stored = false;
@@ -3577,6 +3581,7 @@
       zoomStepPlayTimer: null,
       savedPlans: persisted?.savedPlans || [],
       athletes: persisted?.athletes || [],
+      attendance: persisted?.attendance || {}, // { planId: { date: [names] } } waiting for plans that are not loaded yet
       coachHubTab: 'plans',
       athleteSearch: '',
       athleteTeamFilter: 'all',
@@ -4030,9 +4035,13 @@
       setLblFor('ath-inp-agecat', 'Yaş Kategorisi *', 'Age Group *');
       setLblFor('ath-inp-dob', 'Doğum Tarihi', 'Date of Birth');
       setLblFor('ath-inp-phone', 'Telefon (Veli/Sporcu)', 'Phone (Parent/Athlete)');
+      document.getElementById('lbl-roster-device').textContent = isTrStatic
+        ? 'Sporcu kayıtları ve yoklama isimleri yalnızca bu cihazda durur, buluta gitmez. Tarayıcı verisi silinirse kaybolur.'
+        : 'Athlete records and attendance names stay on this device only and are not uploaded. They are lost if browser data is cleared.';
+      document.getElementById('btn-roster-backup').textContent = isTrStatic ? 'Yedek indir' : 'Download backup';
       document.getElementById('lbl-ath-consent').textContent = isTrStatic
-        ? 'Sporcu 18 yaşından küçükse velisini bilgilendirdim ve yazdığım bilgiler için iznini aldım. Oturumum açıksa kaydın Almanya’daki sunucuda saklanacağını biliyorum.'
-        : 'If the athlete is under 18, I informed the parent and got permission for what I enter. I know the record is kept on a server in Germany while I am signed in.';
+        ? 'Sporcu 18 yaşından küçükse velisini bilgilendirdim ve yazdığım bilgiler için iznini aldım. Kaydın yalnızca bu cihazda duracağını biliyorum.'
+        : 'If the athlete is under 18, I informed the parent and got permission for what I enter. I know the record is kept on this device only.';
       document.getElementById('link-parent-form').textContent = isTrStatic ? 'Veli izin formunu aç ve yazdır' : 'Open and print the parent form';
       document.getElementById('link-parent-form').href = isTrStatic ? './veli-izin-formu.html' : './veli-izin-formu.html#en';
       setLblFor('ath-inp-height', 'Boy (cm)', 'Height (cm)');
@@ -5714,9 +5723,10 @@
       const log = (target ? target.log : state.draftLog) || {};
       if (document.activeElement !== names) names.value = (log.present || []).join(', ');
       if (document.activeElement !== note) note.value = log.note || '';
-      info.textContent = target
+      const where = isTr ? ' İsimler yalnızca bu cihazda kalır. Not buluta kaydedilir; nota çocuk adı yazma.' : ' Names stay on this device. The note is saved to the cloud, so do not write children’s names in it.';
+      info.textContent = (target
         ? (isTr ? `${formatFullDateLabel(target.date, 'tr')} antrenmanına kaydediliyor.` : `Saved to the practice on ${formatFullDateLabel(target.date, 'en')}.`)
-        : (isTr ? 'Programı kaydettiğinde yoklama ve not o antrenmana bağlanır.' : 'Attendance and note attach to this practice once you save the plan.');
+        : (isTr ? 'Programı kaydettiğinde yoklama ve not o antrenmana bağlanır.' : 'Attendance and note attach to this practice once you save the plan.')) + where;
     }
     // A note typed while a saved plan runs live belongs to that plan
     function writeLiveNoteToPlan(itemIdx, text) {
@@ -10034,6 +10044,8 @@
         state.athletes.unshift({ id: 'ath-' + Date.now(),...payload, measurements: [] });
         showToast(state.lang === 'tr'? 'Sporcu kadroya kaydedildi!': 'Athlete registered!');
       }
+      // This device holds the only copy: ask the browser not to clear it on its own
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
       persistState();
       renderAthletesHub();
       closeDialogAndRestoreFocus('modal-athlete');
@@ -12733,6 +12745,8 @@
       showToast(state.lang === 'tr'? 'Yedek dosyası indirildi (.json)': 'Backup JSON downloaded');
     });
 
+    document.getElementById('btn-roster-backup').addEventListener('click', () => document.getElementById('btn-export-json').click());
+
     // Import Saved Plans & Custom Drills from JSON File
     document.getElementById('inp-import-json').addEventListener('change', e => {
       const file = e.target.files && e.target.files[0];
@@ -13802,8 +13816,8 @@
           <h4 class="font-extrabold text-slate-900">2. Hesap</h4>
           <p>Hesap açmak için 18 yaşını doldurmuş olmanız gerekir. Şifrenizi korumak ve doğru bilgi vermek sizin sorumluluğunuzdadır. Hesabınızı istediğiniz zaman hesap ekranından silebilirsiniz.</p>
           <h4 class="font-extrabold text-slate-900">3. Sporcu bilgileri</h4>
-          <p>Sporcu bilgilerini siz veya kulübünüz veri sorumlusu olarak girersiniz; PaintPlan bu bilgileri sizin adınıza, yalnızca size hizmet vermek için saklar. 18 yaşından küçük bir sporcuyu kaydetmeden önce velisini bilgilendirir ve gereken izni alırsınız. Yalnızca gerekli bilgiyi girer, izin geri alınırsa kaydı silersiniz. Yoklama ve notlara çocukların sağlık bilgisini yazmazsınız.</p>
-          <p>PaintPlan bu kayıtları başka amaçla kullanmaz, satmaz, erişimi hesabınızla sınırlar. Kayıtları etkileyen bir güvenlik ihlalini öğrenirse size gecikmeden bildirir. Hizmetin sağlayıcıları Aydınlatma Metni’nde sayılıdır.</p>
+          <p>Sporcu bilgilerini siz veya kulübünüz veri sorumlusu olarak girersiniz. Sporcu kayıtları ve yoklama isimleri yalnızca cihazınızda durur; yedeğini almak sizin sorumluluğunuzdadır. 18 yaşından küçük bir sporcuyu kaydetmeden önce velisini bilgilendirir ve gereken izni alırsınız. Yalnızca gerekli bilgiyi girer, izin geri alınırsa kaydı silersiniz. Plan ve seans notları buluta kaydedilir; bunlara çocukların adını veya sağlık bilgisini yazmazsınız.</p>
+          <p>PaintPlan hesabınızdaki kayıtları başka amaçla kullanmaz, satmaz, erişimi hesabınızla sınırlar. Kayıtları etkileyen bir güvenlik ihlalini öğrenirse size gecikmeden bildirir. Hizmetin sağlayıcıları Aydınlatma Metni’nde sayılıdır.</p>
           <h4 class="font-extrabold text-slate-900">4. İzin verilmeyen kullanım</h4>
           <p>Çalışma metinlerini ve diyagramları otomatik araçlarla toplu kopyalamak, izinsiz çoğaltıp satmak ve uygulamanın güvenliğini bozmaya çalışmak yasaktır.</p>
           <h4 class="font-extrabold text-slate-900">5. Hizmetin sürekliliği</h4>
@@ -13817,8 +13831,8 @@
           <h4 class="font-extrabold text-slate-900">2. Account</h4>
           <p>You must be 18 or older to open an account. You are responsible for your password and for giving correct information. You can delete your account at any time from the account screen.</p>
           <h4 class="font-extrabold text-slate-900">3. Athlete information</h4>
-          <p>You or your club enter athlete information as data controller; PaintPlan stores it on your behalf, only to provide the service to you. Before saving an athlete under 18 you inform the parent and obtain the required permission. You enter only what is needed, delete the record if permission is withdrawn, and do not write children’s health information in attendance or notes.</p>
-          <p>PaintPlan does not use these records for other purposes or sell them, and limits access to your account. If it learns of a security breach affecting them, it informs you without delay. Service providers are listed in the Privacy Notice.</p>
+          <p>You or your club enter athlete information as data controller. Athlete records and attendance names stay on your device only; keeping a backup is your responsibility. Before saving an athlete under 18 you inform the parent and obtain the required permission. You enter only what is needed, and delete the record if permission is withdrawn. Plan and review notes are saved to the cloud, so you do not write children’s names or health information in them.</p>
+          <p>PaintPlan does not use the records in your account for other purposes or sell them, and limits access to your account. If it learns of a security breach affecting them, it informs you without delay. Service providers are listed in the Privacy Notice.</p>
           <h4 class="font-extrabold text-slate-900">4. Prohibited use</h4>
           <p>Bulk copying of drills and diagrams with automated tools, unauthorised resale and attempts to break the app’s security are prohibited.</p>
           <h4 class="font-extrabold text-slate-900">5. Availability</h4>
@@ -14413,6 +14427,33 @@
       const added = C.filter(c => !localMap.has(c.id) && b[c.id] !== ppHash(c)); // b match = deleted here
       return [...added, ...out, ...extra];
     }
+    // Names of children never leave the device: the cloud copy of a plan has no attendance names
+    function ppCloudPlan(plan) {
+      if (!plan || !plan.log || typeof plan.log !== 'object') return plan;
+      const { log, ...rest } = plan;
+      const kept = {};
+      Object.keys(log).forEach(date => {
+        const { present, ...entry } = log[date] || {};
+        if (entry.done || String(entry.note || '').trim()) kept[date] = entry;
+      });
+      return Object.keys(kept).length ? { ...rest, log: kept } : rest;
+    }
+    function ppPresent(plan) {
+      const out = {};
+      Object.entries((plan && plan.log) || {}).forEach(([date, e]) => {
+        if (e && Array.isArray(e.present) && e.present.length) out[date] = e.present;
+      });
+      return out;
+    }
+    // Put attendance names back; a date that already has names keeps its own
+    function ppWithPresent(plan, names) {
+      const have = ppPresent(plan);
+      const add = Object.entries(names || {}).filter(([date, list]) => !have[date] && Array.isArray(list) && list.length);
+      if (!add.length) return plan;
+      const log = { ...(plan.log || {}) };
+      add.forEach(([date, list]) => { log[date] = { ...(log[date] || {}), present: list }; });
+      return { ...plan, log };
+    }
     function ppMergeSet(local, cloud, base) {
       const L = new Set(Array.isArray(local) ? local : []);
       const C = new Set(Array.isArray(cloud) ? cloud : []);
@@ -14513,7 +14554,8 @@
     }
 
     // state.syncBase describes the cloud copy this device last saw:
-    // { ws, wsU, lang, draft, favorites, customDrills, athletes, plans: { id: { h, u } } }
+    // { ws, wsU, lang, draft, favorites, customDrills, plans: { id: { h, u } } }
+    // athletes / plans[id].n: records or attendance names an older version left in the cloud, still to be removed
     function planBaseHashes(base) {
       const out = {};
       Object.entries((base && base.plans) || {}).forEach(([id, v]) => { out[id] = v.h; });
@@ -14521,7 +14563,9 @@
     }
     function getUnsyncedChanges() {
       const b = state.syncBase || {};
-      const planHashes = ppHashMap(state.savedPlans);
+      const cloudPlans = state.savedPlans.filter(p => p && p.id).map(ppCloudPlan);
+      const planHashes = ppHashMap(cloudPlans);
+      const namesInCloud = id => Boolean(b.plans && b.plans[id] && b.plans[id].n);
       const basePlans = planBaseHashes(b);
       const ws = {};
       if (b.lang !== state.lang) ws.lang = state.lang;
@@ -14535,10 +14579,11 @@
       }
       if (ppHash([...state.favorites].sort()) !== ppHash([...(b.favorites || [])].sort())) ws.favorites = state.favorites;
       if (ppHash(ppHashMap(state.customDrills)) !== ppHash(b.customDrills || {})) ws.custom_drills = state.customDrills;
-      if (ppHash(ppHashMap(state.athletes)) !== ppHash(b.athletes || {})) ws.athletes = state.athletes;
+      // Athletes live on this device only. Older versions uploaded them; take those off the server.
+      if (Object.keys(b.athletes || {}).length) ws.athletes = [];
       return {
         ws,
-        upserts: state.savedPlans.filter(p => p && p.id && basePlans[p.id] !== planHashes[p.id]),
+        upserts: cloudPlans.filter(p => basePlans[p.id] !== planHashes[p.id] || namesInCloud(p.id)),
         deletes: Object.keys(basePlans).filter(id => !planHashes[id])
       };
     }
@@ -14550,14 +14595,31 @@
       return Boolean(c.upserts.length || c.deletes.length
         || (w.lab_items && ppDraftHasItems(getDraft()))
         || (w.favorites && (w.favorites.length || (b.favorites || []).length))
-        || (w.custom_drills && (w.custom_drills.length || Object.keys(b.customDrills || {}).length))
-        || (w.athletes && (w.athletes.length || Object.keys(b.athletes || {}).length)));
+        || (w.custom_drills && (w.custom_drills.length || Object.keys(b.customDrills || {}).length)));
     }
 
     const PENDING_STASH_PREFIX = 'paintplan_pending_';
+    const DEVICE_STORE_PREFIX = 'paintplan_device_';
+    // Athletes and attendance names have no cloud copy, so signing out must not lose them.
+    // They wait on this device under a key bound to the account.
+    function captureDeviceOnly() {
+      const attendance = { ...(state.attendance || {}) };
+      state.savedPlans.forEach(p => {
+        const names = ppPresent(p);
+        if (p && p.id && Object.keys(names).length) attendance[p.id] = names;
+      });
+      return state.athletes.length || Object.keys(attendance).length ? { athletes: state.athletes, attendance } : null;
+    }
+    function writeDeviceStore(userId, data) {
+      try { localStorage.setItem(DEVICE_STORE_PREFIX + userId, JSON.stringify(data)); return true; } catch (e) { return false; }
+    }
+    function takeDeviceStore(userId) {
+      try { return JSON.parse(localStorage.getItem(DEVICE_STORE_PREFIX + userId) || 'null'); } catch (e) { return null; }
+    }
     function clearCoachData() {
       state.savedPlans = [];
       state.athletes = [];
+      state.attendance = {};
       state.favorites = [];
       state.customDrills = [];
       _customDrillRev++;
@@ -14594,12 +14656,16 @@
       _cloudSyncTime = '';
       if (_sbSyncTimer) { clearTimeout(_sbSyncTimer); _sbSyncTimer = null; }
       let kept = false;
+      let deviceOnly = null;
+      let deviceStored = false;
       if (ownerId) {
         if (typeof syncActiveLabSession === 'function') syncActiveLabSession();
+        deviceOnly = keepUnsynced ? captureDeviceOnly() : null;
+        if (deviceOnly) deviceStored = writeDeviceStore(ownerId, deviceOnly);
         if (keepUnsynced && hasUnsyncedContent()) {
           try {
             localStorage.setItem(PENDING_STASH_PREFIX + ownerId, JSON.stringify({
-              savedPlans: state.savedPlans, athletes: state.athletes, favorites: state.favorites, customDrills: state.customDrills,
+              savedPlans: state.savedPlans, favorites: state.favorites, customDrills: state.customDrills,
               draft: getDraft(), labMeta: captureLabMeta(), syncBase: state.syncBase
             }));
             kept = true;
@@ -14616,7 +14682,13 @@
       state.isPro = false;
       state.subscription = null;
       persistLocal();
-      return kept;
+      // Storage was full before the account's own copy was cleared; now there is room
+      if (deviceOnly && !deviceStored) deviceStored = writeDeviceStore(ownerId, deviceOnly);
+      if (deviceOnly && !deviceStored) console.warn('[PaintPlan] Could not keep athlete records on this device');
+      return kept ? 'pending' : (deviceStored ? 'device' : '');
+    }
+    function signedOutToast(kept) {
+      showToast(t(kept === 'pending' ? 'toast_signed_out_pending' : kept === 'device' ? 'toast_signed_out_device' : 'toast_signed_out'));
     }
     function takePendingStash(userId) {
       try {
@@ -14653,9 +14725,18 @@
         if (ppDraftHasItems(getDraft())) rescueDraft(stash.draft || {}, stash.labMeta);
         else if (stash.draft) { setDraft(stash.draft); applyLabMeta(stash.labMeta); }
       }
+      const device = takeDeviceStore(userId);
+      if (device) {
+        const have = new Set(state.athletes.map(a => a.id));
+        state.athletes = [...state.athletes, ...(Array.isArray(device.athletes) ? device.athletes : []).filter(a => a && a.id && !have.has(a.id))];
+        state.attendance = { ...(state.attendance || {}), ...(device.attendance || {}) }; // joins its plans once they are loaded
+      }
       state.ownerId = userId;
-      if (persistLocal() && stash) {
-        try { localStorage.removeItem(PENDING_STASH_PREFIX + userId); } catch (e) {}
+      if (persistLocal()) {
+        try {
+          if (stash) localStorage.removeItem(PENDING_STASH_PREFIX + userId);
+          if (device) localStorage.removeItem(DEVICE_STORE_PREFIX + userId);
+        } catch (e) {}
       }
     }
 
@@ -14778,7 +14859,10 @@
         const r = await _sbClient.from('coach_plans').select('id, payload, updated_at').eq('user_id', userId).in('id', need.slice(i, i + 50));
         if (r.error) throw r.error;
         (r.data || []).forEach(row => {
-          if (row && row.payload && typeof row.payload === 'object') fetched.set(row.id, { plan: { ...row.payload, id: row.id }, u: row.updated_at || null });
+          if (row && row.payload && typeof row.payload === 'object') {
+            const raw = { ...row.payload, id: row.id };
+            fetched.set(row.id, { plan: ppCloudPlan(raw), rawHash: ppHash(raw), names: ppPresent(raw), u: row.updated_at || null });
+          }
         });
       }
       assertSyncOwner(epoch);
@@ -14789,6 +14873,19 @@
       const next = { ...(state.syncBase || {}), plans: { ...((state.syncBase || {}).plans || {}) } };
 
       const oldHashes = planBaseHashes(state.syncBase);
+      // Bases written by older versions hash the plan together with its attendance names
+      const wasHash = { ...oldHashes };
+      state.savedPlans.forEach(p => { if (p && wasHash[p.id] && wasHash[p.id] === ppHash(p)) oldHashes[p.id] = ppHash(ppCloudPlan(p)); });
+      fetched.forEach((v, id) => { if (wasHash[id] === v.rawHash) oldHashes[id] = ppHash(v.plan); });
+      const waiting = state.attendance || {};
+      const withNames = (plan) => {
+        const mine = localById.get(plan.id);
+        const f = fetched.get(plan.id);
+        let out = ppWithPresent(plan, ppPresent(mine));
+        out = ppWithPresent(out, waiting[plan.id]);
+        // An unchanged cloud copy knows nothing newer than this device
+        return f && (!mine || wasHash[plan.id] !== f.rawHash) ? ppWithPresent(out, f.names) : out;
+      };
       const headIds = new Set(heads.map(h => h.id));
       const beforePlans = ppHash(state.savedPlans);
       const localById = new Map(state.savedPlans.map(p => [p.id, p]));
@@ -14801,26 +14898,31 @@
         else untouched.add(id);
       });
       if (truncated) Object.keys(oldHashes).forEach(id => { if (!headIds.has(id)) untouched.add(id); });
-      const mergeable = state.savedPlans.filter(p => !untouched.has(p.id));
+      const mergeable = state.savedPlans.filter(p => !untouched.has(p.id)).map(ppCloudPlan);
       const merged = ppMergeById(mergeable, cloudPlans, oldHashes, ppResolvePlan);
-      const mergedById = new Map(merged.map(p => [p.id, p]));
+      const mergedById = new Map(merged.map(p => [p.id, withNames(p)]));
       const ordered = [];
-      merged.forEach(p => { if (!localById.has(p.id)) ordered.push(p); });
+      merged.forEach(p => { if (!localById.has(p.id)) ordered.push(mergedById.get(p.id)); });
       state.savedPlans.forEach(p => {
-        if (untouched.has(p.id)) ordered.push(p);
+        if (untouched.has(p.id)) ordered.push(ppWithPresent(p, waiting[p.id]));
         else if (mergedById.has(p.id)) ordered.push(mergedById.get(p.id));
       });
       state.savedPlans = ordered;
+      if (full && !truncated) state.attendance = {};
       if (ppHash(state.savedPlans) !== beforePlans) changed = true;
       Object.keys(next.plans).forEach(id => { if (!headIds.has(id) && !truncated) delete next.plans[id]; });
-      fetched.forEach((v, id) => { next.plans[id] = { h: ppHash(v.plan), u: v.u }; });
+      fetched.forEach((v, id) => { next.plans[id] = { h: ppHash(v.plan), u: v.u, ...(Object.keys(v.names).length ? { n: 1 } : {}) }; });
 
       if (wsChanged) {
         const b = state.syncBase || {};
         if ((ws.lang === 'tr' || ws.lang === 'en') && ws.lang !== state.lang && (b.lang === undefined || b.lang === state.lang)) { state.lang = ws.lang; changed = true; }
         const favs = ppMergeSet(state.favorites, ws.favorites, b.favorites);
         const customs = ppMergeById(state.customDrills, ws.custom_drills, b.customDrills, ppResolveCustom);
-        const athletes = ppMergeById(state.athletes, ws.athletes, b.athletes, ppResolveAthlete);
+        // Only takes in what an older version uploaded. A record missing from the cloud is never a deletion.
+        const cloudAthletes = (Array.isArray(ws.athletes) ? ws.athletes : []).filter(a => a && a.id);
+        const seenAthletes = {};
+        cloudAthletes.forEach(a => { if ((b.athletes || {})[a.id]) seenAthletes[a.id] = b.athletes[a.id]; });
+        const athletes = cloudAthletes.length ? ppMergeById(state.athletes, cloudAthletes, seenAthletes, ppResolveAthlete) : state.athletes;
         if (ppHash([...favs].sort()) !== ppHash([...state.favorites].sort())) { state.favorites = favs; changed = true; }
         if (ppHash(customs) !== ppHash(state.customDrills)) { state.customDrills = customs; _customDrillRev++; changed = true; }
         if (ppHash(athletes) !== ppHash(state.athletes)) { state.athletes = athletes; changed = true; }
@@ -14859,6 +14961,11 @@
 
     async function pushLocalChanges(userId, epoch) {
       const diff = getUnsyncedChanges();
+      // Nothing is taken off the server before this device has really stored it
+      if (!persistLocal()) {
+        delete diff.ws.athletes;
+        diff.upserts = diff.upserts.filter(p => !(state.syncBase.plans[p.id] || {}).n);
+      }
       // Freeze what is being sent, so edits made while waiting stay marked as unsent
       const sent = JSON.parse(JSON.stringify({ ws: diff.ws, upserts: diff.upserts }));
       const sentDraft = ppDraftKey(getDraft());
@@ -15229,6 +15336,7 @@
       try { await _sbClient.auth.signOut({ scope: 'local' }); } catch (e) {}
       try {
         localStorage.removeItem(PENDING_STASH_PREFIX + userId);
+        localStorage.removeItem(DEVICE_STORE_PREFIX + userId);
         Object.keys(localStorage).filter(k => /^sb-.+-auth-token/.test(k)).forEach(k => localStorage.removeItem(k));
       } catch (e) {}
       renderAccountModal();
@@ -15252,7 +15360,7 @@
       try {
         Object.keys(localStorage).filter(k => /^sb-.+-auth-token/.test(k)).forEach(k => localStorage.removeItem(k));
       } catch (e) {}
-      showToast(t(kept ? 'toast_signed_out_pending' : 'toast_signed_out'));
+      signedOutToast(kept);
       renderAccountModal();
       renderAll();
     }
@@ -15267,7 +15375,7 @@
         return;
       }
       const kept = detachAccountData();
-      showToast(t(kept ? 'toast_signed_out_pending' : 'toast_signed_out'));
+      signedOutToast(kept);
       renderAccountModal();
       renderAll();
     }
