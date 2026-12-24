@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=62" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=63" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -610,6 +610,13 @@
             <input id="mbh-search" type="search" aria-label="Dril veya beceri ara" placeholder="Dril veya beceri ara..." style="padding-left:2.6rem" class="w-full min-h-[44px] pr-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-medium text-slate-900 placeholder-slate-500 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" />
           </div>
 
+          <!-- Favorites, own drills, add own drill -->
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button id="btn-shelf-fav" type="button" data-drill-scope="fav" aria-pressed="false" class="flex-1 whitespace-nowrap min-h-[44px] px-3 py-2 rounded-xl border text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
+            <button id="btn-shelf-custom" type="button" data-drill-scope="custom" aria-pressed="false" class="hidden flex-1 whitespace-nowrap min-h-[44px] px-3 py-2 rounded-xl border text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
+            <button id="btn-shelf-add" type="button" class="flex-1 whitespace-nowrap min-h-[44px] px-3 py-2 rounded-xl border border-slate-900 bg-slate-900 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
+          </div>
+
           <!-- 1. Main 4 Module Boxes (2x2 Mobile / 4-Col Desktop Bento, WCAG AA >= 4.5:1 Contrast) -->
           <div class="space-y-1.5">
             <div class="flex items-center justify-between px-0.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-700">
@@ -1040,6 +1047,12 @@
           </div>
         </div>
         </div>
+      </div>
+
+      <!-- What the list below is showing, with a way back to all drills -->
+      <div id="drill-scope-bar" class="hidden flex items-center justify-between gap-2 rounded-xl border border-amber-300 bg-amber-50 px-3 py-1.5">
+        <span id="drill-scope-label" aria-live="polite" class="text-xs font-extrabold text-slate-900"></span>
+        <button type="button" id="btn-scope-reset" class="btn-reset-all-filters-inline shrink-0 min-h-[44px] px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs font-extrabold text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
       </div>
 
       <!-- Drills Grid -->
@@ -3387,6 +3400,7 @@
       openItemId: null,
       quickCat: 'all',
       favOnly: false,
+      customOnly: false,
       freeOnly: false,
       rosterCount: 0,
       courtFlipped: false,
@@ -3631,7 +3645,7 @@
       });
 
       const _svgHtml = `
-        <svg viewBox="0 0 320 240" class="court-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escHTML(item.title[state.lang])}">
+        <svg viewBox="0 0 320 240" class="court-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escHTML(item.title ? (item.title[state.lang] || item.title.tr || '') : '')}">
           <defs>
             <linearGradient id="${uid}-wood" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stop-color="#e8c084" />
@@ -4165,6 +4179,7 @@
       if (state.rosterCount && Number(state.rosterCount) > 0) activeCount++;
       if (state.freeOnly) activeCount++;
       if (state.favOnly) activeCount++;
+      if (state.customOnly) activeCount++;
       if (state.searchQuery && state.searchQuery.trim()) activeCount++;
       const badge = document.getElementById('mobile-filter-badge');
       const clr = document.getElementById('btn-mobile-clear-filters');
@@ -4523,12 +4538,14 @@
 
     function getFilteredDrills() {
       const q = state.searchQuery.trim().toLowerCase();
-      const pool = [...DRILLS,...(state.customDrills || [])];
+      // Stars are given to games, athletic and solo work too, so the favorites list covers every kind
+      const pool = state.favOnly
+        ? state.favorites.map(id => getItemById(id)).filter(Boolean)
+        : (state.customOnly ? [...(state.customDrills || [])] : [...DRILLS, ...(state.customDrills || [])]);
       return pool.filter(d => {
-        if (state.favOnly &&!state.favorites.includes(d.id)) return false;
         if (!FREE_LAUNCH_MODE && state.freeOnly && d.pro && !state.isPro) return false;
         if (state.rosterCount > 0 && parseMinPlayers(d.players) > state.rosterCount) return false;
-        if (state.ageFilter!== 'all' && d.age!== state.ageFilter) return false;
+        if (state.ageFilter!== 'all' && d.age!== state.ageFilter && !(state.favOnly && (d.ages || []).includes(state.ageFilter))) return false;
         if (state.courtFilter!== 'all' && d.court!== state.courtFilter) return false;
         if (state.hoopFilter && state.hoopFilter !== 'all') {
           const eq = `${d.equip?.tr || ''} ${d.equip?.en || ''}`;
@@ -4556,15 +4573,76 @@
       });
     }
 
+    function resetDrillFilters() {
+      state.ageFilter = 'all';
+      state.catFilter = 'all';
+      state.formatFilter = 'all';
+      state.courtFilter = 'all';
+      state.hoopFilter = 'all';
+      state.activeGroupFilter = 'all';
+      state.rosterCount = 0;
+      state.freeOnly = false;
+      state.favOnly = false;
+      state.customOnly = false;
+      state.searchQuery = '';
+      state.drillVisibleLimit = 24;
+      const put = (id, v) => { const el = document.getElementById(id); if (el) el.value = v; };
+      put('hoop-count-select', 'all');
+      put('roster-count-select', '0');
+      put('drill-search', '');
+      put('mbh-search', '');
+    }
+
+    function showDrillScope(scope) {
+      resetDrillFilters();
+      state.favOnly = scope === 'fav';
+      state.customOnly = scope === 'custom';
+      renderArenaPillars();
+      renderFilters();
+      renderDrillsGrid();
+      if (scope) document.getElementById('drill-scope-bar').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function renderDrillShelf(shown) {
+      const isTr = state.lang === 'tr';
+      const favCount = state.favorites.filter(id => getItemById(id)).length;
+      const ownCount = (state.customDrills || []).length;
+      const paint = (id, on, label) => {
+        const btn = document.getElementById(id);
+        btn.textContent = label;
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        btn.style.background = on ? '#fbbf24' : '#ffffff';
+        btn.style.borderColor = on ? '#f59e0b' : '#cbd5e1';
+        btn.style.color = '#0f172a';
+      };
+      paint('btn-shelf-fav', state.favOnly, `★ ${isTr ? 'Favorilerim' : 'Favorites'} (${favCount})`);
+      paint('btn-shelf-custom', state.customOnly, `🧩 ${isTr ? 'Drillerim' : 'My drills'} (${ownCount})`);
+      document.getElementById('btn-shelf-custom').classList.toggle('hidden', !ownCount && !state.customOnly);
+      document.getElementById('btn-shelf-add').textContent = isTr ? '+ Kendi Çalışmanı Ekle' : '+ Add Your Drill';
+
+      const bar = document.getElementById('drill-scope-bar');
+      const query = state.searchQuery.trim();
+      const cat = state.catFilter !== 'all' ? getCat(state.catFilter)[state.lang] : '';
+      const age = state.ageFilter !== 'all' ? `${state.ageFilter} ${isTr ? 'Yaş' : 'Yrs'}` : '';
+      const parts = [
+        state.favOnly ? `★ ${isTr ? 'Favorilerim' : 'Favorites'}` : (state.customOnly ? `🧩 ${isTr ? 'Drillerim' : 'My drills'}` : ''),
+        cat, age, query ? `“${query}”` : ''
+      ].filter(Boolean);
+      bar.classList.toggle('hidden', !parts.length);
+      document.getElementById('drill-scope-label').textContent = `${parts.join(' • ')}: ${shown} ${isTr ? 'çalışma' : 'drills'}`;
+      document.getElementById('btn-scope-reset').textContent = isTr ? '✕ Tümünü göster' : '✕ Show all';
+    }
+
     function renderDrillsGrid() {
       if (typeof renderDailyBanner === 'function') renderDailyBanner();
       syncMobileFilterBadge();
       const list = getFilteredDrills();
+      renderDrillShelf(list.length);
       document.getElementById('drill-count-label').textContent = `${list.length} ${t('drills_shown')}`;
 
       const resetBtn = document.getElementById('btn-reset-all-filters');
       if (resetBtn) {
-        const hasActiveFilter = state.ageFilter!== 'all' || state.catFilter!== 'all' || (state.formatFilter && state.formatFilter!== 'all') || state.courtFilter!== 'all' || (state.hoopFilter && state.hoopFilter!== 'all') || state.activeGroupFilter!== 'all' || state.favOnly || state.searchQuery.trim()!== '';
+        const hasActiveFilter = state.ageFilter!== 'all' || state.catFilter!== 'all' || (state.formatFilter && state.formatFilter!== 'all') || state.courtFilter!== 'all' || (state.hoopFilter && state.hoopFilter!== 'all') || state.activeGroupFilter!== 'all' || state.favOnly || state.customOnly || state.searchQuery.trim()!== '';
         resetBtn.textContent = state.lang === 'tr'? '✕ Filtreleri Sıfırla': '✕ Clear Filters';
         if (hasActiveFilter) resetBtn.classList.remove('hidden');
         else resetBtn.classList.add('hidden');
@@ -4584,6 +4662,18 @@
       if (!list.length) {
         if (loadMoreWrap) loadMoreWrap.classList.add('hidden');
         const isU8Empty = state.ageFilter === '6-8';
+        const emptyFav = state.favOnly && !state.favorites.some(id => getItemById(id));
+        const emptyOwn = state.customOnly && !(state.customDrills || []).length;
+        if (emptyFav || emptyOwn) {
+          const isTr = state.lang === 'tr';
+          grid.innerHTML = `
+            <div class="col-span-full pp-empty-state">
+              <p class="font-bold text-slate-800 text-sm">${emptyFav ? (isTr ? 'Henüz favorin yok' : 'No favorites yet') : (isTr ? 'Henüz kendi drilin yok' : 'No drills of your own yet')}</p>
+              <p class="text-xs text-slate-500 mt-1">${emptyFav ? (isTr ? 'Dril, oyun ve atletik çalışmalardaki ☆ işaretine dokun, hepsi burada toplansın.' : 'Tap ☆ on any drill, game or athletic workout and it will show up here.') : (isTr ? 'Kendi Çalışmanı Ekle düğmesiyle çizip kaydedebilirsin.' : 'Use Add Your Drill to draw and save one.')}</p>
+            </div>
+          `;
+          return;
+        }
         grid.innerHTML = `
           <div class="col-span-full pp-empty-state">
             <div class="w-11 h-11 mx-auto mb-2.5 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center text-lg">🏀</div>
@@ -4627,7 +4717,7 @@
                   <div class="flex items-center gap-1.5 text-[10px] font-bold text-slate-500">
                     <span>${cat[state.lang]}</span>
                     <span>•</span>
-                    <span class="text-slate-800">${d.age} ${state.lang === 'tr'? 'Yaş': 'Yrs'}</span>
+                    <span class="text-slate-800">${d.age || (d.ages || []).join(', ')} ${state.lang === 'tr'? 'Yaş': 'Yrs'}</span>
                     <span>•</span>
                     <span class="text-orange-600">${d.duration} ${t('unit_min')}</span>
                     <span>•</span>
@@ -4641,7 +4731,7 @@
                 <button type="button" class="fav-toggle-btn min-w-[44px] min-h-[44px] rounded-lg border ${isFav? 'bg-amber-50 border-amber-300 text-amber-500': 'border-slate-200 text-slate-500 hover:text-amber-600'} flex items-center justify-center text-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}" aria-pressed="${isFav? 'true': 'false'}" title="${state.lang === 'tr'? 'Favorilere Ekle / Kaldır': 'Add / Remove Favorite'}" aria-label="${state.lang === 'tr'? 'Favorilere Ekle / Kaldır': 'Add / Remove Favorite'}">${isFav? '★': '☆'}</button>
                 ${typeof renderCompactReportButton === 'function' ? renderCompactReportButton(d) : ''}
                 <button type="button" class="drill-open-trigger min-h-[44px] px-3 py-2 rounded-lg border border-slate-200 hover:bg-slate-50 text-[11px] font-bold text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}">${t('btn_inspect')}</button>
-                <button type="button" class="drill-toggle-lab min-h-[44px] px-3 py-2 rounded-lg text-[11px] font-bold ${inLab? 'bg-emerald-700 text-white': 'bg-slate-900 hover:bg-orange-700 text-white'} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}" aria-pressed="${inLab? 'true': 'false'}">${inLab? '✓': '+ ' + t('btn_add_lab')}</button>
+                ${d.kind === 'solo' ? '' : `<button type="button" class="drill-toggle-lab min-h-[44px] px-3 py-2 rounded-lg text-[11px] font-bold ${inLab? 'bg-emerald-700 text-white': 'bg-slate-900 hover:bg-orange-700 text-white'} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}" aria-pressed="${inLab? 'true': 'false'}">${inLab? '✓': '+ ' + t('btn_add_lab')}</button>`}
               </div>
             </div>
           `;
@@ -4662,8 +4752,9 @@
               </div>
               <div class="absolute top-5 left-5 flex flex-wrap gap-1">
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-bold text-white shadow-sm" style="background:${cat.color}">
-                  ${cat.order}. ${cat[state.lang]}
+                  ${d.kind === 'game' ? (state.lang === 'tr' ? '🎮 Oyun' : '🎮 Game') : `${cat.order}. ${cat[state.lang]}`}
                 </span>
+                ${String(d.id).startsWith('custom-') ? `<span class="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[10px] font-bold shadow-sm">🧩 ${state.lang === 'tr' ? 'Benim drilim' : 'My drill'}</span>` : ''}
               </div>
               ${!FREE_LAUNCH_MODE && d.pro? `
                 <span class="absolute top-5 right-5 px-2 py-0.5 rounded-md text-[10px] font-extrabold ${state.isPro? 'bg-emerald-500 text-white': 'bg-amber-400 text-slate-950'} shadow-sm">
@@ -4676,7 +4767,7 @@
                 <h3 class="font-extrabold text-sm sm:text-base text-slate-900 leading-snug hover:text-orange-600 transition">${escHTML(d.title[state.lang])}</h3>
                 <p class="text-xs text-slate-500 mt-1 line-clamp-2">${escHTML(d.outcomes[state.lang])}</p>
                 <div class="flex flex-wrap items-center gap-1.5 mt-2.5">
-                  <span class="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[10px] font-bold">${d.age} ${state.lang === 'tr'? 'Yaş': 'Yrs'}</span>
+                  <span class="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[10px] font-bold">${d.age || (d.ages || []).join(', ')} ${state.lang === 'tr'? 'Yaş': 'Yrs'}</span>
                   <span class="px-2 py-0.5 rounded-md bg-orange-50 text-orange-700 text-[10px] font-bold">${d.duration} ${t('unit_min')}</span>
                   <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-semibold">${escHTML(d.players)}</span>
                 </div>
@@ -4689,13 +4780,13 @@
                 <button type="button" class="drill-open-trigger min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-id="${d.id}">
                   ${t('btn_inspect')}
                 </button>
-                <button type="button" class="drill-toggle-lab min-h-[44px] flex-1 py-2 px-3 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
+                ${d.kind === 'solo' ? '' : `<button type="button" class="drill-toggle-lab min-h-[44px] flex-1 py-2 px-3 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${
                   inLab
 ? 'bg-emerald-700 hover:bg-emerald-800 text-white'
 : 'bg-slate-900 hover:bg-orange-700 text-white'
                 }" data-id="${d.id}" aria-pressed="${inLab? 'true': 'false'}">
                   ${inLab? '✓ ' + t('btn_in_lab'): '+ ' + t('btn_add_lab')}
-                </button>
+                </button>`}
               </div>
             </div>
           </article>
@@ -9165,18 +9256,7 @@
         return;
       }
       if (e.target.closest('#btn-reset-all-filters, .btn-reset-all-filters-inline')) {
-        state.ageFilter = 'all';
-        state.catFilter = 'all';
-        state.formatFilter = 'all';
-        state.courtFilter = 'all';
-        state.hoopFilter = 'all';
-        const hSel = document.getElementById('hoop-count-select');
-        if (hSel) hSel.value = 'all';
-        state.activeGroupFilter = 'all';
-        state.favOnly = false;
-        state.searchQuery = '';
-        const sInp = document.getElementById('drill-search');
-        if (sInp) sInp.value = '';
+        resetDrillFilters();
         renderArenaPillars();
         renderFilters();
         renderDrillsGrid();
@@ -10648,13 +10728,23 @@
     });
 
     // Custom Drill Modal (Create / Edit / Delete)
+    function resetCustomDrillForm() {
+      const form = document.getElementById('form-custom-drill');
+      form.reset();
+      form.dataset.mode = '';
+      document.getElementById('cd-edit-id').value = '';
+      document.getElementById('cd-cat').dataset.kept = '';
+      loadTacticalBoardDiagram(null);
+    }
     function openCustomDrillModal(editId = '') {
       document.getElementById('cd-cat').innerHTML = CATEGORIES.map(c => `<option value="${c.id}">${c.order}. ${c[state.lang]}</option>`).join('');
       const form = document.getElementById('form-custom-drill');
       const editInput = document.getElementById('cd-edit-id');
       const titleEl = document.getElementById('custom-modal-title');
       const saveBtn = document.getElementById('btn-save-custom-drill');
+      const keptCat = document.getElementById('cd-cat').dataset.kept;
       if (editId) {
+        form.dataset.mode = 'edit';
         const existing = (state.customDrills || []).find(x => x.id === editId);
         if (!existing) return;
         editInput.value = existing.id;
@@ -10670,7 +10760,11 @@
         if (titleEl) titleEl.textContent = state.lang === 'tr'? 'Özel Çalışmayı Düzenle': 'Edit Custom Drill';
         if (saveBtn) saveBtn.textContent = state.lang === 'tr'? 'Değişiklikleri Kaydet': 'Save Changes';
         if (typeof loadTacticalBoardDiagram === 'function') loadTacticalBoardDiagram(existing.diagram);
+      } else if (form.dataset.mode === 'new') {
+        if (keptCat) document.getElementById('cd-cat').value = keptCat;
+        renderTacticalBoard();
       } else {
+        form.dataset.mode = 'new';
         form.reset();
         editInput.value = '';
         if (titleEl) titleEl.textContent = t('custom_modal_title');
@@ -10680,6 +10774,7 @@
       openDialogWithFocus('modal-custom');
     }
 
+    document.getElementById('cd-cat').addEventListener('change', e => { e.target.dataset.kept = e.target.value; });
     document.getElementById('btn-open-custom-modal').addEventListener('click', () => {
       openCustomDrillModal('');
     });
@@ -10699,6 +10794,12 @@
         delBtn.dataset.armed = '1';
         delBtn.className = 'min-h-[44px] min-w-[44px] px-3 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 border border-rose-700 text-white font-extrabold text-xs transition flex items-center justify-center gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500';
         if (lbl) lbl.textContent = state.lang === 'tr'? 'Emin misin? Sil': 'Confirm Delete';
+        const usedIn = state.savedPlans.filter(p => getPlanSessions(p).some(x => (x.items || []).some(i => i.drillId === targetId))).length;
+        if (usedIn) {
+          showToast(state.lang === 'tr'
+            ? `Bu dril ${usedIn} kayıtlı programında var. Silersen oradan da kaybolur.`
+            : `This drill is in ${usedIn} saved plan(s). Deleting removes it there too.`);
+        }
         if (_delCustomArmTimer) clearTimeout(_delCustomArmTimer);
         _delCustomArmTimer = setTimeout(() => {
           delBtn.dataset.armed = '';
@@ -10709,6 +10810,13 @@
       }
       if (_delCustomArmTimer) { clearTimeout(_delCustomArmTimer); _delCustomArmTimer = null; }
       delBtn.dataset.armed = '';
+      const before = {
+        drill: state.customDrills.find(x => x.id === targetId),
+        labItems: state.labItems,
+        planId: state.labEditingPlanId,
+        session: state.labActiveSessionIdx,
+        fav: state.favorites.includes(targetId)
+      };
       state.customDrills = (state.customDrills || []).filter(x => x.id!== targetId);
       state.labItems = (state.labItems || []).filter(x => x.drillId!== targetId);
       state.favorites = (state.favorites || []).filter(fid => fid!== targetId);
@@ -10716,7 +10824,19 @@
       persistState();
       closeDialogAndRestoreFocus('modal-drill');
       state.openItemId = null;
-      showToast(state.lang === 'tr'? 'Özel çalışma silindi.': 'Custom drill deleted.');
+      const labAfter = JSON.stringify(state.labItems);
+      showToast(state.lang === 'tr'? 'Özel çalışma silindi.': 'Custom drill deleted.', before.drill ? {
+        label: state.lang === 'tr' ? 'Geri Al' : 'Undo',
+        run: () => {
+          if (!state.customDrills.some(x => x.id === targetId)) state.customDrills.unshift(before.drill);
+          if (before.fav && !state.favorites.includes(targetId)) state.favorites.push(targetId);
+          // Put it back in the lab only if the lab is still as the delete left it
+          if (state.labEditingPlanId === before.planId && state.labActiveSessionIdx === before.session && JSON.stringify(state.labItems) === labAfter) state.labItems = before.labItems;
+          _customDrillRev += 1;
+          persistState();
+          renderAll();
+        }
+      } : null);
       renderAll();
     });
 
@@ -10764,11 +10884,11 @@
         state.labItems.push({ drillId: id, duration: dur });
       }
       _customDrillRev += 1;
-      persistState();
-      document.getElementById('cd-edit-id').value = '';
-      document.getElementById('form-custom-drill').reset();
+      const saved = persistState();
+      resetCustomDrillForm();
       closeDialogAndRestoreFocus('modal-custom');
-      showToast(existingIdx >= 0? (state.lang === 'tr'? 'Özel çalışma güncellendi.': 'Custom drill updated.'): t('toast_custom_added'));
+      if (!saved) showToast(t('toast_save_failed'));
+      else showToast(existingIdx >= 0? (state.lang === 'tr'? 'Özel çalışma güncellendi.': 'Custom drill updated.'): t('toast_custom_added'), existingIdx >= 0 ? null : { label: state.lang === 'tr' ? 'Drillerimi gör' : 'See my drills', run: () => { switchTab('drills'); showDrillScope('custom'); } });
       renderAll();
     });
 
@@ -10813,7 +10933,7 @@
       const courtVal = document.getElementById('cd-court')?.value || 'half';
       const diag = cloneTbState(_tbState);
       if (ghostArrow) diag.actions.push(ghostArrow);
-      wrap.innerHTML = renderCourtSVG({ id: 'custom-board-preview', kind: 'drill', court: courtVal, diagram: diag }, 'tb');
+      wrap.innerHTML = renderCourtSVG({ id: 'custom-board-preview', kind: 'drill', court: courtVal, diagram: diag, title: { tr: 'Saha çizim tahtası', en: 'Court drawing board' } }, 'tb');
     }
     function getTbSvgPoint(e) {
       const wrap = document.getElementById('cd-board-svg-wrap');
@@ -12003,6 +12123,7 @@
       state.rosterCount = 0;
       state.freeOnly = false;
       state.favOnly = false;
+      state.customOnly = false;
       state.searchQuery = '';
       const ds = document.getElementById('drill-search');
       if (ds) ds.value = '';
@@ -12037,15 +12158,28 @@
       if (ageBtn) {
         const picked = ageBtn.getAttribute('data-mbh-age');
         state.ageFilter = state.ageFilter === picked ? 'all' : picked;
+        state.favOnly = false;
+        state.customOnly = false;
         state.drillVisibleLimit = 24;
         renderFilters();
         renderDrillsGrid();
+        return;
+      }
+      const scopeBtn = e.target.closest('[data-drill-scope]');
+      if (scopeBtn) {
+        const on = scopeBtn.getAttribute('aria-pressed') === 'true';
+        showDrillScope(on ? '' : scopeBtn.dataset.drillScope);
+        return;
+      }
+      if (e.target.closest('#btn-shelf-add')) {
+        openCustomDrillModal('');
         return;
       }
       const actBtn = e.target.closest('[data-mbh-action]');
       if (actBtn) {
         const act = actBtn.getAttribute('data-mbh-action');
         if (act === 'drills') {
+          if (state.favOnly || state.customOnly) showDrillScope('');
           document.getElementById('drills-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else if (act === 'games-u8') {
           state.gameAgeFilter = '6-8';
@@ -12063,6 +12197,8 @@
       if (catBtn) {
         const cid = catBtn.getAttribute('data-mbh-cat');
         state.catFilter = state.catFilter === cid ? 'all' : cid;
+        state.favOnly = false;
+        state.customOnly = false;
         state.drillVisibleLimit = 24;
         renderFilters();
         renderDrillsGrid();
@@ -14143,6 +14279,8 @@
       state.favorites = [];
       state.customDrills = [];
       _customDrillRev++;
+      resetCustomDrillForm();
+      resetDrillFilters();
       state.labItems = [];
       state.labSessions = [];
       state.labActiveSessionIdx = 0;
