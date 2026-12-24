@@ -29,7 +29,7 @@
       "description": "Youth basketball coaching library, game lab, athletic performance, solo training, and practice builder for ages 6-16."
     }
   </script>
-  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=60" />
+  <link rel="stylesheet" href="./vendor/tailwind.min.css?v=61" />
   <script defer src="./vendor/lucide.min.js"></script>
   <script src="supabase-config.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1529,6 +1529,17 @@
 
             <!-- Unified Primary Output Bar (Single Compact Row Above Queue for Zero-Scroll Court Access) -->
             <div id="lab-output-bar" class="pb-1">
+              <!-- Which saved plan is being edited, and whether it differs from the saved version -->
+              <div id="lab-edit-strip" class="hidden mb-2 p-3 rounded-xl border space-y-2">
+                <div class="min-w-0">
+                  <div id="lab-edit-title" class="text-xs sm:text-sm font-extrabold text-slate-900 truncate"></div>
+                  <div id="lab-edit-status" role="status" class="text-[11px] font-bold"></div>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <button id="btn-save-as-new" type="button" class="flex-1 min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
+                  <button id="btn-discard-edits" type="button" class="flex-1 min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
+                </div>
+              </div>
               <div class="flex flex-wrap sm:flex-nowrap items-center gap-1.5 sm:gap-2">
                 <button id="btn-start-live" type="button" class="flex-1 min-w-[140px] min-h-[44px] py-2 px-2.5 sm:px-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500">
                   <i data-lucide="play-circle" class="w-4 h-4 shrink-0"></i>
@@ -1536,7 +1547,7 @@
                 </button>
                 <button id="btn-save-plan" type="button" class="flex-1 min-w-[130px] min-h-[44px] py-2 px-2.5 sm:px-3.5 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center justify-center gap-1.5 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
                   <i data-lucide="save" class="w-4 h-4 shrink-0"></i>
-                  <span class="truncate" data-i18n="btn_save_plan">Hesabıma Kaydet</span>
+                  <span id="lbl-save-plan" class="truncate">Hesabıma Kaydet</span>
                 </button>
                 <details id="lab-share-drawer" class="relative w-full sm:w-auto shrink-0 no-print">
                   <summary id="btn-lab-share-summary" aria-label="Yazdır, Kopyala ve Veli Özeti" class="list-none cursor-pointer w-full sm:w-auto min-w-[44px] min-h-[44px] px-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-extrabold text-xs flex items-center justify-center gap-1.5 select-none transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">
@@ -1720,14 +1731,27 @@
           <button type="button" data-period="monthly" aria-pressed="false" class="period-tab-btn shrink-0 min-h-[44px] px-3 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1" data-i18n="tab_monthly">Aylık</button>
         </div>
 
-        <!-- Monthly Skill Balance & Blind-Spot Radar -->
-        <div id="blindspot-radar-box" class="rounded-2xl bg-slate-900 text-white p-4 space-y-3"></div>
+        <!-- Search & filters across every saved plan -->
+        <div id="plans-filter-bar" class="hidden space-y-2">
+          <input id="plans-search" type="search" autocomplete="off" class="w-full min-h-[44px] px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" />
+          <div class="grid grid-cols-2 gap-2">
+            <select id="plans-team-filter" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-slate-200 bg-white text-xs font-bold text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></select>
+            <select id="plans-when-filter" class="w-full min-h-[44px] px-2.5 py-2 rounded-xl border border-slate-200 bg-white text-xs font-bold text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></select>
+          </div>
+          <div id="plans-filter-result" role="status" class="hidden flex items-center justify-between gap-2 text-xs font-bold text-slate-700">
+            <span id="plans-filter-count"></span>
+            <button id="btn-plans-filter-clear" type="button" class="min-h-[44px] px-3 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-extrabold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"></button>
+          </div>
+        </div>
 
         <!-- Interactive Monthly Calendar View (Past & Upcoming Training History) -->
         <div id="plans-calendar-view" class="hidden space-y-3"></div>
 
         <!-- Saved Plans List -->
         <div id="saved-plans-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+        <!-- Monthly Skill Balance & Blind-Spot Radar -->
+        <div id="blindspot-radar-box" class="rounded-2xl bg-slate-900 text-white p-4 space-y-3"></div>
       </div>
 
       <!-- ATHLETE ROSTER & PERFORMANCE MEASUREMENT HUB -->
@@ -1958,6 +1982,22 @@
   </nav>
 
   <!-- Drill / Game Detail Modal -->
+  <div id="modal-plan-view" role="dialog" aria-modal="true" aria-labelledby="plan-view-title" class="no-print fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-white w-full max-w-2xl max-h-[94vh] rounded-2xl shadow-2xl overflow-hidden flex flex-col">
+      <div class="px-5 py-4 bg-slate-900 text-white flex items-center justify-between gap-2 shrink-0">
+        <div class="min-w-0">
+          <div id="plan-view-meta" class="text-[11px] font-bold text-orange-300 truncate"></div>
+          <h3 id="plan-view-title" class="text-base sm:text-lg font-extrabold truncate"></h3>
+        </div>
+        <button id="btn-close-plan-view" aria-label="Kapat / Close" type="button" class="w-11 h-11 rounded-xl bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center shrink-0 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="plan-view-body" class="p-4 sm:p-5 overflow-y-auto overscroll-contain space-y-3"></div>
+      <div id="plan-view-actions" class="px-4 sm:px-5 py-3 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center gap-1.5 shrink-0"></div>
+    </div>
+  </div>
+
   <div id="modal-drill" role="dialog" aria-modal="true" aria-labelledby="modal-drill-title" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
     <div class="bg-white w-full sm:max-w-2xl max-h-[92vh] rounded-t-3xl sm:rounded-2xl shadow-2xl overflow-hidden flex flex-col">
       <div class="px-4 sm:px-5 py-3.5 sm:py-4 border-b border-slate-200 flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-2 sm:gap-3 bg-slate-50">
@@ -3255,7 +3295,7 @@
           lang: state.lang,
           isPro: state.isPro,
           account: state.account,
-          labItems: state.labItems,
+          labItems: state.soloLiveBackup || state.labItems,
           labPeriod: state.labPeriod,
           labWeekdays: state.labWeekdays,
           labSessions: state.labSessions,
@@ -3280,6 +3320,7 @@
           }
         }
       }
+      if (typeof renderLabEditStrip === 'function' && state.labMetaReady) renderLabEditStrip();
       return stored;
     }
 
@@ -4907,6 +4948,7 @@
       return PP_WEEKDAY_ORDER.filter(d => set.has(d));
     }
     function syncActiveLabSession() {
+      if (state.soloLiveBackup) return; // labItems holds a borrowed plan while live mode runs it
       if (Array.isArray(state.labSessions) && state.labSessions.length > 0) {
         const idx = Math.max(0, Math.min(state.labActiveSessionIdx || 0, state.labSessions.length - 1));
         state.labActiveSessionIdx = idx;
@@ -5191,7 +5233,203 @@
       return seqIds.map((id, idx) => ({ drillId: id, duration: durs[idx] }));
     }
 
+    // Differences between the draft and the saved plan it was opened from
+    function getEditedPlan() {
+      return state.labEditingPlanId ? state.savedPlans.find(p => p.id === state.labEditingPlanId) || null : null;
+    }
+    function hasUnsavedEdits() {
+      const plan = getEditedPlan();
+      if (!plan) return false;
+      const d = getDraft();
+      if (ppDraftKey({ ...d, editingId: null }) !== ppDraftKey({ items: plan.items, sessions: plan.sessions, editingId: null })) return true;
+      const m = captureLabMeta();
+      const multi = Array.isArray(plan.sessions) && plan.sessions.length > 1;
+      return m.title.trim() !== String(plan.title || '').trim()
+        || m.notes.trim() !== String(plan.notes || '').trim()
+        || m.team !== plan.team
+        || (state.labPeriod || 'daily') !== (plan.period || 'daily')
+        || (!multi && m.date !== plan.date);
+    }
+    function renderLabEditStrip() {
+      const strip = document.getElementById('lab-edit-strip');
+      const lbl = document.getElementById('lbl-save-plan');
+      if (!strip || !lbl) return;
+      const isTr = state.lang === 'tr';
+      const plan = getEditedPlan();
+      lbl.textContent = plan ? (isTr ? 'Güncelle' : 'Update') : t('btn_save_plan');
+      strip.classList.toggle('hidden', !plan);
+      if (!plan) return;
+      const dirty = hasUnsavedEdits();
+      strip.className = `mb-2 p-3 rounded-xl border space-y-2 ${dirty ? 'bg-amber-50 border-amber-300' : 'bg-slate-50 border-slate-200'}`;
+      document.getElementById('lab-edit-title').textContent = `✏️ ${isTr ? 'Düzenleniyor' : 'Editing'}: ${plan.title}`;
+      const st = document.getElementById('lab-edit-status');
+      const stText = dirty
+        ? (isTr ? '● Kaydedilmemiş değişiklik var' : '● Unsaved changes')
+        : (isTr ? '✓ Kayıtlı haliyle aynı' : '✓ Same as the saved version');
+      if (st.textContent !== stText) st.textContent = stText;
+      st.className = `text-[11px] font-bold ${dirty ? 'text-amber-900' : 'text-slate-600'}`;
+      document.getElementById('btn-save-as-new').textContent = isTr ? '⧉ Yeni olarak kaydet' : '⧉ Save as new';
+      const disc = document.getElementById('btn-discard-edits');
+      disc.textContent = isTr ? '↺ Değişiklikleri bırak' : '↺ Discard changes';
+      disc.classList.toggle('hidden', !dirty);
+    }
+
+    // Before another plan replaces the draft: keep it one tap away
+    function parkCurrentDraft() {
+      const d = getDraft();
+      const atRisk = getEditedPlan() ? hasUnsavedEdits() : (ppDraftHasItems(d) && !isDraftSaved(d));
+      if (ppDraftHasItems(d)) pushLabUndoSnapshot({ whole: true });
+      return atRisk;
+    }
+    function offerParkedDraft(atRisk) {
+      if (!atRisk) return;
+      showToast(state.lang === 'tr' ? 'Kaydedilmemiş taslağın kenara alındı.' : 'Your unsaved draft was set aside.', {
+        label: state.lang === 'tr' ? 'Taslağa dön' : 'Back to draft',
+        run: () => { switchTab('lab'); document.getElementById('btn-lab-undo')?.click(); }
+      });
+    }
+
+    function loadPlanIntoLab(plan, sessionIdx) {
+      const sessions = getPlanSessions(plan);
+      const sIdx = Math.max(0, Math.min(Number(sessionIdx || 0), Math.max(0, sessions.length - 1)));
+      const multi = sessions.length > 1;
+      setDraft({
+        items: ((multi ? sessions[sIdx] : sessions[0])?.items || []).map(i => ({ ...i })),
+        sessions: multi ? sessions.map(s => ({ ...s, items: (s.items || []).map(i => ({ ...i })) })) : [],
+        period: plan.period || 'daily',
+        weekdays: multi ? sortWeekdaysMonFirst(Array.isArray(plan.weekdays) && plan.weekdays.length ? plan.weekdays : sessions.map(s => s.weekday)) : [],
+        idx: multi ? sIdx : 0,
+        editingId: plan.id
+      });
+      applyLabMeta({ title: plan.title, notes: plan.notes, team: plan.team, date: plan.date });
+      persistState();
+    }
+
+    // Upcoming first (nearest on top), then past plans (most recent on top)
+    function getPlanRange(plan) {
+      const dates = getPlanSessions(plan).map(s => s.date).sort();
+      return { first: dates[0], last: dates[dates.length - 1] };
+    }
+    function sortPlansByDate(plans) {
+      return plans.map(p => ({ p, r: getPlanRange(p) })).sort((a, b) => {
+        const pa = a.r.last < todayISO, pb = b.r.last < todayISO;
+        if (pa !== pb) return pa ? 1 : -1;
+        return (pa ? b.r.last.localeCompare(a.r.last) : a.r.first.localeCompare(b.r.first)) || String(a.p.id).localeCompare(String(b.p.id));
+      }).map(x => x.p);
+    }
+    function isPlanFilterActive() {
+      return Boolean(normalizeSearchText(state.planSearch) || (state.planTeamFilter || 'all') !== 'all' || (state.planWhenFilter || 'all') !== 'all');
+    }
+    function clearPlanFilters() {
+      state.planSearch = '';
+      state.planTeamFilter = 'all';
+      state.planWhenFilter = 'all';
+      const inp = document.getElementById('plans-search');
+      if (inp) inp.value = '';
+    }
+    function getFilteredPlans() {
+      const words = normalizeSearchText(state.planSearch).split(' ').filter(Boolean);
+      return sortPlansByDate(state.savedPlans.filter(plan => {
+        if ((state.planTeamFilter || 'all') !== 'all' && plan.team !== state.planTeamFilter) return false;
+        const past = getPlanRange(plan).last < todayISO;
+        if (state.planWhenFilter === 'upcoming' && past) return false;
+        if (state.planWhenFilter === 'past' && !past) return false;
+        if (!words.length) return true;
+        const hay = normalizeSearchText([
+          plan.title, plan.notes, plan.team, formatTeamLabelForLang(plan.team, state.lang),
+          ...getPlanSessions(plan).flatMap(s => [formatFullDateLabel(s.date, state.lang), ...(s.items || []).flatMap(it => {
+            const d = getItemById(it.drillId);
+            return d ? [d.title.tr, d.title.en, it.customNote || ''] : [];
+          })])
+        ].join(' '));
+        return words.every(w => hay.includes(w));
+      }));
+    }
+    function renderPlanFilterBar(count) {
+      const bar = document.getElementById('plans-filter-bar');
+      if (!bar) return;
+      const isTr = state.lang === 'tr';
+      bar.classList.toggle('hidden', !state.savedPlans.length);
+      const inp = document.getElementById('plans-search');
+      inp.placeholder = isTr ? 'Programlarımda ara: başlık, not, dril...' : 'Search my plans: title, note, drill...';
+      inp.setAttribute('aria-label', isTr ? 'Kayıtlı programlarda ara' : 'Search saved plans');
+      const teams = Array.from(new Set(state.savedPlans.map(p => p.team).filter(Boolean))).sort();
+      if ((state.planTeamFilter || 'all') !== 'all' && !teams.includes(state.planTeamFilter)) state.planTeamFilter = 'all';
+      const fill = (id, label, opts, val) => {
+        const el = document.getElementById(id);
+        el.setAttribute('aria-label', label);
+        el.innerHTML = opts.map(([v, l]) => `<option value="${escHTML(v)}">${escHTML(l)}</option>`).join('');
+        el.value = val || 'all';
+      };
+      fill('plans-team-filter', isTr ? 'Takıma göre süz' : 'Filter by team', [['all', isTr ? 'Tüm takımlar' : 'All teams'], ...teams.map(x => [x, formatTeamLabelForLang(x, state.lang)])], state.planTeamFilter);
+      fill('plans-when-filter', isTr ? 'Tarihe göre süz' : 'Filter by date', [['all', isTr ? 'Tüm tarihler' : 'All dates'], ['upcoming', isTr ? 'Yaklaşan' : 'Upcoming'], ['past', isTr ? 'Geçmiş' : 'Past']], state.planWhenFilter);
+      const active = isPlanFilterActive();
+      document.getElementById('plans-filter-result').classList.toggle('hidden', !active);
+      document.getElementById('plans-filter-count').textContent = isTr ? `${count} program bulundu` : `${count} plan${count === 1 ? '' : 's'} found`;
+      document.getElementById('btn-plans-filter-clear').textContent = isTr ? 'Temizle' : 'Clear';
+    }
+
+    // Read-only look at a saved plan; the draft in the lab is not touched
+    function renderPlanView(planId, sessionIdx) {
+      const plan = state.savedPlans.find(p => p.id === planId);
+      if (!plan) return false;
+      const isTr = state.lang === 'tr';
+      const sessions = getPlanSessions(plan);
+      const idx = Math.max(0, Math.min(Number(sessionIdx || 0), sessions.length - 1));
+      const sess = sessions[idx];
+      const items = sess.items || [];
+      const mins = items.reduce((a, it) => a + Number(it.duration || 0), 0);
+      const theme = sessions.length > 1 && sess.theme ? (sess.theme[state.lang] || sess.theme.tr || '') : '';
+      document.getElementById('plan-view-meta').textContent = `${formatTeamLabelForLang(plan.team, state.lang)} • ${formatFullDateLabel(sess.date, state.lang)}`;
+      document.getElementById('plan-view-title').textContent = plan.title;
+      const chips = sessions.length > 1 ? `
+        <div class="flex flex-wrap items-center gap-1.5">
+          ${sessions.map((s, i) => `<button type="button" data-view-session="${i}" aria-pressed="${i === idx ? 'true' : 'false'}" class="min-h-[44px] px-3 py-1.5 rounded-xl text-xs font-extrabold border transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${i === idx ? 'bg-orange-700 text-white border-orange-700' : 'bg-white text-slate-800 border-slate-200 hover:bg-orange-50'}">${PP_WEEKDAY_LABELS[state.lang][s.weekday]} ${formatShortDateLabel(s.date, state.lang)}</button>`).join('')}
+        </div>` : '';
+      const rows = items.map((it, i) => {
+        const d = getItemById(it.drillId);
+        if (!d) return `<div class="rounded-xl border border-slate-200 p-3 text-xs font-semibold text-slate-600">${i + 1}. ${isTr ? 'Bu çalışma artık kütüphanede yok' : 'This drill is no longer in the library'} • ${it.duration} ${t('unit_min')}</div>`;
+        const isBreak = d.kind === 'break';
+        const rules = d.rules ? (d.rules[state.lang] || d.rules.tr || '') : '';
+        const inner = `
+          ${isBreak ? '' : `<span class="block shrink-0 rounded-lg overflow-hidden" style="width:104px" aria-hidden="true">${renderCourtSVG(d)}</span>`}
+          <span class="block min-w-0 flex-1">
+            <span class="flex items-start justify-between gap-2">
+              <span class="text-sm font-extrabold text-slate-900">${i + 1}. ${escHTML(d.title[state.lang])}</span>
+              <span class="shrink-0 text-xs font-extrabold text-orange-700 tabular-nums">${it.duration} ${t('unit_min')}</span>
+            </span>
+            <span class="text-xs text-slate-600 mt-1" style="display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${escHTML(rules)}</span>
+            ${it.customNote ? `<span class="block text-xs font-bold text-amber-900 mt-1">📝 ${escHTML(it.customNote)}</span>` : ''}
+          </span>`;
+        return isBreak
+          ? `<div class="w-full rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-3">${inner}</div>`
+          : `<button type="button" data-view-drill="${escHTML(d.id)}" class="w-full text-left rounded-xl border border-slate-200 bg-white hover:border-orange-400 p-3 flex items-start gap-3 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500">${inner}</button>`;
+      }).join('');
+      const body = document.getElementById('plan-view-body');
+      body.innerHTML = `
+        ${chips}
+        <div class="text-xs font-extrabold text-slate-700 tabular-nums">⏱ ${mins} ${t('unit_min')} • ${items.length} ${isTr ? 'çalışma' : 'drills'}${theme ? ` • ${escHTML(theme)}` : ''}</div>
+        ${plan.notes ? `<p class="text-xs font-semibold text-slate-800 rounded-xl bg-amber-50 border border-amber-300 p-3">📝 ${escHTML(plan.notes)}</p>` : ''}
+        ${rows || `<p class="text-xs text-slate-600">${isTr ? 'Bu günde çalışma yok.' : 'No drills on this day.'}</p>`}
+      `;
+      body.scrollTop = 0;
+      const at = `data-plan-id="${escHTML(plan.id)}" data-session-idx="${idx}"`;
+      const plain = 'min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500';
+      document.getElementById('plan-view-actions').innerHTML = `
+        <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" ${at}>▶ ${isTr ? 'Başlat' : 'Start'}</button>
+        <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" ${at}>✏️ ${isTr ? 'Düzenle' : 'Edit'}</button>
+        <button type="button" class="plan-print-btn ${plain}" ${at}>🖨 ${isTr ? 'Yazdır' : 'Print'}</button>
+        <button type="button" class="plan-dup-btn ${plain}" ${at}>⧉ ${isTr ? 'Kopyala' : 'Copy'}</button>`;
+      state.viewPlan = { id: plan.id, idx };
+      return true;
+    }
+    function openPlanView(planId, sessionIdx) {
+      if (!renderPlanView(planId, sessionIdx)) return;
+      openDialogWithFocus('modal-plan-view', '#btn-close-plan-view');
+    }
+
     function renderPracticeLab() {
+      renderLabEditStrip();
       renderPresetSelect();
       const periodEl = document.getElementById('lab-period-select');
       if (periodEl && state.labPeriod && periodEl.value !== state.labPeriod) {
@@ -5665,7 +5903,7 @@
       if (calTabBtn) calTabBtn.textContent = state.lang === 'tr' ? '📅 Takvim' : '📅 Calendar';
 
       document.querySelectorAll('.period-tab-btn').forEach(btn => {
-        const active = btn.dataset.period === state.planPeriodTab;
+        const active = btn.dataset.period === state.planPeriodTab && !isPlanFilterActive();
         btn.className = `period-tab-btn shrink-0 min-h-[44px] px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-1 ${
           active? 'bg-slate-900 text-white': 'bg-slate-100 text-slate-600 hover:bg-slate-200'
         }`;
@@ -5676,7 +5914,11 @@
       const listEl = document.getElementById('saved-plans-list');
       const isTr = state.lang === 'tr';
 
-      if (state.planPeriodTab === 'calendar') {
+      const searching = isPlanFilterActive();
+      const found = searching ? getFilteredPlans() : [];
+      renderPlanFilterBar(found.length);
+
+      if (state.planPeriodTab === 'calendar' && !searching) {
         if (listEl) listEl.classList.add('hidden');
         if (calEl) {
           calEl.classList.remove('hidden');
@@ -5741,7 +5983,7 @@
                       <span class="text-xs font-extrabold text-slate-700 tabular-nums">⏱ ${mins} ${t('unit_min')} • ${(sess.items || []).length} ${isTr ? 'çalışma' : 'drills'}</span>
                     </div>
                     <div>
-                      <h4 class="font-extrabold text-sm sm:text-base text-slate-900">${escHTML(plan.title)}</h4>
+                      <h4 class="font-extrabold text-sm sm:text-base text-slate-900"><button type="button" class="plan-view-btn text-left min-h-[44px] hover:text-orange-700 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">${escHTML(plan.title)}</button></h4>
                       ${themeTxt ? `<p class="text-xs font-semibold text-indigo-800 mt-0.5">📌 ${escHTML(themeTxt)}</p>` : ''}
                     </div>
                     <div class="space-y-1.5 bg-slate-50 rounded-xl p-2.5 border border-slate-200/80">
@@ -5751,8 +5993,9 @@
                       }).join('')}
                     </div>
                     <div class="flex flex-wrap items-center gap-1.5 pt-1">
-                      <button type="button" class="plan-live-btn min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">▶ ${isTr ? 'Canlı Başlat' : 'Start Live'}</button>
-                      <button type="button" class="plan-load-btn min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">✏️ ${isTr ? 'Atölyede Düzenle' : 'Edit in Lab'}</button>
+                      <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">▶ ${isTr ? 'Canlı Başlat' : 'Start Live'}</button>
+                      <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
+                      <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}">✏️ ${isTr ? 'Atölyede Düzenle' : 'Edit in Lab'}</button>
                       <button type="button" class="plan-print-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}" title="${t('btn_print')}" aria-label="${t('btn_print')}">🖨</button>
                       <button type="button" class="plan-parent-wa-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl bg-green-50 border border-green-200 text-green-700 hover:bg-green-100 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-500" data-plan-id="${plan.id}" data-session-idx="${sIdx}" title="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}" aria-label="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}">💬</button>
                     </div>
@@ -5797,12 +6040,12 @@
       if (calEl) calEl.classList.add('hidden');
       if (listEl) listEl.classList.remove('hidden');
 
-      const filtered = state.savedPlans.filter(p => p.period === state.planPeriodTab);
+      const filtered = searching ? found : sortPlansByDate(state.savedPlans.filter(p => p.period === state.planPeriodTab));
       if (!filtered.length) {
         listEl.innerHTML = `
           <div class="col-span-full rounded-2xl border-2 border-dashed border-slate-200 p-10 text-center space-y-1.5">
-            <p class="font-bold text-sm text-slate-700">${t('plans_empty')}</p>
-            <p class="text-xs text-slate-500 max-w-md mx-auto">${t('plans_empty_sub')}</p>
+            <p class="font-bold text-sm text-slate-700">${searching ? (isTr ? 'Aramana uyan program yok.' : 'No plans match your search.') : t('plans_empty')}</p>
+            <p class="text-xs text-slate-500 max-w-md mx-auto">${searching ? (isTr ? 'Daha az kelime dene veya süzgeçleri temizle.' : 'Try fewer words or clear the filters.') : t('plans_empty_sub')}</p>
           </div>
         `;
         return;
@@ -5824,7 +6067,7 @@
                   <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-orange-100 text-orange-800">${escHTML(formatTeamLabelForLang(plan.team, state.lang))}</span>
                   <span class="text-xs font-semibold text-slate-500 tabular-nums">${formatShortDateLabel(plan.date, state.lang)} (${PP_WEEKDAY_LABELS[state.lang][s0.weekday]})</span>
                 </div>
-                <h3 class="font-extrabold text-base text-slate-900 mt-2">${escHTML(plan.title)}</h3>
+                <h3 class="font-extrabold text-base text-slate-900 mt-2"><button type="button" class="plan-view-btn text-left min-h-[44px] hover:text-orange-700 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">${escHTML(plan.title)}</button></h3>
                 ${plan.notes? `<p class="text-xs text-slate-600 mt-1">${escHTML(plan.notes)}</p>`: ''}
                 <div class="flex items-center gap-3 mt-2.5 text-xs font-bold text-slate-700">
                   <span>⏱ ${totalMin} ${t('unit_min')}</span>
@@ -5839,8 +6082,9 @@
                 </div>
               </div>
               <div class="flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-200">
-                <button type="button" class="plan-live-btn min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">▶ ${isTr? 'Canlı Başlat': 'Start Live'}</button>
-                <button type="button" class="plan-load-btn min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">${t('btn_edit_in_lab')}</button>
+                <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">▶ ${isTr? 'Canlı Başlat': 'Start Live'}</button>
+                <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
+                <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0">${t('btn_edit_in_lab')}</button>
                 <button type="button" class="plan-print-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0" title="${t('btn_print')}" aria-label="${t('btn_print')}">🖨</button>
                 <button type="button" class="plan-parent-wa-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl bg-green-50 border border-green-200 text-green-700 hover:bg-green-100 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="0" title="${isTr? 'Veli WhatsApp Özeti': 'Parent WhatsApp Recap'}" aria-label="${isTr? 'Veli WhatsApp Özeti': 'Parent WhatsApp Recap'}">💬</button>
                 <button type="button" class="plan-dup-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" title="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}" aria-label="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}">⧉</button>
@@ -5911,8 +6155,9 @@
                 }).join('')}
               </div>
               <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100">
-                <button type="button" class="plan-live-btn min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">▶ ${isTr ? 'Bu Günü Başlat' : 'Start This Day'}</button>
-                <button type="button" class="plan-load-btn min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">✏️ ${isTr ? 'Günü Düzenle' : 'Edit Day'}</button>
+                <button type="button" class="plan-live-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">▶ ${isTr ? 'Bu Günü Başlat' : 'Start This Day'}</button>
+                <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
+                <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}">✏️ ${isTr ? 'Günü Düzenle' : 'Edit Day'}</button>
                 <button type="button" class="plan-print-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}" title="${t('btn_print')}" aria-label="${t('btn_print')}">🖨</button>
                 <button type="button" class="plan-parent-wa-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl bg-green-50 border border-green-200 text-green-700 hover:bg-green-100 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx}" title="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}" aria-label="${isTr ? 'Veli WhatsApp Özeti' : 'Parent WhatsApp Recap'}">💬</button>
               </div>
@@ -5929,7 +6174,7 @@
                 <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-orange-100 text-orange-800">${escHTML(formatTeamLabelForLang(plan.team, state.lang))}</span>
                 <span class="text-xs font-bold text-indigo-800 tabular-nums">📅 ${dateRange}</span>
               </div>
-              <h3 class="font-extrabold text-base text-slate-900 mt-2">${escHTML(plan.title)}</h3>
+              <h3 class="font-extrabold text-base text-slate-900 mt-2"><button type="button" class="plan-view-btn text-left min-h-[44px] hover:text-orange-700 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${Math.max(0, expandedIdx)}">${escHTML(plan.title)}</button></h3>
               ${plan.notes? `<p class="text-xs text-slate-600 mt-1">${escHTML(plan.notes)}</p>`: ''}
               <div class="flex flex-wrap items-center gap-3 mt-2 text-xs font-bold text-slate-700">
                 <span>📆 ${sessions.length} ${isTr ? 'Gün' : 'Days'}</span>
@@ -5941,7 +6186,8 @@
               ${expandedDayHtml}
             </div>
             <div class="flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-indigo-100">
-              <button type="button" class="plan-load-btn min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx >= 0 ? expandedIdx : 0}">${t('btn_edit_in_lab')}</button>
+              <button type="button" class="plan-view-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 text-xs font-extrabold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx >= 0 ? expandedIdx : 0}">👁 ${isTr ? 'Görüntüle' : 'View'}</button>
+              <button type="button" class="plan-load-btn whitespace-nowrap min-h-[44px] flex-1 py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-orange-700 text-white text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" data-session-idx="${expandedIdx >= 0 ? expandedIdx : 0}">${t('btn_edit_in_lab')}</button>
               <button type="button" class="plan-dup-btn min-w-[44px] min-h-[44px] py-2 px-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}" title="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}" aria-label="${isTr? 'Kopyasını Oluştur': 'Duplicate Plan'}">⧉</button>
               <button type="button" class="plan-delete-btn min-h-[44px] py-2 px-2.5 rounded-xl border border-rose-200 bg-white text-rose-600 hover:bg-rose-50 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500" data-plan-id="${plan.id}">${t('btn_delete')}</button>
             </div>
@@ -8960,7 +9206,7 @@
       closeDialogAndRestoreFocus('modal-drill');
     });
 
-    const ALL_MODAL_IDS = ['modal-drill', 'modal-account', 'modal-drill-issue', 'modal-monitoring', 'modal-legal', 'modal-pro', 'modal-live', 'modal-court-zoom', 'modal-custom', 'modal-athlete', 'modal-measure', 'modal-report'];
+    const ALL_MODAL_IDS = ['modal-plan-view', 'modal-drill', 'modal-account', 'modal-drill-issue', 'modal-monitoring', 'modal-legal', 'modal-pro', 'modal-live', 'modal-court-zoom', 'modal-custom', 'modal-athlete', 'modal-measure', 'modal-report'];
 
     function highlightZoomActionStep(stepVal) {
       const box = document.getElementById('court-zoom-body');
@@ -9055,6 +9301,10 @@
     function openDialogWithFocus(modalId, focusSelector) {
       const modal = document.getElementById(modalId);
       if (!modal) return;
+      if (_toastAction) { // a clickable toast must not sit on the dialog's own buttons
+        _toastAction = null;
+        document.getElementById('toast').classList.add('hidden');
+      }
       if (!Array.isArray(state.modalStack)) state.modalStack = [];
       if (modal.classList.contains('hidden')) {
         const active = typeof document!== 'undefined'? document.activeElement: null;
@@ -9751,10 +10001,10 @@
     });
 
     const _labUndoStack = [];
-    function pushLabUndoSnapshot() {
+    function pushLabUndoSnapshot({ whole = false } = {}) {
       if (!state.labItems) return;
       syncActiveLabSession();
-      _labUndoStack.push(JSON.parse(JSON.stringify({ draft: getDraft(), meta: captureLabMeta() })));
+      _labUndoStack.push(JSON.parse(JSON.stringify({ draft: getDraft(), meta: captureLabMeta(), whole })));
       if (_labUndoStack.length > 10) _labUndoStack.shift();
     }
 
@@ -9765,7 +10015,7 @@
       }
       const snap = _labUndoStack.pop();
       const days = list => (Array.isArray(list) ? list : []).map(s => s.date).join('|');
-      const sameWeek = snap.draft.sessions.length > 1 && days(snap.draft.sessions) === days(state.labSessions);
+      const sameWeek = !snap.whole && snap.draft.sessions.length > 1 && snap.draft.editingId === (state.labEditingPlanId || null) && days(snap.draft.sessions) === days(state.labSessions);
       if (sameWeek) {
         // Bring back only the day that was changed, and show it
         syncActiveLabSession();
@@ -10139,6 +10389,7 @@
     document.getElementById('lab-preset-select').addEventListener('change', e => {
       const tpl = PRESET_TEMPLATES.find(x => x.id === e.target.value);
       if (!tpl) return;
+      const atRisk = parkCurrentDraft();
       state.labItems = tpl.items.map(i => ({...i }));
       state.labSessions = [];
       state.labActiveSessionIdx = 0;
@@ -10152,6 +10403,7 @@
       persistState();
       renderAll();
       showToast(t('toast_template_loaded'));
+      offerParkedDraft(atRisk);
     });
 
     // Auto-Build Balanced Session Scaled to Target Duration (45 / 60 / 75 / 90 min)
@@ -10191,6 +10443,7 @@
         if (minSel) minSel.value = '60';
       }
 
+      pushLabUndoSnapshot();
       if (period === 'daily') {
         state.labPeriod = 'daily';
         state.labSessions = [];
@@ -10915,7 +11168,9 @@
       const isSoloLive = d.kind === 'solo';
       document.getElementById('live-session-title').textContent = isSoloLive
         ? (state.lang === 'tr' ? `🏃 Bireysel • ${d.ages.join(', ')} Yaş` : `🏃 Solo • Ages ${d.ages.join(', ')}`)
-        : (document.getElementById('lab-plan-title').value.trim() || t('lab_title'));
+        : (state.soloLiveBackup
+          ? (state.liveTitle || d.title[state.lang])
+          : (document.getElementById('lab-plan-title').value.trim() || t('lab_title')));
       const liveSoundBtn = document.getElementById('btn-live-sound');
       if (liveSoundBtn) {
         liveSoundBtn.textContent = state.liveSound ? '🔊' : '🔇';
@@ -11199,6 +11454,7 @@
       if (state.soloLiveBackup) {
         state.labItems = state.soloLiveBackup;
         state.soloLiveBackup = null;
+        state.liveTitle = '';
         renderPracticeLab();
       }
     }
@@ -11719,7 +11975,7 @@
       renderPracticeLab();
     });
 
-    document.getElementById('btn-save-plan').addEventListener('click', () => {
+    function saveCurrentPlan({ asNew = false } = {}) {
       syncActiveLabSession();
       const hasMulti = Array.isArray(state.labSessions) && state.labSessions.length > 1;
       const totalItems = hasMulti
@@ -11754,9 +12010,14 @@
           }))
         : null;
       const firstDate = sessionsPayload ? sessionsPayload[0].date : date;
+      const source = getEditedPlan();
+      const editId = asNew ? null : state.labEditingPlanId;
+      const newTitle = asNew && source && titleInput === source.title
+        ? `${titleInput} (${state.lang === 'tr' ? 'Kopya' : 'Copy'})`
+        : titleInput;
       const planObj = {
-        id: state.labEditingPlanId || ('plan-' + Date.now()),
-        title: titleInput || `${team} — ${period.toUpperCase()} (${firstDate})`,
+        id: editId || ('plan-' + Date.now()),
+        title: newTitle || `${team} — ${period.toUpperCase()} (${firstDate})`,
         team,
         period,
         date: firstDate,
@@ -11766,13 +12027,16 @@
         sessions: sessionsPayload || undefined,
         items: (sessionsPayload ? sessionsPayload[0].items : state.labItems).map(i => ({ ...i }))
       };
-      const existingIdx = state.labEditingPlanId ? state.savedPlans.findIndex(p => p.id === state.labEditingPlanId) : -1;
+      const existingIdx = editId ? state.savedPlans.findIndex(p => p.id === editId) : -1;
       if (existingIdx >= 0) {
         state.savedPlans[existingIdx] = planObj;
       } else {
         state.savedPlans.unshift(planObj);
       }
       state.labEditingPlanId = planObj.id;
+      document.getElementById('lab-plan-title').value = planObj.title;
+      if (!hasMulti) document.getElementById('lab-plan-date').value = date;
+      clearPlanFilters();
       state.planPeriodTab = period;
       state.calSelectedDate = firstDate;
       state.calMonthISO = firstDate.slice(0, 7);
@@ -11786,9 +12050,48 @@
         : t('toast_saved'));
       if (state.account?.isCloud && !canSync()) { _announceSave = false; showToast(t('toast_saved_device')); }
       switchTab('plans');
+    }
+    document.getElementById('btn-save-plan').addEventListener('click', () => saveCurrentPlan());
+    document.getElementById('btn-save-as-new').addEventListener('click', () => saveCurrentPlan({ asNew: true }));
+    document.getElementById('btn-discard-edits').addEventListener('click', () => {
+      const plan = getEditedPlan();
+      if (!plan) return;
+      pushLabUndoSnapshot({ whole: true });
+      loadPlanIntoLab(plan, state.labActiveSessionIdx);
+      renderPracticeLab();
+      showToast(state.lang === 'tr' ? 'Kayıtlı haline dönüldü.' : 'Back to the saved version.', {
+        label: state.lang === 'tr' ? 'Geri Al' : 'Undo',
+        run: () => document.getElementById('btn-lab-undo')?.click()
+      });
+    });
+    ['lab-team-select', 'lab-plan-date'].forEach(id => document.getElementById(id).addEventListener('change', () => persistLocal()));
+
+    document.getElementById('plans-search').addEventListener('input', debounce(e => {
+      state.planSearch = e.target.value;
+      renderSavedPlans();
+    }, 150));
+    document.getElementById('plans-team-filter').addEventListener('change', e => { state.planTeamFilter = e.target.value; renderSavedPlans(); });
+    document.getElementById('plans-when-filter').addEventListener('change', e => { state.planWhenFilter = e.target.value; renderSavedPlans(); });
+    document.getElementById('btn-plans-filter-clear').addEventListener('click', () => {
+      clearPlanFilters();
+      renderSavedPlans();
+      document.getElementById('plans-search').focus();
+    });
+    document.getElementById('btn-close-plan-view').addEventListener('click', () => closeDialogAndRestoreFocus('modal-plan-view'));
+    document.getElementById('modal-plan-view').addEventListener('click', e => {
+      if (e.target.id === 'modal-plan-view') { closeDialogAndRestoreFocus('modal-plan-view'); return; }
+      const day = e.target.closest('[data-view-session]');
+      if (day) {
+        renderPlanView(state.viewPlan.id, Number(day.dataset.viewSession));
+        document.querySelector(`#plan-view-body [data-view-session="${day.dataset.viewSession}"]`)?.focus();
+        return;
+      }
+      const drill = e.target.closest('[data-view-drill]');
+      if (drill) openDrillModal(drill.dataset.viewDrill);
     });
 
     document.getElementById('btn-load-template').addEventListener('click', () => {
+      const atRisk = parkCurrentDraft();
       state.labEditingPlanId = null;
       state.labSessions = [];
       state.labActiveSessionIdx = 0;
@@ -11807,6 +12110,7 @@
       document.getElementById('lab-plan-notes').value = state.lang === 'tr'? 'Oyunlarla ısınma, temel pas/şut ve yüksek enerjili kapanış': 'Game warm-up, core passing/shooting, high-energy finish';
       persistState();
       showToast(t('toast_template_loaded'));
+      offerParkedDraft(atRisk);
       switchTab('lab');
     });
 
@@ -11900,6 +12204,7 @@
     });
 
     document.getElementById('btn-new-plan-from-plans').addEventListener('click', () => {
+      const atRisk = parkCurrentDraft();
       state.labEditingPlanId = null;
       state.labSessions = [];
       state.labActiveSessionIdx = 0;
@@ -11916,6 +12221,7 @@
       const setupDrw = document.getElementById('lab-setup-drawer');
       if (setupDrw) setupDrw.open = true;
       persistState();
+      offerParkedDraft(atRisk);
       switchTab('lab');
     });
 
@@ -12149,6 +12455,7 @@
       const periodTab = e.target.closest('.period-tab-btn');
       if (periodTab) {
         state.planPeriodTab = periodTab.dataset.period;
+        clearPlanFilters();
         renderSavedPlans();
         return;
       }
@@ -12315,6 +12622,9 @@
       const calCreateBtn = e.target.closest('[data-cal-create-date]');
       if (calCreateBtn) {
         const targetISO = calCreateBtn.dataset.calCreateDate || todayISO;
+        const atRisk = parkCurrentDraft();
+        const nEl = document.getElementById('lab-plan-notes');
+        if (nEl) nEl.value = '';
         state.labEditingPlanId = null;
         state.labSessions = [];
         state.labActiveSessionIdx = 0;
@@ -12329,6 +12639,7 @@
         const setupDrw = document.getElementById('lab-setup-drawer');
         if (setupDrw) setupDrw.open = true;
         persistState();
+        offerParkedDraft(atRisk);
         switchTab('lab');
         return;
       }
@@ -12362,8 +12673,7 @@
             state.soloLiveBackup = state.labItems.map(i => ({ ...i }));
             state.labItems = sess.items.map(i => ({ ...i }));
             const dayLbl = sessions.length > 1 ? ` — ${formatShortDateLabel(sess.date, state.lang)} (${PP_WEEKDAY_LABELS[state.lang][sess.weekday]})` : '';
-            const titleEl = document.getElementById('live-session-title');
-            if (titleEl) titleEl.textContent = `${plan.title}${dayLbl}`;
+            state.liveTitle = `${plan.title}${dayLbl}`;
             openLiveSession();
           }
         }
@@ -12422,9 +12732,16 @@
           };
           state.savedPlans.unshift(copyPlan);
           persistState();
+          if (dupPlanBtn.closest('#modal-plan-view')) closeDialogAndRestoreFocus('modal-plan-view');
           renderSavedPlans();
           showToast(state.lang === 'tr'? 'Program kopyalandı!': 'Plan duplicated!');
         }
+        return;
+      }
+
+      const viewPlanBtn = e.target.closest('.plan-view-btn');
+      if (viewPlanBtn) {
+        openPlanView(viewPlanBtn.dataset.planId, viewPlanBtn.dataset.sessionIdx);
         return;
       }
 
@@ -12432,29 +12749,17 @@
       if (loadPlanBtn) {
         const plan = state.savedPlans.find(p => p.id === loadPlanBtn.dataset.planId);
         if (plan) {
-          const sessions = getPlanSessions(plan);
-          const sIdx = Math.max(0, Math.min(Number(loadPlanBtn.dataset.sessionIdx || 0), Math.max(0, sessions.length - 1)));
-          state.labEditingPlanId = plan.id;
-          state.labPeriod = plan.period || 'daily';
-          if (sessions.length > 1) {
-            state.labSessions = sessions.map(s => ({ ...s, items: (s.items || []).map(i => ({ ...i })) }));
-            state.labActiveSessionIdx = sIdx;
-            state.labWeekdays = Array.isArray(plan.weekdays) && plan.weekdays.length
-              ? sortWeekdaysMonFirst(plan.weekdays)
-              : sortWeekdaysMonFirst(sessions.map(s => s.weekday));
-            state.labItems = state.labSessions[sIdx].items.map(i => ({ ...i }));
-          } else {
-            state.labSessions = [];
-            state.labActiveSessionIdx = 0;
-            state.labItems = (sessions[0]?.items || []).map(i => ({ ...i }));
-          }
-          document.getElementById('lab-plan-title').value = plan.title;
-          document.getElementById('lab-team-select').value = plan.team;
-          document.getElementById('lab-period-select').value = state.labPeriod;
-          document.getElementById('lab-plan-date').value = plan.date;
-          document.getElementById('lab-plan-notes').value = plan.notes || '';
-          persistState();
-          switchTab('lab');
+          const inView = Boolean(loadPlanBtn.closest('#modal-plan-view'));
+          const atRisk = parkCurrentDraft();
+          const open = () => {
+            loadPlanIntoLab(plan, loadPlanBtn.dataset.sessionIdx);
+            switchTab('lab');
+            offerParkedDraft(atRisk);
+          };
+          if (inView) {
+            closeDialogAndRestoreFocus('modal-plan-view');
+            setTimeout(open, 80); // let the dialog's history step finish before the tab adds its own
+          } else open();
         }
         return;
       }
@@ -13593,7 +13898,7 @@
 
     function getDraft() {
       return {
-        items: state.labItems, sessions: state.labSessions, period: state.labPeriod,
+        items: state.soloLiveBackup || state.labItems, sessions: state.labSessions, period: state.labPeriod,
         weekdays: state.labWeekdays, idx: Number(state.labActiveSessionIdx || 0), editingId: state.labEditingPlanId || null
       };
     }
@@ -13661,7 +13966,7 @@
       const ws = {};
       if (b.lang !== state.lang) ws.lang = state.lang;
       if (b.draft !== ppDraftKey(getDraft())) {
-        ws.lab_items = state.labItems;
+        ws.lab_items = getDraft().items;
         ws.lab_period = state.labPeriod;
         ws.lab_weekdays = state.labWeekdays;
         ws.lab_sessions = state.labSessions;
@@ -13704,6 +14009,8 @@
       state.syncBase = null;
       state.openReportAthleteId = null;
       _labUndoStack.length = 0;
+      clearPlanFilters();
+      document.getElementById('plan-view-body').innerHTML = '';
       applyLabMeta(null);
       const pSel = document.getElementById('lab-period-select');
       if (pSel) pSel.value = 'daily';
@@ -13736,7 +14043,7 @@
             kept = true;
           } catch (e) { console.warn('[PaintPlan] Could not keep unsynced changes:', e); }
         }
-        ['modal-report', 'modal-athlete', 'modal-measure'].forEach(id => {
+        ['modal-plan-view', 'modal-report', 'modal-athlete', 'modal-measure'].forEach(id => {
           const el = document.getElementById(id);
           if (el && !el.classList.contains('hidden')) closeDialogAndRestoreFocus(id);
         });
