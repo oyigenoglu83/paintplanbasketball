@@ -10052,69 +10052,6 @@
     ]
   },
   {
-    "id": "off-8d",
-    "kind": "drill",
-    "cat": "offense",
-    "age": "8-10",
-    "ages": [
-      "8-10"
-    ],
-    "duration": 10,
-    "players": "5–10",
-    "court": "half",
-    "pro": false,
-    "diagramId": "off-8d",
-    "title": {
-      "tr": "3 Huni Çarkı: Pas Ver, Kes, Tepeyi Doldur",
-      "en": "3-Cone Wheel: Pass, Cut, Fill the Top"
-    },
-    "equip": {
-      "tr": "2 top, 3 huni",
-      "en": "2 balls, 3 cones"
-    },
-    "setup": {
-      "tr": "Tepeye ve iki kanada birer huni konur. 1 tepede topla, 2 sol kanatta, 3 sağ kanattadır. İkinci topu sol kanat sırasında bekleyen ilk çocuk tutar; böylece çark durmaz.",
-      "en": "Place one cone at the top and one on each wing. Player 1 has the ball at the top, 2 is on the left wing, and 3 is on the right wing. The first child waiting in the left wing line holds the second ball so the wheel never stops."
-    },
-    "rules": {
-      "tr": "1 göğüs pasını sağ kanattaki 3'e verir, elini uzatarak çembere koşar ve geri pası alıp turnike atar. 1 koşar koşmaz 2 sol kanattan tepeye çıkar. Sıradaki çocuk sol kanada girer ve elindeki topu tepedeki 2'ye verir; şimdi pası veren ve kesen 2'dir. 1 ribaundunu alır ve topla sol kanat sırasının sonuna gider. 3 her 6 pasta bir değişir. Yeni kesen, pota altı boşalmadan pas vermez. Takım 90 saniyede 6 turnike atmaya çalışır, sonra rekorunu kırar.",
-      "en": "Player 1 makes a chest pass to 3 on the right wing, runs to the rim with a hand out, gets the return pass, and shoots a layup. As soon as 1 runs, 2 moves from the left wing to the top. The next child enters on the left wing and passes the second ball to 2 at the top; now 2 is the passer and cutter. Player 1 rebounds and takes the ball to the end of the left wing line. Change 3 after every 6 passes. The new cutter does not pass until the area under the rim is clear. The team tries for 6 layups in 90 seconds, then tries to beat its record."
-    },
-    "outcomes": {
-      "tr": "Pas, kat ve boşalan tepeyi doldurma hareketini durmadan tekrarlama.",
-      "en": "Repeating pass, cut, and fill the top without stopping."
-    },
-    "cues": {
-      "tr": "Üç sihirli söz: \"Pas, koş, doldur!\" Hep birlikte söyleyin.",
-      "en": "Three magic words: \"Pass, cut, fill!\" Say them together."
-    },
-    "prog": {
-      "tr": "Kolay: Koç \"Pas! Koş! Doldur!\" diye yönlendirir, tek topla yapılır. Zor: Çark sol tarafa kurulur ve turnikeler sol elle atılır.",
-      "en": "Easier: The coach leads with \"Pass! Cut! Fill!\" and you use one ball. Harder: Set the wheel up on the left side and shoot the layups with the left hand."
-    },
-    "phase": 3,
-    "load_types": [
-      "cognitive",
-      "technical"
-    ],
-    "intensity": "high",
-    "target_age_range": {
-      "min": 8,
-      "max": 10
-    },
-    "prerequisites": [
-      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
-      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
-    ],
-    "regression": "Koç \"Pas! Koş! Doldur!\" diye yönlendirir, tek topla yapılır.",
-    "progression": "Çark sol tarafa kurulur ve turnikeler sol elle atılır.",
-    "safety_flags": [
-      "MISSING_WARMUP",
-      "EXCESSIVE_FATIGUE",
-      "FORM_BREAKDOWN"
-    ]
-  },
-  {
     "id": "def-10d",
     "kind": "drill",
     "cat": "defense",
@@ -23237,69 +23174,6 @@
     ],
     "regression": "X2 hep yolu kapatır, geri dönüş bölümü yürüyüş hızında oynanır.",
     "progression": "X2 bazen geride kalır; o zaman 2 kanatta pası alır ve şut atar.",
-    "safety_flags": [
-      "MISSING_WARMUP",
-      "EXCESSIVE_FATIGUE",
-      "FORM_BREAKDOWN"
-    ]
-  },
-  {
-    "id": "off-8i",
-    "kind": "drill",
-    "cat": "offense",
-    "age": "8-10",
-    "ages": [
-      "8-10"
-    ],
-    "duration": 10,
-    "players": "3–12",
-    "court": "half",
-    "pro": false,
-    "diagramId": "off-8i",
-    "title": {
-      "tr": "Üçlü Ver-Kes: Bir Sola, Bir Sağa, Sonra Yer Değiş",
-      "en": "Trio Give-and-Go: Once Left, Once Right, Then Rotate"
-    },
-    "equip": {
-      "tr": "Her üçlüye 1 top (No.5), 2 huni",
-      "en": "1 ball (Size 5) per trio, 2 cones"
-    },
-    "setup": {
-      "tr": "1 tepede topla, 2 sol kanatta, 3 sağ kanattadır. Boyalı alanın iki yanındaki bloklarda birer huni vardır. Koç (C) sağ dip çizgide, koşu yolunun dışında durur. İkinci üçlü öteki potada çalışır; tek pota varsa kenarda paslaşır ve 2 dakikada bir girer.",
-      "en": "Player 1 has the ball at the top, 2 is on the left wing, and 3 is on the right wing. There is one cone on each block beside the paint. Coach (C) stands on the right baseline, out of the running lane. A second trio works at the other basket; with a single basket it passes on the sideline and comes in every 2 minutes."
-    },
-    "rules": {
-      "tr": "1 topu soldaki 2'ye verir ve sol bloktaki huniye koşar. 2 yerden geri pas verir. 1 huninin yanında iki ayak üstünde durur ve panyadan atar. 1 ribaundunu alır, topla tepeye döner ve aynısını sağdaki 3 ile yapar. İki atıştan sonra üçlü yer değişir: 1 sol kanada, 2 sağ kanada, 3 tepeye geçer. Kanattakiler beklerken dizlerini büker ve ellerini hazır tutar. Üçlü 2 dakikada kaç isabet bulduğunu sayar, ikinci turda bu sayıyı geçmeye çalışır.",
-      "en": "Player 1 passes to 2 on the left and runs to the cone on the left block. Player 2 returns a bounce pass. Player 1 stops on two feet beside the cone and shoots off the glass. Player 1 rebounds, goes back to the top with the ball, and does the same with 3 on the right. After two shots the trio rotates: 1 to the left wing, 2 to the right wing, and 3 to the top. The wings keep their knees bent and hands ready while waiting. The trio counts its makes in 2 minutes and tries to beat that number in the second round."
-    },
-    "outcomes": {
-      "tr": "Pas verdikten sonra hemen kesme ve iki taraftan da panyayı kullanarak bitirme.",
-      "en": "Cutting right after a pass and finishing off the glass from both sides."
-    },
-    "cues": {
-      "tr": "Pas ver, huniye uç, iki ayakla dur! Panyadaki kareye nişan al.",
-      "en": "Pass, fly to the cone, stop on two feet! Aim at the square on the glass."
-    },
-    "prog": {
-      "tr": "Kolay: Huninin yanında bekle, pas durduktan sonra gelsin. Zor: Koç bir kolunu kaldırır; 1 tarafı o kola göre seçer ve durmadan turnike atar.",
-      "en": "Easier: Wait beside the cone and get the pass after you have stopped. Harder: The coach raises one arm; 1 chooses that side and shoots a layup without stopping."
-    },
-    "phase": 3,
-    "load_types": [
-      "cognitive",
-      "technical"
-    ],
-    "intensity": "high",
-    "target_age_range": {
-      "min": 8,
-      "max": 10
-    },
-    "prerequisites": [
-      "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
-      "Yaşa uygun top (No.4–5) ve alçak pota (2,44 m / 8 ft)"
-    ],
-    "regression": "Huninin yanında bekle, pas durduktan sonra gelsin.",
-    "progression": "Koç bir kolunu kaldırır; 1 tarafı o kola göre seçer ve durmadan turnike atar.",
     "safety_flags": [
       "MISSING_WARMUP",
       "EXCESSIVE_FATIGUE",
