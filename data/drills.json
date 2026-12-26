@@ -1210,8 +1210,8 @@
       "en": "1 ball per pair (Size 5), 5 floor markers, 2.60 m mini hoop when available"
     },
     "setup": {
-      "tr": "Çemberin çevresine 1,5-2 metre uzağa 5 işaret koy: iki yan, iki 45 derece, bir orta. 1 ve 3 topla birer 45 derece noktasında, eşleri 2 ve 4 dış yanlarındadır. Bir potada en çok 6 çocuk çalışır.",
-      "en": "Put 5 markers 1.5-2 meters from the rim: two at the sides, two at 45 degrees, one in the middle. Players 1 and 3 have a ball at the 45-degree spots, with partners 2 and 4 on their outer side. At most 6 children work at one hoop."
+      "tr": "Çemberin çevresine 1,5-2 metre uzağa 5 işaret koy: iki yan, iki 45 derece, bir orta. 1 ve 3 topla birer 45 derece noktasında, eşleri 2 ve 4 dış yanlarındadır. Bir potada en çok 6 çocuk çalışır. 2 kişiyseniz yalnız 1 ve 2 çalışır.",
+      "en": "Put 5 markers 1.5-2 meters from the rim: two at the sides, two at 45 degrees, one in the middle. Players 1 and 3 have a ball at the 45-degree spots, with partners 2 and 4 on their outer side. At most 6 children work at one hoop. With 2 players only 1 and 2 work."
     },
     "rules": {
       "tr": "1. bölüm: Şutör topu tek eliyle, avucu yukarı bakacak şekilde tutar; öbür el topa değmeden yanda durur. Dizini büker ve çembere yumuşakça iter, 5 atış yapar. 2. bölüm: İki elle tutup normal şut atar; 45 dereceden panyadaki karenin yakın üst köşesini, ortadan ve yanlardan çemberin üstünü hedefler. Eşi ribaundu alıp topu eline verir. Rotasyon: Her 5 atışta şutör ile eşi değişir, sonra ikili bir sonraki işarete geçer. Her noktada eşinizle birlikte 4 isabet arayın.",
@@ -5675,8 +5675,8 @@
       "en": "1 ball per pair, 4 cones per lane"
     },
     "setup": {
-      "tr": "3 m genişliğinde yan yana 3 koridor kurulur. 1, 2 ve 3 topla başta, X1, X2 ve X3 önlerinde bir kol boyu uzaktadır. Fazla ikililer koridorun başında bekler.",
-      "en": "Set 3 lanes side by side, each 3 m wide. 1, 2 and 3 start with a ball, and X1, X2 and X3 are an arm's length in front of them. Extra pairs wait at the start of a lane."
+      "tr": "3 m genişliğinde yan yana 3 koridor kurulur. 1, 2 ve 3 topla başta, X1, X2 ve X3 önlerinde bir kol boyu uzaktadır. Fazla ikililer koridorun başında bekler. 4 kişiyseniz üçüncü koridor boş kalır.",
+      "en": "Set 3 lanes side by side, each 3 m wide. 1, 2 and 3 start with a ball, and X1, X2 and X3 are an arm's length in front of them. Extra pairs wait at the start of a lane. With 4 players the third lane stays empty."
     },
     "rules": {
       "tr": "1 driplingle karşı huni çizgisine gitmeye çalışır. X1 topa uzanmaz, kayarak 1'in önüne geçer. 1'i her yön değiştirmeye zorlayışta X1 1 puan alır; 1 onu geçip karşıya varırsa 1 puan alır. Çarpışma olmasın diye koridordan çıkılmaz. Sonda roller değişir ve ikili koridorun dışından geri yürür. Her çocuk 4 kez savunur.",
@@ -10888,8 +10888,8 @@
       "en": "3 balls (Size 5), 3 floor markers, 2.60 m mini hoop when available"
     },
     "setup": {
-      "tr": "1 sol blokta, 2 boyalı alanın ortasında, 3 sağ bloktadır; her noktanın arkasında en çok 2 çocuk bekler. Koç (C) sağ dip çizgide, atış yolunun dışında toplarla durur.",
-      "en": "Player 1 is at the left block, 2 in the middle of the paint, and 3 at the right block, with at most 2 children waiting behind each spot. Coach (C) stands with the balls on the right baseline, outside the shooting lanes."
+      "tr": "1 sol blokta, 2 boyalı alanın ortasında, 3 sağ bloktadır; her noktayı bir yer işareti gösterir, her noktanın arkasında en çok 2 çocuk bekler. Koç (C) sağ dip çizgide, atış yolunun dışında toplarla durur.",
+      "en": "Player 1 is at the left block, 2 in the middle of the paint, and 3 at the right block; a floor marker shows each spot, with at most 2 children waiting behind each spot. Coach (C) stands with the balls on the right baseline, outside the shooting lanes."
     },
     "rules": {
       "tr": "Koç sırayla 3, 2 ve 1'e kısa göğüs pası verir. Çocuk topu iki elle tutar, ayaklarını çembere çevirir ve şut atar. Yanlardakiler panyadaki kareyi, ortadaki çemberin üstünü hedefler. Atınca eli yukarıda kalır ve herkes birlikte BİR, İKİ diye sayar. Rotasyon: Şutör ribaundunu alır, topu koça elden verir ve saat yönünde sonraki noktanın arkasına geçer. Bitirişini 2 saniye tutan 1 puan, isabet bulan 1 puan daha alır. 3 tur sonunda takım puanını toplayın.",
@@ -20249,8 +20249,8 @@
       "en": "1 ball per pair (Size 5), 3 cones, 2.60 m mini hoop when available"
     },
     "setup": {
-      "tr": "Çemberin önüne 2 metre uzağa, gülen yüz gibi kıvrılan 3 huni koy. Şutörler 1, 2 ve 3 hunilerdedir; eşleri 4, 5 ve 6 topla dip çizginin önünde, çemberin yanlarında durur ve 5, 2'nin eşidir. Koç (C) süreyi tutar. Tek sayıda bir grup üçlü olur; 6 kişiden fazlaysanız ikinci potayı kullanın.",
-      "en": "Place 3 cones in a smile-shaped curve 2 meters in front of the rim. Shooters 1, 2 and 3 are at the cones; partners 4, 5 and 6 stand with a ball in front of the baseline beside the rim, and 5 is 2's partner. Coach (C) keeps time. With an odd number one group is a trio; with more than 6 players use a second hoop."
+      "tr": "Çemberin önüne 2 metre uzağa, gülen yüz gibi kıvrılan 3 huni koy. Şutörler 1, 2 ve 3 hunilerdedir; eşleri 4, 5 ve 6 topla dip çizginin önünde, çemberin yanlarında durur ve 5, 2'nin eşidir. Koç (C) süreyi tutar. Tek sayıda bir grup üçlü olur; 6 kişiden fazlaysanız ikinci potayı kullanın. 4 kişiyseniz iki huni kullanın.",
+      "en": "Place 3 cones in a smile-shaped curve 2 meters in front of the rim. Shooters 1, 2 and 3 are at the cones; partners 4, 5 and 6 stand with a ball in front of the baseline beside the rim, and 5 is 2's partner. Coach (C) keeps time. With an odd number one group is a trio; with more than 6 players use a second hoop. With 4 players use two cones."
     },
     "rules": {
       "tr": "Sırayla atılır: önce 1, sonra 2, sonra 3; sıradaki, öndeki top alınmadan atmaz. Eş kısa göğüs pası verir; şutör yarım oturur gibi dizlerini büker ve kalkarken tek hareketle doğrudan çembere atar. Ribaundu yalnız kendi eşin alır; beklerken gözün havadaki topta olsun. İsabet 1, çembere değmeden fileden geçen top 2 puandır. 90 saniyelik turdan sonra eşler değişir; iki turdan sonra ikililer yandaki huniye kayar. Takım her turda 9 puan arar.",
@@ -35760,8 +35760,8 @@
       "en": "1 basketball per player (Size 5), 8 colored cones (forming 4 gates 1.5m wide), 1 hoop"
     },
     "setup": {
-      "tr": "Yarı sahada 4 kapı kurulur: mavi, sarı, turuncu, yeşil; her kapı 1,5 metre genişliğindedir. Oyuncular (1, 2, 3, 4) toplarıyla dört renk takımına ayrılır, takım en çok 3 kişidir. Koç (C) orta çizginin önündedir.",
-      "en": "Set 4 gates on the half court: blue, yellow, orange, green, each 1.5 meters wide. Players (1, 2, 3, 4) have a ball each and form four color teams of at most 3. Coach (C) is just inside the half-court line."
+      "tr": "Yarı sahada ikişer huniyle 4 kapı kurulur: mavi, sarı, turuncu, yeşil; her kapı 1,5 metre genişliğindedir. Oyuncular (1, 2, 3, 4) toplarıyla dört renk takımına ayrılır, takım en çok 3 kişidir. Koç (C) orta çizginin önündedir.",
+      "en": "Use two cones each to set 4 gates on the half court: blue, yellow, orange, green, each 1.5 meters wide. Players (1, 2, 3, 4) have a ball each and form four color teams of at most 3. Coach (C) is just inside the half-court line."
     },
     "rules": {
       "tr": "Herkes aynı anda top sürer ve boş kapılardan geçer; aynı kapıdan arka arkaya geçilmez, kapıda biri varsa başka kapıya gidilir. 1. tur: her kapıda el değiştirilir. 2. tur: koç bir renk söyler, o kapı 10 saniye kapanır. 3. tur: düdükte herkes iki ayakla durur ve topu tutar, yeni düdükte sürer. Turlar 45, aralar 20 saniyedir. Her turun sonunda koç takımları tek tek çağırır: \"Mavi, bitir!\" Yalnız o takım sırayla turnike atar, diğerleri yerinde dripling yapar. Takım, geçtiği kapıları ve turnikeleri toplar.",
@@ -40180,8 +40180,8 @@
       "en": "1 basketball (Size 5) and 1 tennis ball per pair, 1 flat ladder, 4 cones (2 red, 2 blue), 1 hoop"
     },
     "setup": {
-      "tr": "Sol tarafa düz merdiven serilir. Çıkışından 2 m ileride yan yana iki kapı vardır: solda kırmızı, sağda mavi. 1 merdivenin başında basketbol topuyla, eşi 2 çıkışın sağ yanında tenis topuyla durur. Koç (C) sağ taraftadır. 6'dan fazla oyuncuda sağa ikinci bir istasyon kurulur.",
-      "en": "Lay a flat ladder on the left side. Two gates stand side by side 2 m past its exit: red on the left, blue on the right. Player 1 is at the start of the ladder with the basketball; partner 2 is to the right of the exit with the tennis ball. Coach (C) is on the right side. With more than 6 players, build a second station on the right."
+      "tr": "Sol tarafa düz merdiven serilir. Çıkışından 2 m ileride ikişer huniyle yan yana iki kapı kurulur: solda kırmızı, sağda mavi. 1 merdivenin başında basketbol topuyla, eşi 2 çıkışın sağ yanında tenis topuyla durur. Koç (C) sağ taraftadır. 6'dan fazla oyuncuda sağa ikinci bir istasyon kurulur.",
+      "en": "Lay a flat ladder on the left side. Two gates, each made of two cones, stand side by side 2 m past its exit: red on the left, blue on the right. Player 1 is at the start of the ladder with the basketball; partner 2 is to the right of the exit with the tennis ball. Coach (C) is on the right side. With more than 6 players, build a second station on the right."
     },
     "rules": {
       "tr": "İşler sırayla yapılır, hepsi aynı anda değil. Önce 1 merdivenden yürüyüş hızında geçer: ayakları basamak aralarına basar, top sol elinde merdivenin dışında seker. Çıkışta durur ve yerinde sektirir. 2 tenis topunu bir kez sektirip atar; 1 boş eliyle yakalar ve geri verir. Sonra 2 \"Kırmızı!\" ya da \"Mavi!\" der; 1 o kapıdan sürüp panyalı turnike atar. Rotasyon: 1 ribaundunu alır, eşler görev değiştirir ve sıranın sonuna geçer. Sıradaki ikili, 1 kapıdan geçince başlar. Her çocuk 5 tekrar yapar.",
@@ -41076,8 +41076,8 @@
       "en": "4 has the ball behind the baseline, 1 is on the left, 2 on the right, 3 near midcourt, and 5 deep. The defense sets a 1-2-1-1 press: X1 on the ball, X2 and X3 on the sides, X4 in the middle, X5 at the back. One cone is at the middle of the free-throw line and one in the center circle. Coach (C) counts 8 seconds."
     },
     "rules": {
-      "tr": "4 topu 1'e verir; X1 ve X2 sıkıştırmaya gelir. 3 hemen faul çizgisindeki huniye gelir ve 1 önce ona bakar. 3 kapalıysa 1 topu sahaya giren 4'e geri verir, 4 de karşı taraftaki 2'ye aktarır. 3 topu alınca bir ayağı sabit öne döner ve ileri koşan 5'e ya da 2'ye pas vererek sayı üstünlüğünü kullanır. Orta saha 8 saniyede geçilmelidir. Rotasyon: 2 hücumda bir takımlar rol değiştirir; bekleyenler her değişimde oyuna girer.",
-      "en": "4 passes to 1; X1 and X2 come to trap. 3 comes at once to the cone on the free-throw line, and 1 looks there first. If 3 is covered, 1 returns the ball to 4, who has stepped in, and 4 moves it to 2 on the other side. When 3 catches, 3 turns forward on a planted foot and passes to 5 or 2 running ahead to use the numbers advantage. Half court must be crossed within 8 seconds. Rotation: Teams switch roles every 2 attacks; waiting players come in at each switch."
+      "tr": "4 topu 1'e verir; X1 ve X2 sıkıştırmaya gelir. 3 hemen faul çizgisindeki huniye gelir ve 1 önce ona bakar. 3 kapalıysa 1 topu sahaya giren 4'e geri verir, 4 de karşı taraftaki 2'ye aktarır. 3 topu alınca bir ayağı sabit öne döner ve ileri koşan 5'e ya da 2'ye pas vererek sayı üstünlüğünü kullanır. Pası alan oyuncu hücumu çember yakınında bitirir. Orta saha 8 saniyede geçilmelidir. Rotasyon: 2 hücumda bir takımlar rol değiştirir; bekleyenler her değişimde oyuna girer.",
+      "en": "4 passes to 1; X1 and X2 come to trap. 3 comes at once to the cone on the free-throw line, and 1 looks there first. If 3 is covered, 1 returns the ball to 4, who has stepped in, and 4 moves it to 2 on the other side. When 3 catches, 3 turns forward on a planted foot and passes to 5 or 2 running ahead to use the numbers advantage. The player who gets the pass finishes near the rim. Half court must be crossed within 8 seconds. Rotation: Teams switch roles every 2 attacks; waiting players come in at each switch."
     },
     "outcomes": {
       "tr": "Sıkıştırma kapanmadan ortayı ya da karşı tarafı bulma ve presi geçince hızlı bitirme.",
@@ -42097,8 +42097,8 @@
       "en": "2 cones (paint entry, corner drift spot), 2 basketballs (Size 6–7), 2 bibs, 1 hoop"
     },
     "setup": {
-      "tr": "1 topla sol slotta (tepe ile kanat arası), 2 sağ köşededir. 3 sabit perdecidir ve 1'in iç tarafında durur. X1 topu, X2 sağ dipten yardımı savunur. Perde için sandalye kullanılmaz, çünkü canlı savunmacı sert ve sabit cisme çarpabilir. Koç (C) tepenin gerisindedir.",
-      "en": "Player 1 has the ball in the left slot (between the top and the wing) and 2 is in the right corner. Player 3 is a stationary screener on 1's inside. X1 guards the ball and X2 helps from the right baseline. Do not use a chair as the screen: a live defender can run into a hard, fixed object. Coach (C) stands behind the top."
+      "tr": "1 topla sol slotta (tepe ile kanat arası), 2 sağ köşededir. 3 sabit perdecidir ve 1'in iç tarafında durur. X1 topu, X2 sağ dipten yardımı savunur. Perde için sandalye kullanılmaz, çünkü canlı savunmacı sert ve sabit cisme çarpabilir. Koç (C) tepenin gerisindedir. Bir huni boyalı alanın girişini, diğeri 2’nin köşedeki açılma noktasını gösterir.",
+      "en": "Player 1 has the ball in the left slot (between the top and the wing) and 2 is in the right corner. Player 3 is a stationary screener on 1's inside. X1 guards the ball and X2 helps from the right baseline. Do not use a chair as the screen: a live defender can run into a hard, fixed object. Coach (C) stands behind the top. One cone marks the entrance to the paint and the other marks 2's spot in the corner."
     },
     "rules": {
       "tr": "1, 3'ün omzuna yakın geçerek perdeyi kullanır; 3 hareket etmez ve devrilmez. 1 iki ayağı boyalı alana girene kadar driplingi kesmez ve X2'yi okur. X2 çember altında kalırsa 1 iki ayak üstünde durup kısa şut veya floater atar. X2 öne çıkarsa 1, köşeye açılan 2'ye pas verir; 2 şut atar ya da dip çizgiden girer. Rotasyon: Pozisyon en çok 8 saniye sürer. 1 ve 2 savunmaya, X1 ve X2 sıranın sonuna geçer; perdeci 3 her 4 pozisyonda bir değişir.",

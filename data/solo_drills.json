@@ -2884,8 +2884,8 @@
       "en": "Put the cone on the right wing, 4 m from the hoop. Start just inside the three-point line with the ball in your left hand."
     },
     "rules": {
-      "tr": "1. Sol elle orta hızda huninin orta saha tarafına doğru sür. 2. Huniye 1 adım kala sol ayağını sağlam bas ve topu diz altından sağ eline geçir. 3. Huninin dip çizgi tarafından hızlanarak geç. 4. Sağ elle panyalı turnike at. Ribaundunu al, dışarıdan yürüyerek dön. Sağ kanattan 6 tekrar, sonra huniyi sola taşı ve ellerini değiştirip 6 tekrar yap; bunu 2 tur uygula. Her 6 denemede 4 isabet hedefle.",
-      "en": "1. Dribble left-handed at medium speed toward the middle side of the cone. 2. When you are 1 step from the cone, plant your left foot and move the ball below your knees to your right hand. 3. Speed up past the baseline side of the cone. 4. Finish off the glass with your right hand. Rebound and walk back around the outside. Do 6 reps on the right wing, move the cone left, swap hands, and do 6 more; go through this 2 times. Aim for 4 makes in every 6 tries."
+      "tr": "1. Sol elle orta hızda huninin orta saha tarafına doğru sür. 2. Huniye 1 adım kala sol ayağını sağlam bas ve topu diz altından sağ eline geçir. 3. Huninin dip çizgi tarafından hızlanarak geç. 4. Sağ elle panyalı turnike at. Ribaundunu al, dışarıdan yürüyerek dön. Sağ kanattan 6 tekrar, sonra huniyi sola taşı ve ellerini değiştirip 6 tekrar yap; bunu 2 tur uygula. Her 6 denemede 4 isabet hedefle. Taraf değiştirirken 30 saniye dinlen.",
+      "en": "1. Dribble left-handed at medium speed toward the middle side of the cone. 2. When you are 1 step from the cone, plant your left foot and move the ball below your knees to your right hand. 3. Speed up past the baseline side of the cone. 4. Finish off the glass with your right hand. Rebound and walk back around the outside. Do 6 reps on the right wing, move the cone left, swap hands, and do 6 more; go through this 2 times. Aim for 4 makes in every 6 tries. Rest 30 seconds when you change sides."
     },
     "outcomes": {
       "tr": "Yön ve hız değiştirip iki taraftan turnikeye gitme.",
@@ -3889,13 +3889,13 @@
           "type": "dribble",
           "x1": 256,
           "y1": 132,
-          "x2": 240,
-          "y2": 138
+          "x2": 238,
+          "y2": 139
         },
         {
           "type": "dribble",
-          "x1": 240,
-          "y1": 138,
+          "x1": 238,
+          "y1": 139,
           "x2": 246,
           "y2": 72
         },
@@ -9764,8 +9764,8 @@
       "en": "Put the chair on the right side, 3 m from the hoop (the square in the drawing). Rest the ball on the towel on the seat. Start without the ball on the baseline between the right block and the corner."
     },
     "rules": {
-      "tr": "1. Sandalyenin dış yanından koş ve arkasından kıvrıl. 2. Sandalyenin tepe tarafında yavaşla ve topu iki elle al. 3. Önce sandalyeye yakın ayağını, sonra öbürünü bas; böylece sandalyeden 1 adım uzaklaşırsın. 4. Göğsünü potaya çevir, dengelen ve şut at. Ribaundunu al, topu havluya koy ve dip çizgiye yürü. Sağda 4 isabetten sonra sandalyeyi sola taşı ve 4 isabet daha bul. Sandalyeye yaslanma, çok yakınında sıçrama. Hep şut elinle at.",
-      "en": "1. Run around the outside of the chair and curl behind it. 2. Slow down on the top side of the chair and take the ball with two hands. 3. Plant the foot nearer the chair first, then the other; this moves you 1 step away from the chair. 4. Turn your chest to the hoop, balance, and shoot. Rebound, put the ball back on the towel, and walk to the baseline. After 4 makes on the right move the chair to the left and make 4 more. Do not lean on the chair or jump right beside it. Always use your shooting hand."
+      "tr": "1. Sandalyenin dış yanından koş ve arkasından kıvrıl. 2. Sandalyenin tepe tarafında yavaşla ve topu iki elle al. 3. Önce sandalyeye yakın ayağını, sonra öbürünü bas; böylece sandalyeden 1 adım uzaklaşırsın. 4. Göğsünü potaya çevir, dengelen ve şut at. Ribaundunu al, topu havluya koy ve dip çizgiye yürü. Sağda 4 isabetten sonra sandalyeyi sola taşı ve 4 isabet daha bul. Sandalyeye yaslanma, çok yakınında sıçrama. Hep şut elinle at. Taraf değiştirirken 30 saniye dinlen.",
+      "en": "1. Run around the outside of the chair and curl behind it. 2. Slow down on the top side of the chair and take the ball with two hands. 3. Plant the foot nearer the chair first, then the other; this moves you 1 step away from the chair. 4. Turn your chest to the hoop, balance, and shoot. Rebound, put the ball back on the towel, and walk to the baseline. After 4 makes on the right move the chair to the left and make 4 more. Do not lean on the chair or jump right beside it. Always use your shooting hand. Rest 30 seconds when you change sides."
     },
     "outcomes": {
       "tr": "Perdeye yakın geçip dengeyle potaya dönme.",
@@ -9933,8 +9933,8 @@
           "type": "dribble",
           "x1": 262,
           "y1": 136,
-          "x2": 258,
-          "y2": 122
+          "x2": 257,
+          "y2": 118
         },
         {
           "type": "dribble",
@@ -10202,13 +10202,13 @@
           "type": "dribble",
           "x1": 144,
           "y1": 200,
-          "x2": 134,
-          "y2": 186
+          "x2": 133,
+          "y2": 184
         },
         {
           "type": "dribble",
-          "x1": 134,
-          "y1": 186,
+          "x1": 133,
+          "y1": 184,
           "x2": 192,
           "y2": 194
         },
@@ -11009,8 +11009,8 @@
       "en": "Lay the ladder from the top toward the free-throw line and check that it lies flat. Put the cone 2.5 m in front of the hoop; the cone is the help defender. Start behind the ladder with the ball."
     },
     "rules": {
-      "tr": "1. Merdivende iki ayağını kutuya, bir ayağını dışarı basarak ilerle; topu merdivenin dışında, sağ elle sür. 2. Son kutudan çıkınca huniye doğru 1 veya 2 dripling yap. 3. Huniye bir kol boyu kala topu iki elle tut, sağa bir adım, sonra sola geniş bir adım at (Euro-Step). 4. Huninin solundan geçip panyalı bitir. 4 tekrarda ilk adım sağa, 4 tekrarda sola olsun. Ribaundunu al ve yürüyerek dön. 8 denemede 5 isabet ara.",
-      "en": "1. Move up the ladder with two feet in the box and one foot out; dribble with your right hand outside the ladder. 2. Leave the last box and take 1 or 2 dribbles at the cone. 3. One arm length from the cone, gather with two hands, step right, then take a wide step left (Euro-Step). 4. Go past the left of the cone and finish off the glass. Step right first for 4 reps and left first for 4 reps. Rebound and walk back. Look for 5 makes in 8 tries."
+      "tr": "1. Merdivende iki ayağını kutuya, bir ayağını dışarı basarak ilerle; topu merdivenin dışında, sağ elle sür. 2. Son kutudan çıkınca huniye doğru 1 veya 2 dripling yap. 3. Huniye bir kol boyu kala topu iki elle tut, sağa bir adım, sonra sola geniş bir adım at (Euro-Step). 4. Huninin solundan geçip panyalı bitir. 4 tekrarda ilk adım sağa, 4 tekrarda sola olsun. Ribaundunu al ve yürüyerek dön. 8 denemede 5 isabet ara. İlk 4 tekrardan sonra 30 saniye dinlen.",
+      "en": "1. Move up the ladder with two feet in the box and one foot out; dribble with your right hand outside the ladder. 2. Leave the last box and take 1 or 2 dribbles at the cone. 3. One arm length from the cone, gather with two hands, step right, then take a wide step left (Euro-Step). 4. Go past the left of the cone and finish off the glass. Step right first for 4 reps and left first for 4 reps. Rebound and walk back. Look for 5 makes in 8 tries. Rest 30 seconds after the first 4 reps."
     },
     "outcomes": {
       "tr": "Ritimli ayak çalışmasından yardımı geçen iki adımlı bitirişe geçme.",
@@ -11323,8 +11323,8 @@
       "en": "Stand on the right wing, 1 step inside the three-point line. Hold the basketball in your left hand and the tennis ball in your right. The path and the area under the hoop must be clear."
     },
     "rules": {
-      "tr": "1. Basketbol topunu sol elle sür ve tenis topunu göğüs hizasından önüne bırak. 2. Tenis topu sekince basketbol topunu crossover ile sağ eline geçir, boşalan sol elinle tenis topunu yakala. 3. Tenis topu sol avucunda kalsın; sağ elle 2 veya 3 dripling yapıp potaya git. 4. Sol avucundaki tenis topunu tutarak sağ elle, tek elle panyalı turnike at. Tenis topunu kaçırırsan dur, topu al ve baştan başla; yerde top varken potaya koşma. Sağ kanattan 4, elleri değiştirip sol kanattan 4 turnike yap. Her tekrardan sonra yürüyerek dön.",
-      "en": "1. Dribble the basketball with your left hand and drop the tennis ball in front of you from chest height. 2. When it bounces, cross the basketball over to your right hand and catch the tennis ball with your free left hand. 3. Keep the tennis ball in your left palm and take 2 or 3 right-hand dribbles to the hoop. 4. Keeping the tennis ball in your left palm, finish one-handed off the glass with your right. If you miss the tennis ball, stop, pick it up, and start again; never run at the hoop with a ball on the floor. Do 4 layups from the right wing, swap hands, and do 4 from the left. Walk back after each rep."
+      "tr": "1. Basketbol topunu sol elle sür ve tenis topunu göğüs hizasından önüne bırak. 2. Tenis topu sekince basketbol topunu crossover ile sağ eline geçir, boşalan sol elinle tenis topunu yakala. 3. Tenis topu sol avucunda kalsın; sağ elle 2 veya 3 dripling yapıp potaya git. 4. Sol avucundaki tenis topunu tutarak sağ elle, tek elle panyalı turnike at. Tenis topunu kaçırırsan dur, topu al ve baştan başla; yerde top varken potaya koşma. Sağ kanattan 4, elleri değiştirip sol kanattan 4 turnike yap. Her tekrardan sonra yürüyerek dön. Taraf değiştirirken 30 saniye dinlen.",
+      "en": "1. Dribble the basketball with your left hand and drop the tennis ball in front of you from chest height. 2. When it bounces, cross the basketball over to your right hand and catch the tennis ball with your free left hand. 3. Keep the tennis ball in your left palm and take 2 or 3 right-hand dribbles to the hoop. 4. Keeping the tennis ball in your left palm, finish one-handed off the glass with your right. If you miss the tennis ball, stop, pick it up, and start again; never run at the hoop with a ball on the floor. Do 4 layups from the right wing, swap hands, and do 4 from the left. Walk back after each rep. Rest 30 seconds when you change sides."
     },
     "outcomes": {
       "tr": "Görüp tepki vererek patlayıcı ilk adım atma ve gözler yukarıda sürme.",
@@ -12059,8 +12059,8 @@
       "en": "Put one cone on each wing, 4 m from the hoop. Start in the middle of the free-throw line with the ball, facing the right cone."
     },
     "rules": {
-      "tr": "1. Topu huninin önüne geri dönüşlü at. 2. Topa koş, sekince iki elle yakala ve iki ayağınla dur; sırtın potaya yarı dönük olur. 3. Potaya yakın ayağın üstünde dön ve yüzünü potaya çevir. 4. Kısa bir şut aldatması yap, topu diz altından süpür. 5. Topu yere vur, sonra pivot ayağını kaldır; 1 uzun driplingle potaya git ve panyalı bitir. Ribaundunu al, serbest atış çizgisine yürü. Sağda 4 isabet, sonra solda 4 isabet yap.",
-      "en": "1. Toss the ball in front of the cone with backspin. 2. Run to it, catch with two hands off the bounce, and stop on two feet; your back is half turned to the hoop. 3. Turn on the foot nearer the hoop until you face the rim. 4. Give a short shot fake and sweep the ball below your knees. 5. Put the ball down, then lift the pivot foot; reach the hoop with 1 long dribble and finish off the glass. Rebound and walk to the free-throw line. Get 4 makes on the right, then 4 makes on the left."
+      "tr": "1. Topu huninin önüne geri dönüşlü at. 2. Topa koş, sekince iki elle yakala ve iki ayağınla dur; sırtın potaya yarı dönük olur. 3. Potaya yakın ayağın üstünde dön ve yüzünü potaya çevir. 4. Kısa bir şut aldatması yap, topu diz altından süpür. 5. Topu yere vur, sonra pivot ayağını kaldır; 1 uzun driplingle potaya git ve panyalı bitir. Ribaundunu al, serbest atış çizgisine yürü. Sağda 4 isabet, sonra solda 4 isabet yap. Taraf değiştirirken 30 saniye dinlen.",
+      "en": "1. Toss the ball in front of the cone with backspin. 2. Run to it, catch with two hands off the bounce, and stop on two feet; your back is half turned to the hoop. 3. Turn on the foot nearer the hoop until you face the rim. 4. Give a short shot fake and sweep the ball below your knees. 5. Put the ball down, then lift the pivot foot; reach the hoop with 1 long dribble and finish off the glass. Rebound and walk to the free-throw line. Get 4 makes on the right, then 4 makes on the left. Rest 30 seconds when you change sides."
     },
     "outcomes": {
       "tr": "Sırtı dönük yakalayıp adım hatası yapmadan potaya saldırma.",
