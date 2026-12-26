@@ -4222,8 +4222,8 @@
     "pro": true,
     "diagramId": "def-14b",
     "title": {
-      "tr": "Zayıf Taraf X-Out (Çapraz Kapatma) Savunma Rotasyonu",
-      "en": "Weak-Side X-Out Scramble Defensive Rotation"
+      "tr": "Zayıf Taraf Uzun Pas (Skip) Kapanması ve Köşe Savunması",
+      "en": "Weak-Side Skip-Pass Closeout and Corner Defense"
     },
     "equip": {
       "tr": "1 top",
@@ -4234,20 +4234,20 @@
       "en": "1 has the ball on the right wing, 2 is on the left wing and 3 in the left corner. X1 guards the ball, X2 helps at the top of the paint and X3 at the bottom. Waiting threes are at the half-court line."
     },
     "rules": {
-      "tr": "1, 2'ye uzun çapraz pas (skip) atar. Pas havadayken alttaki X3 kanada kapanır, üstteki X2 köşeye iner (X-out). Çarpışmamak için önce X2 geçer, X3 onun arkasından çıkar. X1 boyalı alanın ortasına çekilip çemberi ve ribaundu alır. Hücum 2'den sonra canlıdır ve 8 saniyede şut arar. Boş şut vermeyen savunma 1 puan alır. Rotasyon: Her pozisyonda X1, X2 ve X3 bir yer kayar; 3 pozisyonda bir hücum ve savunma değişir.",
-      "en": "1 throws a skip pass to 2. While it is in the air, the low helper X3 closes out to the wing and the top helper X2 drops to the corner (X-out). To avoid a collision X2 goes first and X3 comes out behind. X1 drops to the middle of the paint to cover the rim and rebound. The offense is live after 2 catches and has 8 seconds to shoot. A defense that gives no open shot scores 1 point. Rotation: X1, X2 and X3 shift one spot each possession; offense and defense swap every 3 possessions."
+      "tr": "1, 2'ye uzun çapraz pas (skip) atar. Pas havadayken topa yakın olan üstteki X2 kanattaki 2'ye kapanır, alttaki X3 köşedeki 3'e çıkar. Yollar kesişmez: herkes kendi adamına döner. X1 boyalı alanın ortasına çekilip çemberi ve ribaundu alır. Hücum 2'den sonra canlıdır ve 8 saniyede şut arar. Boş şut vermeyen savunma 1 puan alır. Rotasyon: Her pozisyonda X1, X2 ve X3 bir yer kayar; 3 pozisyonda bir hücum ve savunma değişir.",
+      "en": "1 throws a skip pass to 2. While it is in the air, the top helper X2, who is closer to the ball, closes out to 2 on the wing and the low helper X3 goes out to 3 in the corner. The paths do not cross: each defender returns to their own player. X1 drops to the middle of the paint to cover the rim and rebound. The offense is live after 2 catches and has 8 seconds to shoot. A defense that gives no open shot scores 1 point. Rotation: X1, X2 and X3 shift one spot each possession; offense and defense swap every 3 possessions."
     },
     "outcomes": {
-      "tr": "Uzun pasta iki savunmacının çapraz kapanması ve köşeyi boş bırakmama.",
-      "en": "Two defenders crossing to close out on a skip pass without leaving the corner open."
+      "tr": "Uzun pasta yakın savunmacının topa kapanması ve köşeyi boş bırakmama.",
+      "en": "The nearest defender closing out to the ball on a skip pass without leaving the corner open."
     },
     "cues": {
-      "tr": "Pas havadayken \"X-OUT!\" diye bağır: alttaki yardımcı kanada, üstteki köşeye gider. Şutöre dengeli kapan.",
-      "en": "Call \"X-OUT!\" while the pass is in the air: the low helper takes the wing and the top helper takes the corner. Close out on balance."
+      "tr": "Pas havadayken \"Top bende, köşe sende!\" diye bağır: üstteki yardımcı kanada, alttaki köşeye gider. Şutöre dengeli kapan.",
+      "en": "Call \"My ball, your corner!\" while the pass is in the air: the top helper takes the wing and the low helper takes the corner. Close out on balance."
     },
     "prog": {
-      "tr": "Kolay: Yavaş pasla yalnız X-out yerlerini yürü. Zor: Hücum şut yerine ekstra pas arayabilir; savunma ikinci kez döner.",
-      "en": "Easier: Walk only the X-out spots with a slow pass. Harder: The offense may make the extra pass instead of shooting and the defense rotates again."
+      "tr": "Kolay: Yavaş pasla yalnız kapanma yerlerini yürü. Zor: Hücum şut yerine ekstra pas arayabilir; savunma ikinci kez döner.",
+      "en": "Easier: Walk only the closeout spots with a slow pass. Harder: The offense may make the extra pass instead of shooting and the defense rotates again."
     },
     "phase": 3,
     "load_types": [
@@ -4263,7 +4263,7 @@
       "Faz 1 (RAMP) ısınması tamamlanmış olmalı",
       "Temel yavaşlama (jump-stop) ve diz-parmak ucu iniş kontrolü"
     ],
-    "regression": "Yavaş pasla yalnız X-out yerlerini yürü.",
+    "regression": "Yavaş pasla yalnız kapanma yerlerini yürü.",
     "progression": "Hücum şut yerine ekstra pas arayabilir; savunma ikinci kez döner.",
     "safety_flags": [
       "MISSING_WARMUP",
