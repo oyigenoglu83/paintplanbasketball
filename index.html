@@ -2718,6 +2718,7 @@
         toast_added: 'Antrenman Atölyesi\'ne eklendi',
         toast_removed: 'Atölyeden çıkarıldı',
         toast_saved: '✅ Program kaydedildi!',
+        toast_saved_guest: '✅ Program bu cihaza kaydedildi. Takvimde görebilirsin.',
         toast_saved_cloud: '☁️ Program hesabına kaydedildi.',
         toast_saved_device: '⚠️ Program şimdilik yalnız bu cihazda. Bağlantı gelince buluta gönderilecek.',
         toast_save_failed: '⚠️ Program kaydedilemedi: cihazda yer kalmadı. Yedek al ve eski bir programı sil.',
@@ -2883,6 +2884,7 @@
         toast_added: 'Added to Practice Lab',
         toast_removed: 'Removed from Practice Lab',
         toast_saved: '✅ Practice plan saved!',
+        toast_saved_guest: '✅ Plan saved on this device. You can see it in the calendar.',
         toast_saved_cloud: '☁️ Plan saved to your account.',
         toast_saved_device: '⚠️ Plan is only on this device for now. It will upload when the connection returns.',
         toast_save_failed: '⚠️ Plan could not be saved: device storage is full. Export a backup and delete an old plan.',
@@ -5738,7 +5740,7 @@
       if (!strip || !lbl) return;
       const isTr = state.lang === 'tr';
       const plan = getEditedPlan();
-      lbl.textContent = plan ? (isTr ? 'Güncelle' : 'Update') : t('btn_save_plan');
+      lbl.textContent = plan ? (isTr ? 'Güncelle' : 'Update') : (state.account ? t('btn_save_plan') : (isTr ? 'Kaydet' : 'Save'));
       strip.classList.toggle('hidden', !plan);
       if (!plan) return;
       const dirty = hasUnsavedEdits();
@@ -6534,8 +6536,8 @@
 : `Active Account: ${state.account.name} (${state.account.club}) • Daily, weekly & monthly plans saved.`;
       } else {
         statusEl.textContent = state.lang === 'tr'
-          ? '🔒 Programlarını kaydetmek ve tüm cihazlarından erişmek için ücretsiz giriş yap. Hazırladığın taslak giriş sonrası hesabına kaydedilir.'
-          : '🔒 Sign in for free to save your practice plans and access them from any device. Your draft plan is saved once you sign in.';
+          ? 'Hesapsız 1 program kaydedebilirsin; yalnız bu cihazda durur. Daha fazlası ve tüm cihazlarından erişim için ücretsiz giriş yap.'
+          : 'You can save 1 plan without an account; it stays on this device only. Sign in for free to save more and open them on any device.';
       }
 
       const calTabBtn = document.getElementById('tab-plans-calendar');
@@ -12940,6 +12942,17 @@
 
     // A guest who pressed Save signs in first; the plan is then saved without a second press
     const PENDING_SAVE_KEY = 'paintplan_pending_save_v1';
+    // Without an account one plan is kept on this device. Rescued drafts do not use up that place.
+    function guestPlanLimitReached() {
+      return !state.account && state.savedPlans.some(p => !String(p.id).startsWith('plan-draft-'));
+    }
+    function askSignInForMorePlans() {
+      renderAccountModal();
+      openDialogWithFocus('modal-account');
+      setAuthFeedback('info', state.lang === 'tr'
+        ? 'Hesapsız 1 program kaydedebilirsin. Daha fazlası ve tüm cihazlarından erişim için ücretsiz giriş yap (Google veya E-posta).'
+        : 'You can save 1 plan without an account. Sign in for free (Google or Email) to save more and open them on any device.');
+    }
     function finishPendingSave() {
       let ask = null;
       try { ask = JSON.parse(localStorage.getItem(PENDING_SAVE_KEY) || 'null'); localStorage.removeItem(PENDING_SAVE_KEY); } catch (e) {}
@@ -12947,7 +12960,7 @@
       if (!ppDraftHasItems(getDraft()) || ppDraftKey(getDraft()) !== ask.draft || isDraftSaved(getDraft())) return;
       const box = document.getElementById('modal-account');
       if (box && !box.classList.contains('hidden')) closeDialogAndRestoreFocus('modal-account');
-      saveCurrentPlan();
+      saveCurrentPlan({ asNew: Boolean(ask.asNew) });
     }
 
     function saveCurrentPlan({ asNew = false } = {}) {
@@ -12960,18 +12973,16 @@
         showToast(t('toast_need_drills'));
         return;
       }
-      if (!state.account) {
+      if ((asNew || !getEditedPlan()) && guestPlanLimitReached()) {
         persistLocal();
-        try { localStorage.setItem(PENDING_SAVE_KEY, JSON.stringify({ at: Date.now(), draft: ppDraftKey(getDraft()) })); } catch (e) {}
-        renderAccountModal();
-        openDialogWithFocus('modal-account');
-        const msg = state.lang === 'tr'
-          ? 'Programını kaydetmek ve tüm cihazlarından erişmek için ücretsiz giriş yap (Google veya E-posta). Giriş yapınca bu program kendiliğinden kaydedilir.'
-          : 'Sign in for free (Google or Email) to save your practice plan and access it on any device. This plan is saved automatically once you sign in.';
-        setAuthFeedback('info', msg);
+        try { localStorage.setItem(PENDING_SAVE_KEY, JSON.stringify({ at: Date.now(), draft: ppDraftKey(getDraft()), asNew })); } catch (e) {}
+        askSignInForMorePlans();
+        setAuthFeedback('info', state.lang === 'tr'
+          ? 'Hesapsız 1 program kaydedebilirsin. Bu programı da kaydetmek için ücretsiz giriş yap (Google veya E-posta). Giriş yapınca kendiliğinden kaydedilir.'
+          : 'You can save 1 plan without an account. Sign in for free (Google or Email) to save this one too. It is saved automatically once you sign in.');
         return;
       }
-      const isGuestSave = false;
+      const isGuestSave = !state.account;
       const titleInput = document.getElementById('lab-plan-title').value.trim();
       const team = document.getElementById('lab-team-select').value;
       const period = document.getElementById('lab-period-select').value;
@@ -13018,7 +13029,7 @@
       document.getElementById('lab-plan-title').value = planObj.title;
       if (!hasMulti) document.getElementById('lab-plan-date').value = firstDate;
       clearPlanFilters();
-      state.planPeriodTab = period;
+      state.planPeriodTab = isGuestSave ? 'calendar' : period;
       state.calSelectedDate = firstDate;
       state.calMonthISO = firstDate.slice(0, 7);
       if (!persistState()) {
@@ -13028,7 +13039,7 @@
       _announceSave = Boolean(state.account?.isCloud);
       showToast(existingIdx >= 0
         ? (state.lang === 'tr' ? '✅ Kayıtlı program güncellendi!' : '✅ Saved plan updated!')
-        : t('toast_saved'));
+        : t(isGuestSave ? 'toast_saved_guest' : 'toast_saved'));
       if (state.account?.isCloud && !canSync()) { _announceSave = false; showToast(t('toast_saved_device')); }
       switchTab('plans');
     }
@@ -13738,6 +13749,11 @@
       if (dupPlanBtn) {
         if (planMoreJustOpened(dupPlanBtn)) return;
         const plan = state.savedPlans.find(p => p.id === dupPlanBtn.dataset.planId);
+        if (plan && guestPlanLimitReached()) {
+          if (dupPlanBtn.closest('#modal-plan-view')) closeDialogAndRestoreFocus('modal-plan-view');
+          askSignInForMorePlans();
+          return;
+        }
         if (plan) {
           const copyPlan = {
             ...plan,
